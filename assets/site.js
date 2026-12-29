@@ -84,7 +84,10 @@ const Site = (() => {
       "</p>" +
       detail +
       '<div class="cites">' +
-      link(a.wiki, a.general ? "Раздел вики" : "Открыть вики") +
+      link(
+        a.wiki,
+        a.wikiLabel || (a.general ? "Раздел вики" : "Открыть вики"),
+      ) +
       link(
         a.source,
         a.sourceLabel ||
@@ -94,7 +97,7 @@ const Site = (() => {
               ? "Другой вариант"
               : "Источник описания"),
       ) +
-      link(a.extraLink, "Справочник") +
+      link(a.extraLink, a.extraLabel || "Справочник") +
       "</div></div>"
     );
   }
@@ -127,8 +130,8 @@ const Site = (() => {
           );
         filters.append(toggle);
       }
-      const changed = [...filters.querySelectorAll("select")].filter(
-        (s) => s.id === "sort" ? s.value !== "games" : s.selectedIndex > 0,
+      const changed = [...filters.querySelectorAll("select")].filter((s) =>
+        s.id === "sort" ? s.value !== "games" : s.selectedIndex > 0,
       ).length;
       toggle.textContent =
         "Фильтры и CSV" + (changed ? " (" + changed + ")" : "");

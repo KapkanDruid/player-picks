@@ -3197,8 +3197,7 @@ const BOOK = {
   "desc": "Соберите столько, сколько сможете.",
   "wiki": "https://www.slaythespire.gg/relics/circlet",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BE%D0%B1%D1%80%D1%83%D1%87",
-  "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/"
+  "sourceLabel": "Описание на русском"
  },
  "relics:RELIC.CLOAKCLASP": {
   "name": "Cloak Clasp",

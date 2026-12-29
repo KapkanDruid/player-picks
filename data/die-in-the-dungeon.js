@@ -87,8 +87,8 @@ const BOOK = {
   "extra": "Deal X Damage to the Target Enemy. If the final value is odd, gain +X Block instead.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Dual_Edge_Dice",
   "general": false,
-  "source": "https://steamcommunity.com/games/2026820/announcements/detail/1831432155572129",
-  "sourceLabel": "Источник описания"
+  "source": "https://steamcommunity.com/games/2026820/announcements/detail/698763474492195527",
+  "sourceLabel": "Обновление 1.0"
  },
  "dice:dic-boost": {
   "name": "Boost",
@@ -315,18 +315,19 @@ const BOOK = {
   "ru": "Монета",
   "desc": "Кубик раннего доступа. При значении 5 или выше давал 6 монет. В релизе заменён «Генератором».",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Coin_Dice",
-  "source": "https://steamdb.info/patchnotes/23037742/",
-  "sourceLabel": "Изменения в версии 1.0",
+  "source": "https://steamcommunity.com/games/2026820/announcements/detail/698763474492195527",
+  "sourceLabel": "Обновление 1.0",
   "extraLink": "https://www.youtube.com/watch?v=12po92TMToE",
-  "warn": "Вики перенаправляет на современную версию кубика."
+  "warn": "Вики перенаправляет на современную версию кубика.",
+  "extraLabel": "Запись раннего доступа"
  },
  "dice:dic-void": {
   "name": "Void",
   "ru": "Пустота",
   "desc": "Кубик раннего доступа. В релизе заменён «Множителем». Исходный текст эффекта в вики не сохранился.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Void_Dice",
-  "source": "https://steamdb.info/patchnotes/23037742/",
-  "sourceLabel": "Изменения в версии 1.0",
+  "source": "https://steamcommunity.com/games/2026820/announcements/detail/698763474492195527",
+  "sourceLabel": "Обновление 1.0",
   "warn": "Вики перенаправляет на современную версию кубика."
  },
  "characters:cha-cinder": {
@@ -2084,413 +2085,472 @@ const BOOK = {
   "ru": "Добраться до второй области",
   "desc": "Reach Area 2: The Monarch's Grove.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#out-of-the-pond",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Out%20of%20the%20Pond"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_REACH_AREA_3": {
   "name": "Dance of the Lily Pads",
   "ru": "Добраться до третьей области",
   "desc": "Reach Area 3: The Dormant Palace.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#dance-of-the-lily-pads",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Dance%20of%20the%20Lily%20Pads"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_LISVER_EVENT": {
   "name": "A Knight's Honor",
   "ru": "Защитить тело",
   "desc": "Protect the body.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#a-knights-honor",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=A%20Knight's%20Honor"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_REACH_FINAL_BATTLE": {
   "name": "Ribbiting Finale",
   "ru": "Добраться до финальной битвы на D1",
   "desc": "Reach the final battle on Difficulty D1.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#ribbiting-finale",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Ribbiting%20Finale"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_DIE_FIRST_TIME": {
   "name": "Die in the Dungeon",
   "ru": "Погибнуть впервые",
   "desc": "Die for the first time.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#die-in-the-dungeon",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Die%20in%20the%20Dungeon"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_CINDER": {
   "name": "Nerotin Knight",
   "ru": "Завершить забег за Синдера",
   "desc": "Complete a run with Cinder.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#nerotin-knight",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Nerotin%20Knight"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_LISVER": {
   "name": "Fastest Alive",
   "ru": "Завершить забег за Лисвер",
   "desc": "Complete a run with Lisver.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#fastest-alive",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Fastest%20Alive"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_MANGO": {
   "name": "Hammer Time",
   "ru": "Завершить забег за Манго",
   "desc": "Complete a run with Mango.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#hammer-time",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Hammer%20Time"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_NOHEAL": {
   "name": "Look Mom, No Heal!",
   "ru": "Пройти игру без лечения кубиками",
   "desc": "Complete a run without using dice to heal.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#look-mom-no-heal",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Look%20Mom%2C%20No%20Heal!"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_HP1": {
   "name": "Tis But a Scratch",
   "ru": "Выиграть после падения здоровья до 1",
   "desc": "Complete a run in which your HP drops to 1 at least once.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#tis-but-a-scratch",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Tis%20But%20a%20Scratch"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_30MINS": {
   "name": "Speedhopper",
   "ru": "Пройти игру быстрее 40 минут",
   "desc": "Complete a run in less than 40 minutes.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#speedhopper",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Speedhopper"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_3BATTLES_NODMG": {
   "name": "Slippery When Wet",
   "ru": "Выиграть 3 боя без урона",
   "desc": "Win 3 battles without taking damage.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#slippery-when-wet",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Slippery%20When%20Wet"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_5BATTLES_NODMG": {
   "name": "Untouchabullfrog",
   "ru": "Выиграть 5 боёв без урона",
   "desc": "Win 5 battles without taking damage.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#untouchabullfrog",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Untouchabullfrog"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_10BATTLES_NODMG": {
   "name": "No-hitter",
   "ru": "Выиграть 10 боёв без урона",
   "desc": "Win 10 battles without taking damage.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#no-hitter",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=No-hitter"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_DEFEAT_FIRST_ENEMY": {
   "name": "Flyswattin'",
   "ru": "Победить первого врага",
   "desc": "Defeat your first enemy.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#flyswattin",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Flyswattin'"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_DEFEAT_100_ENEMIES": {
   "name": "Winner Winner, Critter Dinner!",
   "ru": "Победить 100 врагов",
   "desc": "Defeat 100 total enemies.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#winner-winner-critter-dinner",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Winner%20Winner%2C%20Critter%20Dinner!"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_DEAL_25_DAMAGE": {
   "name": "Natural 20",
   "ru": "Нанести 20+ урона за удар",
   "desc": "Deal 20 damage or more in one hit.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#natural-20",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Natural%2020"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_DEAL_99_DAMAGE": {
   "name": "Critical Roll",
   "ru": "Нанести 99+ урона за удар",
   "desc": "Deal 99 damage or more in one hit.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#critical-roll",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Critical%20Roll"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_DEAL_999_DAMAGE": {
   "name": "FROGGERS",
   "ru": "Нанести 999+ урона за удар",
   "desc": "Deal 999 damage or more in one hit.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#froggers",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=FROGGERS"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_SPEND_50_COINS": {
   "name": "A Penny for Your Croaks",
   "ru": "Потратить 100 монет суммарно",
   "desc": "Spend 100 or more total coins.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#a-penny-for-your-croaks",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=A%20Penny%20for%20Your%20Croaks"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_SPEND_300_COINS": {
   "name": "Toadally Loaded",
   "ru": "Потратить 500 монет суммарно",
   "desc": "Spend 500 or more total coins.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#toadally-loaded",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Toadally%20Loaded"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_SPEND_1000_COINS": {
   "name": "Croakonomics",
   "ru": "Потратить 1000 монет суммарно",
   "desc": "Spend 1000 or more total coins.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#croakonomics",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Croakonomics"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_UPGRADE_DICE_GOLD": {
   "name": "[Au]mphibian",
   "ru": "Улучшить кубик до золотого",
   "desc": "Upgrade a dice to Gold tier for the first time.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#aumphibian",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=%5BAu%5Dmphibian"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_DEFEAT_2ENEMIES_1HIT": {
   "name": "Two Bugs, One Dice",
   "ru": "Убить двух врагов за один ход",
   "desc": "Defeat two enemies in a single turn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#two-bugs-one-dice",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Two%20Bugs%2C%20One%20Dice"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_COLLECT_8_RELICS": {
   "name": "Codexpedia Editor",
   "ru": "Собрать 20+ реликвий за забег",
   "desc": "Collect 20 or more relics in one run.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#codexpedia-editor",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Codexpedia%20Editor"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_DEFEAT_ROACH_NOAK": {
   "name": "Not So Accurate…",
   "ru": "Победить Roachvil без точного убийства",
   "desc": "Defeat a Roachvil without an Accurate Kill.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#not-so-accurate",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Not%20So%20Accurate%E2%80%A6"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_BREAK_25_GLASS": {
   "name": "Glass Cannon",
   "ru": "Сломать 50+ стеклянных кубиков за забег",
   "desc": "Break 50 Glass dice or more in one run.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#glass-cannon",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Glass%20Cannon"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_FILL_ALL_BOARD": {
   "name": "I Know the Pieces Fit...",
   "ru": "Заполнить все клетки поля кубиками",
   "desc": "Fill all the slots in your board with dice.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#i-know-the-pieces-fit",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=I%20Know%20the%20Pieces%20Fit..."
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_START_BATTLE_40HP": {
   "name": "Goliath Frog",
   "ru": "Начать бой с 40+ здоровья",
   "desc": "Start a battle with 40 HP or more.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#goliath-frog",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Goliath%20Frog"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_AK_ENEMY_15HP": {
   "name": "Quick Maths",
   "ru": "Точно добить врага с 25+ здоровья",
   "desc": "Defeat a 25HP+ enemy with an Accurate Kill.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#quick-maths",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Quick%20Maths"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_REMOVE_INITIAL_RELIC": {
   "name": "No Strings Attached",
   "ru": "Отказаться от стартовой реликвии",
   "desc": "Discard your initial relic.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#no-strings-attached",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=No%20Strings%20Attached"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_DEFEAT_BOSS_CHEF": {
   "name": "Taste of Triumph",
   "ru": "Победить Croissantpillar Chef",
   "desc": "Defeat the Croissantpillar Chef.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#taste-of-triumph",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Taste%20of%20Triumph"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_DEFEAT_BOSS_SCORPION": {
   "name": "Venomous Vendetta",
   "ru": "Победить Scorpion Rider",
   "desc": "Defeat the Scorpion Rider.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#venomous-vendetta",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Venomous%20Vendetta"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_DEFEAT_BOSS_QUEENBEE": {
   "name": "Ruthless Regicide",
   "ru": "Победить Queen Bee",
   "desc": "Defeat the Queen Bee.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#ruthless-regicide",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Ruthless%20Regicide"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_DEFEAT_BOSS_MANTISDUO": {
   "name": "Mantis Massacre",
   "ru": "Победить Mantis Duo",
   "desc": "Defeat the Mantis Duo.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#mantis-massacre",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Mantis%20Massacre"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_DEFEAT_BOSS_DUKE": {
   "name": "Bloodsucker’s Bane",
   "ru": "Победить Mosquito Duke",
   "desc": "Defeat the Mosquito Duke.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#bloodsuckers-bane",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Bloodsucker%E2%80%99s%20Bane"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_D1": {
   "name": "D1",
   "ru": "Пройти на D1",
   "desc": "Complete a run in D1 difficulty.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d1",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=D1"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_D2": {
   "name": "D2",
   "ru": "Пройти на D2",
   "desc": "Complete a run in D2 difficulty.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d2",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=D2"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_D3": {
   "name": "D3",
   "ru": "Пройти на D3",
   "desc": "Complete a run in D3 difficulty.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d3",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=D3"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_D4": {
   "name": "D4",
   "ru": "Пройти на D4",
   "desc": "Complete a run in D4 difficulty.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d4",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=D4"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_D5": {
   "name": "D5",
   "ru": "Пройти на D5",
   "desc": "Complete a run in D5 difficulty.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d5",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=D5"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_D6": {
   "name": "D6",
   "ru": "Пройти на D6",
   "desc": "Complete a run in D6 difficulty.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d6",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=D6"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_POTION_CODEX": {
   "name": "Grand Brewmaster",
   "ru": "Внести 35 зелий в кодекс",
   "desc": "Register 35 potions in the Codex.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#grand-brewmaster",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Grand%20Brewmaster"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_D7": {
   "name": "D7",
   "ru": "Пройти на D7",
   "desc": "Complete a run in D7 difficulty.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d6",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=D7"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_UNLOCK_ENDLESS": {
   "name": "Back to the Origins",
   "ru": "Сыграть три забега или пройти игру",
   "desc": "Play three runs or beat the game.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d6",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Back%20to%20the%20Origins"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_REACH_LOOP1_ENDLESS": {
   "name": "Can You Do It Again?",
   "ru": "Дойти до первого цикла в бесконечном режиме",
   "desc": "Starting from Endless Mode, reach Loop 1.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d6",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Can%20You%20Do%20It%20Again%3F"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_REACH_LOOP2_ENDLESS": {
   "name": "The Ride Never Ends",
   "ru": "Дойти до второго цикла в бесконечном режиме",
   "desc": "Starting from Endless Mode, reach Loop 2.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d6",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=The%20Ride%20Never%20Ends"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_UNLOCK_CHALLENGES": {
   "name": "Pond Payback",
   "ru": "Победить Dragonswipe",
   "desc": "Defeat the Dragonswipe.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d6",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Pond%20Payback"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_NOFAIL_CHALLENGES": {
   "name": "Honorary S+",
   "ru": "Пройти без проваленных испытаний",
   "desc": "Complete a run without any failed challenges.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d6",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Honorary%20S%2B"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_COMPLETE_5CHALLENGES_RUN": {
   "name": "Challenge Accepted",
   "ru": "Выполнить 5+ испытаний за забег",
   "desc": "Complete 5 or more challenges in the same run.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d6",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Challenge%20Accepted"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_COMPLETE_30CHALLENGES_TOTAL": {
   "name": "Dungeon Disciple",
   "ru": "Выполнить 30+ испытаний суммарно",
   "desc": "Complete 30 or more total challenges.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d6",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Dungeon%20Disciple"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_NERA": {
   "name": "The End is Nera",
   "ru": "Завершить забег за Неру",
   "desc": "Complete a run with Nera.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#:~:text=The%20End%20is%20Nera",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=The%20End%20is%20Nera"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_BOSS_NO_DAMAGE": {
   "name": "Nera Miss",
   "ru": "Выиграть бой с боссом без урона",
   "desc": "Win a boss battle without receiving damage.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#:~:text=Nera%20Miss",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Nera%20Miss"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_20DICE": {
   "name": "All The Dice, All The Time",
   "ru": "Пройти с 20+ кубиками в колоде",
   "desc": "Complete a run with 20 or more dice in your deck.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#:~:text=All%20the%20Dice%2C%20all%20the%20time",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=All%20The%20Dice%2C%20All%20The%20Time"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_D8": {
   "name": "D8",
   "ru": "Пройти на D8",
   "desc": "Complete a run in D8 difficulty.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#:~:text=D8",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=D8"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_DEFEAT_AREA1BOSS_ULTIMATEKILL": {
   "name": "Proper Burial",
   "ru": "Победить босса первой области с Ultimate Kill",
   "desc": "Defeat an Area 1 boss with an Ultimate Kill.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#:~:text=Proper%20Burial",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Proper%20Burial"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_DEFEAT_AREA2BOSS_ULTIMATEKILL": {
   "name": "The Monarch's New Grave",
   "ru": "Победить босса второй области с Ultimate Kill",
   "desc": "Defeat an Area 2 boss with an Ultimate Kill.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#:~:text=The%20Monarch's%20New%20Grave",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=The%20Monarch's%20New%20Grave"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_DEFEAT_BOSS_RAIN": {
   "name": "Amphibious Annihilation",
   "ru": "Победить Rain",
   "desc": "Defeat Rain.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#:~:text=Amphibious%20Annihilation",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=Amphibious%20Annihilation"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "awards:ACHIEVEMENT_RELEASE_MAXLEVEL_ALLCHARACTERS": {
   "name": "The Golden Quartet",
   "ru": "Достичь максимального уровня всеми героями",
   "desc": "Level up all characters to the max level.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#:~:text=The%20Golden%20Quartet",
-  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english#:~:text=The%20Golden%20Quartet"
+  "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
+  "sourceLabel": "Steam · весь список"
  },
  "property:pro-glass": {
   "name": "Glass",
@@ -3029,8 +3089,8 @@ const BOOK = {
   "extra": "Locked on the Board while the enemy is alive.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Ant_Dice",
   "general": false,
-  "source": "https://steamcommunity.com/games/2026820/announcements/detail/1831432155572129",
-  "sourceLabel": "Источник описания"
+  "source": "https://steamcommunity.com/games/2026820/announcements/detail/698763474492195527",
+  "sourceLabel": "Обновление 1.0"
  },
  "extra:dic-sneaky": {
   "name": "Sneaky",
@@ -3039,8 +3099,8 @@ const BOOK = {
   "extra": "If targeted by another dice, reveals a hidden enemy. Locked on the Board while the enemy is alive.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Sneaky_Dice",
   "general": false,
-  "source": "https://steamcommunity.com/games/2026820/announcements/detail/1831432155572129",
-  "sourceLabel": "Источник описания"
+  "source": "https://steamcommunity.com/games/2026820/announcements/detail/698763474492195527",
+  "sourceLabel": "Обновление 1.0"
  },
  "extra:dic-honey": {
   "name": "Honey",

@@ -1326,3 +1326,134 @@ dialog::backdrop {
     transition: none !important;
   }
 }
+
+.audit-bar {
+  display: flex;
+  gap: 12px 26px;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+  background: var(--tint);
+  border-left: 3px solid var(--primary);
+  padding: 11px 16px;
+  margin-bottom: 16px;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.audit-bar a,
+.audit-refs a {
+  font-weight: 650;
+  color: var(--primary);
+  white-space: nowrap;
+  text-underline-offset: 3px;
+}
+.audit main.wrap {
+  max-width: 920px;
+  padding-bottom: 60px;
+}
+.audit .intro {
+  padding-bottom: 24px;
+}
+.audit .intro p {
+  max-width: 72ch;
+}
+.audit .audit-map {
+  padding: 18px 22px;
+  background: var(--ink);
+  color: var(--paper);
+  line-height: 1.55;
+  border-radius: 12px;
+}
+.audit .audit-map b {
+  color: var(--lime);
+}
+.audit article,
+.audit-end {
+  padding: 32px 0;
+  border-bottom: 1px solid var(--hair);
+  scroll-margin-top: 12px;
+}
+.audit-head,
+.audit-refs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 20px;
+}
+.audit-head {
+  justify-content: space-between;
+}
+.audit-head span {
+  font-size: 13px;
+  font-weight: 600;
+  background: var(--tint);
+  color: var(--primary);
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+.audit article p,
+.audit-end p {
+  margin: 13px 0;
+  line-height: 1.58;
+  max-width: 85ch;
+}
+.audit article h2 a {
+  color: var(--ink);
+  text-decoration: none;
+}
+.audit article h2 a:hover {
+  text-decoration: underline;
+}
+.audit-refs {
+  font-size: 14px;
+  margin-top: 18px;
+}
+.test-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin: 18px 0;
+}
+.test-grid div {
+  font-size: 14px;
+  padding: 15px;
+  background: var(--tint);
+  border-radius: 8px;
+}
+.test-grid b {
+  display: block;
+  font-family: var(--display);
+  color: var(--primary);
+  font-size: 21px;
+  margin-bottom: 6px;
+}
+@media (max-width: 720px) {
+  .audit-bar {
+    display: block;
+  }
+  .audit-bar a {
+    display: block;
+    margin-top: 5px;
+  }
+  .audit article p,
+  .audit-end p {
+    font-size: 15px;
+  }
+  .test-grid {
+    grid-template-columns: 1fr;
+  }
+  .test-grid div {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px;
+  }
+  .test-grid b {
+    white-space: nowrap;
+    font-size: 16px;
+    margin-bottom: 0;
+  }
+  .audit .audit-refs a {
+    white-space: normal;
+  }
+}

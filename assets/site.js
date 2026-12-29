@@ -54,18 +54,6 @@ const Site = (() => {
     ids
       .map((k) => [BOOK[k]?.name, BOOK[k]?.ru, BOOK[k]?.desc].join(" "))
       .join(" ");
-  const menu = byId("menu");
-  menu.onclick = () => {
-    const open = menu.getAttribute("aria-expanded") !== "true";
-    menu.setAttribute("aria-expanded", String(open));
-    byId("games").classList.toggle("expanded", open);
-  };
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && menu.getAttribute("aria-expanded") === "true") {
-      menu.click();
-      menu.focus();
-    }
-  });
   let feedback;
   byId("share").onclick = async () => {
     try {

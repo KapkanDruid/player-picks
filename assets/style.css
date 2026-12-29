@@ -54,18 +54,6 @@
   --tint: #ffe9ba;
   --pop: #d68732;
 }
-.gladiator-guild-manager {
-  --primary: #963e2e;
-  --bar: #c75f47;
-  --tint: #fbe1d7;
-  --pop: #dc8354;
-}
-.the-king-is-watching {
-  --primary: #51418d;
-  --bar: #8072bd;
-  --tint: #e8e3ff;
-  --pop: #9884d4;
-}
 body {
   margin: 0;
   background: var(--paper);
@@ -194,7 +182,6 @@ select {
   color: #fafbf4;
 }
 .mast .wrap,
-.brand,
 #games,
 .mast button,
 .charthead,
@@ -214,7 +201,7 @@ select {
   align-items: center;
 }
 .mast .wrap {
-  min-height: 70px;
+  min-height: 60px;
   gap: 3vw;
   position: relative;
 }
@@ -223,11 +210,6 @@ select {
   color: inherit;
   text-decoration: none;
   white-space: nowrap;
-}
-.brand {
-  gap: 10px;
-  font: 620 16px var(--display);
-  letter-spacing: -0.025em;
 }
 #games {
   gap: clamp(14px, 2vw, 31px);
@@ -261,9 +243,6 @@ select {
   border-color: #526a67;
   background: transparent;
   font-size: 13px;
-}
-#menu {
-  display: none;
 }
 #share {
   margin-left: auto;
@@ -309,9 +288,6 @@ aside p {
   padding-right: 0;
   padding-left: 34px;
 }
-.chart:nth-child(n + 3) {
-  border-top: 1px solid var(--hair);
-}
 .charthead {
   gap: 10px;
   justify-content: space-between;
@@ -351,10 +327,6 @@ aside p {
   font-size: 14px;
   color: var(--muted);
   margin: 17px 0 7px;
-}
-.brief {
-  color: var(--muted);
-  font-size: 13px;
 }
 .series ol {
   list-style: none;
@@ -912,37 +884,12 @@ dialog::backdrop {
 }
 @media (max-width: 935px) {
   .mast .wrap {
-    flex-wrap: wrap;
-    padding-block: 11px;
-    min-height: 62px;
+    min-height: 56px;
     gap: 8px;
   }
-  #menu {
-    display: flex;
-    margin-left: auto;
-  }
-  #share {
-    margin-left: 0;
-  }
   #games {
-    display: none;
-    order: 5;
-    width: 100%;
-    align-self: auto;
-  }
-  #games.expanded {
-    display: flex;
-    align-items: stretch;
-    flex-flow: column;
-    gap: 2px;
-    padding: 5px 0;
-  }
-  #games a {
-    padding: 8px 2px;
-    font-size: 15px;
-  }
-  #games a[aria-current]::after {
-    display: none;
+    font-size: 14px;
+    gap: clamp(12px, 5vw, 24px);
   }
   .stamp {
     display: none;
@@ -1007,10 +954,6 @@ dialog::backdrop {
   }
   aside p {
     margin-top: 8px;
-  }
-  .brand {
-    font-size: 14px;
-    gap: 6px;
   }
   .headline {
     margin: 23px 0 16px;
@@ -1197,9 +1140,6 @@ dialog::backdrop {
   }
 }
 @media (max-width: 380px) {
-  .brand {
-    font-size: 12px;
-  }
   .mast button {
     padding: 6px 8px;
   }

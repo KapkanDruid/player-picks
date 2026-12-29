@@ -54,6 +54,7 @@ const BOOK = {
     "desc": "Воскрешает павших в выбранной области. Остальные тела превращает в вино.",
     "extra": "Resurrect up to 2 dead bodies (+1 per upgrade) in an area to fight for you",
     "wiki": "https://thekingiswatching.wiki.gg/wiki/Category:Kings#:~:text=King%20Alucard",
+    "general": true,
     "source": "https://primagames.com/tips/all-kings-and-their-abilities-in-the-king-is-watching"
   },
   "King_Leo_the_Wise": {

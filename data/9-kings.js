@@ -404,7 +404,7 @@ const BOOK = {
   "ru": "Сверхинвестиция",
   "desc": "Spend 30 gold to increase every stat of a plot by +15%.",
   "source": "https://loadoutgg.com/9-kings/items/#over-invest",
-  "wiki": "https://www.9kings.wiki/database#:~:text=Over-invest"
+  "wiki": "https://9kingsbuilds.wiki/cards/over-invest/"
  },
  "Overhaul": {
   "name": "Overhaul",
@@ -585,9 +585,10 @@ const BOOK = {
  "Static": {
   "name": "Static",
   "ru": "Статика",
-  "desc": "Unit's attacks trigger a lightning chain that deals 0 damage. +1 chain per stack.",
-  "source": "https://loadoutgg.com/9-kings/items/#static",
-  "wiki": "https://9kingswiki.org/cards/static/"
+  "desc": "It will now deal a flat 9 damage and each stack will make its effect chain +1 time.",
+  "source": "https://steamdb.info/patchnotes/20756719/#:~:text=Static%20was%20reworked",
+  "wiki": "https://9kingsbuilds.wiki/cards/static/",
+  "extra": "В патче №18 атаки отряда вызывают цепную молнию с фиксированным уроном. Каждый дополнительный эффект удлиняет цепь на одну цель."
  },
  "Steel Coat": {
   "name": "Steel Coat",
@@ -706,21 +707,21 @@ const BOOK = {
   "ru": "Выгодная сделка",
   "desc": "Merchant's cards cost half the price.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-bargain",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Bargain"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Bargain"
  },
  "Bunker": {
   "name": "Bunker",
   "ru": "Бункер",
   "desc": "Increases the attack speed of your towers by +50%.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-bunker",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Bunker"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Bunker"
  },
  "Catharsis": {
   "name": "Catharsis",
   "ru": "Катарсис",
   "desc": "All troops on the field now have the same damage as your strongest troop's current damage.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-catharsis",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Catharsis"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Catharsis"
  },
  "Conscription": {
   "name": "Conscription",
@@ -741,104 +742,104 @@ const BOOK = {
   "ru": "Бальзамирование",
   "desc": "Enemies killed have a +10% chance to be summoned back to life as allies.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-embalming",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Embalming"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Embalming"
  },
  "Evil Pact": {
   "name": "Evil Pact",
   "ru": "Зловещая сделка",
   "desc": "Doubles the maximum quantity of Pagoda's summoned Ghosts.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-evil-pact",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Evil%20Pact"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Evil%20Pact"
  },
  "Feast": {
   "name": "Feast",
   "ru": "Пир",
   "desc": "Doubles the maximum HP of all troops.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-feast",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Feast"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Feast"
  },
  "Fireball": {
   "name": "Fireball",
   "ru": "Огненный шар",
-  "desc": "Castle hits now leave a trail of fire on the ground that deals damage per tick.",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Fireball"
+  "desc": "Castle hits now leave a damaging area of fire on the ground.",
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Fireball"
  },
  "Fireworks": {
   "name": "Fireworks",
   "ru": "Фейерверки",
   "desc": "Bombers have their attack range area doubled.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-fireworks",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Fireworks"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Fireworks"
  },
  "Futurism": {
   "name": "Futurism",
   "ru": "Футуризм",
   "desc": "All troops can now level up to level 99.",
   "source": "https://loadoutgg.com/9-kings/skills/#decree-futurism",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Futurism"
+  "wiki": "https://www.9kings.wiki/guide/9-kings-royal-decrees#:~:text=Futurism"
  },
  "Gambling": {
   "name": "Gambling",
   "ru": "Азартные игры",
   "desc": "Gives you two cards after every battle. You can no longer choose your loot.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-gambling",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Gambling"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Gambling"
  },
  "Gunpowder": {
   "name": "Gunpowder",
   "ru": "Порох",
   "desc": "Increases the area of AoE attacks by +30%.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-gunpowder",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Gunpowder"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Gunpowder"
  },
  "Havoc": {
   "name": "Havoc",
   "ru": "Хаос",
   "desc": "Gives you a random destruction card every time you destroy a plot.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-havoc",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Havoc"
+  "wiki": "https://www.9kings.wiki/guide/9-kings-royal-decrees#:~:text=Havoc"
  },
  "Insurance": {
   "name": "Insurance",
   "ru": "Страховка",
   "desc": "Gives you +1 gold for every 9 allied unit deaths.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-insurance",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Insurance"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Insurance"
  },
  "Overwork": {
   "name": "Overwork",
   "ru": "Сверхурочная работа",
   "desc": "Your support buildings apply their effects one more time.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-overwork",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Overwork"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Overwork"
  },
  "Poison Thorns": {
   "name": "Poison Thorns",
   "ru": "Ядовитые шипы",
   "desc": "Every time enemies attack your units, those enemies gain +1 poison stack.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-poison-thorns",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Poison%20Thorns"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Poison%20Thorns"
  },
  "Populate": {
   "name": "Populate",
   "ru": "Заселение",
   "desc": "Whenever any unit is added to any plot, adds +1 extra unit.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-populate",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Populate"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Populate"
  },
  "Rare Goods": {
   "name": "Rare Goods",
   "ru": "Редкие товары",
   "desc": "Every merchant shop always sells one rainbow card.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-rare-goods",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Rare%20Goods"
+  "wiki": "https://www.9kings.wiki/guide/9-kings-royal-decrees#:~:text=Rare%20Goods"
  },
  "Re-enchant": {
   "name": "Re-enchant",
   "ru": "Повторное зачарование",
   "desc": "Doubles all enchantments of all your active troops.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-re-enchant",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Re-enchant"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Re-enchant"
  },
  "Ritual": {
   "name": "Ritual",
@@ -852,14 +853,14 @@ const BOOK = {
   "ru": "Утилизация",
   "desc": "Cards thrown into the pit give you triple gold.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-salvage",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Salvage"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Salvage"
  },
  "Sharp Blades": {
   "name": "Sharp Blades",
   "ru": "Острые клинки",
   "desc": "Increases the damage of all your units and towers by +50%.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-sharp-blades",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Sharp%20Blades"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Sharp%20Blades"
  },
  "Shuffle": {
   "name": "Shuffle",
@@ -873,14 +874,14 @@ const BOOK = {
   "ru": "Спекуляция",
   "desc": "Vaults' level cap is now 99.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-speculation",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Speculation"
+  "wiki": "https://www.9kings.wiki/guide/9-kings-royal-decrees#:~:text=Speculation"
  },
  "Splicing": {
   "name": "Splicing",
   "ru": "Сращивание",
   "desc": "Doubles the level of all active Lab Rats.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-splicing",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Splicing"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Splicing"
  },
  "Transcendence": {
   "name": "Transcendence",
@@ -894,21 +895,21 @@ const BOOK = {
   "ru": "Сверхгравитация",
   "desc": "Doubles the attack range of your Mothership.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-ultragravity",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Ultragravity"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Ultragravity"
  },
  "Venom": {
   "name": "Venom",
   "ru": "Яд",
   "desc": "Every poison effect is now applied twice.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-venom",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Venom"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Venom"
  },
  "War Horns": {
   "name": "War Horns",
   "ru": "Боевые рога",
   "desc": "Summons are +50% stronger.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-war-horns",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=War%20Horns"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=War%20Horns"
  },
  "Witchcraft": {
   "name": "Witchcraft",
@@ -922,70 +923,69 @@ const BOOK = {
   "ru": "Новатор",
   "desc": "Start with +1 Concabulator card in hand.",
   "source": "https://loadoutgg.com/9-kings/skills/#perk-innovator",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Perks#:~:text=Innovator"
+  "wiki": "https://9kingswiki.org/perks/#:~:text=Innovator"
  },
  "Leftist": {
   "name": "Leftist",
   "ru": "Левый",
   "desc": "The perk to its left is applied +1 time.",
   "source": "https://loadoutgg.com/9-kings/skills/#perk-leftist",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Perks#:~:text=Leftist"
+  "wiki": "https://9kingswiki.org/perks/#:~:text=Leftist"
  },
  "Lunatic": {
   "name": "Lunatic",
   "ru": "Безумец",
   "desc": "If this is your only perk, you start at war against the Jack of Rainbows.",
   "source": "https://loadoutgg.com/9-kings/skills/#perk-lunatic",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Perks#:~:text=Lunatic"
+  "wiki": "https://9kingswiki.org/perks/#:~:text=Lunatic"
  },
  "Nationalist": {
   "name": "Nationalist",
   "ru": "Националист",
   "desc": "All adjacent king perks are applied +1 time.",
   "source": "https://loadoutgg.com/9-kings/skills/#perk-nationalist",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Perks#:~:text=Nationalist"
+  "wiki": "https://9kingswiki.org/perks/#:~:text=Nationalist"
  },
  "Oligarch": {
   "name": "Oligarch",
   "ru": "Олигарх",
   "desc": "Start with +1 Vault card in your hand.",
   "source": "https://loadoutgg.com/9-kings/skills/#perk-oligarch",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Perks#:~:text=Oligarch"
+  "wiki": "https://9kingswiki.org/perks/#:~:text=Oligarch"
  },
  "Opportunist": {
   "name": "Opportunist",
   "ru": "Оппортунист",
   "desc": "Gives you +1 gold for each level up.",
   "source": "https://loadoutgg.com/9-kings/skills/#perk-opportunist",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Perks#:~:text=Opportunist"
+  "wiki": "https://9kingswiki.org/perks/#:~:text=Opportunist"
  },
  "Planner": {
   "name": "Planner",
   "ru": "Планировщик",
   "desc": "Losing a life gives you +50 gold.",
   "source": "https://loadoutgg.com/9-kings/skills/#perk-planner",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Perks#:~:text=Planner"
+  "wiki": "https://9kingswiki.org/perks/#:~:text=Planner"
  },
  "Tycoon": {
   "name": "Tycoon",
   "ru": "Магнат",
-  "desc": "Mercenaries cost +4294967295 gold.",
-  "source": "https://loadoutgg.com/9-kings/skills/#perk-tycoon",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Perks#:~:text=Tycoon"
+  "desc": "Mercenaries cost -1 gold.",
+  "wiki": "https://9kings.wiki.gg/wiki/Perks#:~:text=Tycoon"
  },
  "Verticalist": {
   "name": "Verticalist",
   "ru": "Вертикалист",
   "desc": "Vertically adjacent perks are applied +1 time.",
   "source": "https://loadoutgg.com/9-kings/skills/#perk-verticalist",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Perks#:~:text=Verticalist"
+  "wiki": "https://9kingswiki.org/perks/#:~:text=Verticalist"
  },
  "Wise": {
   "name": "Wise",
   "ru": "Мудрец",
-  "desc": "Gives 0% to all stats to all plots per year played.",
-  "source": "https://loadoutgg.com/9-kings/skills/#perk-wise",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Perks#:~:text=Wise"
+  "desc": "Grants +0.1% to all stats for all plots per year played.",
+  "source": "https://9kingsgame.wiki/perks/#:~:text=Wise",
+  "wiki": "https://9kingswiki.org/perks/#:~:text=Wise"
  },
  "Nothing": {
   "name": "King of Nothing",
@@ -1053,7 +1053,7 @@ const BOOK = {
  "Joker": {
   "name": "Joker",
   "ru": "Джокер",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Kings#:~:text=Joker",
+  "wiki": "https://9kingswiki.org/kings/#:~:text=Joker",
   "desc": "Условие открытия — Unlock all other kings\nИгрок сам составляет колоду из девяти карт.",
   "source": "https://loadoutgg.com/9-kings/characters/joker/"
  },
@@ -1951,56 +1951,56 @@ const BOOK = {
  "old:Hunter": {
   "name": "Hunter",
   "desc": "Увеличивает урон ловчих (Trapper). Бонус изменился с 10% до 20%.",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Perks#:~:text=Hunter",
+  "wiki": "https://9kingswiki.org/perks/#:~:text=Hunter",
   "source": "https://steamdb.info/patchnotes/19109874/#:~:text=Hunter%20perk",
   "warn": "Патч №12 · 4 июля 2025"
  },
  "old:Bellicist": {
   "name": "Bellicist",
   "desc": "Повышает шанс критического удара у всех войск. Бонус изменился с 5% до 10%.",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Perks#:~:text=Bellicist",
+  "wiki": "https://www.9kings.wiki/guide/9-kings-perks#:~:text=Bellicist",
   "source": "https://steamdb.info/patchnotes/19109874/#:~:text=Bellicist%20perk",
   "warn": "Патч №12 · 4 июля 2025"
  },
  "old:Berserk": {
   "name": "Berserk",
   "desc": "Ускоряет атаки войск короля Небытия. Бонус изменился с 5% до 10%.",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Perks#:~:text=Berserk",
+  "wiki": "https://www.9kings.wiki/guide/9-kings-perks#:~:text=Berserk",
   "source": "https://steamdb.info/patchnotes/19109874/#:~:text=Berserk%20perk",
   "warn": "Патч №12 · 4 июля 2025"
  },
  "old:Recruit": {
   "name": "Recruit",
   "desc": "Улучшает все характеристики солдат (Soldier). Бонус изменился с 5% до 10%.",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Perks#:~:text=Recruit",
+  "wiki": "https://9kingswiki.org/perks/#:~:text=Recruit",
   "source": "https://steamdb.info/patchnotes/19109874/#:~:text=Recruit%20perk",
   "warn": "Патч №12 · 4 июля 2025"
  },
  "old:Sorcerous": {
   "name": "Sorcerous",
   "desc": "Увеличивает область атаки чернокнижников (Warlock). Бонус изменился с 10% до 20%.",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Perks#:~:text=Sorcerous",
+  "wiki": "https://9kingswiki.org/perks/#:~:text=Sorcerous",
   "source": "https://steamdb.info/patchnotes/19109874/#:~:text=Sorcerous%20perk",
   "warn": "Патч №12 · 4 июля 2025"
  },
  "old:Butcher": {
   "name": "Butcher",
   "desc": "Увеличивает область атаки башен Mangler. Бонус изменился с 10% до 20%.",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Perks#:~:text=Butcher",
+  "wiki": "https://9kingswiki.org/perks/#:~:text=Butcher",
   "source": "https://steamdb.info/patchnotes/19109874/#:~:text=Butcher%20perk",
   "warn": "Патч №12 · 4 июля 2025"
  },
  "old:Explosive": {
   "name": "Explosive",
   "desc": "Увеличивает область атаки подрывников (Bomber). Бонус изменился с 10% до 20%.",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Perks#:~:text=Explosive",
+  "wiki": "https://9kingswiki.org/perks/#:~:text=Explosive",
   "source": "https://steamdb.info/patchnotes/19109874/#:~:text=Explosive%20perk",
   "warn": "Патч №12 · 4 июля 2025"
  },
  "old:Goon": {
   "name": "Goon",
   "desc": "Увеличивает критический урон воров (Thief). Бонус изменился с 10% до 20%.",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Perks#:~:text=Goon",
+  "wiki": "https://9kingswiki.org/perks/#:~:text=Goon",
   "source": "https://steamdb.info/patchnotes/19109874/#:~:text=Goon%20perk",
   "warn": "Патч №12 · 4 июля 2025"
  }

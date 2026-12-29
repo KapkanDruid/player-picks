@@ -70,6 +70,9 @@ const BOOK = {
     "ru": "Жрица",
     "desc": "Лечит союзников. Благословение повышает основной параметр бойца.",
     "extra": "Priestess now has ability to cast Blessed buff.",
+    "sourceLabel": "Патч пролога",
+    "general": true,
+    "extraLink": "https://steamcommunity.com/app/1043260/discussions/0/4345492131566900265/#:~:text=Casts%20heals",
     "wiki": "https://gladiator-guild-manager.fandom.com/wiki/Gladiators#:~:text=Priestess",
     "source": "https://steamcommunity.com/app/1332470/allnews/"
   },
@@ -79,6 +82,7 @@ const BOOK = {
     "desc": "Временный щит поглощает весь входящий урон. Срок действия зависит от качества книги.",
     "extra": "Gains a magical shield that lasts for 4/6/8s and absorbs all dmg during its duration",
     "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3276437022",
+    "general": true,
     "wiki": "https://gladiator-guild-manager.fandom.com/wiki/Items#:~:text=Book%20of%20Invincible%20Shield"
   }
 };

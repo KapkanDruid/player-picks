@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Slay the Spire — что выбирают игроки</title>
+    <meta
+      name="description"
+      content="Какие карты выбирали из предложенных наград и какие реликвии и зелья получали за 6 600 115 забегов. Данные собраны до патча 2.2."
+    />
+    <meta name="theme-color" content="#182f30" />
+    <meta property="og:title" content="Slay the Spire — что выбирают игроки" />
+    <meta
+      property="og:description"
+      content="Какие карты выбирали из предложенных наград и какие реликвии и зелья получали за 6 600 115 забегов. Данные собраны до патча 2.2."
+    />
+    <meta property="og:locale" content="ru_RU" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMzIgMzIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNiIgZmlsbD0iIzE4MmYzMCIvPjxwYXRoIGQ9Ik00IDE1aDZ2MTFINHptOS01aDZ2MTZoLTZ6bTkgOGg2djhoLTZ6IiBmaWxsPSIjYjZlYjkxIi8+PHBhdGggZD0iTTE2IDJsMS41IDIuNUwyMCA2bC0yLjUgMS41TDE2IDEwbC0xLjUtMi41TDEyIDZsMi41LTEuNXoiIGZpbGw9IiNmZmNmNjYiLz48L3N2Zz4K"
+    />
+    <link rel="stylesheet" href="assets/style.css?v=4" />
+  </head>
+  <body class="slay-the-spire">
+    <a class="skip" href="#main">К содержанию</a>
+    <header class="mast">
+      <div class="wrap">
+        <nav id="games" aria-label="Отчёты">
+          <a href="index.html">Обзор</a><a href="guildrun.html">Guildrun</a
+          ><a href="9-kings.html">9 Kings</a
+          ><a href="slay-the-spire.html" aria-current="page">Slay the Spire</a
+          ><a href="slay-the-spire-2.html">Slay the Spire 2</a
+          ><a href="die-in-the-dungeon.html">Die in the Dungeon</a>
+        </nav>
+        <button
+          id="share"
+          title="Скопировать ссылку на текущий вид"
+          aria-label="Скопировать ссылку на текущий вид"
+        >
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path
+              d="M9 15l6-6m-7.5 2-1 1a4.6 4.6 0 106.5 6.5l2.5-2.5m1-5 1-1A4.6 4.6 0 1011 3.5L8.5 6"
+            /></svg
+          ><span>Ссылка</span></button
+        ><span id="toast" role="status" hidden>Ссылка скопирована</span>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <div class="headline">
+        <span class="emblem" aria-hidden="true"
+          ><svg
+            viewBox="0 0 32 32"
+            fill="currentColor"
+            shape-rendering="crispEdges"
+          >
+            <path
+              d="M3 28h26v2H3zM7 26v-4h3v-6h3v-6h2V3h2v7h2v6h3v6h3v4h-7v-5h-4v5z"
+            />
+            <path
+              fill="var(--pop)"
+              d="M2 12h9v2H2zM21 8h8v2h-8zM18 1h5v3h-5z"
+            /></svg
+        ></span>
+        <div>
+          <h1>Slay the Spire</h1>
+          <p>
+            Какие карты выбирали из предложенных наград и какие реликвии и зелья
+            получали за 6 600 115 забегов. Данные собраны до патча 2.2.
+          </p>
+        </div>
+        <div class="stamp">Архив Mega Crit · 2020<br />29 декабря 2026</div>
+      </div>
+      <noscript
+        >Включите JavaScript, чтобы открыть интерактивные таблицы.</noscript
+      >
+      <nav id="tabs" aria-label="Категории"></nav>
+      <section id="pane">
+        <div class="tline">
+          <h2 id="title"></h2>
+          <span id="count" aria-live="polite"></span>
+        </div>
+        <p id="note"></p>
+        <div id="filters" class="filters"></div>
+        <div id="metric" aria-live="polite"></div>
+        <p class="help">
+          Нажмите на название в таблице, чтобы увидеть описание и ссылку на
+          вики.
+        </p>
+        <div id="omitted"></div>
+        <div id="rows" class="tablebox"></div>
+        <div class="bottom" id="bottom"></div>
+        <div id="coverage"></div>
+      </section>
+      <footer>
+        <details>
+          <summary>Источники и правила подсчёта</summary>
+          <p>
+            Архив Mega Crit обработан dood.gg. Период записей с 2 сентября по 15
+            декабря 2020 года. Из 7 051 917 записей в выборке осталось 6 600 115
+            забегов, в том числе 601 760 побед. A20 входит в A10+.
+          </p>
+          <p>
+            У каждого героя действует порог в 10 показов. Данные по общим картам
+            суммируются по доступным героям. Для актов порог применяется
+            отдельно. Проценты побед при получении реликвий и зелий взвешены по
+            числу забегов.
+          </p>
+          <p>
+            Выбор в наградах измерим у карт с зарегистрированными предложениями.
+            Стартовые, создаваемые и служебные карты без предложений в рейтинг
+            не входят. Зелья и многие реликвии можно получить без выбора между
+            альтернативами.
+          </p>
+          <p>
+            Для героев и карт событий использована отдельная выборка из пяти
+            файлов Mega Crit за 1 ноября 2020 года. Из 5 671 уникального забега
+            взяты 5 517 одной версии, включая 512 побед. Встречи с событием
+            сопоставлены с ответами и полученными картами. Повторные копии не
+            увеличивают число выборов.
+          </p>
+          <p>
+            Для сравнения доступны 565 уникальных забегов стримеров на A20 за
+            2022–2024 годы и 6 916 побед на A20 с достижением как минимум 55-го
+            этажа. Обе группы смещены в сторону опытных игроков.
+          </p>
+          <p>
+            Опрос сообщества в 2025 году охватывает 579 участников. В отдельном
+            исследовании учтены забеги, которые закончились на этажах 50–51. Эти
+            источники не дают долю всех стартов за каждого героя.
+          </p>
+          <div class="cites report-refs">
+            <a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://dood.gg/en/slay-the-spire/card-stats/"
+              >Архив ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://dood.gg/en/slay-the-spire/pick-rates/"
+              >Данные по актам ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://api.dood.gg/sts1/snapshots"
+              >Объём выборки ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://github.com/karlo-delacruz-ieds/sts_1_winning_percentage/tree/411c17ab53b24c3781f5a02c6a4032667bbeda3f/data_gzip"
+              >Срез Mega Crit ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://github.com/MaT1g3R/Slay-the-Spire-data/tree/097aaf3564c2247835162d267cbc7c55d2c9039e/runs"
+              >Забеги стримеров ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://github.com/karlo-delacruz-ieds/sts_1_winning_percentage/blob/411c17ab53b24c3781f5a02c6a4032667bbeda3f/A20runs%20JSON.zip"
+              >Победы A20 ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://github.com/karlo-delacruz-ieds/sts_1_winning_percentage/blob/411c17ab53b24c3781f5a02c6a4032667bbeda3f/data_gzip/2020-11-01-00-07%231067.json"
+              >Журнал 1 ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://github.com/karlo-delacruz-ieds/sts_1_winning_percentage/blob/411c17ab53b24c3781f5a02c6a4032667bbeda3f/data_gzip/2020-11-01-00-17%231152.json"
+              >Журнал 2 ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://github.com/karlo-delacruz-ieds/sts_1_winning_percentage/blob/411c17ab53b24c3781f5a02c6a4032667bbeda3f/data_gzip/2020-11-01-00-27%231120.json"
+              >Журнал 3 ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://github.com/karlo-delacruz-ieds/sts_1_winning_percentage/blob/411c17ab53b24c3781f5a02c6a4032667bbeda3f/data_gzip/2020-11-01-00-37%231158.json"
+              >Журнал 4 ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://github.com/karlo-delacruz-ieds/sts_1_winning_percentage/blob/411c17ab53b24c3781f5a02c6a4032667bbeda3f/data_gzip/2020-11-01-00-47%231174.json"
+              >Журнал 5 ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://www.reddit.com/r/slaythespire/comments/1mr5vz3/rslaythespire_survey_results/"
+              >Опрос ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://arno.uvt.nl/show.cgi?fid=169629#page=15"
+              >Исследование, рис. 4 ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://slayspiredb.com/ru/sts1"
+              >Справочник ↗</a
+            >
+          </div>
+        </details>
+      </footer>
+      <details class="method">
+        <summary>Откуда взяты описания</summary>
+        <p>
+          Для эффектов использован русский справочник SlaySpireDB. Значения
+          могли измениться после 2020 года. В каждой строке можно открыть
+          справочник и проверить источник показателя.
+        </p>
+      </details>
+    </main>
+    <footer class="wrap end">
+      <a href="index.html">Обзор</a
+      ><a href="https://github.com/KapkanDruid/player-picks">GitHub</a
+      ><a
+        href="#main"
+        onclick="
+          window.scrollTo(0, 0);
+          return false;
+        "
+        >Наверх ↑</a
+      >
+    </footer>
+    <script src="data/slay-the-spire.js"></script>
+    <script src="assets/site.js?v=3"></script>
+    <script src="assets/stats.js"></script>
+    <script src="assets/reports.js"></script>
+  </body>
+</html>

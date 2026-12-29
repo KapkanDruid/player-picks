@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Die in the Dungeon — что выбирают игроки</title>
+    <meta
+      name="description"
+      content="Какие кубики и реликвии видны на итоговых экранах игроков. Отдельно собраны достижения Steam и результаты спидранов."
+    />
+    <meta name="theme-color" content="#182f30" />
+    <meta
+      property="og:title"
+      content="Die in the Dungeon — что выбирают игроки"
+    />
+    <meta
+      property="og:description"
+      content="Какие кубики и реликвии видны на итоговых экранах игроков. Отдельно собраны достижения Steam и результаты спидранов."
+    />
+    <meta property="og:locale" content="ru_RU" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMzIgMzIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNiIgZmlsbD0iIzE4MmYzMCIvPjxwYXRoIGQ9Ik00IDE1aDZ2MTFINHptOS01aDZ2MTZoLTZ6bTkgOGg2djhoLTZ6IiBmaWxsPSIjYjZlYjkxIi8+PHBhdGggZD0iTTE2IDJsMS41IDIuNUwyMCA2bC0yLjUgMS41TDE2IDEwbC0xLjUtMi41TDEyIDZsMi41LTEuNXoiIGZpbGw9IiNmZmNmNjYiLz48L3N2Zz4K"
+    />
+    <link rel="stylesheet" href="assets/style.css?v=4" />
+  </head>
+  <body class="die-in-the-dungeon">
+    <a class="skip" href="#main">К содержанию</a>
+    <header class="mast">
+      <div class="wrap">
+        <nav id="games" aria-label="Отчёты">
+          <a href="index.html">Обзор</a><a href="guildrun.html">Guildrun</a
+          ><a href="9-kings.html">9 Kings</a
+          ><a href="slay-the-spire.html">Slay the Spire</a
+          ><a href="slay-the-spire-2.html">Slay the Spire 2</a
+          ><a href="die-in-the-dungeon.html" aria-current="page"
+            >Die in the Dungeon</a
+          >
+        </nav>
+        <button
+          id="share"
+          title="Скопировать ссылку на текущий вид"
+          aria-label="Скопировать ссылку на текущий вид"
+        >
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path
+              d="M9 15l6-6m-7.5 2-1 1a4.6 4.6 0 106.5 6.5l2.5-2.5m1-5 1-1A4.6 4.6 0 1011 3.5L8.5 6"
+            /></svg
+          ><span>Ссылка</span></button
+        ><span id="toast" role="status" hidden>Ссылка скопирована</span>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <div class="headline">
+        <span class="emblem" aria-hidden="true"
+          ><svg
+            viewBox="0 0 32 32"
+            fill="currentColor"
+            shape-rendering="crispEdges"
+          >
+            <path
+              fill-rule="evenodd"
+              d="M6 3h20v3h3v20h-3v3H6v-3H3V6h3zM8 8h4v4H8zm12 0h4v4h-4zM8 20h4v4H8zm12 0h4v4h-4z"
+            />
+            <path fill="var(--pop)" d="M14 14h4v4h-4z" /></svg
+        ></span>
+        <div>
+          <h1>Die in the Dungeon</h1>
+          <p>
+            Какие кубики и реликвии видны на итоговых экранах игроков. Отдельно
+            собраны достижения Steam и результаты спидранов.
+          </p>
+        </div>
+        <div class="stamp">Steam · 79 снимков<br />29 декабря 2026</div>
+      </div>
+      <noscript
+        >Включите JavaScript, чтобы открыть интерактивные таблицы.</noscript
+      >
+      <nav id="tabs" aria-label="Категории"></nav>
+      <section id="pane">
+        <div class="tline">
+          <h2 id="title"></h2>
+          <span id="count" aria-live="polite"></span>
+        </div>
+        <p id="note"></p>
+        <div id="filters" class="filters"></div>
+        <div id="metric" aria-live="polite"></div>
+        <p class="help">
+          Нажмите на название в таблице, чтобы увидеть описание и ссылку на
+          вики.
+        </p>
+        <div id="omitted"></div>
+        <div id="rows" class="tablebox"></div>
+        <div class="bottom" id="bottom"></div>
+        <div id="coverage"></div>
+      </section>
+      <footer>
+        <details>
+          <summary>Источники и правила подсчёта</summary>
+          <p>
+            Из 260 публикаций в галерее Steam с февраля 2025 по декабрь 2026
+            года в отчёт вошли 79 итоговых экранов от 46 авторов. После релиза
+            осталось 41 изображение от 27 авторов, из них 34 победы. Ещё 38
+            относятся к раннему доступу. Игроки чаще показывают удачные партии.
+          </p>
+          <p>
+            При отборе одного снимка от автора используется последний подходящий
+            экран. Для 16 старых записей герой определён по стартовой реликвии,
+            для одной остался неизвестным. Копии считаются отдельно от числа
+            колод.
+          </p>
+          <p>
+            Удалось определить тип для 1 150 из 1 175 мест в колодах. Для
+            релизных снимков распознано 595 из 608. Рост количества кубиков
+            измеряется относительно стартовой колоды героя. Эта оценка не
+            учитывает промежуточные изменения в забеге.
+          </p>
+          <p>
+            На 26 снимках список реликвий может продолжаться за видимой
+            областью. Фильтр полных панелей исключает их и смещает выборку к
+            коротким спискам. Неопознанные значки пропущены. По этим наблюдениям
+            нельзя узнать число предложений.
+          </p>
+          <p>
+            В спидранах учтены 128 заявок Any% от 15 участников с указанным
+            героем. Достижения Steam измеряют долю игроков, выполнивших условие
+            хотя бы раз. Одни и те же люди могут получить достижения за
+            нескольких героев.
+          </p>
+          <div class="cites report-refs">
+            <a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://steamcommunity.com/app/2026820/screenshots/?browsefilter=mostrecent"
+              >Галерея Steam ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://steamcommunity.com/stats/2026820/achievements/"
+              >Достижения ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://indietome.com/games/die-in-the-dungeon/starting-decks/"
+              >Стартовые колоды ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://indietome.com/games/die-in-the-dungeon/"
+              >IndieTome ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://www.speedrun.com/die_in_the_dungeon"
+              >Спидраны ↗</a
+            >
+          </div>
+        </details>
+      </footer>
+      <details class="method">
+        <summary>Откуда взяты описания</summary>
+        <p>
+          Русские пояснения взяты из исходного отчёта. Для сверки добавлены
+          тексты Die in the Dungeon Wiki, справочника IndieTome и условия
+          достижений Steam. У некоторых служебных записей нет игрового описания.
+          Ссылки на старые кубики ведут к их заменам. Для раннего доступа и
+          новых версий состав предметов различается.
+        </p>
+      </details>
+      <dialog id="proofs" aria-labelledby="proofName">
+        <div class="flex dhead">
+          <h2 id="proofName"></h2>
+          <button id="proofClose" aria-label="Закрыть">✕</button>
+        </div>
+        <div id="proofList"></div>
+      </dialog>
+    </main>
+    <footer class="wrap end">
+      <a href="index.html">Обзор</a
+      ><a href="https://github.com/KapkanDruid/player-picks">GitHub</a
+      ><a
+        href="#main"
+        onclick="
+          window.scrollTo(0, 0);
+          return false;
+        "
+        >Наверх ↑</a
+      >
+    </footer>
+    <script src="data/die-in-the-dungeon.js"></script>
+    <script src="assets/site.js?v=3"></script>
+    <script src="assets/stats.js"></script>
+    <script src="assets/reports.js"></script>
+  </body>
+</html>

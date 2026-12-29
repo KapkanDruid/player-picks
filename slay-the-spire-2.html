@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Slay the Spire 2 — что выбирают игроки</title>
+    <meta
+      name="description"
+      content="Как часто игроки выбирают карты, покупают предметы и принимают решения у костра и в событиях. Магазины и награды можно посмотреть отдельно."
+    />
+    <meta name="theme-color" content="#182f30" />
+    <meta
+      property="og:title"
+      content="Slay the Spire 2 — что выбирают игроки"
+    />
+    <meta
+      property="og:description"
+      content="Как часто игроки выбирают карты, покупают предметы и принимают решения у костра и в событиях. Магазины и награды можно посмотреть отдельно."
+    />
+    <meta property="og:locale" content="ru_RU" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMzIgMzIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNiIgZmlsbD0iIzE4MmYzMCIvPjxwYXRoIGQ9Ik00IDE1aDZ2MTFINHptOS01aDZ2MTZoLTZ6bTkgOGg2djhoLTZ6IiBmaWxsPSIjYjZlYjkxIi8+PHBhdGggZD0iTTE2IDJsMS41IDIuNUwyMCA2bC0yLjUgMS41TDE2IDEwbC0xLjUtMi41TDEyIDZsMi41LTEuNXoiIGZpbGw9IiNmZmNmNjYiLz48L3N2Zz4K"
+    />
+    <link rel="stylesheet" href="assets/style.css?v=4" />
+  </head>
+  <body class="slay-the-spire-2">
+    <a class="skip" href="#main">К содержанию</a>
+    <header class="mast">
+      <div class="wrap">
+        <nav id="games" aria-label="Отчёты">
+          <a href="index.html">Обзор</a><a href="guildrun.html">Guildrun</a
+          ><a href="9-kings.html">9 Kings</a
+          ><a href="slay-the-spire.html">Slay the Spire</a
+          ><a href="slay-the-spire-2.html" aria-current="page"
+            >Slay the Spire 2</a
+          ><a href="die-in-the-dungeon.html">Die in the Dungeon</a>
+        </nav>
+        <button
+          id="share"
+          title="Скопировать ссылку на текущий вид"
+          aria-label="Скопировать ссылку на текущий вид"
+        >
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path
+              d="M9 15l6-6m-7.5 2-1 1a4.6 4.6 0 106.5 6.5l2.5-2.5m1-5 1-1A4.6 4.6 0 1011 3.5L8.5 6"
+            /></svg
+          ><span>Ссылка</span></button
+        ><span id="toast" role="status" hidden>Ссылка скопирована</span>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <div class="headline">
+        <span class="emblem" aria-hidden="true"
+          ><svg
+            viewBox="0 0 32 32"
+            fill="currentColor"
+            shape-rendering="crispEdges"
+          >
+            <path
+              d="M2 27h28v3H2zM5 25v-7h2v-6h2V8h2v4h2v6h2v7zm12 0V15h2V9h2V3h2v6h2v6h2v10z"
+            />
+            <path
+              fill="var(--pop)"
+              d="M3 4h2V2h2v2h2v2H7v2H5V6H3zm15 13h7v2h-7z"
+            /></svg
+        ></span>
+        <div>
+          <h1>Slay the Spire 2</h1>
+          <p>
+            Как часто игроки выбирают карты, покупают предметы и принимают
+            решения у костра и в событиях. Магазины и награды можно посмотреть
+            отдельно.
+          </p>
+        </div>
+        <div class="stamp">Spire Codex · все патчи<br />29 декабря 2026</div>
+      </div>
+      <noscript
+        >Включите JavaScript, чтобы открыть интерактивные таблицы.</noscript
+      >
+      <nav id="tabs" aria-label="Категории"></nav>
+      <section id="pane">
+        <div class="tline">
+          <h2 id="title"></h2>
+          <span id="count" aria-live="polite"></span>
+        </div>
+        <p id="note"></p>
+        <div id="filters" class="filters"></div>
+        <div id="metric" aria-live="polite"></div>
+        <p class="help">
+          Нажмите на название в таблице, чтобы увидеть описание и ссылку на
+          вики.
+        </p>
+        <div id="omitted"></div>
+        <div id="rows" class="tablebox"></div>
+        <div class="bottom" id="bottom"></div>
+        <div id="coverage"></div>
+      </section>
+      <footer>
+        <details>
+          <summary>Источники и правила подсчёта</summary>
+          <p>
+            В Spire Codex собраны одиночные и совместные забеги на разных
+            уровнях вознесения. Один игрок в одной партии даёт одну запись. В
+            статистике героев есть и брошенные партии. Для предметов исключены
+            ранние выходы до пятого этажа включительно.
+          </p>
+          <p>
+            Для карт вне магазина из всех показов и выборов вычтены показы и
+            покупки на торговых этажах. Результат приблизительный. Журналы
+            старых версий могут пропускать покупки. Разбивка по актам и героям в
+            исходных данных включает магазины.
+          </p>
+          <p>
+            В выборе реликвий учитываются предложения нескольких вариантов вне
+            магазина, из которых игрок взял не все. Выбор у Древних показан
+            отдельно. При подсчёте получений восковые копии исключены.
+          </p>
+          <p>
+            Восемь карт можно связать с конкретным ответом в событии. В
+            знаменатель входят все ответы в нём, хотя часть опций зависит от
+            запаса золота или состава колоды. Ещё восемь карт связаны с
+            реликвиями Древних. Выбор реликвии не гарантирует получение или
+            сохранение карты.
+          </p>
+          <p>
+            В основной версии 490 наградных карт, в тестовой ещё 87. Фильтр
+            кооператива отбирает карты, доступные только в совместной игре.
+            Статистика забегов остаётся общей.
+          </p>
+          <p>
+            Применение зелья учитывается один раз за участие. Данные об
+            улучшениях выгружены раньше других показателей. Процент побед
+            отражает только наблюдаемую выборку.
+          </p>
+          <p>
+            В статистике героев 3 907 391 участий. Для общих показателей
+            предметов база составляет 3 565 327. Тестовый каталог v0.115.0
+            включает и основной. В рейтинг карт входят только доступные для
+            выбора карты с измеренными показами.
+          </p>
+          <div class="cites report-refs">
+            <a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://spire-codex.com/stats"
+              >Spire Codex ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://spire-codex.com/developers"
+              >Методика ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://github.com/ptrlrd/spire-codex/blob/1aa782eb1219aef5bd11f94771a9fa1ccced5b87/backend/app/services/run_entity_stats.py#L638-L736"
+              >Исключения карт ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://spire-codex.com/api/runs/community-stats"
+              >Герои ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://spire-codex.com/api/runs/metrics/cards"
+              >Карты ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://spire-codex.com/api/runs/metrics/relics"
+              >Реликвии ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://spire-codex.com/api/runs/metrics/potions"
+              >Зелья ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://spire-codex.com/api/runs/metrics/shops"
+              >Магазины ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://spire-codex.com/api/runs/metrics/upgrades"
+              >Улучшения ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://spire-codex.com/api/runs/metrics/events"
+              >События ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://spire-codex.com/api/runs/metrics/campfires"
+              >Костры ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://spire-codex.com/api/runs/stats/cards/APOTHEOSIS"
+              >Пример карты ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://spire-codex.com/api/stats"
+              >Каталог ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://spire-codex.com/api/stats?channel=beta"
+              >Каталог β ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://spire-codex.com/api/beta/version"
+              >Версия ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://github.com/ptrlrd/spire-codex/blob/1aa782eb1219aef5bd11f94771a9fa1ccced5b87/lab/README.md#L161-L224"
+              >Методы ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://github.com/ptrlrd/spire-codex/blob/1aa782eb1219aef5bd11f94771a9fa1ccced5b87/lab/build_page.sql#L259-L277"
+              >Магазин ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://github.com/ptrlrd/spire-codex/blob/1aa782eb1219aef5bd11f94771a9fa1ccced5b87/lab/floor_tables.sql#L17-L38"
+              >Показы ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://github.com/ptrlrd/spire-codex/blob/1aa782eb1219aef5bd11f94771a9fa1ccced5b87/backend/app/services/lake_stats.py#L86-L115"
+              >Отбор забегов ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://github.com/ptrlrd/spire-codex/blob/1aa782eb1219aef5bd11f94771a9fa1ccced5b87/backend/app/services/lake_stats.py#L1237-L1282"
+              >Запросы ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://github.com/ptrlrd/spire-codex/blob/1aa782eb1219aef5bd11f94771a9fa1ccced5b87/backend/app/services/lake_stats.py#L2322-L2358"
+              >Подсчёт ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://github.com/ptrlrd/spire-codex/blob/1aa782eb1219aef5bd11f94771a9fa1ccced5b87/backend/app/services/community_stats.py#L908-L922"
+              >Участники ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://github.com/ptrlrd/spire-codex/blob/1aa782eb1219aef5bd11f94771a9fa1ccced5b87/backend/app/services/run_entity_stats.py#L2958-L3140"
+              >Агрегация ↗</a
+            ><a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://github.com/pmacias/spirometry/blob/main/notes/run_schema.md#L28-L31"
+              >Формат журнала ↗</a
+            >
+          </div>
+        </details>
+      </footer>
+      <details class="method">
+        <summary>Откуда взяты описания</summary>
+        <p>
+          Тексты эффектов взяты из русской локализации Spire Codex. Значок β
+          отмечает дополнения тестовой версии. Показатели объединяют патчи,
+          поэтому эффект на дату забега мог отличаться.
+        </p>
+      </details>
+    </main>
+    <footer class="wrap end">
+      <a href="index.html">Обзор</a
+      ><a href="https://github.com/KapkanDruid/player-picks">GitHub</a
+      ><a
+        href="#main"
+        onclick="
+          window.scrollTo(0, 0);
+          return false;
+        "
+        >Наверх ↑</a
+      >
+    </footer>
+    <script src="data/slay-the-spire-2.js"></script>
+    <script src="assets/site.js?v=3"></script>
+    <script src="assets/stats.js"></script>
+    <script src="assets/reports.js"></script>
+  </body>
+</html>

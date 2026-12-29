@@ -4,311 +4,311 @@ const BOOK = {
   "name": "Attack",
   "ru": "Атака",
   "desc": "Урон по одной цели.",
-  "extra": "Deal X Damage to the Target Enemy.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Attack_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-attack",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Deal X Damage to the Target Enemy."
  },
  "dice:dic-splashattack": {
   "name": "Splash Attack",
   "ru": "Атака с разбросом",
   "desc": "Полный урон выбранному врагу, половина остальным.",
-  "extra": "Deal X Damage to the Target Enemy and X/2 damage to all non-target enemies.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Splash_Attack_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-splash-attack",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Deal X Damage to the Target Enemy and X/2 damage to all non-target enemies."
  },
  "dice:dic-areaattack": {
   "name": "Area Attack",
   "ru": "Атака по площади",
   "desc": "Бьёт сразу всех противников.",
-  "extra": "Deal X Damage to all enemies.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Area_Attack_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-area-attack",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Deal X Damage to all enemies."
  },
  "dice:dic-punctureattack": {
   "name": "Puncture Attack",
   "ru": "Колющая атака",
   "desc": "Наносит двойной урон. После применения теряет две единицы дополнительного значения.",
-  "extra": "Deal X×2 Damage to the Target Enemy. After use, lose -2 of Extra Value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Puncture_Attack_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-puncture-attack",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Deal X×2 Damage to the Target Enemy. After use, lose -2 of Extra Value."
  },
  "dice:dic-lethalattack": {
   "name": "Lethal Attack",
   "ru": "Смертельная атака",
   "desc": "Добивание позволяет атаковать ещё одного случайного противника.",
-  "extra": "Deal X Damage to the Target Enemy. If this dice contributes to a kill, deal X Damage to a random Enemy.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Lethal_Attack_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-lethal-attack",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Deal X Damage to the Target Enemy. If this dice contributes to a kill, deal X Damage to a random Enemy."
  },
  "dice:dic-block": {
   "name": "Block",
   "ru": "Блок",
   "desc": "Даёт блок.",
-  "extra": "Gain +X Block.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Block_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-block",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +X Block."
  },
  "dice:dic-heal": {
   "name": "Heal",
   "ru": "Лечение",
   "desc": "Восстанавливает здоровье.",
-  "extra": "Heal +X.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Heal_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-heal",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Heal +X."
  },
  "dice:dic-generator": {
   "name": "Generator",
   "ru": "Генератор",
   "desc": "Даёт усиление в конце хода. При значении выше запаса монет вместо этого даёт три монеты и исчезает до конца боя.",
-  "extra": "Gain +X Boosted at the end of the turn. If final value is greater than your Coins, gain 3 Coins and exile it instead.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Generator_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-generator",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +X Boosted at the end of the turn. If final value is greater than your Coins, gain 3 Coins and exile it instead."
  },
  "dice:dic-dualedge": {
   "name": "Dual Edge",
   "ru": "Двойное лезвие",
   "desc": "Чётное значение превращается в урон, нечётное в блок.",
-  "extra": "Deal X Damage to the Target Enemy. If the final value is odd, gain +X Block instead.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Dual_Edge_Dice",
   "general": false,
   "source": "https://steamcommunity.com/games/2026820/announcements/detail/698763474492195527",
-  "sourceLabel": "Обновление 1.0"
+  "sourceLabel": "Обновление 1.0",
+  "enDesc": "Deal X Damage to the Target Enemy. If the final value is odd, gain +X Block instead."
  },
  "dice:dic-boost": {
   "name": "Boost",
   "ru": "Усиление",
   "desc": "Усиливает кости на расстоянии, равном выпавшему числу.",
-  "extra": "Add +X to the value of any dice X slots away.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Boost_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-boost",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Add +X to the value of any dice X slots away."
  },
  "dice:dic-stickyboost": {
   "name": "Sticky Boost",
   "ru": "Липкое усиление",
   "desc": "Оставляет прибавку на целевых костях до конца боя.",
-  "extra": "Add +X to the value of any dice X slots away. This extra value will stick to the dice for the rest of the fight.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Sticky_Boost_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-sticky-boost",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Add +X to the value of any dice X slots away. This extra value will stick to the dice for the rest of the fight."
  },
  "dice:dic-closeboost": {
   "name": "Close Boost",
   "ru": "Ближнее усиление",
   "desc": "Усиливает соседние кости.",
-  "extra": "Add +X to the value of any dice 1 slot away.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Close_Boost_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-close-boost",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Add +X to the value of any dice 1 slot away."
  },
  "dice:dic-mirror": {
   "name": "Mirror",
   "ru": "Зеркало",
   "desc": "Копирует действие кости на заданном расстоянии.",
-  "extra": "Copy any dice X slots away.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Mirror_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-mirror",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Copy any dice X slots away."
  },
  "dice:dic-offensivemirror": {
   "name": "Offensive Mirror",
   "ru": "Атакующее зеркало",
   "desc": "Копирует значение и превращает его в урон.",
-  "extra": "Copy the value of any dice X slots away and turn it into Attack Value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Offensive_Mirror_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-offensive-mirror",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Copy the value of any dice X slots away and turn it into Attack Value."
  },
  "dice:dic-defensivemirror": {
   "name": "Defensive Mirror",
   "ru": "Защитное зеркало",
   "desc": "Копирует значение и превращает его в блок.",
-  "extra": "Copy the value of any dice X slots away and turn it into Block Value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Defensive_Mirror_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-defensive-mirror",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Copy the value of any dice X slots away and turn it into Block Value."
  },
  "dice:dic-nurturingmirror": {
   "name": "Nurturing Mirror",
   "ru": "Исцеляющее зеркало",
   "desc": "Копирует значение и превращает его в лечение.",
-  "extra": "Copy the value of any dice X slots away and turn it into Heal Value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Nurturing_Mirror_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-nurturing-mirror",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Copy the value of any dice X slots away and turn it into Heal Value."
  },
  "dice:dic-terrain": {
   "name": "Terrain",
   "ru": "Местность",
   "desc": "Усиливает ячейку поля.",
-  "extra": "Apply +X boost to the slot it is used on.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Terrain_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-terrain",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Apply +X boost to the slot it is used on."
  },
  "dice:dic-prism": {
   "name": "Prism",
   "ru": "Призма",
   "desc": "Передаёт действие направленных в призму костей на другие ячейки.",
-  "extra": "Target it with other dice to extend their effect X slots away.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Prism_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-prism",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Target it with other dice to extend their effect X slots away."
  },
  "dice:dic-reroll": {
   "name": "Reroll",
   "ru": "Переброс",
   "desc": "Перебрасывает цели и даёт удачу.",
-  "extra": "Reroll all target dice. Gain +X Lucky.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Reroll_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-reroll",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Reroll all target dice. Gain +X Lucky."
  },
  "dice:dic-multiplier": {
   "name": "Multiplier",
   "ru": "Множитель",
   "desc": "Умножает эффект усиления на нужном расстоянии.",
-  "extra": "Boost Dice X slots away multiply their boost value by ×X.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Multiplier_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-multiplier",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Boost Dice X slots away multiply their boost value by ×X."
  },
  "dice:dic-hollower": {
   "name": "Hollower",
   "ru": "Опустошитель",
   "desc": "До конца боя делает выбранные кости полыми, что снижает их цену в энергии.",
-  "extra": "Grant the Hollow Property to any dice X slots away until the end of the fight.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Hollower_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-hollower",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Grant the Hollow Property to any dice X slots away until the end of the fight."
  },
  "dice:dic-blood": {
   "name": "Blood",
   "ru": "Кровь",
   "desc": "Если меньше половины здоровья, даёт мощь. Иначе наносит урон игроку.",
-  "extra": "Deal X Damage to the player. If your HP is below half of your max HP, gain X Might instead.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Blood_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-blood",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Deal X Damage to the player. If your HP is below half of your max HP, gain X Might instead."
  },
  "dice:dic-backstab": {
   "name": "Backstab",
   "ru": "Удар в спину",
   "desc": "Наносит тройной урон. При полном здоровье игрока накладывает дополнительный эффект.",
-  "extra": "Deal X×3 Damage to the Target Enemy. If you're at max HP, Target Enemy gains Backstab.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Backstab_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-backstab",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Deal X×3 Damage to the Target Enemy. If you're at max HP, Target Enemy gains Backstab."
  },
  "dice:dic-energizer": {
   "name": "Energizer",
   "ru": "Энергия",
   "desc": "Если перед размещением осталась максимум одна единица энергии, восстанавливает энергию и исчезает до конца боя. Иначе даёт эффект Energizer.",
-  "extra": "Gain +X Energizer. If you have 1 or less Energy before you place this dice on the board, gain +X Energy and exile it instead.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Energizer_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-energizer",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +X Energizer. If you have 1 or less Energy before you place this dice on the board, gain +X Energy and exile it instead."
  },
  "dice:dic-poison": {
   "name": "Poison",
   "ru": "Яд",
   "desc": "Отравляет цель.",
-  "extra": "Apply +X Poison to the Target Enemy.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Poison_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-poison",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Apply +X Poison to the Target Enemy."
  },
  "dice:dic-fortify": {
   "name": "Fortify",
   "ru": "Укрепление",
   "desc": "При значении от 10 даёт укрепление. Если оно уже есть, усиливает кости блока.",
-  "extra": "If 10 or more, gain Fortify. If you have Fortify, all Block Dice gain +X of Extra Value instead.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Fortify_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-fortify",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If 10 or more, gain Fortify. If you have Fortify, all Block Dice gain +X of Extra Value instead."
  },
  "dice:dic-barrier": {
   "name": "Barrier",
   "ru": "Барьер",
   "desc": "Даёт барьер.",
-  "extra": "Gain +X Barrier.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Barrier_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-barrier",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +X Barrier."
  },
  "dice:dic-regen": {
   "name": "Regen",
   "ru": "Регенерация",
   "desc": "Даёт регенерацию.",
-  "extra": "Gain +X Regen.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Regen_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-regen",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +X Regen."
  },
  "dice:dic-draw": {
   "name": "Draw",
   "ru": "Добор",
   "desc": "Даёт бонус к добору.",
-  "extra": "Gain +X Bonus.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Draw_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-draw",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +X Bonus."
  },
  "dice:dic-thorns": {
   "name": "Thorns",
   "ru": "Шипы",
   "desc": "Даёт шипы. Если на поле нет костей блока, даёт блок в тройном размере.",
-  "extra": "Gain +X Thorns. If you have no Block Dice on the Board, gain X×3 Block instead.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Thorns_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-thorns",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +X Thorns. If you have no Block Dice on the Board, gain X×3 Block instead."
  },
  "dice:dic-royaljelly": {
   "name": "Royal Jelly",
   "ru": "Маточное молочко",
   "desc": "Накладывает маточное молочко на ячейки на заданном расстоянии. Связана с реликвией Piece of Crown.",
-  "extra": "Apply Royal Jelly to all slots slots away.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-royal-jelly",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Apply Royal Jelly to all slots slots away."
  },
  "dice:dic-coin": {
   "name": "Coin",
@@ -319,7 +319,8 @@ const BOOK = {
   "sourceLabel": "Обновление 1.0",
   "extraLink": "https://www.youtube.com/watch?v=12po92TMToE",
   "warn": "Вики перенаправляет на современную версию кубика.",
-  "extraLabel": "Запись раннего доступа"
+  "extraLabel": "Запись раннего доступа",
+  "enDesc": "In Early Access, rolling 5 or more granted 6 coins. Generator replaced this die at launch."
  },
  "dice:dic-void": {
   "name": "Void",
@@ -328,2799 +329,2859 @@ const BOOK = {
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Void_Dice",
   "source": "https://steamcommunity.com/games/2026820/announcements/detail/698763474492195527",
   "sourceLabel": "Обновление 1.0",
-  "warn": "Вики перенаправляет на современную версию кубика."
+  "warn": "Вики перенаправляет на современную версию кубика.",
+  "enDesc": "Multiplier replaced this Early Access die at launch. The wiki does not preserve its original effect."
  },
  "characters:cha-cinder": {
   "name": "Cinder",
   "ru": "Синдер",
   "desc": "Основу колоды составляют три кубика усиления и две атаки, одна из них с разбросом. Стартовые реликвии — «Спрятанный туз» и «Высокая позиция».",
-  "extra": "Cinder is a playable character in Die in the Dungeon. She is a green frog who wields a longsword.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Cinder",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/starting-decks/",
-  "sourceLabel": "Источник описания"
+  "sourceLabel": "Источник описания",
+  "enDesc": "Cinder is a playable character in Die in the Dungeon. She is a green frog who wields a longsword."
  },
  "characters:cha-lisver": {
   "name": "Lisver",
   "ru": "Лисвер",
   "desc": "На старте три атакующих кубика. На одном из них есть свойство яда. Стартовые реликвии — «Алая склянка» и «Крылатые сандалии».",
-  "extra": "Lisver is a playable character in Die in the Dungeon. He is a white harlequin dart frog who wields dual daggers.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Lisver",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/starting-decks/",
-  "sourceLabel": "Источник описания"
+  "sourceLabel": "Источник описания",
+  "enDesc": "Lisver is a playable character in Die in the Dungeon. He is a white harlequin dart frog who wields dual daggers."
  },
  "characters:cha-mango": {
   "name": "Mango",
   "ru": "Манго",
   "desc": "В стартовой колоде две тяжёлые восьмигранные кости. Одна атакует, вторая даёт блок. Стартовые реликвии — «Вольфрамовая рука» и «Коробка бэнто».",
-  "extra": "Mango is a playable character in Die in the Dungeon. She is an orange frog who wields a hammer and a shield.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Mango",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/starting-decks/",
-  "sourceLabel": "Источник описания"
+  "sourceLabel": "Источник описания",
+  "enDesc": "Mango is a playable character in Die in the Dungeon. She is an orange frog who wields a hammer and a shield."
  },
  "characters:cha-nera": {
   "name": "Nera",
   "ru": "Нера",
   "desc": "Начинает с восьмигранным кубиком блока, усиливающимся при каждом использовании. Стартовые реликвии — «Разбитая реликвия» и «Безграничный потенциал».",
-  "extra": "Nera is a playable character in Die in the Dungeon. She is a white tree frog who wields a rapier.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Nera",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/starting-decks/",
-  "sourceLabel": "Источник описания"
+  "sourceLabel": "Источник описания",
+  "enDesc": "Nera is a playable character in Die in the Dungeon. She is a white tree frog who wields a rapier."
  },
  "relics:hidden-ace": {
   "name": "Hidden Ace",
   "ru": "Спрятанный туз",
   "desc": "Раз в два хода даёт бонус к добору, каждые 15 добранных костей дают энергию.",
-  "extra": "On Odd Turns, get +1 Bonus. Gain +1 Energy every time you Draw 15 dice.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#hidden-ace",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#hidden-ace",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "On Odd Turns, get +1 Bonus. Gain +1 Energy every time you Draw 15 dice."
  },
  "relics:high-ground": {
   "name": "High Ground",
   "ru": "Высокая позиция",
   "desc": "Раз в два хода даёт удачу, перебросы усиливают кости.",
-  "extra": "On Odd Turns, get +1 Lucky. Dice get +1 Extra Value every time they Reroll.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#high-ground",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#high-ground",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "On Odd Turns, get +1 Lucky. Dice get +1 Extra Value every time they Reroll."
  },
  "relics:scarlet-flask": {
   "name": "Scarlet Flask",
   "ru": "Алая склянка",
   "desc": "С начала сражения даёт два уровня эффекта «Ядовитость».",
-  "extra": "At the start of the battle, gain +2 Poisonous.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#scarlet-flask",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#scarlet-flask",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "At the start of the battle, gain +2 Poisonous."
  },
  "relics:winged-sandals": {
   "name": "Winged Sandals",
   "ru": "Крылатые сандалии",
   "desc": "В начале хода добавляет ускорение случайной ячейке.",
-  "extra": "At the start of the turn, apply Haste to one random Board Slot on the Board.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#winged-sandals",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#winged-sandals",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "At the start of the turn, apply Haste to one random Board Slot on the Board."
  },
  "relics:tungsten-hand": {
   "name": "Tungsten Hand",
   "ru": "Вольфрамовая рука",
   "desc": "Раз в ход позволяет освободить одну заблокированную кость.",
-  "extra": "Once per turn, you can unlock 1 dice on the Board.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#tungsten-hand",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#tungsten-hand",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Once per turn, you can unlock 1 dice on the Board."
  },
  "relics:bento-box": {
   "name": "Bento Box",
   "ru": "Коробка бэнто",
   "desc": "Если на поле в конце хода не менее четырёх костей, восстанавливает две единицы здоровья.",
-  "extra": "If you have 4 or more dice on the Board at the end of the turn, Heal +2 HP.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#bento-box",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#bento-box",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If you have 4 or more dice on the Board at the end of the turn, Heal +2 HP."
  },
  "relics:broken-memento": {
   "name": "Broken Memento",
   "ru": "Разбитая реликвия",
   "desc": "Вместо блока даёт парирование.",
-  "extra": "For every block you gain, gain Parry instead.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#broken-memento",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#broken-memento",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "For every block you gain, gain Parry instead."
  },
  "relics:unrestrained-potential": {
   "name": "Unrestrained Potential",
   "ru": "Безграничный потенциал",
   "desc": "При полном расходе энергии повышает запас до конца боя. Даёт бонус за каждые шесть костей в колоде.",
-  "extra": "If you have no Energy left at the end of the turn, gain +1 Energy until the end of battle.All dice gain +1 Extra Value for every 6 dice in your Deck.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#unrestrained-potential",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#unrestrained-potential",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If you have no Energy left at the end of the turn, gain +1 Energy until the end of battle. All dice gain +1 Extra Value for every 6 dice in your Deck."
  },
  "relics:copper-balance": {
   "name": "Copper Balance",
   "ru": "Медные весы",
   "desc": "Три разных выпавших значения на поле дают 2 урона всем врагам.",
-  "extra": "If 3 or more dice on the Board have different face values, deal 2 Damage to all enemies.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#copper-balance",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#copper-balance",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If 3 or more dice on the Board have different face values, deal 2 Damage to all enemies."
  },
  "relics:leathered-case": {
   "name": "Leathered Case",
   "ru": "Кожаный футляр",
   "desc": "Каждый переброс усиливает переброшенную кость на 1.",
-  "extra": "Dice Get +1 Extra Value every time they reroll.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#leathered-case",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#leathered-case",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice Get +1 Extra Value every time they reroll."
  },
  "relics:raincoat": {
   "name": "Raincoat",
   "ru": "Дождевик",
   "desc": "В конце хода без костей блока на поле даёт 3 блока.",
-  "extra": "If there are no Block Dice on the Board at the end of your turn, gain +3 Block.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#raincoat",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#raincoat",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If there are no Block Dice on the Board at the end of your turn, gain +3 Block."
  },
  "relics:pachinko-balls": {
   "name": "Pachinko Balls",
   "ru": "Шарики для патинко",
   "desc": "В начале хода усиливает три случайные ячейки на 1.",
-  "extra": "Three random slots on the Board will get +1 Extra Value at the start of the turn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#pachinko-balls",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#pachinko-balls",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Three random slots on the Board will get +1 Extra Value at the start of the turn."
  },
  "relics:forgotten-manifesto": {
   "name": "Forgotten Manifesto",
   "ru": "Забытый манифест",
   "desc": "Кости с одинаковыми значениями на всех гранях получают +2.",
-  "extra": "Dice with all Faces equal get +2 Extra Value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#forgotten-manifesto",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#forgotten-manifesto",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice with all Faces equal get +2 Extra Value."
  },
  "relics:sweet-pastries": {
   "name": "Sweet Pastries",
   "ru": "Сладкая выпечка",
   "desc": "Каждая пара костей одного типа в колоде усиливает этот тип на 1.",
-  "extra": "Dice get +1 Extra Value for every two dice of the same type in your deck.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#sweet-pastries",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#sweet-pastries",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice get +1 Extra Value for every two dice of the same type in your deck."
  },
  "relics:extendo-boxing-glove": {
   "name": "Extendo Boxing Glove",
   "ru": "Телескопическая боксёрская перчатка",
   "desc": "Каждый переброс наносит случайному врагу 2 урона.",
-  "extra": "Deal 2 Damage to a random Enemy every time a dice is rerolled.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#extendo-boxing-glove",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#extendo-boxing-glove",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Deal 2 Damage to a random Enemy every time a dice is rerolled."
  },
  "relics:chequered-bowtie": {
   "name": "Chequered Bowtie",
   "ru": "Галстук-бабочка в клетку",
   "desc": "Даёт 3 удачи в начале боя. У той же иконки в каталоге GOG другое название — «Checkered Bowtie». Взято название из вики.",
-  "extra": "At the start of the battle, gain +3 Lucky.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#chequered-bowtie",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#checkered-bowtie",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "At the start of the battle, gain +3 Lucky."
  },
  "relics:damaged-zipper": {
   "name": "Damaged Zipper",
   "ru": "Сломанная молния",
   "desc": "Дополнительный добор в начале хода, если в стопке ещё хотя бы четыре кости.",
-  "extra": "If you have 4 or more dice in your Draw Pile at the start of the turn, Draw +1 dice.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#damaged-zipper",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#damaged-zipper",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If you have 4 or more dice in your Draw Pile at the start of the turn, Draw +1 dice."
  },
  "relics:bubbly-cement": {
   "name": "Bubbly Cement",
   "ru": "Пузырчатый цемент",
   "desc": "Добавляет 3 блока всякий раз, когда герой получает блок.",
-  "extra": "Every time you gain Block, gain +3 additional Block.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#bubbly-cement",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#bubbly-cement",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Every time you gain Block, gain +3 additional Block."
  },
  "relics:energy-drink": {
   "name": "Energy Drink",
   "ru": "Энергетик",
   "desc": "Даёт 1 энергию на первом ходу.",
-  "extra": "Gain +1 Energy on Turn 1.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#energy-drink",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#energy-drink",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +1 Energy on Turn 1."
  },
  "relics:bittersweet-cake": {
   "name": "Bittersweet Cake",
   "ru": "Горько-сладкий торт",
   "desc": "После боя лечит на 2.",
-  "extra": "Heal 2 HP at the end of battle.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#bittersweet-cake",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#bittersweet-cake",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Heal 2 HP at the end of battle."
  },
  "relics:suppressing-eye": {
   "name": "Suppressing Eye",
   "ru": "Подавляющий глаз",
   "desc": "На 1 ослабляет атаку выбранной цели.",
-  "extra": "Target Enemy reduces -1 its Attack Value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#suppressing-eye",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#suppressing-eye",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Target Enemy reduces -1 its Attack Value."
  },
  "relics:medieval-scope": {
   "name": "Medieval Scope",
   "ru": "Средневековый прицел",
   "desc": "Убийство без лишнего урона даёт 3 блока и лечит на 2.",
-  "extra": "Accurate Kills will Heal you +2 HP and give you +3 Block.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#medieval-scope",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#medieval-scope",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Accurate Kills will Heal you +2 HP and give you +3 Block."
  },
  "relics:crooked-hourglass": {
   "name": "Crooked Hourglass",
   "ru": "Кривые песочные часы",
   "desc": "Кость со значением 0 или 1 в руке можно перебросить один раз.",
-  "extra": "Dice in your hand with a face value of or less can be rerolled once.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#crooked-hourglass",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#crooked-hourglass",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice in your hand with a face value of 1 or less can be rerolled once."
  },
  "relics:determination-juice": {
   "name": "Determination Juice",
   "ru": "Сок решимости",
   "desc": "У первой выставленной за ход кости гарантированно выпадает максимум.",
-  "extra": "Once per turn, the first dice you place on the Board will be rerolled to its highest possible face value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#determination-juice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#determination-juice",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Once per turn, the first dice you place on the Board will be rerolled to its highest possible face value."
  },
  "relics:comfy-couch": {
   "name": "Comfy Couch",
   "ru": "Удобный диван",
   "desc": "Если герой не получил урона за ход, восстанавливает 1 здоровье.",
-  "extra": "At the end of the turn, heal 1 HP if you recieved no damage this turn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#comfy-couch",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#comfy-couch",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "At the end of the turn, heal 1 HP if you recieved no damage this turn."
  },
  "relics:bubble-generator": {
   "name": "Bubble Generator",
   "ru": "Генератор пузырей",
   "desc": "Отнимает 1 здоровье в начале хода, после боя восстанавливает 6.",
-  "extra": "At the start of the turn, take 1 Damage. At the end of battle, Heal +6 HP.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#bubble-generator",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#bubble-generator",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "At the start of the turn, take 1 Damage. At the end of battle, Heal +6 HP."
  },
  "relics:transparent-prism": {
   "name": "Transparent Prism",
   "ru": "Прозрачная призма",
   "desc": "Три разных типа костей на поле дают 1 бонус в конце хода.",
-  "extra": "If there's 3 or more different types of dice on the Board, gain +1 Bonus at the end of the turn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#transparent-prism",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#transparent-prism",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If there's 3 or more different types of dice on the Board, gain +1 Bonus at the end of the turn."
  },
  "relics:rigged-coin": {
   "name": "Rigged Coin",
   "ru": "Подкрученная монета",
   "desc": "В нечётные ходы добавляет 1 к атакам, в чётные — к костям блока.",
-  "extra": "Attack Dice gain +1 Extra Value on odd turns. Block Dice gain +1 Extra Value on even turns.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#rigged-coin",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#rigged-coin",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Attack Dice gain +1 Extra Value on odd turns. Block Dice gain +1 Extra Value on even turns."
  },
  "relics:electric-fly-swatter": {
   "name": "Electric Fly Swatter",
   "ru": "Электрическая мухобойка",
   "desc": "В конце хода бьёт на 2 всех врагов, у которых осталось до 2 здоровья.",
-  "extra": "Deal 2 Damage to Enemies with 2 or less HP at the end of the turn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#electric-fly-swatter",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#electric-fly-swatter",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Deal 2 Damage to Enemies with 2 or less HP at the end of the turn."
  },
  "relics:trembling-chair": {
   "name": "Trembling Chair",
   "ru": "Дрожащий стул",
   "desc": "Кость со вспышкой усиливает занятую ячейку на 1.",
-  "extra": "Each time you use dice with the Flash Property, add +1 Extra Value to that slot on the Board.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#trembling-chair",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#trembling-chair",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Each time you use dice with the Flash Property, add +1 Extra Value to that slot on the Board."
  },
  "relics:fingerless-mittens": {
   "name": "Fingerless Mittens",
   "ru": "Варежки без пальцев",
   "desc": "Если на поле выпали только чётные значения, даёт всем костям +2.",
-  "extra": "If all dice on the Board have an Even Face, all dice gain +2 Extra Value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#fingerless-mittens",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#fingerless-mittens",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If all dice on the Board have an Even Face, all dice gain +2 Extra Value."
  },
  "relics:shiny-stone": {
   "name": "Shiny Stone",
   "ru": "Блестящий камень",
   "desc": "Сила усиления растёт на 1, когда заняты все целевые ячейки.",
-  "extra": "Boost Dice gain +1 boost value when all available target slots have dice on them.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#shiny-stone",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#shiny-stone",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Boost Dice gain +1 boost value when all available target slots have dice on them."
  },
  "relics:corrosive-skin": {
   "name": "Corrosive Skin",
   "ru": "Едкая кожа",
   "desc": "За пропущенный сквозь блок удар возвращает 2 урона.",
-  "extra": "Each time you receive Unblocked Damage, deal back 2 Damage.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#corrosive-skin",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#corrosive-skin",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Each time you receive Unblocked Damage, deal back 2 Damage."
  },
  "relics:orange-clover": {
   "name": "Orange Clover",
   "ru": "Оранжевый клевер",
   "desc": "Каждая выпавшая на поле нулевая грань даёт всем костям +1.",
-  "extra": "Dice gain +1 of Extra Value for every dice with a face value of on the Board.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#orange-clover",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#orange-clover",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice gain +1 of Extra Value for every dice with a face value of 0 on the Board."
  },
  "relics:dancing-shurikens": {
   "name": "Dancing Shurikens",
   "ru": "Танцующие сюрикены",
   "desc": "За шесть разыгранных костей наносит 4 урона случайному врагу в конце хода.",
-  "extra": "For every 6 dice used, deal 4 Damage to a random Enemy at the end of the turn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#dancing-shurikens",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#dancing-shurikens",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "For every 6 dice used, deal 4 Damage to a random Enemy at the end of the turn."
  },
  "relics:toxic-cloud": {
   "name": "Toxic Cloud",
   "ru": "Ядовитое облако",
   "desc": "Если в конце хода на поле нет костей атаки, бьёт всех врагов на 3.",
-  "extra": "If there are no Attack Dice on the Board at the end of your turn, deal 3 Damage to all enemies.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#toxic-cloud",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#toxic-cloud",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If there are no Attack Dice on the Board at the end of your turn, deal 3 Damage to all enemies."
  },
  "relics:bucket-of-paint": {
   "name": "Bucket of Paint",
   "ru": "Ведро краски",
   "desc": "Наличие пяти костей одного типа в колоде даёт ещё 1 энергию.",
-  "extra": "If you have 5 or more dice of the same type in your deck, gain +1 Energy.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#bucket-of-paint",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#bucket-of-paint",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If you have 5 or more dice of the same type in your deck, gain +1 Energy."
  },
  "relics:leader-badge": {
   "name": "Leader Badge",
   "ru": "Значок лидера",
   "desc": "При выпадении первой грани кость получает +3.",
-  "extra": "Dice with their First Face active get +3 Extra Value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#leader-badge",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#leader-badge",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice with their First Face active get +3 Extra Value."
  },
  "relics:pendulum-of-doom": {
   "name": "Pendulum of Doom",
   "ru": "Маятник рока",
   "desc": "В конце хода бьёт случайного противника на величину номера хода.",
-  "extra": "At the end of the turn, deal Damage equal to the current turn number to a random enemy.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#pendulum-of-doom",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#pendulum-of-doom",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "At the end of the turn, deal Damage equal to the current turn number to a random enemy."
  },
  "relics:watermelon-slice": {
   "name": "Watermelon Slice",
   "ru": "Ломтик арбуза",
   "desc": "Три тройки на поле дают всем выставленным костям +3.",
-  "extra": "If 3 or more dice on the Board have a face value of , all dice on the board get +3 Extra Value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#watermelon-slice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#watermelon-slice",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If 3 or more dice on the Board have a face value of 3, all dice on the board get +3 Extra Value."
  },
  "relics:twin-scrolls": {
   "name": "Twin Scrolls",
   "ru": "Парные свитки",
   "desc": "За каждую пару двоек на поле даёт всем костям +1.",
-  "extra": "All dice get +1 Extra Value for every 2 dice with a face value of on the Board.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#twin-scrolls",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#twin-scrolls",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "All dice get +1 Extra Value for every 2 dice with a face value of 2 on the Board."
  },
  "relics:blinding-lightbulb": {
   "name": "Blinding Lightbulb",
   "ru": "Ослепительная лампочка",
   "desc": "Каждая вспышка наносит 2 урона всем противникам.",
-  "extra": "Deal 2 Damage to all enemies when dice with the Flash Property are used.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#blinding-lightbulb",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#blinding-lightbulb",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Deal 2 Damage to all enemies when dice with the Flash Property are used."
  },
  "relics:triangle-amulet": {
   "name": "Triangle Amulet",
   "ru": "Треугольный амулет",
   "desc": "Усиливает нечётные грани на 1.",
-  "extra": "Dice with Odd Faces get +1 Extra Value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#triangle-amulet",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#triangle-amulet",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice with Odd Faces get +1 Extra Value."
  },
  "relics:snake-eyes": {
   "name": "Snake Eyes",
   "ru": "Змеиные глаза",
   "desc": "Кости, на которых выпала единица, разыгрываются бесплатно.",
-  "extra": "Dice with a face value of cost 0 Energy.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#snake-eyes",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#snake-eyes",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice with a face value of 1 cost 0 Energy."
  },
  "relics:scavenger-beak": {
   "name": "Scavenger Beak",
   "ru": "Клюв падальщика",
   "desc": "Даёт 2 монеты при входе в лавку или кузницу.",
-  "extra": "Gain +2 Coins when you enter a Shop or Forge.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#scavenger-beak",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#scavenger-beak",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +2 Coins when you enter a Shop or Forge."
  },
  "relics:devouring-hole": {
   "name": "Devouring Hole",
   "ru": "Пожирающая дыра",
   "desc": "Пустая рука в конце хода даёт 1 бонус.",
-  "extra": "If you have no dice in your Hand at the end of the turn, gain +1 Bonus.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#devouring-hole",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#devouring-hole",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If you have no dice in your Hand at the end of the turn, gain +1 Bonus."
  },
  "relics:munchable-dopamine": {
   "name": "Munchable Dopamine",
   "ru": "Жевательный дофамин",
   "desc": "Завершение боя с полным здоровьем увеличивает его максимум на 1.",
-  "extra": "If you finish a battle with full HP, increase +1 Max HP.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#munchable-dopamine",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#munchable-dopamine",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If you finish a battle with full HP, increase +1 Max HP."
  },
  "relics:letter-of-recommendation": {
   "name": "Letter of Recommendation",
   "ru": "Рекомендательное письмо",
   "desc": "Усиление, нацеленное на нулевую грань, получает прибавку 2. У той же иконки в каталоге GOG другое название — «Recomendation Letter». Взято название из вики.",
-  "extra": "Boost Dice targeting dice with a face value of gain +2 boost value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#letter-of-recommendation",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#recomendation-letter",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Boost Dice targeting dice with a face value of 0 gain +2 boost value."
  },
  "relics:handwritten-code": {
   "name": "Handwritten Code",
   "ru": "Рукописный код",
   "desc": "Испытание невозможно провалить на первом ходу. У той же иконки в каталоге GOG другое название — «Handrwitten Code». Взято название из вики.",
-  "extra": "Challenges cannot fail on Turn 1.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#handwritten-code",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#handrwitten-code",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Challenges cannot fail on Turn 1."
  },
  "relics:cult-feather": {
   "name": "Cult Feather",
   "ru": "Перо культа",
   "desc": "Каждый выпавший ноль повышает прибавку к удаче в конце хода. Счёт сбрасывается после боя.",
-  "extra": "At the end of the turn, gain 0 Lucky. Increase this value +1 every time you roll a . Reset at the end of battle.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#cult-feather",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#cult-feather",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "At the end of the turn, gain 0 Lucky. Increase this value +1 every time you roll a. Reset at the end of battle."
  },
  "relics:regenerative-genome": {
   "name": "Regenerative Genome",
   "ru": "Геном регенерации",
   "desc": "Возмещает потерю здоровья от удара, если сквозь блок прошло не более 2 урона.",
-  "extra": "Each time you receive 2 or less Unblocked Damage, heal back that damage.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#regenerative-genome",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#regenerative-genome",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Each time you receive 2 or less Unblocked Damage, heal back that damage."
  },
  "relics:miniature-crate": {
   "name": "Miniature Crate",
   "ru": "Крошечный ящик",
   "desc": "Если в колоде хотя бы пять D8, все D8 стоят на 1 энергию меньше.",
-  "extra": "If you have 5 or more D8 dice in your Deck, reduce -1 the energy cost of all D8s.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#miniature-crate",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#miniature-crate",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If you have 5 or more D8 dice in your Deck, reduce -1 the energy cost of all D8s."
  },
  "relics:glowing-ruler": {
   "name": "Glowing Ruler",
   "ru": "Светящаяся линейка",
   "desc": "Каждая единица неизрасходованной энергии усиливает кости на 1.",
-  "extra": "Dice gain Extra Value equal to your remaining Energy.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#glowing-ruler",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#glowing-ruler",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice gain Extra Value equal to your remaining Energy."
  },
  "relics:fancy-corkscrew": {
   "name": "Fancy Corkscrew",
   "ru": "Изысканный штопор",
   "desc": "В конце хода добавляет один уровень «Пивовара».",
-  "extra": "At the end of the turn, gain +1 Brewmaster.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#fancy-corkscrew",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#fancy-corkscrew",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "At the end of the turn, gain +1 Brewmaster."
  },
  "relics:shapeshifting-fin": {
   "name": "Shapeshifting Fin",
   "ru": "Плавник оборотня",
   "desc": "Каждое лечение при неполном здоровье добавляет 1 мощи.",
-  "extra": "Every time you Heal when not at Max HP, gain +1 Might.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#shapeshifting-fin",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#shapeshifting-fin",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Every time you Heal when not at Max HP, gain +1 Might."
  },
  "relics:tadpole-jar": {
   "name": "Tadpole Jar",
   "ru": "Банка с головастиками",
   "desc": "При трёх единицах на поле удваивает дополнительное значение всех выставленных костей.",
-  "extra": "If 3 or more dice on the Board have a face value of , all dice on the Board get x2 Extra Value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#tadpole-jar",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#tadpole-jar",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If 3 or more dice on the Board have a face value of 1, all dice on the Board get x2 Extra Value."
  },
  "relics:bloody-fang": {
   "name": "Bloody Fang",
   "ru": "Кровавый клык",
   "desc": "Удар, пробивший блок хотя бы на 3, запускает лечение на 2.",
-  "extra": "Each time you receive 3 or more Unblocked Damage, Heal +2 HP.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#bloody-fang",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#bloody-fang",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Each time you receive 3 or more Unblocked Damage, Heal +2 HP."
  },
  "relics:shining-firefly": {
   "name": "Shining Firefly",
   "ru": "Сияющий светлячок",
   "desc": "Даёт +1 случайной ячейке. Каждая сыгранная в неё кость ещё на 1 повышает прибавку.",
-  "extra": "Applies +1 Extra Value to a random Board Slot on the Board. Every time a dice is played on that Board Slot, increase +1 Extra Value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#shining-firefly",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#shining-firefly",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Applies +1 Extra Value to a random Board Slot on the Board. Every time a dice is played on that Board Slot, increase +1 Extra Value."
  },
  "relics:porcelain-witch": {
   "name": "Porcelain Witch",
   "ru": "Фарфоровая ведьма",
   "desc": "За каждого убитого врага выдаёт лишнюю монету.",
-  "extra": "Increase +1 the amount of Coins granted by killed enemies.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#porcelain-witch",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#porcelain-witch",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Increase +1 the amount of Coins granted by killed enemies."
  },
  "relics:green-goo": {
   "name": "Green Goo",
   "ru": "Зелёная слизь",
   "desc": "Любую кость в руке можно перебросить за монету.",
-  "extra": "You can now pay 1 Coin to Reroll any dice in your Hand.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#green-goo",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#green-goo",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "You can now pay 1 Coin to Reroll any dice in your Hand."
  },
  "relics:counterfeit-note": {
   "name": "Counterfeit Note",
   "ru": "Фальшивая купюра",
   "desc": "Позволяет добрать кость за 2 монеты.",
-  "extra": "You can now pay 2 Coins to Draw one dice from your Draw Pile.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#counterfeit-note",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#counterfeit-note",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "You can now pay 2 Coins to Draw one dice from your Draw Pile."
  },
  "relics:chocolate-muffin": {
   "name": "Chocolate Muffin",
   "ru": "Шоколадный кекс",
   "desc": "На первом ходу обнуляет весь входящий и исходящий урон.",
-  "extra": "Reduce to 0 all Damage dealt and received on Turn 1.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#chocolate-muffin",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#chocolate-muffin",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Reduce to 0 all Damage dealt and received on Turn 1."
  },
  "relics:unpolished-shards": {
   "name": "Unpolished Shards",
   "ru": "Неогранённые осколки",
   "desc": "Даёт стеклянным костям +3.",
-  "extra": "Dice with the Glass Property get +3 Extra Value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#unpolished-shards",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#unpolished-shards",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice with the Glass Property get +3 Extra Value."
  },
  "relics:lone-island": {
   "name": "Lone Island",
   "ru": "Одинокий остров",
   "desc": "Каждый свободный соседний слот усиливает кость на 1.",
-  "extra": "Dice gain +1 Extra Value for each empty slot next to them.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#lone-island",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#lone-island",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice gain +1 Extra Value for each empty slot next to them."
  },
  "relics:spare-pockets": {
   "name": "Spare Pockets",
   "ru": "Запасные карманы",
   "desc": "Пропуск награды с костями приносит 2 монеты.",
-  "extra": "Gain +2 Coins when skipping dice rewards.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#spare-pockets",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#spare-pockets",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +2 Coins when skipping dice rewards."
  },
  "relics:insect-repellent": {
   "name": "Insect Repellent",
   "ru": "Средство от насекомых",
   "desc": "Неизвестные узлы карты больше не могут оказаться сражениями. У той же иконки в каталоге GOG другое название — «Odstraszacz owadów». Взято название из вики.",
-  "extra": "Unknown tiles on the map cannot be battles anymore.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#insect-repellent",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#odstraszacz-owad-w",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Unknown tiles on the map cannot be battles anymore."
  },
  "relics:caffeinated-feline": {
   "name": "Caffeinated Feline",
   "ru": "Кот на кофеине",
   "desc": "За каждую кость, оставшуюся в руке, в конце хода наносит случайному врагу 1 урон. У той же иконки в каталоге GOG другое название — «Rosy Feline». Взято название из вики.",
-  "extra": "Deal 1 Damage to a random Enemy for every dice in your Hand at the end of the turn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#caffeinated-feline",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#rosy-feline",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Deal 1 Damage to a random Enemy for every dice in your Hand at the end of the turn."
  },
  "relics:dungeon-blueprints": {
   "name": "Dungeon Blueprints",
   "ru": "Чертежи подземелья",
   "desc": "На привале можно избавляться от костей.",
-  "extra": "Dice can also be discarded on Rest Tiles.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#dungeon-blueprints",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#dungeon-blueprints",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice can also be discarded on Rest Tiles."
  },
  "relics:high-wizard-cloak": {
   "name": "High Wizard Cloak",
   "ru": "Плащ верховного мага",
   "desc": "При каждом лечении добавляет 2 барьера.",
-  "extra": "Every time you heal, gain +2 Barrier.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#high-wizard-cloak",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#high-wizard-cloak",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Every time you heal, gain +2 Barrier."
  },
  "relics:empty-chest": {
   "name": "Empty Chest",
   "ru": "Пустой сундук",
   "desc": "Всякий раз, когда выпадает ноль, даёт ещё одну кость.",
-  "extra": "Whenever a dice rolls a face value of , Draw one more dice.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#empty-chest",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#empty-chest",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Whenever a die rolls a face value of 0, draw one more die."
  },
  "relics:miner-hat": {
   "name": "Miner Hat",
   "ru": "Шахтёрская каска",
   "desc": "Если в конце хода сохранился блок, даёт 1 мощи.",
-  "extra": "If you have any remaining Block at the end of the turn, gain +1 Might.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#miner-hat",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#miner-hat",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If you have any remaining Block at the end of the turn, gain +1 Might."
  },
  "relics:magnetic-rocks": {
   "name": "Magnetic Rocks",
   "ru": "Магнитные камни",
   "desc": "Кости с нулевой гранью получают +3.",
-  "extra": "Dice with a face value of get +3 Extra Value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#magnetic-rocks",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#magnetic-rocks",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice with a face value of 0 get +3 Extra Value."
  },
  "relics:ring-of-the-berserker": {
   "name": "Ring of the Berserker",
   "ru": "Кольцо берсерка",
   "desc": "Пропустив за ход хотя бы 5 урона сквозь блок, герой получает 1 мощи.",
-  "extra": "At the end of the turn, gain +1 Might if the player received 5 or more total Unblocked Damage.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#ring-of-the-berserker",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#ring-of-the-berserker",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "At the end of the turn, gain +1 Might if the player received 5 or more total Unblocked Damage."
  },
  "relics:the-joker": {
   "name": "The Joker",
   "ru": "Джокер",
   "desc": "В нечётные ходы добираются две дополнительные кости.",
-  "extra": "On Odd Turns, Draw +2 dice.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#the-joker",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#the-joker",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "On Odd Turns, Draw +2 dice."
  },
  "relics:makeshift-trench": {
   "name": "Makeshift Trench",
   "ru": "Самодельная траншея",
   "desc": "Каждая оставшаяся в руке кость даёт 1 блок в конце хода.",
-  "extra": "Get +1 Block for every dice in your Hand at the end of your turn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#makeshift-trench",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#makeshift-trench",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Get +1 Block for every dice in your Hand at the end of your turn."
  },
  "relics:bullseye": {
   "name": "Bullseye",
   "ru": "Яблочко",
   "desc": "Если одна кость усиления нацелена на другую, сила первой растёт на 2 за каждую такую цель.",
-  "extra": "Boost Dice gain +2 boost value for each Boost Dice they target.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#bullseye",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#bullseye",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Boost Dice gain +2 boost value for each Boost Dice they target."
  },
  "relics:evergreen-sap": {
   "name": "Evergreen Sap",
   "ru": "Вечнозелёная смола",
   "desc": "При наличии неизрасходованной энергии стеклянные кости не ломаются.",
-  "extra": "Dice with the Glass Property won't break if you have any leftover Energy at the end of your turn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#evergreen-sap",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#evergreen-sap",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice with the Glass Property won't break if you have any leftover Energy at the end of your turn."
  },
  "relics:guidance-finger": {
   "name": "Guidance Finger",
   "ru": "Указующий перст",
   "desc": "В начале хода выбирается нечётная грань от 1 до 7. Она получает +4.",
-  "extra": "At the start of the turn, an Odd Face between and will be selected. Dice with that face value get +4 Extra Value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#guidance-finger",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#guidance-finger",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "At the start of the turn, an Odd Face between and will be selected. Dice with that face value get +4 Extra Value."
  },
  "relics:survival-kit": {
   "name": "Survival Kit",
   "ru": "Набор для выживания",
   "desc": "Даёт дополнительную единицу энергии на чётных ходах.",
-  "extra": "On Even Turns, gain +1 Energy.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#survival-kit",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#survival-kit",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "On Even Turns, gain +1 Energy."
  },
  "relics:liquid-karma": {
   "name": "Liquid Karma",
   "ru": "Жидкая карма",
   "desc": "Увеличивает добор на одну кость.",
-  "extra": "Draw +1.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#liquid-karma",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#liquid-karma",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Draw +1."
  },
  "relics:liquid-dexterity": {
   "name": "Liquid Dexterity",
   "ru": "Жидкая ловкость",
   "desc": "Даёт 1 удачи в начале хода.",
-  "extra": "At the start of the turn, gain +1 Lucky.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#liquid-dexterity",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#liquid-dexterity",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "At the start of the turn, gain +1 Lucky."
  },
  "relics:providential-vial": {
   "name": "Providential Vial",
   "ru": "Спасительный пузырёк",
   "desc": "Все кости, полученные на первом ходу, показывают максимальное значение.",
-  "extra": "All dice you Draw on Turn 1 will roll their highest possible face value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#providential-vial",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#providential-vial",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "All dice you Draw on Turn 1 will roll their highest possible face value."
  },
  "relics:origami-frog": {
   "name": "Origami Frog",
   "ru": "Бумажная лягушка",
   "desc": "Неиспользованные кости остаются в руке между ходами.",
-  "extra": "Dice in your Hand at the end of the turn will not be discarded anymore.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#origami-frog",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#origami-frog",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice in your Hand at the end of the turn will not be discarded anymore."
  },
  "relics:tree-stump": {
   "name": "Tree Stump",
   "ru": "Пень",
   "desc": "В конце хода усиливает кости в стопке добора на 1.",
-  "extra": "Dice in your Draw Pile at the end of the turn gain +1 Extra Value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#tree-stump",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#tree-stump",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice in your Draw Pile at the end of the turn gain +1 Extra Value."
  },
  "relics:sacred-maul": {
   "name": "Sacred Maul",
   "ru": "Священная кувалда",
   "desc": "Использованные кости атаки возвращаются в руку в следующем ходу.",
-  "extra": "Played Attack Dice will go back to your Hand next turn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#sacred-maul",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#sacred-maul",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Played Attack Dice will go back to your Hand next turn."
  },
  "relics:grinding-leaf": {
   "name": "Grinding Leaf",
   "ru": "Шлифовальный лист",
   "desc": "Учитывает объём лечения героя. За накопленные 40 единиц можно получить постоянный положительный эффект. У той же иконки в каталоге GOG другое название — «Colorful Leaf». Взято название из вики.",
-  "extra": "Add your Healing to this relic's value. If 40 or more at the start of the battle, gain 1 permanent positive modifier.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#grinding-leaf",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#colorful-leaf",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Add your Healing to this relic's value. If 40 or more at the start of the battle, gain 1 permanent positive modifier."
  },
  "relics:blank-sheet": {
   "name": "Blank Sheet",
   "ru": "Чистый лист",
   "desc": "Раз за бой проваленное испытание сменяется новым на следующем ходу.",
-  "extra": "Once per battle, if you fail a challenge, replace it with a new challenge next turn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#blank-sheet",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#blank-sheet",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Once per battle, if you fail a challenge, replace it with a new challenge next turn."
  },
  "relics:sticky-toe": {
   "name": "Sticky Toe",
   "ru": "Липкий палец",
   "desc": "При ручном доборе даёт вторую кость.",
-  "extra": "Every time you draw dice using the Draw button, draw an additional one.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#sticky-toe",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#stickytoe",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Every time you draw dice using the Draw button, draw an additional one."
  },
  "relics:rusty-screw": {
   "name": "Rusty Screw",
   "ru": "Ржавый винт",
   "desc": "В конце хода даёт по 1 бонусу за каждого врага, которому нанесли урон.",
-  "extra": "At the end of the turn, gain +1 Bonus for each enemy you damaged on that turn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#rusty-screw",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#rusty-screw",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "At the end of the turn, gain +1 Bonus for each enemy you damaged on that turn."
  },
  "relics:symbol-of-hope": {
   "name": "Symbol of Hope",
   "ru": "Символ надежды",
   "desc": "В конце хода случайная кость в руке до конца боя получает свойство Loaded.",
-  "extra": "At the end of the turn, add Loaded Property to a random dice in your Hand until the end of battle.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#symbol-of-hope",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#symbol-of-hope",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "At the end of the turn, add Loaded Property to a random dice in your Hand until the end of battle."
  },
  "relics:toy-shovel": {
   "name": "Toy Shovel",
   "ru": "Игрушечная лопатка",
   "desc": "Каждая заблокированная кость даёт соседям +2.",
-  "extra": "Dice gain +2 Extra Value for each Locked dice next to it.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#toy-shovel",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#toy-shovel",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice gain +2 Extra Value for each Locked dice next to it."
  },
  "relics:bright-key": {
   "name": "Bright Key",
   "ru": "Сияющий ключ",
   "desc": "Разрешает платить за добор энергией.",
-  "extra": "You can now use Energy to draw dice using the Draw button.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#bright-key",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#bright-key",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "You can now use Energy to draw dice using the Draw button."
  },
  "relics:refillable-beer": {
   "name": "Refillable Beer",
   "ru": "Пополняемое пиво",
   "desc": "Даёт 10 уровней «Пивовара» на старте, но обнуляет их после зелья.",
-  "extra": "At the start of battle, gain +10 Brewmaster. Reduce your Brewmaster to 0 after using a potion.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#refillable-beer",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#refillable-beer",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "At the start of battle, gain +10 Brewmaster. Reduce your Brewmaster to 0 after using a potion."
  },
  "relics:goblet-of-poison": {
   "name": "Goblet of Poison",
   "ru": "Кубок яда",
   "desc": "Первое зелье в бою отравляет случайного врага на величину броска зелья.",
-  "extra": "The first time you use a potion in battle, apply Poison equal to the potion's roll value to a random enemy.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#goblet-of-poison",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#goblet-of-poison",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "The first time you use a potion in battle, apply Poison equal to the potion's roll value to a random enemy."
  },
  "relics:red-monocle": {
   "name": "Red Monocle",
   "ru": "Красный монокль",
   "desc": "Каждый получаемый уровень «Пивовара» заменяется на 2 мощи.",
-  "extra": "For every Brewmaster you gain, gain +2 Might instead.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#red-monocle",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#red-monocle",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "For every Brewmaster you gain, gain +2 Might instead."
  },
  "relics:winning-bingo": {
   "name": "Winning Bingo",
   "ru": "Выигрышное бинго",
   "desc": "Усиливает все кости на 1 за каждую чётную грань на поле.",
-  "extra": "Dice get +1 Extra Value for every dice with an Even Face on the Board.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#winning-bingo",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#winning-bingo",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice get +1 Extra Value for every dice with an Even Face on the Board."
  },
  "relics:mark-of-the-chosen-one": {
   "name": "Mark of the Chosen One",
   "ru": "Метка избранного",
   "desc": "Если на поле одна кость, утраивает значение её грани.",
-  "extra": "If there is only one dice on the Board, it gets x3 to its face value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#mark-of-the-chosen-one",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#mark-of-the-chosen-one",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If there is only one dice on the Board, it gets x3 to its face value."
  },
  "relics:drosophila-pheromones": {
   "name": "Drosophila Pheromones",
   "ru": "Феромоны дрозофилы",
   "desc": "Заменяет первую волну элитного боя единственным противником Flyfant.",
-  "extra": "On Elite Battles, replace the first wave with one Flyfant.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#drosophila-pheromones",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#drosophila-pheromones",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "On Elite Battles, replace the first wave with one Flyfant."
  },
  "relics:melting-knife": {
   "name": "Melting Knife",
   "ru": "Тающий нож",
   "desc": "Добавляет 2 к атакующим костям, отнимает 1 у лечебных.",
-  "extra": "Attack Dice get +2 Extra Value. Heal Dice get -1 Extra Value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#melting-knife",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#melting-knife",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Attack Dice get +2 Extra Value. Heal Dice get -1 Extra Value."
  },
  "relics:frozen-knife": {
   "name": "Frozen Knife",
   "ru": "Замёрзший нож",
   "desc": "Добавляет 2 к костям блока, отнимает 1 у лечебных.",
-  "extra": "Block Dice get +2 Extra Value. Heal Dice get -1 Extra Value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#frozen-knife",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#frozen-knife",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Block Dice get +2 Extra Value. Heal Dice get -1 Extra Value."
  },
  "relics:forge-hammer": {
   "name": "Forge Hammer",
   "ru": "Кузнечный молот",
   "desc": "Тяжёлые кости получают +1 за каждый ход, проведённый заблокированными на поле.",
-  "extra": "Dice with the Heavy Property get +1 Extra Value each turn they stay Locked on the Board.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#forge-hammer",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#forge-hammer",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice with the Heavy Property get +1 Extra Value each turn they stay Locked on the Board."
  },
  "relics:heroic-backpack": {
   "name": "Heroic Backpack",
   "ru": "Героический рюкзак",
   "desc": "Увеличивает на 1 добор и предел руки.",
-  "extra": "Max Hand +1. Draw +1.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#heroic-backpack",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#heroic-backpack",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Max Hand +1. Draw +1."
  },
  "relics:sticker-pack": {
   "name": "Sticker Pack",
   "ru": "Набор наклеек",
   "desc": "Новые кости получают случайное свойство. У той же иконки в каталоге GOG другое название — «Paczka naklejek». Взято название из вики.",
-  "extra": "Whenever you obtain a new dice, add a random property to it.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#sticker-pack",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#paczka-naklejek",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Whenever you obtain a new dice, add a random property to it."
  },
  "relics:baby-tick": {
   "name": "Baby Tick",
   "ru": "Крошечный клещ",
   "desc": "Добавляет на поле ещё одну ячейку с усилением +2.",
-  "extra": "Add a Board Slot with +2 Extra Value to the Board.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#baby-tick",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#baby-tick",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Add a Board Slot with +2 Extra Value to the Board."
  },
  "relics:ring-of-exchange": {
   "name": "Ring of Exchange",
   "ru": "Кольцо обмена",
   "desc": "Если выпало хотя бы 4, добавляет 3. При значении до 3 включительно отнимает 1.",
-  "extra": "Dice with a face value of or more get +3 Extra Value. Dice with a face value of or less get -1 Extra Value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#ring-of-exchange",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#ring-of-exchange",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice with a face value of 4 or more get +3 Extra Value. Dice with a face value of 3 or less get -1 Extra Value."
  },
  "relics:nuclear-button": {
   "name": "Nuclear Button",
   "ru": "Ядерная кнопка",
   "desc": "За каждые 50 использованных костей все враги получают 50 урона в конце хода.",
-  "extra": "For every 50 dice used, deal 50 Damage to all Enemies at the end of the turn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#nuclear-button",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#nuclear-button",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "For every 50 dice used, deal 50 Damage to all Enemies at the end of the turn."
  },
  "relics:blindfold-of-rage": {
   "name": "Blindfold of Rage",
   "ru": "Повязка ярости",
   "desc": "Атакующие кости получают +1 и стоят на 1 энергию меньше. Герой больше не выбирает цель.",
-  "extra": "Attack Dice reduce -1 their Energy cost and get +1 Extra Value. The Target Enemy can no longer be chosen.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#blindfold-of-rage",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#blindfold-of-rage",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Attack Dice reduce -1 their Energy cost and get +1 Extra Value. The Target Enemy can no longer be chosen."
  },
  "relics:prismatic-mango": {
   "name": "Prismatic Mango",
   "ru": "Призматическое манго",
   "desc": "Поднимает предел здоровья на 3, лечит на 1 в конце хода.",
-  "extra": "Increase +3 your Max HP. Heal +1 at the end of the turn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#prismatic-mango",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#prismatic-mango",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Increase +3 your Max HP. Heal +1 at the end of the turn."
  },
  "relics:amphibian-plush": {
   "name": "Amphibian Plush",
   "ru": "Плюшевая амфибия",
   "desc": "Обнуляет первый прошедший сквозь блок урон в каждом бою.",
-  "extra": "If you receive Unblocked Damage for the first time during battle, reduce it to 0.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#amphibian-plush",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#amphibian-plush",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If you receive Unblocked Damage for the first time during battle, reduce it to 0."
  },
  "relics:nightmare-plasma": {
   "name": "Nightmare Plasma",
   "ru": "Плазма кошмара",
   "desc": "Кости, оставшиеся в руке к концу хода, получают +1.",
-  "extra": "Dice in Hand at the end of the turn get +1 Extra Value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#nightmare-plasma",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#nightmare-plasma",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice in Hand at the end of the turn get +1 Extra Value."
  },
  "relics:monkey-paw": {
   "name": "Monkey Paw",
   "ru": "Обезьянья лапа",
   "desc": "Однократно спасает от смерти, возвращая четверть здоровья и давая 1 чистоты.",
-  "extra": "When killed, revive with 25% HP and gain +1 Pure. Remove Relic after use.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#monkey-paw",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#monkey-paw",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "When killed, revive with 25% HP and gain +1 Pure. Remove Relic after use."
  },
  "relics:crimson-blade": {
   "name": "Crimson Blade",
   "ru": "Багровый клинок",
   "desc": "Даёт костям атаки +4 ценой 2 урона герою в конце каждого хода.",
-  "extra": "Attack Dice get +4 Extra Value. You take 2 Damage at the end of the turn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#crimson-blade",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#crimson-blade",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Attack Dice get +4 Extra Value. You take 2 Damage at the end of the turn."
  },
  "relics:top-hat": {
   "name": "Top Hat",
   "ru": "Цилиндр",
   "desc": "Прибавка к кости равна числу разных значений на её гранях.",
-  "extra": "Dice gain +1 Extra Value for each unique face value they have.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#top-hat",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#top-hat",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice gain +1 Extra Value for each unique face value they have."
  },
  "relics:visionary-egg": {
   "name": "Visionary Egg",
   "ru": "Провидческое яйцо",
   "desc": "Даёт 2 энергии, но теперь нельзя пропускать награды с костями.",
-  "extra": "Gain +2 Energy. You cannot skip dice rewards anymore.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#visionary-egg",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#visionary-egg",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +2 Energy. You cannot skip dice rewards anymore."
  },
  "relics:corrupted-mushroom": {
   "name": "Corrupted Mushroom",
   "ru": "Осквернённый гриб",
   "desc": "Увеличивает максимум здоровья на 3d6 ценой 1d4 урона в начале сражения.",
-  "extra": "Increase +3d6 your Max HP. At the start of the battle, receive 1d4 Damage.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#corrupted-mushroom",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#corrupted-mushroom",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Increase +3d6 your Max HP. At the start of the battle, receive 1d4 Damage."
  },
  "relics:golden-fruit": {
   "name": "Golden Fruit",
   "ru": "Золотой плод",
   "desc": "После каждого боя навсегда увеличивает предел здоровья на 1.",
-  "extra": "At the end of the battle, increase +1 your Max HP.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#golden-fruit",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#golden-fruit",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "At the end of the battle, increase +1 your Max HP."
  },
  "relics:equestrian-piece": {
   "name": "Equestrian Piece",
   "ru": "Шахматный конь",
   "desc": "Утраивает наименьшее выпавшее на поле значение.",
-  "extra": "Dice on the Board with the lowest face get x3 to their face value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#equestrian-piece",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#equestrian-piece",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice on the Board with the lowest face get x3 to their face value."
  },
  "relics:red-marker": {
   "name": "Red Marker",
   "ru": "Красный маркер",
   "desc": "Ниже половины здоровья кости атаки получают +4.",
-  "extra": "Attack Dice gain +4 Extra Value when HP is less than half.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#red-marker",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#red-marker",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Attack Dice gain +4 Extra Value when HP is less than half."
  },
  "relics:mask-of-apathy": {
   "name": "Mask of Apathy",
   "ru": "Маска апатии",
   "desc": "Восстанавливает 10 здоровья при провале испытания.",
-  "extra": "When you fail a challenge, heal 10 HP.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#mask-of-apathy",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#mask-of-apathy",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "When you fail a challenge, heal 10 HP."
  },
  "relics:deadly-virus": {
   "name": "Deadly Virus",
   "ru": "Смертельный вирус",
   "desc": "Отравление не слабеет с каждым ходом.",
-  "extra": "Poison no longer decreases every turn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#deadly-virus",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#deadly-virus",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Poison no longer decreases every turn."
  },
  "relics:metallic-muzzle": {
   "name": "Metallic Muzzle",
   "ru": "Металлический намордник",
   "desc": "В конце хода без костей атаки утраивает накопленный яд у случайного врага. У той же иконки в каталоге GOG другое название — «MetalicMuzzle». Взято название из вики.",
-  "extra": "If you don't have any Attack Dice on the Board at the end of the turn, multiply x3 Poison of a random enemy.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#metallic-muzzle",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#metalicmuzzle",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If you don't have any Attack Dice on the Board at the end of the turn, multiply x3 Poison of a random enemy."
  },
  "relics:fruit-salad": {
   "name": "Fruit Salad",
   "ru": "Фруктовый салат",
   "desc": "Кости получают +1 за каждый уникальный тип свойства в колоде.",
-  "extra": "Dice gain +1 Extra Value for each different property in your Deck.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#fruit-salad",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#fruit-salad",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice gain +1 Extra Value for each different property in your Deck."
  },
  "relics:wooden-spinning-top": {
   "name": "Wooden Spinning Top",
   "ru": "Деревянный волчок",
   "desc": "Чем больше костей добавлено в колоду, тем выше стартовый уровень усиления в бою.",
-  "extra": "Gain +0 Boosted at the start of the battle. Increase value +1 every time you add dice to your Deck.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#wooden-spinning-top",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#wooden-spinning-top",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +0 Boosted at the start of the battle. Increase value +1 every time you add dice to your Deck."
  },
  "relics:wizard-hat": {
   "name": "Wizard Hat",
   "ru": "Шляпа волшебника",
   "desc": "Даёт случайное зелье, если после боя их осталось не более двух.",
-  "extra": "If you have 2 or less potions at the end of battle, recieve 1 random potion.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#wizard-hat",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#wizard-hat",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If you have 2 or less potions at the end of battle, recieve 1 random potion."
  },
  "relics:frugal-snack": {
   "name": "Frugal Snack",
   "ru": "Скромный перекус",
   "desc": "Все кости без свойств получают +8.",
-  "extra": "Dice gain +8 Extra Value if they have no properties.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#frugal-snack",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#frugal-snack",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice gain +8 Extra Value if they have no properties."
  },
  "relics:building-blocks": {
   "name": "Building Blocks",
   "ru": "Строительные кубики",
   "desc": "На 1 снижает цену костей блока в энергии.",
-  "extra": "Block Dice reduce -1 their Energy cost.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#building-blocks",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#building-blocks",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Block Dice reduce -1 their Energy cost."
  },
  "relics:shadow-cloak": {
   "name": "Shadow Cloak",
   "ru": "Теневой плащ",
   "desc": "Даёт укрепление в начале боя. Каждый ход герой получает урон в размере номера хода.",
-  "extra": "At the start of the battle, gain Fortify. At the start of the turn, take Damage equal to the current turn number.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#shadow-cloak",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#shadow-cloak",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "At the start of the battle, gain Fortify. At the start of the turn, take Damage equal to the current turn number."
  },
  "relics:promo-ticket": {
   "name": "Promo Ticket",
   "ru": "Промобилет",
   "desc": "Добавляет бесплатный образец в лавках и кузницах.",
-  "extra": "Shops and Forges will now include one additional free sample.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#promo-ticket",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#promo-ticket",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Shops and Forges will now include one additional free sample."
  },
  "relics:bob-the-bob": {
   "name": "Bob the Bob",
   "ru": "Боб по имени Боб",
   "desc": "За каждую кость на поле в конце хода даёт 1 блок и наносит цели 1 урон.",
-  "extra": "Gain +1 Block and deal 1 Damage to the Target Enemy for each dice on the Board at the end of your turn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#bob-the-bob",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#bob-the-bob",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +1 Block and deal 1 Damage to the Target Enemy for each dice on the Board at the end of your turn."
  },
  "relics:extremist-aura": {
   "name": "Extremist Aura",
   "ru": "Аура крайностей",
   "desc": "При броске может выпасть только первая или последняя грань.",
-  "extra": "Dice can only roll their First Face or Last Face.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#extremist-aura",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#extremist-aura",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice can only roll their First Face or Last Face."
  },
  "relics:fake-dumbbell": {
   "name": "Fake Dumbbell",
   "ru": "Фальшивая гантель",
   "desc": "Тяжёлые кости не теряют значение при переходе между ходами.",
-  "extra": "Dice with the Heavy Property no longer decrease Face Value between turns.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#fake-dumbbell",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#fake-dumbbell",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice with the Heavy Property no longer decrease Face Value between turns."
  },
  "relics:mercenary-license": {
   "name": "Mercenary License",
   "ru": "Лицензия наёмника",
   "desc": "Прибавляет 6 к выпавшим шестёркам.",
-  "extra": "Dice with a face value of get +6 Extra Value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#mercenary-license",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#mercenary-license",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice with a face value of 6 get +6 Extra Value."
  },
  "relics:reptilian-scales": {
   "name": "Reptilian Scales",
   "ru": "Чешуя рептилии",
   "desc": "В конце хода наносит цели урон в размере половины накопленного блока.",
-  "extra": "At the end of the turn, deal Damage equal to half of your current Block to the Target Enemy.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#reptilian-scales",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#reptilian-scales",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "At the end of the turn, deal Damage equal to half of your current Block to the Target Enemy."
  },
  "relics:star-yo-yo": {
   "name": "Star Yo-yo",
   "ru": "Звёздное йо-йо",
   "desc": "Избыточный урон при убийстве врага переходит на следующего противника.",
-  "extra": "Any Excess Damage will also be dealt to the next Enemy.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#star-yo-yo",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#star-yo-yo",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Any Excess Damage will also be dealt to the next Enemy."
  },
  "relics:wandering-helmet": {
   "name": "Wandering Helmet",
   "ru": "Странствующий шлем",
   "desc": "Даёт атакующим костям +4. Каждая кость блока в колоде уменьшает прибавку на 1.",
-  "extra": "Attack Dice gain +4 Extra Value. Reduce this value -1 for each Block Dice in your Deck.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#wandering-helmet",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#wandering-helmet",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Attack Dice gain +4 Extra Value. Reduce this value -1 for each Block Dice in your Deck."
  },
  "relics:intertwined-souls": {
   "name": "Intertwined Souls",
   "ru": "Переплетённые души",
   "desc": "Двойное убийство за ход даёт постоянную прибавку к атакующим костям после боя.",
-  "extra": "Attack Dice gain +0 Extra Value. At the end of the battle, permanently increase +1 if you get killed two enemies on the same turn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#intertwined-souls",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#intertwined-souls",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Attack Dice gain +0 Extra Value. At the end of the battle, permanently increase +1 if you get killed two enemies on the same turn."
  },
  "relics:foreign-mask": {
   "name": "Foreign Mask",
   "ru": "Чужеземная маска",
   "desc": "Десять применений зелий заряжают массовую атаку на 100 урона к началу хода.",
-  "extra": "Add +1 value to this relic every time you use a potion. If 10 or more at the start of the turn, deal 100 damage to all enemies and reset.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#foreign-mask",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#foreign-mask",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Add +1 value to this relic every time you use a potion. If 10 or more at the start of the turn, deal 100 damage to all enemies and reset."
  },
  "relics:twin-stars": {
   "name": "Twin Stars",
   "ru": "Двойные звёзды",
   "desc": "Кости со вспышкой или на ячейке ускорения срабатывают два раза.",
-  "extra": "Dice with Flash Property or placed on Haste slots trigger twice.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#twin-stars",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#twin-stars",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice with Flash Property or placed on Haste slots trigger twice."
  },
  "relics:doll-repair-set": {
   "name": "Doll Repair Set",
   "ru": "Набор для ремонта кукол",
   "desc": "Даёт 2 чистоты на нечётных ходах. Заменяет получаемое парирование мощью.",
-  "extra": "On odd turns, gain 2 Pure. When you gain Parry, gain Might instead.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#doll-repair-set",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#doll-repair-set",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "On odd turns, gain 2 Pure. When you gain Parry, gain Might instead."
  },
  "relics:shield-of-swords": {
   "name": "Shield of Swords",
   "ru": "Щит мечей",
   "desc": "Добор костей атаки увеличивает блок, выдаваемый по нечётным ходам до конца боя. У той же иконки в каталоге GOG другое название — «Gargantuan Shield». Взято название из вики.",
-  "extra": "At the start of odd turns, gain 0 block. Increase this value +1 every time you draw an Attack Dice. Reset at the end of battle.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#shield-of-swords",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#gargantuan-shield",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "At the start of odd turns, gain 0 block. Increase this value +1 every time you draw an Attack Dice. Reset at the end of battle."
  },
  "relics:fragment-of-reality": {
   "name": "Fragment of Reality",
   "ru": "Осколок реальности",
   "desc": "Позволяет улучшать и модифицировать даже дефектные кости.",
-  "extra": "Dice with the Faulty Property can now be upgraded and modified.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#fragment-of-reality",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#fragment-of-reality",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice with the Faulty Property can now be upgraded and modified."
  },
  "relics:magnificent-flower": {
   "name": "Magnificent Flower",
   "ru": "Великолепный цветок",
   "desc": "Кости усиления получают +4 к силе и всегда нацеливаются на соседей.",
-  "extra": "Boost Dice gain +4 boost value and always target dice 1 Slot away.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#magnificent-flower",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#magnificent-flower",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Boost Dice gain +4 boost value and always target dice 1 Slot away."
  },
  "relics:moon-chakram": {
   "name": "Moon Chakram",
   "ru": "Лунный чакрам",
   "desc": "Увеличивает предел руки и добор на 1. Добор каждой кости наносит 3 урона цели.",
-  "extra": "Max Hand +1. Draw +1. Deal 3 Damage to the Target Enemy for each dice drawn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#moon-chakram",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#moon-chakram",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Max Hand +1. Draw +1. Deal 3 Damage to the Target Enemy for each dice drawn."
  },
  "relics:lazarus-heart": {
   "name": "Lazarus Heart",
   "ru": "Сердце Лазаря",
   "desc": "Накапливает избыточное лечение. В начале каждого хода наносит накопленную величину всем врагам.",
-  "extra": "Every time you overheal, add the overhealed amount to value of this relic. At the start of the turn, deal that value as damage to all enemies.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#lazarus-heart",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#lazarus-heart",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Every time you overheal, add the overhealed amount to value of this relic. At the start of the turn, deal that value as damage to all enemies."
  },
  "relics:scorpion-skewer": {
   "name": "Scorpion Skewer",
   "ru": "Шашлычок из скорпиона",
   "desc": "На нечётных ходах добавляет на поле ячейку уязвимости. У той же иконки в каталоге GOG другое название — «Disinfected Telson». Взято название из вики.",
-  "extra": "On odd turns, add an Exposed slot on the Board.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#scorpion-skewer",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#disinfected-telson",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "On odd turns, add an Exposed slot on the Board."
  },
  "relics:cocoa-filling": {
   "name": "Cocoa Filling",
   "ru": "Шоколадная начинка",
   "desc": "В начале боя случайный враг получает свойство Super Tasty.",
-  "extra": "At the start of the battle, add Super Tasty to one random enemy.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#cocoa-filling",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#cocoa-filling",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "At the start of the battle, add Super Tasty to one random enemy."
  },
  "relics:piece-of-crown": {
   "name": "Piece of Crown",
   "ru": "Осколок короны",
   "desc": "На чётных ходах добавляет в стопку добора стеклянную D8 с маточным молочком.",
-  "extra": "On even turns, add 1 Glass Royal Jelly D8 to your Draw Pile.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#piece-of-crown",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#piece-of-crown",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "On even turns, add 1 Glass Royal Jelly D8 to your Draw Pile."
  },
  "relics:forbidden-edge": {
   "name": "Forbidden Edge",
   "ru": "Запретное лезвие",
   "desc": "Прибавляет к костям номер текущего хода. Каждое убийство лечит на 4.",
-  "extra": "All dice gain Extra Value equal to the current turn number. Whenever you kill an enemy, heal 4 HP.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#forbidden-edge",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#forbidden-edge",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "All dice gain Extra Value equal to the current turn number. Whenever you kill an enemy, heal 4 HP."
  },
  "curse:pacifist-dogma": {
   "name": "Pacifist Dogma",
   "ru": "Догма пацифиста",
   "desc": "Снижает силу всех атак на 1 на первом ходу.",
-  "extra": "You receive -1 to all your attacks on Turn 1.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#pacifist-dogma",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#pacifist-dogma",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "You receive -1 to all your attacks on Turn 1."
  },
  "curse:cobweb-boots": {
   "name": "Cobweb Boots",
   "ru": "Паутинные сапоги",
   "desc": "В следующем бою опутывает три ячейки, затем исчезает.",
-  "extra": "Next Battle, apply Tangled Slot to 3 slots on the Board. Remove curse afterwards.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#cobweb-boots",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#cobweb-boots",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Next Battle, apply Tangled Slot to 3 slots on the Board. Remove curse afterwards."
  },
  "curse:death": {
   "name": "Death's Vow",
   "ru": "Обет смерти",
   "desc": "В начале девятого хода герой получает 99 урона.",
-  "extra": "Take 99 Damage at the start of Turn 9.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#death",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#death-s-vow",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Take 99 Damage at the start of Turn 9."
  },
  "curse:primordial-fear": {
   "name": "Primordial Fear",
   "ru": "Первобытный страх",
   "desc": "Каждый ход при первом исчерпании энергии отнимает 1 здоровье.",
-  "extra": "Each turn, take 1 Damage the first time you use all your Energy.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#primordial-fear",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#primordial-fear",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Each turn, take 1 Damage the first time you use all your Energy."
  },
  "curse:septic-bandage": {
   "name": "Septic Bandage",
   "ru": "Грязная повязка",
   "desc": "В конце хода восстанавливает 2 здоровья всем врагам.",
-  "extra": "Heal all enemies +2 at the end of the turn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#septic-bandage",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#septic-bandage",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Heal all enemies +2 at the end of the turn."
  },
  "curse:idolizing-eye": {
   "name": "Idolizing Eye",
   "ru": "Благоговейный глаз",
   "desc": "Повышает силу атаки выбранного врага на 3.",
-  "extra": "Target Enemy increases +3 its Attack Value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#idolizing-eye",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#idolizing-eye",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Target Enemy increases +3 its Attack Value."
  },
  "curse:shattered-opal": {
   "name": "Shattered Opal",
   "ru": "Разбитый опал",
   "desc": "Уменьшает добор на одну кость на чётных ходах.",
-  "extra": "On even turns, Draw -1.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#shattered-opal",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#shattered-opal",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "On even turns, Draw -1."
  },
  "curse:amnesia": {
   "name": "Amnesia",
   "ru": "Амнезия",
   "desc": "Скрывает намерения противников.",
-  "extra": "Enemy intent is now hidden.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#amnesia",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#amnesia",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Enemy intent is now hidden."
  },
  "curse:ripped-pockets": {
   "name": "Ripped Pockets",
   "ru": "Дырявые карманы",
   "desc": "Сокращает награду за каждого убитого противника на монету.",
-  "extra": "Reduce -1 the amount of Coins granted by killed enemies.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#ripped-pockets",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#ripped-pockets",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Reduce -1 the amount of Coins granted by killed enemies."
  },
  "curse:inflation-pouch": {
   "name": "Inflation Pouch",
   "ru": "Кошелёк инфляции",
   "desc": "Поднимает цены во всех лавках. У той же иконки в каталоге GOG другое название — «Bottled Inflation». Взято название из вики.",
-  "extra": "Increase prices in all Shops.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#inflation-pouch",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#bottled-inflation",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Increase prices in all Shops."
  },
  "curse:acidic-blood": {
   "name": "Acidic Blood",
   "ru": "Кислотная кровь",
   "desc": "В конце хода кость в руке до конца боя получает свойство, ранящее героя при использовании.",
-  "extra": "At the end of turn, grant the Pointy Property to one of the dice in your Hand until the end of the fight.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#acidic-blood",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#acidic-blood",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "At the end of turn, grant the Pointy Property to one of the dice in your Hand until the end of the fight."
  },
  "curse:venom-darts": {
   "name": "Venom Darts",
   "ru": "Ядовитые дротики",
   "desc": "Каждый раз, когда урон пробивает блок, герой получает 1 яд.",
-  "extra": "Gain +1 Poison each time you receive Unblocked Damage.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#venom-darts",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#venom-darts",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +1 Poison each time you receive Unblocked Damage."
  },
  "curse:withered-flower": {
   "name": "Withered Flower",
   "ru": "Увядший цветок",
   "desc": "Сила усиления меньше на 2, дальность всегда три ячейки.",
-  "extra": "Boost Dice lose -2 boost value and always target dice 3 Slots away.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#withered-flower",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#withered-flower",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Boost Dice lose -2 boost value and always target dice 3 Slots away."
  },
  "curse:inverted-island": {
   "name": "Inverted Island",
   "ru": "Перевёрнутый остров",
   "desc": "Кости без соседей на поле обнуляются.",
-  "extra": "Dice on the Board reduce their value to 0 if they have no other dice next to them.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#inverted-island",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#inverted-island",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice on the Board reduce their value to 0 if they have no other dice next to them."
  },
  "curse:debilitating-beverage": {
   "name": "Debilitating Beverage",
   "ru": "Ослабляющий напиток",
   "desc": "В начале хода отнимает 1 энергию.",
-  "extra": "At the start of the turn, lose -1 Energy.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#debilitating-beverage",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#debilitating-beverage",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "At the start of the turn, lose -1 Energy."
  },
  "curse:thick-oxygen": {
   "name": "Thick Oxygen",
   "ru": "Густой кислород",
   "desc": "На розыгрыш любой кости нужна хотя бы 1 энергия.",
-  "extra": "All dice now cost at least 1 Energy.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#thick-oxygen",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#thick-oxygen",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "All dice now cost at least 1 Energy."
  },
  "curse:expired-honeycomb": {
   "name": "Expired Honeycomb",
   "ru": "Испорченные соты",
   "desc": "На нечётных ходах в стопку добора добавляется медовая D8.",
-  "extra": "On odd turns, add 1 Honey D8 to your Draw Pile.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#expired-honeycomb",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#expired-honeycomb",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "On odd turns, add 1 Honey D8 to your Draw Pile."
  },
  "curse:tormented-aura": {
   "name": "Tormented Aura",
   "ru": "Истёрзанная аура",
   "desc": "Последняя грань кости перестаёт выпадать.",
-  "extra": "Dice can no longer roll their Last Face.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#tormented-aura",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#tormented-aura",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice can no longer roll their Last Face."
  },
  "curse:malfunctioning-clock": {
   "name": "Malfunctioning Clock",
   "ru": "Неисправные часы",
   "desc": "Уровень модификаторов ограничен номером хода.",
-  "extra": "Modifier value is now capped to the current turn number.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#malfunctioning-clock",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#malfunctioning-clock",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Modifier value is now capped to the current turn number."
  },
  "curse:turning-table": {
   "name": "Turning Table",
   "ru": "Поворотный стол",
   "desc": "В чётные ходы прибавки ячеек меняют знак.",
-  "extra": "On even turns, multiply all slots with Extra Value by -1.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#turning-table",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#turning-table",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "On even turns, multiply all slots with Extra Value by -1."
  },
  "curse:gastropod-shell": {
   "name": "Gastropod Shell",
   "ru": "Раковина моллюска",
   "desc": "Розыгрыш кости со вспышкой сразу завершает ход.",
-  "extra": "If you use a dice with the Flash Property, end your turn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#gastropod-shell",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#gastropod-shell",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If you use a dice with the Flash Property, end your turn."
  },
  "curse:liquid-patience": {
   "name": "Liquid Patience",
   "ru": "Жидкое терпение",
   "desc": "Если стопка добора пуста, добирать снова можно лишь со следующего хода. У той же иконки в каталоге GOG другое название — «Liquid Pacience». Взято название из вики.",
-  "extra": "If your Draw Pile is empty, you can no longer draw dice until the start of the turn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#liquid-patience",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#liquid-pacience",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If your Draw Pile is empty, you can no longer draw dice until the start of the turn."
  },
  "curse:old-school-glasses": {
   "name": "Old School Glasses",
   "ru": "Старомодные очки",
   "desc": "Нельзя получить больше блока, чем максимум здоровья.",
-  "extra": "Block is now capped to max HP.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics#old-school-glasses",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#old-school-glasses",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Block is now capped to max HP."
  },
  "awards:ACHIEVEMENT_RELEASE_REACH_AREA_2": {
   "name": "Out of the Pond",
   "ru": "Добраться до второй области",
-  "desc": "Reach Area 2: The Monarch's Grove.",
+  "desc": "Добраться до второй области.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#out-of-the-pond",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Reach Area 2: The Monarch's Grove."
  },
  "awards:ACHIEVEMENT_RELEASE_REACH_AREA_3": {
   "name": "Dance of the Lily Pads",
   "ru": "Добраться до третьей области",
-  "desc": "Reach Area 3: The Dormant Palace.",
+  "desc": "Добраться до третьей области.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#dance-of-the-lily-pads",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Reach Area 3: The Dormant Palace."
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_LISVER_EVENT": {
   "name": "A Knight's Honor",
   "ru": "Защитить тело",
-  "desc": "Protect the body.",
+  "desc": "Защитить тело.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#a-knights-honor",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Protect the body."
  },
  "awards:ACHIEVEMENT_RELEASE_REACH_FINAL_BATTLE": {
   "name": "Ribbiting Finale",
   "ru": "Добраться до финальной битвы на D1",
-  "desc": "Reach the final battle on Difficulty D1.",
+  "desc": "Добраться до финальной битвы на D1.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#ribbiting-finale",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Reach the final battle on Difficulty D1."
  },
  "awards:ACHIEVEMENT_RELEASE_DIE_FIRST_TIME": {
   "name": "Die in the Dungeon",
   "ru": "Погибнуть впервые",
-  "desc": "Die for the first time.",
+  "desc": "Погибнуть впервые.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#die-in-the-dungeon",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Die for the first time."
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_CINDER": {
   "name": "Nerotin Knight",
   "ru": "Завершить забег за Синдера",
-  "desc": "Complete a run with Cinder.",
+  "desc": "Завершить забег за Синдера.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#nerotin-knight",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Complete a run with Cinder."
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_LISVER": {
   "name": "Fastest Alive",
   "ru": "Завершить забег за Лисвер",
-  "desc": "Complete a run with Lisver.",
+  "desc": "Завершить забег за Лисвер.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#fastest-alive",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Complete a run with Lisver."
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_MANGO": {
   "name": "Hammer Time",
   "ru": "Завершить забег за Манго",
-  "desc": "Complete a run with Mango.",
+  "desc": "Завершить забег за Манго.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#hammer-time",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Complete a run with Mango."
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_NOHEAL": {
   "name": "Look Mom, No Heal!",
   "ru": "Пройти игру без лечения кубиками",
-  "desc": "Complete a run without using dice to heal.",
+  "desc": "Пройти игру без лечения кубиками.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#look-mom-no-heal",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Complete a run without using dice to heal."
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_HP1": {
   "name": "Tis But a Scratch",
   "ru": "Выиграть после падения здоровья до 1",
-  "desc": "Complete a run in which your HP drops to 1 at least once.",
+  "desc": "Выиграть после падения здоровья до 1.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#tis-but-a-scratch",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Complete a run in which your HP drops to 1 at least once."
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_30MINS": {
   "name": "Speedhopper",
   "ru": "Пройти игру быстрее 40 минут",
-  "desc": "Complete a run in less than 40 minutes.",
+  "desc": "Пройти игру быстрее 40 минут.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#speedhopper",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Complete a run in less than 40 minutes."
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_3BATTLES_NODMG": {
   "name": "Slippery When Wet",
   "ru": "Выиграть 3 боя без урона",
-  "desc": "Win 3 battles without taking damage.",
+  "desc": "Выиграть 3 боя без урона.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#slippery-when-wet",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Win 3 battles without taking damage."
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_5BATTLES_NODMG": {
   "name": "Untouchabullfrog",
   "ru": "Выиграть 5 боёв без урона",
-  "desc": "Win 5 battles without taking damage.",
+  "desc": "Выиграть 5 боёв без урона.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#untouchabullfrog",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Win 5 battles without taking damage."
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_10BATTLES_NODMG": {
   "name": "No-hitter",
   "ru": "Выиграть 10 боёв без урона",
-  "desc": "Win 10 battles without taking damage.",
+  "desc": "Выиграть 10 боёв без урона.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#no-hitter",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Win 10 battles without taking damage."
  },
  "awards:ACHIEVEMENT_RELEASE_DEFEAT_FIRST_ENEMY": {
   "name": "Flyswattin'",
   "ru": "Победить первого врага",
-  "desc": "Defeat your first enemy.",
+  "desc": "Победить первого врага.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#flyswattin",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Defeat your first enemy."
  },
  "awards:ACHIEVEMENT_RELEASE_DEFEAT_100_ENEMIES": {
   "name": "Winner Winner, Critter Dinner!",
   "ru": "Победить 100 врагов",
-  "desc": "Defeat 100 total enemies.",
+  "desc": "Победить 100 врагов.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#winner-winner-critter-dinner",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Defeat 100 total enemies."
  },
  "awards:ACHIEVEMENT_RELEASE_DEAL_25_DAMAGE": {
   "name": "Natural 20",
   "ru": "Нанести 20+ урона за удар",
-  "desc": "Deal 20 damage or more in one hit.",
+  "desc": "Нанести 20+ урона за удар.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#natural-20",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Deal 20 damage or more in one hit."
  },
  "awards:ACHIEVEMENT_RELEASE_DEAL_99_DAMAGE": {
   "name": "Critical Roll",
   "ru": "Нанести 99+ урона за удар",
-  "desc": "Deal 99 damage or more in one hit.",
+  "desc": "Нанести 99+ урона за удар.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#critical-roll",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Deal 99 damage or more in one hit."
  },
  "awards:ACHIEVEMENT_RELEASE_DEAL_999_DAMAGE": {
   "name": "FROGGERS",
   "ru": "Нанести 999+ урона за удар",
-  "desc": "Deal 999 damage or more in one hit.",
+  "desc": "Нанести 999+ урона за удар.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#froggers",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Deal 999 damage or more in one hit."
  },
  "awards:ACHIEVEMENT_RELEASE_SPEND_50_COINS": {
   "name": "A Penny for Your Croaks",
   "ru": "Потратить 100 монет суммарно",
-  "desc": "Spend 100 or more total coins.",
+  "desc": "Потратить 100 монет суммарно.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#a-penny-for-your-croaks",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Spend 100 or more total coins."
  },
  "awards:ACHIEVEMENT_RELEASE_SPEND_300_COINS": {
   "name": "Toadally Loaded",
   "ru": "Потратить 500 монет суммарно",
-  "desc": "Spend 500 or more total coins.",
+  "desc": "Потратить 500 монет суммарно.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#toadally-loaded",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Spend 500 or more total coins."
  },
  "awards:ACHIEVEMENT_RELEASE_SPEND_1000_COINS": {
   "name": "Croakonomics",
   "ru": "Потратить 1000 монет суммарно",
-  "desc": "Spend 1000 or more total coins.",
+  "desc": "Потратить 1000 монет суммарно.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#croakonomics",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Spend 1000 or more total coins."
  },
  "awards:ACHIEVEMENT_RELEASE_UPGRADE_DICE_GOLD": {
   "name": "[Au]mphibian",
   "ru": "Улучшить кубик до золотого",
-  "desc": "Upgrade a dice to Gold tier for the first time.",
+  "desc": "Улучшить кубик до золотого.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#aumphibian",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Upgrade a dice to Gold tier for the first time."
  },
  "awards:ACHIEVEMENT_RELEASE_DEFEAT_2ENEMIES_1HIT": {
   "name": "Two Bugs, One Dice",
   "ru": "Убить двух врагов за один ход",
-  "desc": "Defeat two enemies in a single turn.",
+  "desc": "Убить двух врагов за один ход.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#two-bugs-one-dice",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Defeat two enemies in a single turn."
  },
  "awards:ACHIEVEMENT_RELEASE_COLLECT_8_RELICS": {
   "name": "Codexpedia Editor",
   "ru": "Собрать 20+ реликвий за забег",
-  "desc": "Collect 20 or more relics in one run.",
+  "desc": "Собрать 20+ реликвий за забег.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#codexpedia-editor",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Collect 20 or more relics in one run."
  },
  "awards:ACHIEVEMENT_RELEASE_DEFEAT_ROACH_NOAK": {
   "name": "Not So Accurate…",
   "ru": "Победить Roachvil без точного убийства",
-  "desc": "Defeat a Roachvil without an Accurate Kill.",
+  "desc": "Победить Roachvil без точного убийства.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#not-so-accurate",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Defeat a Roachvil without an Accurate Kill."
  },
  "awards:ACHIEVEMENT_RELEASE_BREAK_25_GLASS": {
   "name": "Glass Cannon",
   "ru": "Сломать 50+ стеклянных кубиков за забег",
-  "desc": "Break 50 Glass dice or more in one run.",
+  "desc": "Сломать 50+ стеклянных кубиков за забег.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#glass-cannon",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Break 50 Glass dice or more in one run."
  },
  "awards:ACHIEVEMENT_RELEASE_FILL_ALL_BOARD": {
   "name": "I Know the Pieces Fit...",
   "ru": "Заполнить все клетки поля кубиками",
-  "desc": "Fill all the slots in your board with dice.",
+  "desc": "Заполнить все клетки поля кубиками.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#i-know-the-pieces-fit",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Fill all the slots in your board with dice."
  },
  "awards:ACHIEVEMENT_RELEASE_START_BATTLE_40HP": {
   "name": "Goliath Frog",
   "ru": "Начать бой с 40+ здоровья",
-  "desc": "Start a battle with 40 HP or more.",
+  "desc": "Начать бой с 40+ здоровья.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#goliath-frog",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Start a battle with 40 HP or more."
  },
  "awards:ACHIEVEMENT_RELEASE_AK_ENEMY_15HP": {
   "name": "Quick Maths",
   "ru": "Точно добить врага с 25+ здоровья",
-  "desc": "Defeat a 25HP+ enemy with an Accurate Kill.",
+  "desc": "Точно добить врага с 25+ здоровья.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#quick-maths",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Defeat a 25HP+ enemy with an Accurate Kill."
  },
  "awards:ACHIEVEMENT_RELEASE_REMOVE_INITIAL_RELIC": {
   "name": "No Strings Attached",
   "ru": "Отказаться от стартовой реликвии",
-  "desc": "Discard your initial relic.",
+  "desc": "Отказаться от стартовой реликвии.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#no-strings-attached",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Discard your initial relic."
  },
  "awards:ACHIEVEMENT_RELEASE_DEFEAT_BOSS_CHEF": {
   "name": "Taste of Triumph",
   "ru": "Победить Croissantpillar Chef",
-  "desc": "Defeat the Croissantpillar Chef.",
+  "desc": "Победить Croissantpillar Chef.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#taste-of-triumph",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Defeat the Croissantpillar Chef."
  },
  "awards:ACHIEVEMENT_RELEASE_DEFEAT_BOSS_SCORPION": {
   "name": "Venomous Vendetta",
   "ru": "Победить Scorpion Rider",
-  "desc": "Defeat the Scorpion Rider.",
+  "desc": "Победить Scorpion Rider.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#venomous-vendetta",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Defeat the Scorpion Rider."
  },
  "awards:ACHIEVEMENT_RELEASE_DEFEAT_BOSS_QUEENBEE": {
   "name": "Ruthless Regicide",
   "ru": "Победить Queen Bee",
-  "desc": "Defeat the Queen Bee.",
+  "desc": "Победить Queen Bee.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#ruthless-regicide",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Defeat the Queen Bee."
  },
  "awards:ACHIEVEMENT_RELEASE_DEFEAT_BOSS_MANTISDUO": {
   "name": "Mantis Massacre",
   "ru": "Победить Mantis Duo",
-  "desc": "Defeat the Mantis Duo.",
+  "desc": "Победить Mantis Duo.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#mantis-massacre",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Defeat the Mantis Duo."
  },
  "awards:ACHIEVEMENT_RELEASE_DEFEAT_BOSS_DUKE": {
   "name": "Bloodsucker’s Bane",
   "ru": "Победить Mosquito Duke",
-  "desc": "Defeat the Mosquito Duke.",
+  "desc": "Победить Mosquito Duke.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#bloodsuckers-bane",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Defeat the Mosquito Duke."
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_D1": {
   "name": "D1",
   "ru": "Пройти на D1",
-  "desc": "Complete a run in D1 difficulty.",
+  "desc": "Пройти на D1.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d1",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Complete a run in D1 difficulty."
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_D2": {
   "name": "D2",
   "ru": "Пройти на D2",
-  "desc": "Complete a run in D2 difficulty.",
+  "desc": "Пройти на D2.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d2",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Complete a run in D2 difficulty."
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_D3": {
   "name": "D3",
   "ru": "Пройти на D3",
-  "desc": "Complete a run in D3 difficulty.",
+  "desc": "Пройти на D3.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d3",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Complete a run in D3 difficulty."
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_D4": {
   "name": "D4",
   "ru": "Пройти на D4",
-  "desc": "Complete a run in D4 difficulty.",
+  "desc": "Пройти на D4.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d4",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Complete a run in D4 difficulty."
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_D5": {
   "name": "D5",
   "ru": "Пройти на D5",
-  "desc": "Complete a run in D5 difficulty.",
+  "desc": "Пройти на D5.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d5",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Complete a run in D5 difficulty."
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_D6": {
   "name": "D6",
   "ru": "Пройти на D6",
-  "desc": "Complete a run in D6 difficulty.",
+  "desc": "Пройти на D6.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d6",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Complete a run in D6 difficulty."
  },
  "awards:ACHIEVEMENT_RELEASE_POTION_CODEX": {
   "name": "Grand Brewmaster",
   "ru": "Внести 35 зелий в кодекс",
-  "desc": "Register 35 potions in the Codex.",
+  "desc": "Внести 35 зелий в кодекс.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#grand-brewmaster",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Register 35 potions in the Codex."
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_D7": {
   "name": "D7",
   "ru": "Пройти на D7",
-  "desc": "Complete a run in D7 difficulty.",
+  "desc": "Пройти на D7.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d6",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Complete a run in D7 difficulty."
  },
  "awards:ACHIEVEMENT_UNLOCK_ENDLESS": {
   "name": "Back to the Origins",
   "ru": "Сыграть три забега или пройти игру",
-  "desc": "Play three runs or beat the game.",
+  "desc": "Сыграть три забега или пройти игру.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d6",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Play three runs or beat the game."
  },
  "awards:ACHIEVEMENT_RELEASE_REACH_LOOP1_ENDLESS": {
   "name": "Can You Do It Again?",
   "ru": "Дойти до первого цикла в бесконечном режиме",
-  "desc": "Starting from Endless Mode, reach Loop 1.",
+  "desc": "Дойти до первого цикла в бесконечном режиме.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d6",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Starting from Endless Mode, reach Loop 1."
  },
  "awards:ACHIEVEMENT_RELEASE_REACH_LOOP2_ENDLESS": {
   "name": "The Ride Never Ends",
   "ru": "Дойти до второго цикла в бесконечном режиме",
-  "desc": "Starting from Endless Mode, reach Loop 2.",
+  "desc": "Дойти до второго цикла в бесконечном режиме.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d6",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Starting from Endless Mode, reach Loop 2."
  },
  "awards:ACHIEVEMENT_RELEASE_UNLOCK_CHALLENGES": {
   "name": "Pond Payback",
   "ru": "Победить Dragonswipe",
-  "desc": "Defeat the Dragonswipe.",
+  "desc": "Победить Dragonswipe.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d6",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Defeat the Dragonswipe."
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_NOFAIL_CHALLENGES": {
   "name": "Honorary S+",
   "ru": "Пройти без проваленных испытаний",
-  "desc": "Complete a run without any failed challenges.",
+  "desc": "Пройти без проваленных испытаний.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d6",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Complete a run without any failed challenges."
  },
  "awards:ACHIEVEMENT_RELEASE_COMPLETE_5CHALLENGES_RUN": {
   "name": "Challenge Accepted",
   "ru": "Выполнить 5+ испытаний за забег",
-  "desc": "Complete 5 or more challenges in the same run.",
+  "desc": "Выполнить 5+ испытаний за забег.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d6",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Complete 5 or more challenges in the same run."
  },
  "awards:ACHIEVEMENT_RELEASE_COMPLETE_30CHALLENGES_TOTAL": {
   "name": "Dungeon Disciple",
   "ru": "Выполнить 30+ испытаний суммарно",
-  "desc": "Complete 30 or more total challenges.",
+  "desc": "Выполнить 30+ испытаний суммарно.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#d6",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Complete 30 or more total challenges."
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_NERA": {
   "name": "The End is Nera",
   "ru": "Завершить забег за Неру",
-  "desc": "Complete a run with Nera.",
+  "desc": "Завершить забег за Неру.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#:~:text=The%20End%20is%20Nera",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Complete a run with Nera."
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_BOSS_NO_DAMAGE": {
   "name": "Nera Miss",
   "ru": "Выиграть бой с боссом без урона",
-  "desc": "Win a boss battle without receiving damage.",
+  "desc": "Выиграть бой с боссом без урона.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#:~:text=Nera%20Miss",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Win a boss battle without receiving damage."
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_20DICE": {
   "name": "All The Dice, All The Time",
   "ru": "Пройти с 20+ кубиками в колоде",
-  "desc": "Complete a run with 20 or more dice in your deck.",
+  "desc": "Пройти с 20+ кубиками в колоде.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#:~:text=All%20the%20Dice%2C%20all%20the%20time",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Complete a run with 20 or more dice in your deck."
  },
  "awards:ACHIEVEMENT_RELEASE_WIN_RUN_D8": {
   "name": "D8",
   "ru": "Пройти на D8",
-  "desc": "Complete a run in D8 difficulty.",
+  "desc": "Пройти на D8.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#:~:text=D8",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Complete a run in D8 difficulty."
  },
  "awards:ACHIEVEMENT_RELEASE_DEFEAT_AREA1BOSS_ULTIMATEKILL": {
   "name": "Proper Burial",
   "ru": "Победить босса первой области с Ultimate Kill",
-  "desc": "Defeat an Area 1 boss with an Ultimate Kill.",
+  "desc": "Победить босса первой области с Ultimate Kill.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#:~:text=Proper%20Burial",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Defeat an Area 1 boss with an Ultimate Kill."
  },
  "awards:ACHIEVEMENT_RELEASE_DEFEAT_AREA2BOSS_ULTIMATEKILL": {
   "name": "The Monarch's New Grave",
   "ru": "Победить босса второй области с Ultimate Kill",
-  "desc": "Defeat an Area 2 boss with an Ultimate Kill.",
+  "desc": "Победить босса второй области с Ultimate Kill.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#:~:text=The%20Monarch's%20New%20Grave",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Defeat an Area 2 boss with an Ultimate Kill."
  },
  "awards:ACHIEVEMENT_RELEASE_DEFEAT_BOSS_RAIN": {
   "name": "Amphibious Annihilation",
   "ru": "Победить Rain",
-  "desc": "Defeat Rain.",
+  "desc": "Победить Rain.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#:~:text=Amphibious%20Annihilation",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Defeat Rain."
  },
  "awards:ACHIEVEMENT_RELEASE_MAXLEVEL_ALLCHARACTERS": {
   "name": "The Golden Quartet",
   "ru": "Достичь максимального уровня всеми героями",
-  "desc": "Level up all characters to the max level.",
+  "desc": "Достичь максимального уровня всеми героями.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Achievements#:~:text=The%20Golden%20Quartet",
   "source": "https://steamcommunity.com/stats/2026820/achievements/?l=english",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Level up all characters to the max level."
  },
  "property:pro-glass": {
   "name": "Glass",
   "ru": "Стеклянная",
   "desc": "После одного применения исчезает до конца боя.",
-  "extra": "Can only be used once per fight.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Glass",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#property-glass",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Can only be used once per fight."
  },
  "property:pro-heavy": {
   "name": "Heavy",
   "ru": "Тяжёлая",
   "desc": "После применения остаётся на поле, постепенно теряя значение.",
-  "extra": "After use, Lock on the Board and drop in value for X turns.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Heavy",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#property-heavy",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "After use, Lock on the Board and drop in value for X turns."
  },
  "property:pro-hollow": {
   "name": "Hollow",
   "ru": "Полая",
   "desc": "Стоимость уменьшается на единицу энергии.",
-  "extra": "Reduce -1 Energy Cost.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Hollow",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#property-hollow",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Reduce -1 Energy Cost."
  },
  "property:pro-grow": {
   "name": "Grow",
   "ru": "Рост",
   "desc": "Каждое использование увеличивает дополнительное значение на единицу.",
-  "extra": "After use, gain +1 Extra Value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Grow",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#property-grow",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "After use, gain +1 Extra Value."
  },
  "property:pro-flash": {
   "name": "Flash",
   "ru": "Вспышка",
   "desc": "Срабатывает сразу при размещении.",
-  "extra": "Use immediately after placing it on the Board.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Flash",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#property-flash",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Use immediately after placing it on the Board."
  },
  "property:pro-faulty": {
   "name": "Faulty",
   "ru": "Дефектная",
   "desc": "Кость нельзя улучшить или наделить новыми свойствами.",
-  "extra": "Can't be Upgraded or Modified or be granted more Properties.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Faulty",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#property-faulty",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Can't be Upgraded or Modified or be granted more Properties."
  },
  "property:pro-doubledip": {
   "name": "Double Dip",
   "ru": "Двойной добор",
   "desc": "При доборе даёт ещё одну кость.",
-  "extra": "On drawing this dice, draw 1 extra dice from your Draw Pile.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Double_Dip",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#property-double-dip",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "On drawing this dice, draw 1 extra dice from your Draw Pile."
  },
  "property:pro-loaded": {
   "name": "Loaded",
   "ru": "Утяжелённая",
   "desc": "После переброса получает две единицы дополнительного значения.",
-  "extra": "On Reroll, gain +2 Extra Value.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Loaded",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#property-loaded",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "On Reroll, gain +2 Extra Value."
  },
  "property:pro-pointy": {
   "name": "Pointy",
   "ru": "Острая",
   "desc": "Каждое использование отнимает единицу здоровья.",
-  "extra": "On use, deal 1 Damage to the player.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Pointy",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#property-pointy",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "On use, deal 1 Damage to the player."
  },
  "property:pro-toxic": {
   "name": "Toxic",
   "ru": "Ядовитая",
   "desc": "При использовании добавляет цели две единицы яда.",
-  "extra": "On use, apply +2 Poison to the Target Enemy.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Toxic",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#property-toxic",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "On use, apply +2 Poison to the Target Enemy."
  },
  "property:pro-pack": {
   "name": "Pack",
   "ru": "Стая",
   "desc": "Получает две единицы дополнительного значения за каждую кость того же типа на поле.",
-  "extra": "Gain +2 Extra Value for each dice on the Board with the same type.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Pack",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#property-pack",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +2 Extra Value for each dice on the Board with the same type."
  },
  "property:pro-group": {
   "name": "Group",
   "ru": "Группа",
   "desc": "Получает единицу дополнительного значения за каждого соседа.",
-  "extra": "Gain +1 Extra Value for each dice on the Board next to it.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Group",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#property-group",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +1 Extra Value for each dice on the Board next to it."
  },
  "property:pro-gravity": {
   "name": "Gravity",
   "ru": "Гравитация",
   "desc": "После применения падает на одну ячейку за ход.",
-  "extra": "After use, Lock on the Board and drop one slot per turn. When it drops out of the Board, go back to Hand.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Gravity",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#property-gravity",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "After use, Lock on the Board and drop one slot per turn. When it drops out of the Board, go back to Hand."
  },
  "property:pro-retain": {
   "name": "Retain",
   "ru": "Сохранение",
   "desc": "Остаётся в руке между ходами, если не разыграна.",
-  "extra": "Won't be Discarded from Hand if unused at the end of the turn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Retain",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#property-retain",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Won't be Discarded from Hand if unused at the end of the turn."
  },
  "property:pro-retry": {
   "name": "Retry",
   "ru": "Новая попытка",
   "desc": "Можно бесплатно перебросить один раз за ход.",
-  "extra": "Once per turn, you can Reroll this dice at no cost.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Retry",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#property-retry",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Once per turn, you can Reroll this dice at no cost."
  },
  "property:pro-dense": {
   "name": "Dense",
   "ru": "Плотная",
   "desc": "Стоимость фиксируется на двух единицах энергии. Каждая кость на поле даёт ещё три единицы значения.",
-  "extra": "Gain +3 Extra Value for each dice on the Board. Dice energy cost is now 2.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dense",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#property-dense",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +3 Extra Value for each dice on the Board. Dice energy cost is now 2."
  },
  "property:pro-decadent": {
   "name": "Decadent",
   "ru": "Декадентская",
   "desc": "Изначально даёт прибавку к значению. Бонус уменьшается на единицу после каждого применения.",
-  "extra": "Dice gain +3 Extra Value. Permanently reduce this value -1 Extra Value after every use.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Decadent",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#property-decadent",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Dice gain +3 Extra Value. Permanently reduce this value -1 Extra Value after every use."
  },
  "potions:pot-super-blue-soul-potion": {
   "name": "Super Blue Soul Potion",
   "ru": "Суперзелье синей души",
   "desc": "Даёт 3 + 2d4 блока за каждого живого противника.",
-  "extra": "Gain 3+(2d4) Block for each enemy alive.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#blue-soul-super-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#super-blue-soul-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain 3+(2d4) Block for each enemy alive."
  },
  "potions:pot-super-boosted-potion": {
   "name": "Super Boosted Potion",
   "ru": "Суперзелье усиления",
   "desc": "Добавляет 5 + 1d8 уровней усиления.",
-  "extra": "Gain 5+(1d8) Boosted.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#boosted-super-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#super-boosted-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain 5+(1d8) Boosted."
  },
  "potions:pot-super-brewmaster-potion": {
   "name": "Super Brewmaster Potion",
   "ru": "Суперзелье пивовара",
   "desc": "Добавляет 2 + 2d4 уровня «Пивовара».",
-  "extra": "Gain 2+(2d4) Brewmaster.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#brewmaster-super-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#super-brewmaster-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain 2+(2d4) Brewmaster."
  },
  "potions:pot-super-fireball-potion": {
   "name": "Super Fireball Potion",
   "ru": "Суперзелье огненного шара",
   "desc": "Наносит выбранному врагу 10 + 4d6 урона.",
-  "extra": "Deal 10+(4d6) Damage to the Target Enemy.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#fireball-super-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#super-fireball-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Deal 10+(4d6) Damage to the Target Enemy."
  },
  "potions:pot-super-ghost-potion": {
   "name": "Super Ghost Potion",
   "ru": "Суперзелье призрака",
   "desc": "Чем больше врагов побеждено с момента получения зелья, тем выше его урон.",
-  "extra": "Deal 3+(1d4) Damage to the Enemies Killed for each enemy killed after obtaining this potion.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#ghost-super-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#super-ghost-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Deal 3+(1d4) Damage to the Enemies Killed for each enemy killed after obtaining this potion."
  },
  "potions:pot-super-green-soul-potion": {
   "name": "Super Green Soul Potion",
   "ru": "Суперзелье зелёной души",
   "desc": "Лечит на 3 + 2d4 за каждого живого противника.",
-  "extra": "Heal 3+(2d4) HP for each enemy alive.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#green-soul-super-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#super-green-soul-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Heal 3+(2d4) HP for each enemy alive."
  },
  "potions:pot-super-haste-potion": {
   "name": "Super Haste Potion",
   "ru": "Суперзелье спешки",
   "desc": "Добавляет 3 + 2d4 уровня спешки.",
-  "extra": "Gain 3+(2d4) Hasty.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#haste-super-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#super-haste-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain 3+(2d4) Hasty."
  },
  "potions:pot-super-jester-potion": {
   "name": "Super Jester Potion",
   "ru": "Суперзелье шута",
   "desc": "При результате от 5 превращает все грани случайной кости в восьмёрки, иначе даёт зелье.",
-  "extra": "Roll 1d8. If 5 or more, permanently replace all faces from a random dice in your Hand with 8. Else, obtain a random potion.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#jester-super-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#super-jester-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Roll 1d8. If 5 or more, permanently replace all faces from a random dice in your Hand with 8. Else, obtain a random potion."
  },
  "potions:pot-super-mercurial-potion": {
   "name": "Super Mercurial Potion",
   "ru": "Суперзелье перемен",
   "desc": "Даёт 3 + 2d6 уровней случайного эффекта.",
-  "extra": "Gain 3+(2d6) of a random modifier.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#mercurial-super-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#super-mercurial-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain 3+(2d6) of a random modifier."
  },
  "potions:pot-super-mighty-potion": {
   "name": "Super Mighty Potion",
   "ru": "Суперзелье могущества",
   "desc": "Даёт 10 мощи при результате от 7, иначе 4 мощи.",
-  "extra": "Roll 2d8. If 7 or more, gain +10 Might. Else, gain +4 Might.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#mighty-super-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#super-mighty-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Roll 2d8. If 7 or more, gain +10 Might. Else, gain +4 Might."
  },
  "potions:pot-super-verdant-potion": {
   "name": "Super Verdant Potion",
   "ru": "Суперзелье зелени",
   "desc": "Даёт ячейкам поля 2 + 2d4 усиления.",
-  "extra": "Apply 2+(2d4) Extra Value to 1d4 random slots on the Board.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#verdant-super-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#super-verdant-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Apply 2+(2d4) Extra Value to 1d4 random slots on the Board."
  },
  "potions:pot-blue-soul-potion": {
   "name": "Blue Soul Potion",
   "ru": "Зелье синей души",
   "desc": "Прибавка к блоку растёт с числом живых противников.",
-  "extra": "Gain +1d6 Block for each enemy alive.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#blue-soul-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#blue-soul-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +1d6 Block for each enemy alive."
  },
  "potions:pot-bonus-potion": {
   "name": "Bonus Potion",
   "ru": "Зелье бонуса",
   "desc": "1d4 уровня бонуса к добору.",
-  "extra": "Gain +1d4 Bonus.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#bonus-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#bonus-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +1d4 Bonus."
  },
  "potions:pot-boosted-potion": {
   "name": "Boosted Potion",
   "ru": "Зелье усиления",
   "desc": "1d4 уровня усиления.",
-  "extra": "Gain +1d4 Boosted.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#boosted-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#boosted-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +1d4 Boosted."
  },
  "potions:pot-clover-potion": {
   "name": "Clover Potion",
   "ru": "Зелье клевера",
   "desc": "1d4 уровня удачи.",
-  "extra": "Gain +1d4 Lucky.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#clover-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#clover-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +1d4 Lucky."
  },
  "potions:pot-energy-potion": {
   "name": "Energy Potion",
   "ru": "Зелье энергии",
   "desc": "1d4 дополнительной энергии.",
-  "extra": "Gain +1d4 Energy.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#energy-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#energy-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +1d4 Energy."
  },
  "potions:pot-green-soul-potion": {
   "name": "Green Soul Potion",
   "ru": "Зелье зелёной души",
   "desc": "Лечение зависит от числа живых противников.",
-  "extra": "Heal +1d6 HP for each enemy alive.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#green-soul-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#green-soul-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Heal +1d6 HP for each enemy alive."
  },
  "potions:pot-mighty-potion": {
   "name": "Mighty Potion",
   "ru": "Зелье могущества",
   "desc": "Повышает мощь.",
-  "extra": "Gain +1d4 Might.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#mighty-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#mighty-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +1d4 Might."
  },
  "potions:pot-minor-block-potion": {
   "name": "Minor Block Potion",
   "ru": "Малое зелье блока",
   "desc": "2d4 блока.",
-  "extra": "Gain +2d4 Block.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#minor-block-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#minor-block-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +2d4 Block."
  },
  "potions:pot-minor-health-potion": {
   "name": "Minor Health Potion",
   "ru": "Малое зелье здоровья",
   "desc": "1d6 здоровья.",
-  "extra": "Heal +1d6 HP.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#minor-health-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#minor-health-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Heal +1d6 HP."
  },
  "potions:pot-slash-potion": {
   "name": "Slash Potion",
   "ru": "Зелье рассечения",
   "desc": "Удар на 1d6 по всем врагам.",
-  "extra": "Deal 1d6 Damage to all enemies.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#slash-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#slash-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Deal 1d6 Damage to all enemies."
  },
  "potions:pot-soil-potion": {
   "name": "Soil Potion",
   "ru": "Зелье земли",
   "desc": "Случайная ячейка поля получает усиление 1d6.",
-  "extra": "Apply +1d6 Extra Value to one random slot on the Board.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#soil-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#soil-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Apply +1d6 Extra Value to one random slot on the Board."
  },
  "potions:pot-jackpot-potion": {
   "name": "Jackpot Potion",
   "ru": "Зелье джекпота",
   "desc": "Даёт монету и бросает 3d8. Каждая семёрка умножает выплату на 7.",
-  "extra": "Gain 1 Coin and roll 3d8. For every , multiply the amount of coins by 7.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#jackpot-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#jackpot-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain 1 coin and roll 3d8. Multiply the payout by 7 for every 7 rolled."
  },
  "potions:pot-jester-potion": {
   "name": "Jester Potion",
   "ru": "Зелье шута",
   "desc": "В зависимости от броска добавляет случайное свойство кости в руке или удаляет свойство.",
-  "extra": "Roll 1d6. If 3 or more, permanently grant a random property to one dice in your hand. Else, remove one random property instead.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#jester-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#jester-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Roll 1d6. If 3 or more, permanently grant a random property to one dice in your hand. Else, remove one random property instead."
  },
  "potions:pot-major-block-potion": {
   "name": "Major Block Potion",
   "ru": "Большое зелье блока",
   "desc": "Даёт 4d8 блока.",
-  "extra": "Gain +4d8 Block.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#major-block-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#major-block-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +4d8 Block."
  },
  "potions:pot-major-health-potion": {
   "name": "Major Health Potion",
   "ru": "Большое зелье здоровья",
   "desc": "Восстанавливает 6d4 здоровья.",
-  "extra": "Heal +6d4 HP.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#major-health-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#major-health-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Heal +6d4 HP."
  },
  "potions:pot-rose-potion": {
   "name": "Rose Potion",
   "ru": "Зелье роз",
   "desc": "При результате 6 и выше на 2d4 кости в руке получают рост. Иначе становятся острыми и ранят героя.",
-  "extra": "Roll +2d4. If 6 or more, temporarily add Grow Property to all dice in Hand. Else, add Pointy Property instead.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#roses-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#rose-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Roll +2d4. If 6 or more, temporarily add Grow Property to all dice in Hand. Else, add Pointy Property instead."
  },
  "potions:pot-verdant-potion": {
   "name": "Verdant Potion",
   "ru": "Зелье зелени",
   "desc": "Усиливает случайные ячейки на поле.",
-  "extra": "Apply +1d8 Extra Value to 1d4 random slots on the Board.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#verdant-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#verdant-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Apply +1d8 Extra Value to 1d4 random slots on the Board."
  },
  "potions:pot-block-potion": {
   "name": "Block Potion",
   "ru": "Зелье блока",
   "desc": "3d6 блока.",
-  "extra": "Gain +3d6 Block.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#block-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#block-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +3d6 Block."
  },
  "potions:pot-brewmaster-potion": {
   "name": "Brewmaster Potion",
   "ru": "Зелье пивовара",
   "desc": "Повышает уровень «Пивовара».",
-  "extra": "Gain +1d8 Brewmaster.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#brewmaster-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#brewmaster-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +1d8 Brewmaster."
  },
  "potions:pot-fireball-potion": {
   "name": "Fireball Potion",
   "ru": "Зелье огненного шара",
   "desc": "Удар на 3d6 по выбранному врагу.",
-  "extra": "Deal 3d6 Damage to the Target Enemy.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#fireball-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#fireball-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Deal 3d6 Damage to the Target Enemy."
  },
  "potions:pot-fortify-potion": {
   "name": "Fortify Potion",
   "ru": "Зелье укрепления",
   "desc": "При результате 5 или выше даёт укрепление.",
-  "extra": "Roll 1d8. If 5 or more, gain Fortify.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#fortify-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#fortify-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Roll 1d8. If 5 or more, gain Fortify."
  },
  "potions:pot-haste-potion": {
   "name": "Haste Potion",
   "ru": "Зелье спешки",
   "desc": "Прибавляет спешку.",
-  "extra": "Gain +1d4 Hasty.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#haste-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#haste-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +1d4 Hasty."
  },
  "potions:pot-health-potion": {
   "name": "Health Potion",
   "ru": "Зелье здоровья",
   "desc": "Восстанавливает 2d8 здоровья.",
-  "extra": "Heal +2d8 HP.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#health-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#health-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Heal +2d8 HP."
  },
  "potions:pot-holy-potion": {
   "name": "Holy Potion",
   "ru": "Святое зелье",
   "desc": "Даёт 1d4 уровня чистоты.",
-  "extra": "Gain +1d4 Pure.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#holy-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#holy-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +1d4 Pure."
  },
  "potions:pot-mercurial-potion": {
   "name": "Mercurial Potion",
   "ru": "Зелье перемен",
   "desc": "Добавляет 2d4 уровня случайного эффекта.",
-  "extra": "Gain +2d4 of a random modifier.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions#mercurial-potion",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#mercurial-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +2d4 of a random modifier."
  },
  "extra:dic-ant": {
   "name": "Ant",
   "ru": "Муравей",
   "desc": "Остаётся на поле, пока жив связанный с костью противник.",
-  "extra": "Locked on the Board while the enemy is alive.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Ant_Dice",
   "general": false,
   "source": "https://steamcommunity.com/games/2026820/announcements/detail/698763474492195527",
-  "sourceLabel": "Обновление 1.0"
+  "sourceLabel": "Обновление 1.0",
+  "enDesc": "Locked on the Board while the enemy is alive."
  },
  "extra:dic-sneaky": {
   "name": "Sneaky",
   "ru": "Скрытность",
   "desc": "При наведении другой кости раскрывает спрятанного врага.",
-  "extra": "If targeted by another dice, reveals a hidden enemy. Locked on the Board while the enemy is alive.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Sneaky_Dice",
   "general": false,
   "source": "https://steamcommunity.com/games/2026820/announcements/detail/698763474492195527",
-  "sourceLabel": "Обновление 1.0"
+  "sourceLabel": "Обновление 1.0",
+  "enDesc": "If targeted by another dice, reveals a hidden enemy. Locked on the Board while the enemy is alive."
  },
  "extra:dic-honey": {
   "name": "Honey",
   "ru": "Мёд",
   "desc": "Покрывает ячейки мёдом.",
-  "extra": "Apply honey to all slots X slots away.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Honey_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-honey",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Apply honey to all slots X slots away."
  },
  "extra:dic-sting": {
   "name": "Sting",
   "ru": "Жало",
   "desc": "Наносит урон игроку и лечит противника.",
-  "extra": "Deal X Damage to the player. Heal +X HP to Target Enemy.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice#Sting_Dice",
   "general": false,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-sting",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Deal X Damage to the player. Heal +X HP to Target Enemy."
  },
  "extra:dic-blank": {
   "name": "Blank",
@@ -3129,7 +3190,8 @@ const BOOK = {
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-blank",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Configuration entry with no effect text. Availability in runs is unconfirmed."
  },
  "extra:dic-neutral": {
   "name": "Neutral",
@@ -3138,7 +3200,8 @@ const BOOK = {
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Dice",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#type-neutral",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Configuration entry with no effect text. Availability in runs is unconfirmed."
  },
  "extra:pro-none": {
   "name": "None",
@@ -3147,207 +3210,223 @@ const BOOK = {
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Properties",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#property-none",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "No property. Internal record."
  },
  "extra:pro-eternal": {
   "name": "Eternal",
   "ru": "Вечная",
   "desc": "Кость остаётся на поле до конца боя. Доступность не проверена.",
-  "extra": "Stays on the board until the end of the battle.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Properties",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#property-eternal",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Stays on the board until the end of the battle."
  },
  "extra:pro-area": {
   "name": "Area",
   "ru": "Площадная",
   "desc": "Атака задевает всех врагов. Доступность не проверена.",
-  "extra": "Attacks target all enemies.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Properties",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#property-area",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Attacks target all enemies."
  },
  "extra:pro-pierce": {
   "name": "Pierce",
   "ru": "Пробивная",
   "desc": "Атака игнорирует блок. Доступность не проверена.",
-  "extra": "Attacks ignore enemy block.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Properties",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#property-pierce",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Attacks ignore enemy block."
  },
  "extra:pro-bomb": {
   "name": "Bomb",
   "ru": "Бомба",
   "desc": "После использования растёт риск взрыва. Доступность не проверена.",
-  "extra": "Greater chance of exploding after every use.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Properties",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#property-bomb",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Greater chance of exploding after every use."
  },
  "extra:pro-bonded": {
   "name": "Bonded",
   "ru": "Связанная",
   "desc": "Покидает колоду после боя. Доступность не проверена.",
-  "extra": "Removed from your Deck at the end of the fight.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Properties",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/dice/#property-bonded",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Removed from your Deck at the end of the fight."
  },
  "extra:tangled-mess": {
   "name": "Tangled Mess",
   "ru": "Спутанный клубок",
   "desc": "Есть в конфигурации GOG 5.1.1. Нет отдельной строки в списке вики. Доступность в обычной награде не проверена.",
-  "extra": "Apply Tangled to 1 random slot on the Board at the start of the turn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#tangled-mess",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Apply Tangled to 1 random slot on the Board at the start of the turn.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:corrupted-amphibian-plush": {
   "name": "Corrupted Amphibian Plush",
   "ru": "Плюшевая амфибия · искажение",
   "desc": "Есть в конфигурации GOG 5.1.1. Нет отдельной строки в списке вики. Доступность в обычной награде не проверена.",
-  "extra": "If an enemy receives unblocked damage for the first time during battle, reduce it to 0.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#corrupted-amphibian-plush",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If an enemy receives unblocked damage for the first time during battle, reduce it to 0.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:corrupted-bento-box": {
   "name": "Corrupted Bento Box",
   "ru": "Коробка бэнто · искажение",
   "desc": "Есть в конфигурации GOG 5.1.1. Нет отдельной строки в списке вики. Доступность в обычной награде не проверена.",
-  "extra": "If you have 4 or more dice on the board at the end of the turn, all enemies heal HP equal to the current floor number.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#corrupted-bento-box",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If you have 4 or more dice on the board at the end of the turn, all enemies heal HP equal to the current floor number.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:corrupted-chocolate-muffin": {
   "name": "Corrupted Chocolate Muffin",
   "ru": "Шоколадный кекс · искажение",
   "desc": "Есть в конфигурации GOG 5.1.1. Нет отдельной строки в списке вики. Доступность в обычной награде не проверена.",
-  "extra": "Reduce to 0 all damage done to enemies on Turn 3.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#corrupted-chocolate-muffin",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Reduce to 0 all damage done to enemies on Turn 3.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:corrupted-corrosive-skin": {
   "name": "Corrupted Corrosive Skin",
   "ru": "Едкая кожа · искажение",
   "desc": "Есть в конфигурации GOG 5.1.1. Нет отдельной строки в списке вики. Доступность в обычной награде не проверена.",
-  "extra": "Each time you damage an enemy, reduce your block by half.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#corrupted-corrosive-skin",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Each time you damage an enemy, reduce your block by half.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:corrupted-energy-drink": {
   "name": "Corrupted Energy Drink",
   "ru": "Энергетик · искажение",
   "desc": "Есть в конфигурации GOG 5.1.1. Нет отдельной строки в списке вики. Доступность в обычной награде не проверена.",
-  "extra": "If you killed an enemy, reduce -2 your energy next turn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#corrupted-energy-drink",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If you killed an enemy, reduce -2 your energy next turn.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:corrupted-hidden-ace": {
   "name": "Corrupted Hidden Ace",
   "ru": "Спрятанный туз · искажение",
   "desc": "Есть в конфигурации GOG 5.1.1. Нет отдельной строки в списке вики. Доступность в обычной награде не проверена.",
-  "extra": "Lose -1 energy for every 5 dice drawn.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#corrupted-hidden-ace",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Lose -1 energy for every 5 dice drawn.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:corrupted-high-wizard-cloak": {
   "name": "Corrupted High Wizard Cloak",
   "ru": "Плащ верховного мага · искажение",
   "desc": "Есть в конфигурации GOG 5.1.1. Нет отдельной строки в списке вики. Доступность в обычной награде не проверена.",
-  "extra": "Every time you heal, one random enemy gains Fortify.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#corrupted-high-wizard-cloak",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Every time you heal, one random enemy gains Fortify.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:corrupted-raincoat": {
   "name": "Corrupted Raincoat",
   "ru": "Дождевик · искажение",
   "desc": "Есть в конфигурации GOG 5.1.1. Нет отдельной строки в списке вики. Доступность в обычной награде не проверена.",
-  "extra": "If there's any Block Dice on the board at the end of your turn, all enemies get Block equal to the current floor number.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#corrupted-raincoat",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "If there's any Block Dice on the board at the end of your turn, all enemies get Block equal to the current floor number.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:corrupted-reptilian-scales": {
   "name": "Corrupted Reptilian Scales",
   "ru": "Чешуя рептилии · искажение",
   "desc": "Есть в конфигурации GOG 5.1.1. Нет отдельной строки в списке вики. Доступность в обычной награде не проверена.",
-  "extra": "When you kill an enemy, reduce your current block to 0.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#corrupted-reptilian-scales",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "When you kill an enemy, reduce your current block to 0.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:corrupted-scarlet-flask": {
   "name": "Corrupted Scarlet Flask",
   "ru": "Алая склянка · искажение",
   "desc": "Есть в конфигурации GOG 5.1.1. Нет отдельной строки в списке вики. Доступность в обычной награде не проверена.",
-  "extra": "At the start of battle, one random enemy gains Poisonous.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#corrupted-scarlet-flask",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "At the start of battle, one random enemy gains Poisonous.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:corrupted-shapeshifting-fin": {
   "name": "Corrupted Shapeshifting Fin",
   "ru": "Плавник оборотня · искажение",
   "desc": "Есть в конфигурации GOG 5.1.1. Нет отдельной строки в списке вики. Доступность в обычной награде не проверена.",
-  "extra": "Each time you heal, all enemies get +1 Boost.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#corrupted-shapeshifting-fin",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Each time you heal, all enemies get +1 Boost.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:corrupted-star-yo-yo": {
   "name": "Corrupted Star Yo-yo",
   "ru": "Звёздное йо-йо · искажение",
   "desc": "Есть в конфигурации GOG 5.1.1. Нет отдельной строки в списке вики. Доступность в обычной награде не проверена.",
-  "extra": "Take any excess damage dealt to enemies.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#corrupted-star-yo-yo",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Take any excess damage dealt to enemies.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:corrupted-suppressing-eye": {
   "name": "Corrupted Suppressing Eye",
   "ru": "Подавляющий глаз · искажение",
   "desc": "Есть в конфигурации GOG 5.1.1. Нет отдельной строки в списке вики. Доступность в обычной награде не проверена.",
-  "extra": "Target enemy increases their attack value by the current floor number.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#corrupted-suppressing-eye",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Target enemy increases their attack value by the current floor number.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:corrupted-survival-kit": {
   "name": "Corrupted Survival Kit",
   "ru": "Набор для выживания · искажение",
   "desc": "Есть в конфигурации GOG 5.1.1. Нет отдельной строки в списке вики. Доступность в обычной награде не проверена.",
-  "extra": "On even turns, one random enemy gains 1 Pure.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#corrupted-survival-kit",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "On even turns, one random enemy gains 1 Pure.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:corrupted-the-joker": {
   "name": "Corrupted The Joker",
@@ -3356,186 +3435,205 @@ const BOOK = {
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#corrupted-the-joker",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Corrupted Joker. No effect text is available. Its availability in regular rewards is unconfirmed."
  },
  "extra:corrupted-toxic-cloud": {
   "name": "Corrupted Toxic Cloud",
   "ru": "Ядовитое облако · искажение",
   "desc": "Есть в конфигурации GOG 5.1.1. Нет отдельной строки в списке вики. Доступность в обычной награде не проверена.",
-  "extra": "At the end of the turn, if you received no damage from enemies, take damage equal to the current floor number.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Relics",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/relics/#corrupted-toxic-cloud",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "At the end of the turn, if you received no damage from enemies, take damage equal to the current floor number.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:pot-super-bingo-runestone": {
   "name": "Super Bingo Runestone",
   "ru": "Суперруна бинго",
   "desc": "Есть в конфигурации GOG. Наличие в обычной игре не подтверждено.",
-  "extra": "Heal +1d100 HP.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#super-bingo-runestone",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Heal +1d100 HP.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:pot-super-block-runestone": {
   "name": "Super Block Runestone",
   "ru": "Суперруна блока",
   "desc": "Есть в конфигурации GOG. Наличие в обычной игре не подтверждено.",
-  "extra": "Gain +5d8 block.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#super-block-runestone",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +5d8 block.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:pot-super-guardian-runestone": {
   "name": "Super Guardian Runestone",
   "ru": "Суперруна стража",
   "desc": "Есть в конфигурации GOG. Наличие в обычной игре не подтверждено.",
-  "extra": "Roll 2d6. If 6 or more, heal full HP. Else, gain 20 block.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#super-guardian-runestone",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Roll 2d6. If 6 or more, heal full HP. Else, gain 20 block.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:pot-super-inspiring-runestone": {
   "name": "Super Inspiring Runestone",
   "ru": "Суперруна вдохновения",
   "desc": "Есть в конфигурации GOG. Наличие в обычной игре не подтверждено.",
-  "extra": "Gain +2d4 Extra.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#super-inspiring-runestone",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +2d4 Extra.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:pot-super-lottery-runestone": {
   "name": "Super Lottery Runestone",
   "ru": "Суперруна лотереи",
   "desc": "Есть в конфигурации GOG. Наличие в обычной игре не подтверждено.",
-  "extra": "Effect text was not resolved from this snapshot.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#super-lottery-runestone",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Effect text was not resolved from this snapshot.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:pot-super-safeguard-runestone": {
   "name": "Super Safeguard Runestone",
   "ru": "Суперруна защиты",
   "desc": "Есть в конфигурации GOG. Наличие в обычной игре не подтверждено.",
-  "extra": "Roll 4d8. If 12 or more, Heal +4d8. Else, gain +4d8 Block.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#super-safeguard-runestone",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Roll 4d8. If 12 or more, Heal +4d8. Else, gain +4d8 Block.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:pot-super-slot-runestone": {
   "name": "Super Slot Runestone",
   "ru": "Суперруна слота",
   "desc": "Есть в конфигурации GOG. Наличие в обычной игре не подтверждено.",
-  "extra": "Gain +4d6 coins.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#super-slot-runestone",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +4d6 coins.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:pot-sleight-potion": {
   "name": "Sleight Potion",
   "ru": "Зелье ловкости рук",
   "desc": "Есть в конфигурации GOG. Наличие в обычной игре не подтверждено.",
-  "extra": "draw dice 1d6 dice. If 2 or less, gain +1 Energy.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#sleight-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "draw dice 1d6 dice. If 2 or less, gain +1 Energy.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:pot-nuclear-potion": {
   "name": "Nuclear Potion",
   "ru": "Ядерное зелье",
   "desc": "Есть в конфигурации GOG. Наличие в обычной игре не подтверждено.",
-  "extra": "Roll 3d8. If 20 or more, deal 99 damage to all enemies.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#nuclear-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Roll 3d8. If 20 or more, deal 99 damage to all enemies.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:pot-shatter-potion": {
   "name": "Shatter Potion",
   "ru": "Зелье разрушения",
   "desc": "Есть в конфигурации GOG. Наличие в обычной игре не подтверждено.",
-  "extra": "Roll 1d6. If 4 or more, temporarily grant Hollow to all dice in your Hand. Else, permanently grant Glass to one dice instead.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#shatter-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Roll 1d6. If 4 or more, temporarily grant Hollow to all dice in your Hand. Else, permanently grant Glass to one dice instead.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:pot-inspiring-potion": {
   "name": "Inspiring Potion",
   "ru": "Зелье вдохновения",
   "desc": "Есть в конфигурации GOG. Наличие в обычной игре не подтверждено.",
-  "extra": "Gain +2d4 Extra.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#inspiring-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +2d4 Extra.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:pot-mutation-potion": {
   "name": "Mutation Potion",
   "ru": "Зелье мутации",
   "desc": "Есть в конфигурации GOG. Наличие в обычной игре не подтверждено.",
-  "extra": "Temporarily replace all faces from a random dice in your hand with the value of 2d4.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#mutation-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Temporarily replace all faces from a random dice in your hand with the value of 2d4.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:pot-power-potion": {
   "name": "Power Potion",
   "ru": "Зелье силы",
   "desc": "Есть в конфигурации GOG. Наличие в обычной игре не подтверждено.",
-  "extra": "Roll 1d8. If 5 or more, gain +5 Might.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#power-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Roll 1d8. If 5 or more, gain +5 Might.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:pot-reckless-potion": {
   "name": "Reckless Potion",
   "ru": "Зелье безрассудства",
   "desc": "Есть в конфигурации GOG. Наличие в обычной игре не подтверждено.",
-  "extra": "Roll 1d4. If even, deal 15 Damage to all enemies. Else, deal 5 Damage to player.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#reckless-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Roll 1d4. If even, deal 15 Damage to all enemies. Else, deal 5 Damage to player.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:pot-reflection-potion": {
   "name": "Reflection Potion",
   "ru": "Зелье отражения",
   "desc": "Есть в конфигурации GOG. Наличие в обычной игре не подтверждено.",
-  "extra": "Add 1d4 [Glass & Double Dip Prism D4] to your Draw Pile.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#reflection-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Add 1d4 [Glass & Double Dip Prism D4] to your Draw Pile.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:pot-safeguard-potion": {
   "name": "Safeguard Potion",
   "ru": "Зелье защиты",
   "desc": "Есть в конфигурации GOG. Наличие в обычной игре не подтверждено.",
-  "extra": "Roll 4d8. If 12 or more, Heal +4d8. Else, gain +4d8 Block.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#safeguard-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Roll 4d8. If 12 or more, Heal +4d8. Else, gain +4d8 Block.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  },
  "extra:pot-slot-potion": {
   "name": "Slot Potion",
   "ru": "Зелье слота",
   "desc": "Есть в конфигурации GOG. Наличие в обычной игре не подтверждено.",
-  "extra": "Gain +4d6 coins.",
   "wiki": "https://dieinthedungeon.miraheze.org/wiki/Potions",
   "general": true,
   "source": "https://indietome.com/games/die-in-the-dungeon/potions/#slot-potion",
-  "sourceLabel": "IndieTome"
+  "sourceLabel": "IndieTome",
+  "enDesc": "Gain +4d6 coins.",
+  "enExtra": "In the GOG configuration. Availability in normal play is unconfirmed."
  }
 };

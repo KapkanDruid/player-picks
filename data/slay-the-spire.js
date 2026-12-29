@@ -4,4936 +4,6034 @@ const BOOK = {
   "name": "Accuracy",
   "ru": "Меткость",
   "desc": "Заточки наносят на 4 урона больше.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Accuracy",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Accuracy",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Accuracy",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BC%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/accuracy/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/accuracy/",
+  "enDesc": "Shivs deal 4 additional damage."
  },
  "cards:CARD.ACROBATICS": {
   "name": "Acrobatics",
   "ru": "Акробатика",
   "desc": "Вы берёте 3 карты, затем сбрасываете 1 карту.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Acrobatics",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Acrobatics",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Acrobatics",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B0%D0%BA%D1%80%D0%BE%D0%B1%D0%B0%D1%82%D0%B8%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/acrobatics/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/acrobatics/",
+  "enDesc": "Draw 3 cards. Discard 1 card."
  },
  "cards:CARD.ADAPTATION": {
   "name": "Rushdown",
   "ru": "Наброситься",
   "desc": "Вы берёте 2 карты, когда переходите в Гнев.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Rushdown",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Rushdown",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Rushdown",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BD%D0%B0%D0%B1%D1%80%D0%BE%D1%81%D0%B8%D1%82%D1%8C%D1%81%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/rushdown/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/rushdown/",
+  "enDesc": "Whenever you enter Wrath, draw 2 cards."
  },
  "cards:CARD.ADRENALINE": {
   "name": "Adrenaline",
   "ru": "Адреналин",
-  "desc": "Даёт . Вы берёте 2 карты. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Adrenaline",
+  "desc": "Даёт 1 ед. энергии. Вы берёте 2 карты. Сжигается.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Adrenaline",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Adrenaline",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B0%D0%B4%D1%80%D0%B5%D0%BD%D0%B0%D0%BB%D0%B8%D0%BD",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/adrenaline/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/adrenaline/",
+  "enDesc": "Gain 1 Energy. Draw 2 cards. Exhaust."
  },
  "cards:CARD.AFTER_IMAGE": {
   "name": "After Image",
   "ru": "След в воздухе",
   "desc": "Даёт 1 Защиты, когда вы разыгрываете карту.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/After_Image",
+  "wiki": "https://slaythespire.wiki.gg/wiki/After_Image",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/After_Image",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D0%BB%D0%B5%D0%B4-%D0%B2-%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%85%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/after-image/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/after-image/",
+  "enDesc": "Whenever you play a card, gain 1 Block."
  },
  "cards:CARD.AGGREGATE": {
   "name": "Aggregate",
   "ru": "Агрегирование",
-  "desc": "Даёт по за каждые 4 карт в стопке добора.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Aggregate",
+  "desc": "Даёт 1 ед. энергии за каждые 4 карты в стопке добора.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Aggregate",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Aggregate",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/aggregate/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/aggregate/",
+  "enDesc": "Gain 1 Energy for every 4 cards in your draw pile."
  },
  "cards:CARD.ALL_FOR_ONE": {
   "name": "All for One",
   "ru": "Все за одного",
   "desc": "Наносит 10 урона. Вы кладёте все карты с ценой 0 из стопки сброса в руку.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/All_for_One",
+  "wiki": "https://slaythespire.wiki.gg/wiki/All_for_One",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/All_for_One",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B2%D1%81%D0%B5-%D0%B7%D0%B0-%D0%BE%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/all-for-one/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/all-for-one/",
+  "enDesc": "Deal 10 damage. Put all cost 0 cards from your discard pile into your hand."
  },
  "cards:CARD.ALL_OUT_ATTACK": {
   "name": "All-Out Attack",
   "ru": "Атака напролом",
   "desc": "Наносит 10 урона ВСЕМ врагам. Вы сбрасываете 1 случ. карту.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/All_Out_Attack",
+  "wiki": "https://slaythespire.wiki.gg/wiki/All-Out_Attack",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/All_Out_Attack",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B0%D1%82%D0%B0%D0%BA%D0%B0-%D0%BD%D0%B0%D0%BF%D1%80%D0%BE%D0%BB%D0%BE%D0%BC",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/all-out-attack/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/all-out-attack/",
+  "enDesc": "Deal 10 damage to ALL enemies. Discard 1 card at random."
  },
  "cards:CARD.ALPHA": {
   "name": "Alpha",
   "ru": "Альфа",
   "desc": "Добавляет карту Бета в стопку добора. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Alpha",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Alpha",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Alpha",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B0%D0%BB%D1%8C%D1%84%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/alpha/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/alpha/",
+  "enDesc": "Shuffle a Beta into your draw pile. Exhaust."
  },
  "cards:CARD.AMPLIFY": {
   "name": "Amplify",
   "ru": "Усилить",
   "desc": "В этом ходу след. Талант разыгрывается дважды.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Amplify",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Amplify",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Amplify",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%83%D1%81%D0%B8%D0%BB%D0%B8%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/amplify/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/amplify/",
+  "enDesc": "This turn, your next Power card is played twice."
  },
  "cards:CARD.ANGER": {
   "name": "Anger",
   "ru": "Злоба",
   "desc": "Наносит 6 урона. Добавляет свою копию в стопку сброса.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Anger",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Anger",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Anger",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B7%D0%BB%D0%BE%D0%B1%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/anger/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/anger/",
+  "enDesc": "Deal 6 damage. Add a copy of this card into your discard pile."
  },
  "cards:CARD.APOTHEOSIS": {
   "name": "Apotheosis",
   "ru": "Апофеоз",
   "desc": "Улучшает ВСЕ карты до конца боя. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Apotheosis",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Apotheosis",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Apotheosis",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B0%D0%BF%D0%BE%D1%84%D0%B5%D0%BE%D0%B7",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/apotheosis/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/apotheosis/",
+  "enDesc": "Upgrade ALL your cards for the rest of combat. Exhaust."
  },
  "cards:CARD.ARMAMENTS": {
   "name": "Armaments",
   "ru": "Арсенал",
   "desc": "Даёт 5 Защиты. Улучшает карту в руке до конца боя.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Armaments",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Armaments",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Armaments",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B0%D1%80%D1%81%D0%B5%D0%BD%D0%B0%D0%BB",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/armaments/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/armaments/",
+  "enDesc": "Gain 5 Block. Upgrade a card in your hand for the rest of combat."
  },
  "cards:CARD.AUTO_SHIELDS": {
   "name": "Auto-Shields",
   "ru": "Авто-щиты",
   "desc": "Даёт 11 Защиты, если у вас нет Защиты.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Auto_Shields",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Auto-Shields",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Auto_Shields",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B0%D0%B2%D1%82%D0%BE-%D1%89%D0%B8%D1%82%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/auto-shields/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/auto-shields/",
+  "enDesc": "If you have no Block, gain 11 Block."
  },
  "cards:CARD.A_THOUSAND_CUTS": {
   "name": "A Thousand Cuts",
   "ru": "Тысяча порезов",
   "desc": "Наносит 1 урона ВСЕМ врагам, когда вы разыгрываете карту.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/A_Thousand_Cuts",
+  "wiki": "https://slaythespire.wiki.gg/wiki/A_Thousand_Cuts",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/A_Thousand_Cuts",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%82%D1%8B%D1%81%D1%8F%D1%87%D0%B0-%D0%BF%D0%BE%D1%80%D0%B5%D0%B7%D0%BE%D0%B2",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/a-thousand-cuts/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/a-thousand-cuts/",
+  "enDesc": "Whenever you play a card, deal 1 damage to ALL enemies."
  },
  "cards:CARD.BACKFLIP": {
   "name": "Backflip",
   "ru": "Сальто назад",
   "desc": "Даёт 5 Защиты. Вы берёте 2 карты.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Backflip",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Backflip",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Backflip",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D0%B0%D0%BB%D1%8C%D1%82%D0%BE-%D0%BD%D0%B0%D0%B7%D0%B0%D0%B4",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/backflip/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/backflip/",
+  "enDesc": "Gain 5 Block. Draw 2 cards."
  },
  "cards:CARD.BACKSTAB": {
   "name": "Backstab",
   "ru": "Нож в спину",
   "desc": "Начальная. Наносит 11 урона. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Backstab",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Backstab",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Backstab",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BD%D0%BE%D0%B6-%D0%B2-%D1%81%D0%BF%D0%B8%D0%BD%D1%83",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/backstab/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/backstab/",
+  "enDesc": "Innate. Deal 11 damage. Exhaust."
  },
  "cards:CARD.BALL_LIGHTNING": {
   "name": "Ball Lightning",
   "ru": "Шаровая молния",
   "desc": "Наносит 7 урона. Заряжает 1 Сферу Молнии.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Ball_Lightning",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Ball_Lightning",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Ball_Lightning",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%88%D0%B0%D1%80%D0%BE%D0%B2%D0%B0%D1%8F-%D0%BC%D0%BE%D0%BB%D0%BD%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/ball-lightning/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/ball-lightning/",
+  "enDesc": "Deal 7 damage. Channel 1 Lightning."
  },
  "cards:CARD.BANDAGE_UP": {
   "name": "Bandage Up",
   "ru": "Перевязка",
   "desc": "Восполняет 4 ОЗ. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Bandage_Up",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Bandage_Up",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Bandage_Up",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%B7%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/bandage-up/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/bandage-up/",
+  "enDesc": "Heal 4 HP. Exhaust."
  },
  "cards:CARD.BANE": {
   "name": "Bane",
   "ru": "Погибель",
   "desc": "Наносит 7 урона. Наносит ещё 7 урона, если враг отравлен Ядом.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Bane",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Bane",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Bane",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%BE%D0%B3%D0%B8%D0%B1%D0%B5%D0%BB%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/bane/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/bane/",
+  "enDesc": "Deal 7 damage. If the enemy has Poison, deal 7 damage again."
  },
  "cards:CARD.BARRAGE": {
   "name": "Barrage",
   "ru": "Обстрел",
   "desc": "Наносит по 4 урона за каждую Заряженную сферу.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Barrage",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Barrage",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Barrage",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D1%81%D1%82%D1%80%D0%B5%D0%BB",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/barrage/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/barrage/",
+  "enDesc": "Deal 4 damage for each Channeled Orb."
  },
  "cards:CARD.BARRICADE": {
   "name": "Barricade",
   "ru": "Баррикада",
   "desc": "Защита больше не исчезает в начале вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Barricade",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Barricade",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Barricade",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B1%D0%B0%D1%80%D1%80%D0%B8%D0%BA%D0%B0%D0%B4%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/barricade/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/barricade/",
+  "enDesc": "Block is not removed at the start of your turn."
  },
  "cards:CARD.BATTLEHYMN": {
   "name": "Battle Hymn",
   "ru": "Боевой псалом",
   "desc": "Добавляет карту Кара в руку в начале каждого вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Battle_Hymn",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Battle_Hymn",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Battle_Hymn",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B1%D0%BE%D0%B5%D0%B2%D0%BE%D0%B9-%D0%BF%D1%81%D0%B0%D0%BB%D0%BE%D0%BC",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/battle-hymn/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/battle-hymn/",
+  "enDesc": "At the start of each turn, add a Smite into your hand."
  },
  "cards:CARD.BATTLE_TRANCE": {
   "name": "Battle Trance",
   "ru": "Боевой транс",
   "desc": "Вы берёте 3 карты. Вы больше не сможете брать карты в этом ходу.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Battle_Trance",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Battle_Trance",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Battle_Trance",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B1%D0%BE%D0%B5%D0%B2%D0%BE%D0%B9-%D1%82%D1%80%D0%B0%D0%BD%D1%81",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/battle-trance/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/battle-trance/",
+  "enDesc": "Draw 3 cards. You cannot draw additional cards this turn."
  },
  "cards:CARD.BEAM_CELL": {
   "name": "Beam Cell",
   "ru": "Лучевая ячейка",
   "desc": "Наносит 3 урона. Накладывает 1 Уязвимости.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Beam_Cell",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Beam_Cell",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Beam_Cell",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BB%D1%83%D1%87%D0%B5%D0%B2%D0%B0%D1%8F-%D1%8F%D1%87%D0%B5%D0%B9%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/beam-cell/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/beam-cell/",
+  "enDesc": "Deal 3 damage. Apply 1 Vulnerable."
  },
  "cards:CARD.BERSERK": {
   "name": "Berserk",
   "ru": "Берсерк",
-  "desc": "Вы получаете 2 Уязвимости. Даёт в начале каждого вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Berserk",
+  "desc": "Вы получаете 2 Уязвимости. Даёт 1 ед. энергии в начале каждого вашего хода.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Berserk",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Berserk",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B1%D0%B5%D1%80%D1%81%D0%B5%D1%80%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/berserk/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/berserk/",
+  "enDesc": "Gain 2 Vulnerable. At the start of your turn, gain 1 Energy."
  },
  "cards:CARD.BIASED_COGNITION": {
   "name": "Biased Cognition",
   "ru": "Предвзятость",
   "desc": "Даёт 4 Фокуса. Отнимает 1 Фокуса в начале каждого вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Biased_Cognition",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Biased_Cognition",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Biased_Cognition",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D1%80%D0%B5%D0%B4%D0%B2%D0%B7%D1%8F%D1%82%D0%BE%D1%81%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/biased-cognition/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/biased-cognition/",
+  "enDesc": "Gain 4 Focus. At the start of your turn, lose 1 Focus."
  },
  "cards:CARD.BLADE_DANCE": {
   "name": "Blade Dance",
   "ru": "Танец клинков",
   "desc": "Добавляет в руку 3 Заточки.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Blade_Dance",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Blade_Dance",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Blade_Dance",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%82%D0%B0%D0%BD%D0%B5%D1%86-%D0%BA%D0%BB%D0%B8%D0%BD%D0%BA%D0%BE%D0%B2",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/blade-dance/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/blade-dance/",
+  "enDesc": "Add 3 Shivs into your hand."
  },
  "cards:CARD.BLASPHEMY": {
   "name": "Blasphemy",
   "ru": "Святотатство",
   "desc": "Перейти в Божественность. Вы умрёте на след. ход. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Blasphemy",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Blasphemy",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Blasphemy",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D0%B2%D1%8F%D1%82%D0%BE%D1%82%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/blasphemy/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/blasphemy/",
+  "enDesc": "Enter Divinity. Die next turn. Exhaust."
  },
  "cards:CARD.BLIND": {
   "name": "Blind",
   "ru": "Ослепление",
   "desc": "Накладывает 2 Слабости.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Blind",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Blind",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Blind",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BE%D1%81%D0%BB%D0%B5%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/blind/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/blind/",
+  "enDesc": "Apply 2 Weak."
  },
  "cards:CARD.BLIZZARD": {
   "name": "Blizzard",
   "ru": "Метель",
   "desc": "Наносит по 2 урона ВСЕМ врагам за каждую Заряженную Сферу Льда в этом бою",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Blizzard",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Blizzard",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Blizzard",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BC%D0%B5%D1%82%D0%B5%D0%BB%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/blizzard/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/blizzard/",
+  "enDesc": "Deal damage equal to 2 times the number of Frost Channeled this combat to ALL enemies."
  },
  "cards:CARD.BLOODLETTING": {
   "name": "Bloodletting",
   "ru": "Кровопускание",
-  "desc": "Отнимает 3 ОЗ. Даёт .",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Bloodletting",
+  "desc": "Отнимает 3 ОЗ. Даёт 2 ед. энергии.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Bloodletting",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Bloodletting",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BA%D1%80%D0%BE%D0%B2%D0%BE%D0%BF%D1%83%D1%81%D0%BA%D0%B0%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/bloodletting/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/bloodletting/",
+  "enDesc": "Lose 3 HP. Gain 2 Energy."
  },
  "cards:CARD.BLOOD_FOR_BLOOD": {
   "name": "Blood for Blood",
   "ru": "Кровь за кровь",
-  "desc": "Стоит на 1 меньше после каждой потери вами ОЗ в этом бою. Наносит 18 урона.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Blood_for_Blood",
+  "desc": "Стоит на 1 ед. энергии меньше после каждой потери вами ОЗ в этом бою. Наносит 18 урона.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Blood_for_Blood",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Blood_for_Blood",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BA%D1%80%D0%BE%D0%B2%D1%8C-%D0%B7%D0%B0-%D0%BA%D1%80%D0%BE%D0%B2%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/blood-for-blood/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/blood-for-blood/",
+  "enDesc": "Costs 1 less Energy for each time you lose HP this combat. Deal 18 damage."
  },
  "cards:CARD.BLUDGEON": {
   "name": "Bludgeon",
   "ru": "Костолом",
   "desc": "Наносит 32 урона.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Bludgeon",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Bludgeon",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Bludgeon",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BA%D0%BE%D1%81%D1%82%D0%BE%D0%BB%D0%BE%D0%BC",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/bludgeon/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/bludgeon/",
+  "enDesc": "Deal 32 damage."
  },
  "cards:CARD.BLUR": {
   "name": "Blur",
   "ru": "Неуловимость",
   "desc": "Даёт 5 Защиты. Защита не исчезнет в начале вашего след. хода.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Blur",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Blur",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Blur",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BD%D0%B5%D1%83%D0%BB%D0%BE%D0%B2%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/blur/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/blur/",
+  "enDesc": "Gain 5 Block. Block is not removed at the start of your next turn."
  },
  "cards:CARD.BODY_SLAM": {
   "name": "Body Slam",
   "ru": "Толчок корпусом",
   "desc": "Наносит урон, равный вашей Защите.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Body_Slam",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Body_Slam",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Body_Slam",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%82%D0%BE%D0%BB%D1%87%D0%BE%D0%BA-%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81%D0%BE%D0%BC",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/body-slam/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/body-slam/",
+  "enDesc": "Deal damage equal to your Block."
  },
  "cards:CARD.BOOTSEQUENCE": {
   "name": "Boot Sequence",
   "ru": "Инициализация",
   "desc": "Начальная. Даёт 10 Защиты. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Boot_Sequence",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Boot_Sequence",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Boot_Sequence",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B8%D0%BD%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/boot-sequence/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/boot-sequence/",
+  "enDesc": "Innate. Gain 10 Block. Exhaust."
  },
  "cards:CARD.BOUNCING_FLASK": {
   "name": "Bouncing Flask",
   "ru": "Скачущая фляга",
   "desc": "Накладывает 3 Яда на случ. врага 3 раза.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Bouncing_Flask",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Bouncing_Flask",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Bouncing_Flask",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D0%BA%D0%B0%D1%87%D1%83%D1%89%D0%B0%D1%8F-%D1%84%D0%BB%D1%8F%D0%B3%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/bouncing-flask/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/bouncing-flask/",
+  "enDesc": "Apply 3 Poison to a random enemy 3 times."
  },
  "cards:CARD.BOWLINGBASH": {
   "name": "Bowling Bash",
   "ru": "Куча мала",
   "desc": "Наносит 7 урона за каждого врага в бою.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Bowling_Bash",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Bowling_Bash",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Bowling_Bash",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BA%D1%83%D1%87%D0%B0-%D0%BC%D0%B0%D0%BB%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/bowling-bash/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/bowling-bash/",
+  "enDesc": "Deal 7 damage for each enemy in combat."
  },
  "cards:CARD.BRILLIANCE": {
   "name": "Brilliance",
   "ru": "Великолепие",
   "desc": "Наносит 12 урона. Урон увеличивается на кол-во Мантры полученной в этом бою.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Brilliance",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Brilliance",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Brilliance",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%BB%D0%B5%D0%BF%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/brilliance/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/brilliance/",
+  "enDesc": "Deal 12 damage. Deals additional damage equal to Mantra gained this combat."
  },
  "cards:CARD.BRUTALITY": {
   "name": "Brutality",
   "ru": "Зверство",
   "desc": "Вы теряете 1 ОЗ и берёте 1 карту в начале вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Brutality",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Brutality",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Brutality",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B7%D0%B2%D0%B5%D1%80%D1%81%D1%82%D0%B2%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/brutality/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/brutality/",
+  "enDesc": "At the start of your turn, lose 1 HP and draw 1 card."
  },
  "cards:CARD.BUFFER": {
   "name": "Buffer",
   "ru": "Буфер",
   "desc": "Предотвращает след. потерю ОЗ.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Buffer",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Buffer",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Buffer",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B1%D1%83%D1%84%D0%B5%D1%80",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/buffer/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/buffer/",
+  "enDesc": "Prevent the next time you would lose HP."
  },
  "cards:CARD.BULLET_TIME": {
   "name": "Bullet Time",
   "ru": "Застывшее время",
   "desc": "Вы не сможете добирать карты в этом ходу. В этом ходу карты стоят 0.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Bullet_Time",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Bullet_Time",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Bullet_Time",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B7%D0%B0%D1%81%D1%82%D1%8B%D0%B2%D1%88%D0%B5%D0%B5-%D0%B2%D1%80%D0%B5%D0%BC%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/bullet-time/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/bullet-time/",
+  "enDesc": "You cannot draw additional cards this turn. Reduce the cost of all cards in your hand to 0 this turn."
  },
  "cards:CARD.BURNING_PACT": {
   "name": "Burning Pact",
   "ru": "Пламенный пакт",
   "desc": "Сжигает 1 карту. Вы берёте 2 карты.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Burning_Pact",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Burning_Pact",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Burning_Pact",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D0%BF%D0%B0%D0%BA%D1%82",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/burning-pact/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/burning-pact/",
+  "enDesc": "Exhaust 1 card. Draw 2 cards."
  },
  "cards:CARD.BURST": {
   "name": "Burst",
   "ru": "Прилив сил",
   "desc": "В этом ходу следующий Навык разыгрывается дважды.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Burst",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Burst",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Burst",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D1%80%D0%B8%D0%BB%D0%B8%D0%B2-%D1%81%D0%B8%D0%BB",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/burst/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/burst/",
+  "enDesc": "This turn, your next Skill is played twice."
  },
  "cards:CARD.CALCULATED_GAMBLE": {
   "name": "Calculated Gamble",
   "ru": "Игра стоит свеч",
   "desc": "Вы сбрасываете все карты в руке, затем берёте столько же. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Calculated_Gamble",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Calculated_Gamble",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Calculated_Gamble",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B8%D0%B3%D1%80%D0%B0-%D1%81%D1%82%D0%BE%D0%B8%D1%82-%D1%81%D0%B2%D0%B5%D1%87",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/calculated-gamble/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/calculated-gamble/",
+  "enDesc": "Discard your hand, then draw that many cards. Exhaust."
  },
  "cards:CARD.CALTROPS": {
   "name": "Caltrops",
   "ru": "Шипы",
   "desc": "Наносит врагу 3 урона в ответ на каждую атаку.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Caltrops",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Caltrops",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Caltrops",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%88%D0%B8%D0%BF%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/caltrops/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/caltrops/",
+  "enDesc": "Whenever you are attacked, deal 3 damage back."
  },
  "cards:CARD.CAPACITOR": {
   "name": "Capacitor",
   "ru": "Конденсатор",
   "desc": "Добавляет 2 слота для сфер.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Capacitor",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Capacitor",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Capacitor",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BA%D0%BE%D0%BD%D0%B4%D0%B5%D0%BD%D1%81%D0%B0%D1%82%D0%BE%D1%80",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/capacitor/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/capacitor/",
+  "enDesc": "Gain 2 Orb slots."
  },
  "cards:CARD.CARNAGE": {
   "name": "Carnage",
   "ru": "Резня",
   "desc": "Эфирная. Наносит 20 урона.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Carnage",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Carnage",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Carnage",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%80%D0%B5%D0%B7%D0%BD%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/carnage/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/carnage/",
+  "enDesc": "Ethereal. Deal 20 damage."
  },
  "cards:CARD.CARVEREALITY": {
   "name": "Carve Reality",
   "ru": "Изваять реальность",
   "desc": "Наносит 6 урона. Добавляет карту Кара в руку.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Carve_Reality",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Carve_Reality",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Carve_Reality",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B8%D0%B7%D0%B2%D0%B0%D1%8F%D1%82%D1%8C-%D1%80%D0%B5%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/carve-reality/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/carve-reality/",
+  "enDesc": "Deal 6 damage. Add a Smite into your hand."
  },
  "cards:CARD.CATALYST": {
   "name": "Catalyst",
   "ru": "Катализатор",
   "desc": "Удваивает наложенный на врага Яд. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Catalyst",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Catalyst",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Catalyst",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/catalyst/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/catalyst/",
+  "enDesc": "Double the enemy's Poison. Exhaust."
  },
  "cards:CARD.CHAOS": {
   "name": "Chaos",
   "ru": "Хаос",
   "desc": "Заряжает 1 случ. сферу.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Chaos",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Chaos",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Chaos",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%85%D0%B0%D0%BE%D1%81",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/chaos/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/chaos/",
+  "enDesc": "Channel 1 random Orb."
  },
  "cards:CARD.CHILL": {
   "name": "Chill",
   "ru": "Заморозка",
   "desc": "Заряжает по 1 Сфере Льда за каждого врага в бою. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Chill",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Chill",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Chill",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B7%D0%B0%D0%BC%D0%BE%D1%80%D0%BE%D0%B7%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/chill/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/chill/",
+  "enDesc": "Channel 1 Frost for each enemy in combat. Exhaust."
  },
  "cards:CARD.CHOKE": {
   "name": "Choke",
   "ru": "Удушение",
   "desc": "Наносит 12 урона. В этом ходу этот враг будет терять 3 ОЗ за каждую разыгрываемую карту.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Choke",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Choke",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Choke",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%83%D0%B4%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/choke/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/choke/",
+  "enDesc": "Deal 12 damage. Whenever you play a card this turn, the enemy loses 3 HP."
  },
  "cards:CARD.CHRYSALIS": {
   "name": "Chrysalis",
   "ru": "Линька",
   "desc": "Добавляет 3 случ. Навыков в стопку добора. Они стоят 0 в этом бою. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Chrysalis",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Chrysalis",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Chrysalis",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BB%D0%B8%D0%BD%D1%8C%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/chrysalis/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/chrysalis/",
+  "enDesc": "Shuffle 3 random Skills into your draw pile. They cost 0 this combat. Exhaust."
  },
  "cards:CARD.CLASH": {
   "name": "Clash",
   "ru": "Скрестить мечи",
   "desc": "Можно разыграть, если в руке только карты Атаки. Наносит 14 урона.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Clash",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Clash",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Clash",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%B8%D1%82%D1%8C-%D0%BC%D0%B5%D1%87%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/clash/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/clash/",
+  "enDesc": "Can only be played if every card in your hand is an Attack. Deal 14 damage."
  },
  "cards:CARD.CLEARTHEMIND": {
   "name": "Tranquility",
   "ru": "Умиротворённость",
   "desc": "Оставляется. Перейти в Спокойствие. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Tranquility",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Tranquility",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Tranquility",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%83%D0%BC%D0%B8%D1%80%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D1%91%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/tranquility/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/tranquility/",
+  "enDesc": "Retain. Enter Calm. Exhaust."
  },
  "cards:CARD.CLEAVE": {
   "name": "Cleave",
   "ru": "Рассечение",
   "desc": "Наносит 8 урона ВСЕМ врагам.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Cleave",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Cleave",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Cleave",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%80%D0%B0%D1%81%D1%81%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/cleave/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/cleave/",
+  "enDesc": "Deal 8 damage to ALL enemies."
  },
  "cards:CARD.CLOAK_AND_DAGGER": {
   "name": "Cloak and Dagger",
   "ru": "Плащ и кинжал",
   "desc": "Даёт 6 Защиты. Добавляет в руку 1 Заточку.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Cloak_And_Dagger",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Cloak_and_Dagger",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Cloak_And_Dagger",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%BB%D0%B0%D1%89-%D0%B8-%D0%BA%D0%B8%D0%BD%D0%B6%D0%B0%D0%BB",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/cloak-and-dagger/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/cloak-and-dagger/",
+  "enDesc": "Gain 6 Block. Add 1 Shiv into your hand."
  },
  "cards:CARD.CLOTHESLINE": {
   "name": "Clothesline",
   "ru": "Сбить с ног",
   "desc": "Наносит 12 урона. Накладывает 2 Слабости.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Clothesline",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Clothesline",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Clothesline",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D0%B1%D0%B8%D1%82%D1%8C-%D1%81-%D0%BD%D0%BE%D0%B3",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/clothesline/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/clothesline/",
+  "enDesc": "Deal 12 damage. Apply 2 Weak."
  },
  "cards:CARD.COLD_SNAP": {
   "name": "Cold Snap",
   "ru": "Стужа",
   "desc": "Наносит 6 урона. Заряжает 1 Сферу Льда.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Cold_Snap",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Cold_Snap",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Cold_Snap",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D1%82%D1%83%D0%B6%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/cold-snap/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/cold-snap/",
+  "enDesc": "Deal 6 damage. Channel 1 Frost."
  },
  "cards:CARD.COLLECT": {
   "name": "Collect",
   "ru": "Вобрать",
   "desc": "В начале X ваших след. ходов добавляет карту Чудо+ в руку. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Collect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Collect",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Collect",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B2%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/collect/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/collect/",
+  "enDesc": "Put a Miracle+ into your hand at the start of your next X turns. Exhaust"
  },
  "cards:CARD.COMBUST": {
   "name": "Combust",
   "ru": "Самовозгорание",
   "desc": "Отнимает 1 ОЗ и наносит 5 урона ВСЕМ врагам в конце каждого вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Combust",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Combust",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Combust",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D0%B0%D0%BC%D0%BE%D0%B2%D0%BE%D0%B7%D0%B3%D0%BE%D1%80%D0%B0%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/combust/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/combust/",
+  "enDesc": "At the end of your turn, lose 1 HP and deal 5 damage to ALL enemies."
  },
  "cards:CARD.COMPILE_DRIVER": {
   "name": "Compile Driver",
   "ru": "Компиляция",
   "desc": "Наносит 7 урона. Вы берёте по 1 карте за каждый вид Заряженных сфер.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Compile_Driver",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Compile_Driver",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Compile_Driver",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BA%D0%BE%D0%BC%D0%BF%D0%B8%D0%BB%D1%8F%D1%86%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/compile-driver/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/compile-driver/",
+  "enDesc": "Deal 7 damage. Draw 1 card for each unique Orb you have."
  },
  "cards:CARD.CONCENTRATE": {
   "name": "Concentrate",
   "ru": "Концентрация",
-  "desc": "Вы сбрасываете 3 карты. Даёт .",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Concentrate",
+  "desc": "Вы сбрасываете 3 карты. Даёт 2 ед. энергии.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Concentrate",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Concentrate",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BA%D0%BE%D0%BD%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/concentrate/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/concentrate/",
+  "enDesc": "Discard 3 cards. Gain 2 Energy."
  },
  "cards:CARD.CONCLUDE": {
   "name": "Conclude",
   "ru": "Аминь",
   "desc": "Наносит 12 урона ВСЕМ врагам. Завершает ваш ход.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Conclude",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Conclude",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Conclude",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B0%D0%BC%D0%B8%D0%BD%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/conclude/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/conclude/",
+  "enDesc": "Deal 12 damage to ALL enemies. End your turn."
  },
  "cards:CARD.CONJUREBLADE": {
   "name": "Conjure Blade",
   "ru": "Призвать меч",
   "desc": "Добавляет карту Изничтожитель в стопку добора. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Conjure_Blade",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Conjure_Blade",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Conjure_Blade",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D1%80%D0%B8%D0%B7%D0%B2%D0%B0%D1%82%D1%8C-%D0%BC%D0%B5%D1%87",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/conjure-blade/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/conjure-blade/",
+  "enDesc": "Shuffle an Expunger into your draw pile. Exhaust."
  },
  "cards:CARD.CONSECRATE": {
   "name": "Consecrate",
   "ru": "Освятить",
   "desc": "Наносит 5 урона ВСЕМ врагам.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Consecrate",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Consecrate",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Consecrate",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BE%D1%81%D0%B2%D1%8F%D1%82%D0%B8%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/consecrate/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/consecrate/",
+  "enDesc": "Deal 5 damage to ALL enemies."
  },
  "cards:CARD.CONSERVE_BATTERY": {
   "name": "Charge Battery",
   "ru": "Подзарядка",
-  "desc": "Даёт 7 Защиты. Даёт в вашем след. ходу.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Charge_Battery",
+  "desc": "Даёт 7 Защиты. Даёт 1 ед. энергии в вашем след. ходу.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Charge_Battery",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Charge_Battery",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%BE%D0%B4%D0%B7%D0%B0%D1%80%D1%8F%D0%B4%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/charge-battery/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/charge-battery/",
+  "enDesc": "Gain 7 Block. Next turn, gain 1 Energy."
  },
  "cards:CARD.CONSUME": {
   "name": "Consume",
   "ru": "Поглощение",
   "desc": "Даёт 2 Фокуса. Отнимает 1 слот для сфер.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Consume",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Consume",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Consume",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%BE%D0%B3%D0%BB%D0%BE%D1%89%D0%B5%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/consume/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/consume/",
+  "enDesc": "Gain 2 Focus. Lose 1 Orb Slot."
  },
  "cards:CARD.COOLHEADED": {
   "name": "Coolheaded",
   "ru": "Невозмутимость",
   "desc": "Заряжает 1 Сферу Льда. Вы берёте 1 карту.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Coolheaded",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Coolheaded",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Coolheaded",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BD%D0%B5%D0%B2%D0%BE%D0%B7%D0%BC%D1%83%D1%82%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/coolheaded/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/coolheaded/",
+  "enDesc": "Channel 1 Frost. Draw 1 card."
  },
  "cards:CARD.CORE_SURGE": {
   "name": "Core Surge",
   "ru": "Перегрузка ядра",
   "desc": "Наносит 11 урона. Даёт 1 Артефакта. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Core_Surge",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Core_Surge",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Core_Surge",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%B5%D1%80%D0%B5%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0-%D1%8F%D0%B4%D1%80%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/core-surge/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/core-surge/",
+  "enDesc": "Deal 11 damage. Gain 1 Artifact. Exhaust."
  },
  "cards:CARD.CORPSE_EXPLOSION": {
   "name": "Corpse Explosion",
   "ru": "Взрыв трупа",
   "desc": "Накладывает 6 Яда. Нанесёт ВСЕМ врагам урон, равный Макс. ОЗ выбранного врага, когда он погибнет.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Corpse_Explosion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Corpse_Explosion",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Corpse_Explosion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B2%D0%B7%D1%80%D1%8B%D0%B2-%D1%82%D1%80%D1%83%D0%BF%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/corpse-explosion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/corpse-explosion/",
+  "enDesc": "Apply 6 Poison. When the enemy dies, deal damage equal to its max HP to ALL enemies."
  },
  "cards:CARD.CORRUPTION": {
   "name": "Corruption",
   "ru": "Скверна",
   "desc": "Навыки стоят 0. Каждый разыгрываемый Навык Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Corruption",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Corruption",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Corruption",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D0%BA%D0%B2%D0%B5%D1%80%D0%BD%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/corruption/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/corruption/",
+  "enDesc": "Skills cost 0. Whenever you play a Skill, Exhaust it."
  },
  "cards:CARD.CREATIVE_AI": {
   "name": "Creative AI",
   "ru": "Творческий ИИ",
   "desc": "Добавляет в руку случ. Талант в начале каждого вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Creative_AI",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Creative_AI",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Creative_AI",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%82%D0%B2%D0%BE%D1%80%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%B8%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/creative-ai/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/creative-ai/",
+  "enDesc": "At the start of your turn, add a random Power card into your hand."
  },
  "cards:CARD.CRESCENDO": {
   "name": "Crescendo",
   "ru": "Крещендо",
   "desc": "Оставляется. Перейти в Гнев. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Crescendo",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Crescendo",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Crescendo",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BA%D1%80%D0%B5%D1%89%D0%B5%D0%BD%D0%B4%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/crescendo/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/crescendo/",
+  "enDesc": "Retain. Enter Wrath. Exhaust."
  },
  "cards:CARD.CRIPPLING_POISON": {
   "name": "Crippling Cloud",
   "ru": "Облако слабости",
   "desc": "Накладывает 4 Яда и 2 Слабости на ВСЕХ врагов. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Crippling_Cloud",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Crippling_Cloud",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Crippling_Cloud",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D0%BB%D0%B0%D0%BA%D0%BE-%D1%81%D0%BB%D0%B0%D0%B1%D0%BE%D1%81%D1%82%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/crippling-cloud/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/crippling-cloud/",
+  "enDesc": "Apply 4 Poison and 2 Weak to ALL enemies. Exhaust."
  },
  "cards:CARD.CRUSHJOINTS": {
   "name": "Crush Joints",
   "ru": "Сокрушить суставы",
   "desc": "Наносит 8 урона. Накладывает 1 Уязвимости, если последняя разыгранная в бою карта — Навык.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Crush_Joints",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Crush_Joints",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Crush_Joints",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D0%BE%D0%BA%D1%80%D1%83%D1%88%D0%B8%D1%82%D1%8C-%D1%81%D1%83%D1%81%D1%82%D0%B0%D0%B2%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/crush-joints/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/crush-joints/",
+  "enDesc": "Deal 8 damage. If the last card played this combat was a Skill, apply 1 Vulnerable."
  },
  "cards:CARD.CUTTHROUGHFATE": {
   "name": "Cut Through Fate",
   "ru": "Разрезать судьбу",
   "desc": "Наносит 7 урона. Вы Предсказываете 2 карты. Вы берёте 1 карту.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Cut_Through_Fate",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Cut_Through_Fate",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Cut_Through_Fate",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D0%B7%D0%B0%D1%82%D1%8C-%D1%81%D1%83%D0%B4%D1%8C%D0%B1%D1%83",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/cut-through-fate/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/cut-through-fate/",
+  "enDesc": "Deal 7 damage. Scry 2. Draw 1 card."
  },
  "cards:CARD.DAGGER_SPRAY": {
   "name": "Dagger Spray",
   "ru": "Шквал кинжалов",
   "desc": "Наносит 4 урона ВСЕМ врагам дважды.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Dagger_Spray",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Dagger_Spray",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Dagger_Spray",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%88%D0%BA%D0%B2%D0%B0%D0%BB-%D0%BA%D0%B8%D0%BD%D0%B6%D0%B0%D0%BB%D0%BE%D0%B2",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/dagger-spray/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/dagger-spray/",
+  "enDesc": "Deal 4 damage to ALL enemies twice."
  },
  "cards:CARD.DAGGER_THROW": {
   "name": "Dagger Throw",
   "ru": "Метнуть кинжал",
   "desc": "Наносит 9 урона. Вы берёте 1 карту, затем сбрасываете 1 карту.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Dagger_Throw",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Dagger_Throw",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Dagger_Throw",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BC%D0%B5%D1%82%D0%BD%D1%83%D1%82%D1%8C-%D0%BA%D0%B8%D0%BD%D0%B6%D0%B0%D0%BB",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/dagger-throw/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/dagger-throw/",
+  "enDesc": "Deal 9 damage. Draw 1 card. Discard 1 card."
  },
  "cards:CARD.DARKNESS": {
   "name": "Darkness",
   "ru": "Тьма",
   "desc": "Заряжает 1 Сферу Тьмы.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Darkness",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Darkness",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Darkness",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%82%D1%8C%D0%BC%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/darkness/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/darkness/",
+  "enDesc": "Channel 1 Dark."
  },
  "cards:CARD.DARK_EMBRACE": {
   "name": "Dark Embrace",
   "ru": "Объятия тьмы",
   "desc": "Вы берёте 1 карту, когда Сжигается карта.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Dark_Embrace",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Dark_Embrace",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Dark_Embrace",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D1%8A%D1%8F%D1%82%D0%B8%D1%8F-%D1%82%D1%8C%D0%BC%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/dark-embrace/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/dark-embrace/",
+  "enDesc": "Whenever a card is Exhausted, draw 1 card."
  },
  "cards:CARD.DARK_SHACKLES": {
   "name": "Dark Shackles",
   "ru": "Оковы тьмы",
   "desc": "Враг теряет 9 Силы до конца своего хода. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Dark_Shackles",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Dark_Shackles",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Dark_Shackles",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BE%D0%BA%D0%BE%D0%B2%D1%8B-%D1%82%D1%8C%D0%BC%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/dark-shackles/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/dark-shackles/",
+  "enDesc": "Enemy loses 9 Strength this turn. Exhaust."
  },
  "cards:CARD.DASH": {
   "name": "Dash",
   "ru": "Рывок",
   "desc": "Даёт 10 Защиты. Наносит 10 урона.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Dash",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Dash",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Dash",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%80%D1%8B%D0%B2%D0%BE%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/dash/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/dash/",
+  "enDesc": "Gain 10 Block. Deal 10 damage."
  },
  "cards:CARD.DEADLY_POISON": {
   "name": "Deadly Poison",
   "ru": "Смертельный яд",
   "desc": "Накладывает 5 Яда.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Deadly_Poison",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Deadly_Poison",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Deadly_Poison",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D0%BC%D0%B5%D1%80%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D1%8F%D0%B4",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/deadly-poison/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/deadly-poison/",
+  "enDesc": "Apply 5 Poison."
  },
  "cards:CARD.DECEIVEREALITY": {
   "name": "Deceive Reality",
   "ru": "Обмануть реальность",
   "desc": "Даёт 4 Защиты. Добавляет карту Пристанище в руку.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Deceive_Reality",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Deceive_Reality",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Deceive_Reality",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D0%BC%D0%B0%D0%BD%D1%83%D1%82%D1%8C-%D1%80%D0%B5%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/deceive-reality/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/deceive-reality/",
+  "enDesc": "Gain 4 Block. Add a Safety into your hand."
  },
  "cards:CARD.DEEP_BREATH": {
   "name": "Deep Breath",
   "ru": "Глубокий вдох",
   "desc": "Вы перетасовываете карты из стопки сброса в стопку добора и берёте 1 карту.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Deep_Breath",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Deep_Breath",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Deep_Breath",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B3%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%B8%D0%B9-%D0%B2%D0%B4%D0%BE%D1%85",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/deep-breath/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/deep-breath/",
+  "enDesc": "Shuffle your discard pile into your draw pile. Draw 1 card."
  },
  "cards:CARD.DEFLECT": {
   "name": "Deflect",
   "ru": "Парировать",
   "desc": "Даёт 4 Защиты.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Deflect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Deflect",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Deflect",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%B0%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/deflect/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/deflect/",
+  "enDesc": "Gain 4 Block."
  },
  "cards:CARD.DEFRAGMENT": {
   "name": "Defragment",
   "ru": "Дефрагментация",
   "desc": "Даёт 1 Фокуса.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Defragment",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Defragment",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Defragment",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B4%D0%B5%D1%84%D1%80%D0%B0%D0%B3%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/defragment/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/defragment/",
+  "enDesc": "Gain 1 Focus."
  },
  "cards:CARD.DEMON_FORM": {
   "name": "Demon Form",
   "ru": "Облик демона",
   "desc": "Даёт 2 Силы в начале каждого вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Demon_Form",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Demon_Form",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Demon_Form",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D0%BB%D0%B8%D0%BA-%D0%B4%D0%B5%D0%BC%D0%BE%D0%BD%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/demon-form/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/demon-form/",
+  "enDesc": "At the start of your turn, gain 2 Strength."
  },
  "cards:CARD.DEUSEXMACHINA": {
   "name": "Deus Ex Machina",
   "ru": "Бог из машины",
   "desc": "Неиграбельная. Добавляет 2 карты Чудо в руку и Сжигается, когда вы её берёте.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Deus_Ex_Machina",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Deus_Ex_Machina",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Deus_Ex_Machina",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B1%D0%BE%D0%B3-%D0%B8%D0%B7-%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/deus-ex-machina/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/deus-ex-machina/",
+  "enDesc": "Unplayable. When you draw this card, add 2 Miracles to your hand and Exhaust."
  },
  "cards:CARD.DEVAFORM": {
   "name": "Deva Form",
   "ru": "Облик дэвы",
-  "desc": "Эфирная. Даёт и повышает даваемое кол-во на 1 в начале каждого вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Deva_Form",
+  "desc": "Эфирная. В начале вашего хода даёт 1 ед. энергии и увеличивает прибавку на 1.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Deva_Form",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Deva_Form",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D0%BB%D0%B8%D0%BA-%D0%B4%D1%8D%D0%B2%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/deva-form/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/deva-form/",
+  "enDesc": "Ethereal. At the start of your turn, gain 1 Energy and increase this gain by 1."
  },
  "cards:CARD.DEVOTION": {
   "name": "Devotion",
   "ru": "Покорность",
   "desc": "Даёт 2 Мантры в начале каждого вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Devotion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Devotion",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Devotion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%BE%D0%BA%D0%BE%D1%80%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/devotion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/devotion/",
+  "enDesc": "At the start of your turn, gain 2 Mantra."
  },
  "cards:CARD.DIE_DIE_DIE": {
   "name": "Die Die Die",
   "ru": "Умри, умри, умри",
   "desc": "Наносит 13 урона ВСЕМ врагам. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Die_Die_Die",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Die_Die_Die",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Die_Die_Die",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%83%D0%BC%D1%80%D0%B8-%D1%83%D0%BC%D1%80%D0%B8-%D1%83%D0%BC%D1%80%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/die-die-die/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/die-die-die/",
+  "enDesc": "Deal 13 damage to ALL enemies. Exhaust."
  },
  "cards:CARD.DISARM": {
   "name": "Disarm",
   "ru": "Обезоружить",
   "desc": "Враг теряет 2 Силы. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Disarm",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Disarm",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Disarm",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D0%B5%D0%B7%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/disarm/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/disarm/",
+  "enDesc": "Enemy loses 2 Strength. Exhaust."
  },
  "cards:CARD.DISCOVERY": {
   "name": "Discovery",
   "ru": "Находка",
   "desc": "Выберите 1 из 3 случ. карт и добавьте её в руку. В этом ходу она стоит 0. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Discovery",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Discovery",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Discovery",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BD%D0%B0%D1%85%D0%BE%D0%B4%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/discovery/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/discovery/",
+  "enDesc": "Choose 1 of 3 random cards to add into your hand. It costs 0 this turn. Exhaust."
  },
  "cards:CARD.DISTRACTION": {
   "name": "Distraction",
   "ru": "Уловка",
   "desc": "Добавляет в руку случ. Навык. В этом ходу он стоит 0. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Distraction",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Distraction",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Distraction",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%83%D0%BB%D0%BE%D0%B2%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/distraction/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/distraction/",
+  "enDesc": "Add a random Skill into your hand. It costs 0 this turn. Exhaust."
  },
  "cards:CARD.DODGE_AND_ROLL": {
   "name": "Dodge and Roll",
   "ru": "Уворот и перекат",
   "desc": "Даёт 4 Защиты. Даёт ещё 4 Защиты в начале вашего след. хода.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Dodge_and_Roll",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Dodge_and_Roll",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Dodge_and_Roll",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%83%D0%B2%D0%BE%D1%80%D0%BE%D1%82-%D0%B8-%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D0%B0%D1%82",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/dodge-and-roll/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/dodge-and-roll/",
+  "enDesc": "Gain 4 Block. Next turn, gain 4 Block."
  },
  "cards:CARD.DOOM_AND_GLOOM": {
   "name": "Doom and Gloom",
   "ru": "Мрак и погибель",
   "desc": "Наносит 10 урона ВСЕМ врагам. Заряжает 1 Сферу Тьмы.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Doom_and_Gloom",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Doom_and_Gloom",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Doom_and_Gloom",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BC%D1%80%D0%B0%D0%BA-%D0%B8-%D0%BF%D0%BE%D0%B3%D0%B8%D0%B1%D0%B5%D0%BB%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/doom-and-gloom/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/doom-and-gloom/",
+  "enDesc": "Deal 10 damage to ALL enemies. Channel 1 Dark."
  },
  "cards:CARD.DOPPELGANGER": {
   "name": "Doppelganger",
   "ru": "Двойник",
-  "desc": "Тратит всю . Вы возьмёте X карт и получите X в след. ходу. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Doppelganger",
+  "desc": "Потратьте всю энергию. В следующем ходу возьмите X карт и получите X ед. энергии. Сжигается.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Doppelganger",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Doppelganger",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B4%D0%B2%D0%BE%D0%B9%D0%BD%D0%B8%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/doppelganger/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/doppelganger/",
+  "enDesc": "Next turn, draw X cards and gain X Energy. Exhaust."
  },
  "cards:CARD.DOUBLE_ENERGY": {
   "name": "Double Energy",
   "ru": "Удвоить энергию",
   "desc": "Удваивает Энергию. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Double_Energy",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Double_Energy",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Double_Energy",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%83%D0%B4%D0%B2%D0%BE%D0%B8%D1%82%D1%8C-%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%B8%D1%8E",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/double-energy/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/double-energy/",
+  "enDesc": "Double your Energy. Exhaust."
  },
  "cards:CARD.DOUBLE_TAP": {
   "name": "Double Tap",
   "ru": "Двойной спуск",
   "desc": "В этом ходу следующая Атака разыгрывается дважды.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Double_Tap",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Double_Tap",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Double_Tap",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B4%D0%B2%D0%BE%D0%B9%D0%BD%D0%BE%D0%B9-%D1%81%D0%BF%D1%83%D1%81%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/double-tap/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/double-tap/",
+  "enDesc": "This turn, your next Attack is played twice."
  },
  "cards:CARD.DRAMATIC_ENTRANCE": {
   "name": "Dramatic Entrance",
   "ru": "Драматичный дебют",
   "desc": "Начальная. Наносит 8 урона ВСЕМ врагам. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Dramatic_Entrance",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Dramatic_Entrance",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Dramatic_Entrance",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B4%D1%80%D0%B0%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B5%D0%B1%D1%8E%D1%82",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/dramatic-entrance/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/dramatic-entrance/",
+  "enDesc": "Innate. Deal 8 damage to ALL enemies. Exhaust."
  },
  "cards:CARD.DROPKICK": {
   "name": "Dropkick",
   "ru": "Ногой в прыжке",
-  "desc": "Наносит 5 урона. Если на врага наложена Уязвимость, то вы получаете и берёте 1 карту.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Dropkick",
+  "desc": "Наносит 5 урона. Если на врага наложена Уязвимость, то вы получаете 1 ед. энергии и берёте 1 карту.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Dropkick",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Dropkick",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BD%D0%BE%D0%B3%D0%BE%D0%B9-%D0%B2-%D0%BF%D1%80%D1%8B%D0%B6%D0%BA%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/dropkick/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/dropkick/",
+  "enDesc": "Deal 5 damage. If the enemy has Vulnerable, gain 1 Energy and draw 1 card."
  },
  "cards:CARD.DUAL_WIELD": {
   "name": "Dual Wield",
   "ru": "Парное оружие",
   "desc": "Выберите карту Атаки или Таланта в руке. Добавляет в руку её копию.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Dual_Wield",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Dual_Wield",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Dual_Wield",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%B0%D1%80%D0%BD%D0%BE%D0%B5-%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/dual-wield/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/dual-wield/",
+  "enDesc": "Choose an Attack or Power card. Add a copy of that card into your hand."
  },
  "cards:CARD.ECHO_FORM": {
   "name": "Echo Form",
   "ru": "Облик эхо",
   "desc": "Эфирная. Первая разыгранная в каждом ходу карта разыгрывается дважды.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Echo_Form",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Echo_Form",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Echo_Form",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D0%BB%D0%B8%D0%BA-%D1%8D%D1%85%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/echo-form/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/echo-form/",
+  "enDesc": "Ethereal. The first card you play each turn is played twice."
  },
  "cards:CARD.ELECTRODYNAMICS": {
   "name": "Electrodynamics",
   "ru": "Электродинамика",
   "desc": "Сферы Молнии бьют по ВСЕМ врагам. Заряжает 2 Сферы Молнии.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Electrodynamics",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Electrodynamics",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Electrodynamics",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/electrodynamics/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/electrodynamics/",
+  "enDesc": "Lightning now hits ALL enemies. Channel 2 Lightning."
  },
  "cards:CARD.EMPTYBODY": {
   "name": "Empty Body",
   "ru": "Пустое тело",
   "desc": "Даёт 7 Защиты. Выйти из Стойки.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Empty_Body",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Empty_Body",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Empty_Body",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D1%83%D1%81%D1%82%D0%BE%D0%B5-%D1%82%D0%B5%D0%BB%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/empty-body/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/empty-body/",
+  "enDesc": "Gain 7 Block. Exit your Stance."
  },
  "cards:CARD.EMPTYFIST": {
   "name": "Empty Fist",
   "ru": "Пустой кулак",
   "desc": "Наносит 9 урона. Выйти из Стойки.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Empty_Fist",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Empty_Fist",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Empty_Fist",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D1%83%D1%81%D1%82%D0%BE%D0%B9-%D0%BA%D1%83%D0%BB%D0%B0%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/empty-fist/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/empty-fist/",
+  "enDesc": "Deal 9 damage. Exit your Stance."
  },
  "cards:CARD.EMPTYMIND": {
   "name": "Empty Mind",
   "ru": "Пустой разум",
   "desc": "Вы берёте 2 карты. Выйти из Стойки.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Empty_Mind",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Empty_Mind",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Empty_Mind",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D1%83%D1%81%D1%82%D0%BE%D0%B9-%D1%80%D0%B0%D0%B7%D1%83%D0%BC",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/empty-mind/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/empty-mind/",
+  "enDesc": "Exit your Stance. Draw 2 cards."
  },
  "cards:CARD.ENDLESS_AGONY": {
   "name": "Endless Agony",
   "ru": "Вечная агония",
   "desc": "Наносит 4 урона. Добавляет в руку свою копию, когда берётся. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Endless_Agony",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Endless_Agony",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Endless_Agony",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B2%D0%B5%D1%87%D0%BD%D0%B0%D1%8F-%D0%B0%D0%B3%D0%BE%D0%BD%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/endless-agony/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/endless-agony/",
+  "enDesc": "Whenever you draw this card, add a copy of it into your hand. Deal 4 damage. Exhaust."
  },
  "cards:CARD.ENLIGHTENMENT": {
   "name": "Enlightenment",
   "ru": "Просветление",
   "desc": "Уменьшает стоимость всех карт в руке до 1 в этом ходу.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Enlightenment",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Enlightenment",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Enlightenment",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D1%80%D0%BE%D1%81%D0%B2%D0%B5%D1%82%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/enlightenment/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/enlightenment/",
+  "enDesc": "Reduce the cost of all cards in your hand to 1 this turn."
  },
  "cards:CARD.ENTRENCH": {
   "name": "Entrench",
   "ru": "Окопаться",
   "desc": "Удваивает вашу Защиту.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Entrench",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Entrench",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Entrench",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BE%D0%BA%D0%BE%D0%BF%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/entrench/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/entrench/",
+  "enDesc": "Double your Block."
  },
  "cards:CARD.ENVENOM": {
   "name": "Envenom",
   "ru": "Покрыть ядом",
   "desc": "Накладывает на врага 1 Яда, когда Атака наносит урон по его ОЗ.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Envenom",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Envenom",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Envenom",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%BE%D0%BA%D1%80%D1%8B%D1%82%D1%8C-%D1%8F%D0%B4%D0%BE%D0%BC",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/envenom/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/envenom/",
+  "enDesc": "Whenever an Attack deals unblocked damage, apply 1 Poison."
  },
  "cards:CARD.ESCAPE_PLAN": {
   "name": "Escape Plan",
   "ru": "План побега",
   "desc": "Вы берёте 1 карту. Если вы берёте Навык, даёт 3 Защиты.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Escape_Plan",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Escape_Plan",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Escape_Plan",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%BB%D0%B0%D0%BD-%D0%BF%D0%BE%D0%B1%D0%B5%D0%B3%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/escape-plan/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/escape-plan/",
+  "enDesc": "Draw 1 card. If you draw a Skill, gain 3 Block."
  },
  "cards:CARD.ESTABLISHMENT": {
   "name": "Establishment",
   "ru": "Самообладание",
   "desc": "Снижает стоимость Оставленных в конце вашего хода карт на 1 в этом бою.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Establishment",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Establishment",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Establishment",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D0%B0%D0%BC%D0%BE%D0%BE%D0%B1%D0%BB%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/establishment/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/establishment/",
+  "enDesc": "Whenever a card is Retained, lower its cost by 1."
  },
  "cards:CARD.EVALUATE": {
   "name": "Evaluate",
   "ru": "Оценить",
   "desc": "Даёт 6 Защиты. Добавляет 1 карту Озарение в стопку добора.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Evaluate",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Evaluate",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Evaluate",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BE%D1%86%D0%B5%D0%BD%D0%B8%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/evaluate/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/evaluate/",
+  "enDesc": "Gain 6 Block. Shuffle an Insight into your draw pile."
  },
  "cards:CARD.EVISCERATE": {
   "name": "Eviscerate",
   "ru": "Потрошение",
-  "desc": "Дешевле на 1 за каждую сброшенную в этом ходу карту. Наносит 7 урона 3 раза.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Eviscerate",
+  "desc": "Дешевле на 1 ед. энергии за каждую сброшенную в этом ходу карту. Наносит 7 урона 3 раза.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Eviscerate",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Eviscerate",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%BE%D1%82%D1%80%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/eviscerate/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/eviscerate/",
+  "enDesc": "Costs 1 less Energy for each card discarded this turn. Deal 7 damage 3 times."
  },
  "cards:CARD.EVOLVE": {
   "name": "Evolve",
   "ru": "Эволюция",
   "desc": "Вы добираете 1 карту, когда берёте Статус.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Evolve",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Evolve",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Evolve",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%8D%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/evolve/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/evolve/",
+  "enDesc": "Whenever you draw a Status card, draw 1 card."
  },
  "cards:CARD.EXHUME": {
   "name": "Exhume",
   "ru": "Эксгумация",
   "desc": "Вы кладёте в руку выбранную Сожжённую карту. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Exhume",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Exhume",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Exhume",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%8D%D0%BA%D1%81%D0%B3%D1%83%D0%BC%D0%B0%D1%86%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/exhume/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/exhume/",
+  "enDesc": "Put a card from your Exhaust pile into your hand. Exhaust."
  },
  "cards:CARD.EXPERTISE": {
   "name": "Expertise",
   "ru": "Мастерство",
   "desc": "Вы берёте карты, пока не наберёте в руке 6.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Expertise",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Expertise",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Expertise",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%81%D1%82%D0%B2%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/expertise/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/expertise/",
+  "enDesc": "Draw cards until you have 6 in your hand."
  },
  "cards:CARD.FASTING2": {
   "name": "Fasting",
   "ru": "Пост",
-  "desc": "Даёт 3 Силы. Даёт 3 Ловкости. Вы теряете в начале каждого вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Fasting",
+  "desc": "Даёт 3 силы и 3 ловкости. В начале каждого хода вы получаете на 1 ед. энергии меньше.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Fasting",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Fasting",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%BE%D1%81%D1%82",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/fasting/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/fasting/",
+  "enDesc": "Gain 3 Strength. Gain 3 Dexterity. Gain 1 less Energy at the start of each turn."
  },
  "cards:CARD.FEARNOEVIL": {
   "name": "Fear No Evil",
   "ru": "Не убоись зла",
   "desc": "Наносит 8 урона. Перейти в Спокойствие, если выбранный враг собирается атаковать.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Fear_No_Evil",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Fear_No_Evil",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Fear_No_Evil",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BD%D0%B5-%D1%83%D0%B1%D0%BE%D0%B8%D1%81%D1%8C-%D0%B7%D0%BB%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/fear-no-evil/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/fear-no-evil/",
+  "enDesc": "Deal 8 damage. If the enemy intends to Attack, enter Calm."
  },
  "cards:CARD.FEED": {
   "name": "Feed",
   "ru": "Сожрать",
   "desc": "Наносит 10 урона. повышает Макс. ОЗ на 3, если Казнит врага. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Feed",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Feed",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Feed",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D0%BE%D0%B6%D1%80%D0%B0%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/feed/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/feed/",
+  "enDesc": "Deal 10 damage. If Fatal, raise your Max HP by 3. Exhaust."
  },
  "cards:CARD.FEEL_NO_PAIN": {
   "name": "Feel No Pain",
   "ru": "Забыть о боли",
   "desc": "Даёт 3 Защиты, когда Сжигается карта.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Feel_No_Pain",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Feel_No_Pain",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Feel_No_Pain",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B7%D0%B0%D0%B1%D1%8B%D1%82%D1%8C-%D0%BE-%D0%B1%D0%BE%D0%BB%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/feel-no-pain/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/feel-no-pain/",
+  "enDesc": "Whenever a card is Exhausted, gain 3 Block."
  },
  "cards:CARD.FIEND_FIRE": {
   "name": "Fiend Fire",
   "ru": "Адское пламя",
   "desc": "Сжигает все карты в руке. Наносит 7 урона за каждую. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Fiend_Fire",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Fiend_Fire",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Fiend_Fire",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B0%D0%B4%D1%81%D0%BA%D0%BE%D0%B5-%D0%BF%D0%BB%D0%B0%D0%BC%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/fiend-fire/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/fiend-fire/",
+  "enDesc": "Exhaust your hand. Deal 7 damage for each card Exhausted. Exhaust."
  },
  "cards:CARD.FINESSE": {
   "name": "Finesse",
   "ru": "Ловкость рук",
   "desc": "Даёт 2 Защиты. Вы берёте 1 карту.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Finesse",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Finesse",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Finesse",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BB%D0%BE%D0%B2%D0%BA%D0%BE%D1%81%D1%82%D1%8C-%D1%80%D1%83%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/finesse/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/finesse/",
+  "enDesc": "Gain 2 Block. Draw 1 card."
  },
  "cards:CARD.FINISHER": {
   "name": "Finisher",
   "ru": "Добивание",
   "desc": "Наносит по 6 урона за каждую разыгранную в этом ходу Атаку.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Finisher",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Finisher",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Finisher",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B4%D0%BE%D0%B1%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/finisher/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/finisher/",
+  "enDesc": "Deal 6 damage for each Attack played this turn."
  },
  "cards:CARD.FIRE_BREATHING": {
   "name": "Fire Breathing",
   "ru": "Огненное дыхание",
   "desc": "Наносит 6 урона ВСЕМ врагам, когда вы берёте Статус или Проклятье.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Fire_Breathing",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Fire_Breathing",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Fire_Breathing",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BE%D0%B3%D0%BD%D0%B5%D0%BD%D0%BD%D0%BE%D0%B5-%D0%B4%D1%8B%D1%85%D0%B0%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/fire-breathing/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/fire-breathing/",
+  "enDesc": "Whenever you draw a Status or Curse card, deal 6 damage to ALL enemies."
  },
  "cards:CARD.FISSION": {
   "name": "Fission",
   "ru": "Расщепление",
-  "desc": "Удаляет все Заряженные сферы. За каждую удалённую сферу, даёт и вы берёте 1 карт. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Fission",
+  "desc": "Убирает все заряженные сферы. За каждую убранную сферу вы получаете 1 ед. энергии и берёте 1 карту. Сжигается.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Fission",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Fission",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%80%D0%B0%D1%81%D1%89%D0%B5%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/fission/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/fission/",
+  "enDesc": "Remove all your Orbs. Gain 1 Energy and draw 1 card for each Orb removed. Exhaust."
  },
  "cards:CARD.FLAME_BARRIER": {
   "name": "Flame Barrier",
   "ru": "Огненный барьер",
   "desc": "Даёт 12 Защиты. Наносит врагу 4 урона в ответ на каждую атаку в этом ходу.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Flame_Barrier",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Flame_Barrier",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Flame_Barrier",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BE%D0%B3%D0%BD%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D0%B1%D0%B0%D1%80%D1%8C%D0%B5%D1%80",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/flame-barrier/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/flame-barrier/",
+  "enDesc": "Gain 12 Block. Whenever you are attacked this turn, deal 4 damage back."
  },
  "cards:CARD.FLASH_OF_STEEL": {
   "name": "Flash of Steel",
   "ru": "Отблеск стали",
   "desc": "Наносит 3 урона. Вы берёте 1 карту.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Flash_of_Steel",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Flash_of_Steel",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Flash_of_Steel",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BE%D1%82%D0%B1%D0%BB%D0%B5%D1%81%D0%BA-%D1%81%D1%82%D0%B0%D0%BB%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/flash-of-steel/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/flash-of-steel/",
+  "enDesc": "Deal 3 damage. Draw 1 card."
  },
  "cards:CARD.FLECHETTES": {
   "name": "Flechettes",
   "ru": "Дротики",
   "desc": "Наносит по 4 урона за каждый Навык в руке.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Flechettes",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Flechettes",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Flechettes",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B4%D1%80%D0%BE%D1%82%D0%B8%D0%BA%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/flechettes/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/flechettes/",
+  "enDesc": "Deal 4 damage for each Skill in your hand."
  },
  "cards:CARD.FLEX": {
   "name": "Flex",
   "ru": "Игра мышцами",
   "desc": "Даёт 2 Силы. Отнимает 2 Силы в конце вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Flex",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Flex",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Flex",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B8%D0%B3%D1%80%D0%B0-%D0%BC%D1%8B%D1%88%D1%86%D0%B0%D0%BC%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/flex/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/flex/",
+  "enDesc": "Gain 2 Strength. At the end of this turn, lose 2 Strength."
  },
  "cards:CARD.FLURRYOFBLOWS": {
   "name": "Flurry of Blows",
   "ru": "Натиск",
   "desc": "Наносит 4 урона. Возвращается в руку из Стопки сброса при смене Стойки.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Flurry_of_Blows",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Flurry_of_Blows",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Flurry_of_Blows",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BD%D0%B0%D1%82%D0%B8%D1%81%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/flurry-of-blows/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/flurry-of-blows/",
+  "enDesc": "Deal 4 damage. Whenever you change Stances, return this from the discard pile to your hand."
  },
  "cards:CARD.FLYINGSLEEVES": {
   "name": "Flying Sleeves",
   "ru": "Парящие рукава",
   "desc": "Оставляется. Наносит 4 урона дважды.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Flying_Sleeves",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Flying_Sleeves",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Flying_Sleeves",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%B0%D1%80%D1%8F%D1%89%D0%B8%D0%B5-%D1%80%D1%83%D0%BA%D0%B0%D0%B2%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/flying-sleeves/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/flying-sleeves/",
+  "enDesc": "Retain. Deal 4 damage twice."
  },
  "cards:CARD.FLYING_KNEE": {
   "name": "Flying Knee",
   "ru": "Коленом в лицо",
-  "desc": "Наносит 8 урона. Даёт в след. ходу.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Flying_Knee",
+  "desc": "Наносит 8 урона. Даёт 1 ед. энергии в след. ходу.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Flying_Knee",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Flying_Knee",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BA%D0%BE%D0%BB%D0%B5%D0%BD%D0%BE%D0%BC-%D0%B2-%D0%BB%D0%B8%D1%86%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/flying-knee/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/flying-knee/",
+  "enDesc": "Deal 8 damage. Next turn, gain 1 Energy."
  },
  "cards:CARD.FOLLOWUP": {
   "name": "Follow-Up",
   "ru": "Пинок вдогонку",
-  "desc": "Наносит 7 урона. Даёт , если последняя разыгранная карта в этом бою — Атака.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Follow_Up",
+  "desc": "Наносит 7 урона. Даёт 1 ед. энергии, если последняя разыгранная карта в этом бою — Атака.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Follow-Up",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Follow_Up",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%B8%D0%BD%D0%BE%D0%BA-%D0%B2%D0%B4%D0%BE%D0%B3%D0%BE%D0%BD%D0%BA%D1%83",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/follow-up/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/follow-up/",
+  "enDesc": "Deal 7 damage. If the previous card played was an Attack, gain 1 Energy."
  },
  "cards:CARD.FOOTWORK": {
   "name": "Footwork",
   "ru": "Грация",
   "desc": "Даёт 2 Ловкости.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Footwork",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Footwork",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Footwork",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/footwork/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/footwork/",
+  "enDesc": "Gain 2 Dexterity."
  },
  "cards:CARD.FORCE_FIELD": {
   "name": "Force Field",
   "ru": "Силовое поле",
-  "desc": "Стоит на 1 меньше за каждый разыгранный в этом бою Талант. Даёт 12 Защиты.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Force_Field",
+  "desc": "Стоит на 1 ед. энергии меньше за каждый разыгранный в этом бою Талант. Даёт 12 Защиты.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Force_Field",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Force_Field",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D0%B8%D0%BB%D0%BE%D0%B2%D0%BE%D0%B5-%D0%BF%D0%BE%D0%BB%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/force-field/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/force-field/",
+  "enDesc": "Costs 1 less Energy for each Power card played this combat. Gain 12 Block."
  },
  "cards:CARD.FOREIGNINFLUENCE": {
   "name": "Foreign Influence",
   "ru": "Внешние веяния",
   "desc": "Выберите 1 из 3 Атак случ. цвета и добавьте её в руку. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Foreign_Influence",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Foreign_Influence",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Foreign_Influence",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B2%D0%BD%D0%B5%D1%88%D0%BD%D0%B8%D0%B5-%D0%B2%D0%B5%D1%8F%D0%BD%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/foreign-influence/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/foreign-influence/",
+  "enDesc": "Choose 1 of 3 Attacks of any color to add to your hand. Exhaust."
  },
  "cards:CARD.FORETHOUGHT": {
   "name": "Forethought",
   "ru": "Замысел",
   "desc": "Вы кладёте карту из руки вниз стопки добора. Она стоит 0, пока не разыграна",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Forethought",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Forethought",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Forethought",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B7%D0%B0%D0%BC%D1%8B%D1%81%D0%B5%D0%BB",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/forethought/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/forethought/",
+  "enDesc": "Put a card from your hand to the bottom of your draw pile. It costs 0 until played."
  },
  "cards:CARD.FTL": {
   "name": "FTL",
   "ru": "Быстрее света",
   "desc": "Наносит 5 урона. Вы берёте 1 карту, если разыграли меньше 3 карт в этом ходу.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/FTL",
+  "wiki": "https://slaythespire.wiki.gg/wiki/FTL",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/FTL",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B1%D1%8B%D1%81%D1%82%D1%80%D0%B5%D0%B5-%D1%81%D0%B2%D0%B5%D1%82%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/ftl/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/ftl/",
+  "enDesc": "Deal 5 damage. If you have played less than 3 cards this turn, draw 1 card."
  },
  "cards:CARD.FUSION": {
   "name": "Fusion",
   "ru": "Слияние",
   "desc": "Заряжает 1 Сферу Плазмы.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Fusion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Fusion",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Fusion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D0%BB%D0%B8%D1%8F%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/fusion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/fusion/",
+  "enDesc": "Channel 1 Plasma."
  },
  "cards:CARD.GASH": {
   "name": "Claw",
   "ru": "Исполосовать",
   "desc": "Наносит 3 урона. Повышает урон всех карт Исполосовать на 2 в этом бою.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Claw",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Claw",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Claw",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D1%81%D0%BE%D0%B2%D0%B0%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/claw/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/claw/",
+  "enDesc": "Deal 3 damage. Increase the damage of ALL Claw cards by 2 this combat."
  },
  "cards:CARD.GENETIC_ALGORITHM": {
   "name": "Genetic Algorithm",
   "ru": "Геном",
   "desc": "Даёт 1 Защиты. Навсегда повышает даваемую этой картой Защиту на 2. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Genetic_Algorithm",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Genetic_Algorithm",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Genetic_Algorithm",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B3%D0%B5%D0%BD%D0%BE%D0%BC",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/genetic-algorithm/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/genetic-algorithm/",
+  "enDesc": "Gain 1 Block. Permanently increase this card's Block by 2. Exhaust."
  },
  "cards:CARD.GHOSTLY_ARMOR": {
   "name": "Ghostly Armor",
   "ru": "Призрачные латы",
   "desc": "Эфирная. Даёт 10 Защиты.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Ghostly_Armor",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Ghostly_Armor",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Ghostly_Armor",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D1%80%D0%B8%D0%B7%D1%80%D0%B0%D1%87%D0%BD%D1%8B%D0%B5-%D0%BB%D0%B0%D1%82%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/ghostly-armor/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/ghostly-armor/",
+  "enDesc": "Ethereal. Gain 10 Block."
  },
  "cards:CARD.GLACIER": {
   "name": "Glacier",
   "ru": "Ледник",
   "desc": "Даёт 7 Защиты. Заряжает 2 Сферы Льда.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Glacier",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Glacier",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Glacier",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/glacier/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/glacier/",
+  "enDesc": "Gain 7 Block. Channel 2 Frost."
  },
  "cards:CARD.GLASS_KNIFE": {
   "name": "Glass Knife",
   "ru": "Хрустальный нож",
   "desc": "Наносит 8 урона дважды. Урон, наносимый этой картой, снижается на 2 в этом бою.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Glass_Knife",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Glass_Knife",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Glass_Knife",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%85%D1%80%D1%83%D1%81%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BD%D0%BE%D0%B6",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/glass-knife/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/glass-knife/",
+  "enDesc": "Deal 8 damage twice. Decrease the damage of this card by 2 this combat."
  },
  "cards:CARD.GOOD_INSTINCTS": {
   "name": "Good Instincts",
   "ru": "Чуткие инстинкты",
   "desc": "Даёт 6 Защиты.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Good_Instincts",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Good_Instincts",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Good_Instincts",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%87%D1%83%D1%82%D0%BA%D0%B8%D0%B5-%D0%B8%D0%BD%D1%81%D1%82%D0%B8%D0%BD%D0%BA%D1%82%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/good-instincts/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/good-instincts/",
+  "enDesc": "Gain 6 Block."
  },
  "cards:CARD.GO_FOR_THE_EYES": {
   "name": "Go for the Eyes",
   "ru": "Целься в глаза",
   "desc": "Наносит 3 урона. Накладывает 1 Слабости, если враг намеревается атаковать.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Go_for_the_Eyes",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Go_for_the_Eyes",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Go_for_the_Eyes",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%86%D0%B5%D0%BB%D1%8C%D1%81%D1%8F-%D0%B2-%D0%B3%D0%BB%D0%B0%D0%B7%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/go-for-the-eyes/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/go-for-the-eyes/",
+  "enDesc": "Deal 3 damage. If the enemy intends to attack, apply 1 Weak."
  },
  "cards:CARD.GRAND_FINALE": {
   "name": "Grand Finale",
   "ru": "Кульминация",
   "desc": "Можно разыграть, только если стопка добора пуста. Наносит 50 урона ВСЕМ врагам.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Grand_Finale",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Grand_Finale",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Grand_Finale",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BA%D1%83%D0%BB%D1%8C%D0%BC%D0%B8%D0%BD%D0%B0%D1%86%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/grand-finale/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/grand-finale/",
+  "enDesc": "Can only be played if there are no cards in your draw pile. Deal 50 damage to ALL enemies."
  },
  "cards:CARD.HALT": {
   "name": "Halt",
   "ru": "Прервать",
   "desc": "Даёт 3 Защиты. Если вы в Гневе, даёт ещё 9 Защиты.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Halt",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Halt",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Halt",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D1%80%D0%B5%D1%80%D0%B2%D0%B0%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/halt/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/halt/",
+  "enDesc": "Gain 3 Block. If you are in Wrath, gain 9 additional Block."
  },
  "cards:CARD.HANDOFGREED": {
   "name": "Hand of Greed",
   "ru": "Алчущая длань",
   "desc": "Наносит 20 урона. Даёт 20 золота, если Казнит врага.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Hand_of_Greed",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Hand_of_Greed",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Hand_of_Greed",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B0%D0%BB%D1%87%D1%83%D1%89%D0%B0%D1%8F-%D0%B4%D0%BB%D0%B0%D0%BD%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/hand-of-greed/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/hand-of-greed/",
+  "enDesc": "Deal 20 damage. If Fatal, gain 20 Gold."
  },
  "cards:CARD.HAVOC": {
   "name": "Havoc",
   "ru": "Опустошение",
   "desc": "Вы разыгрываете карту с верха стопки добора и Сжигаете её.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Havoc",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Havoc",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Havoc",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BE%D0%BF%D1%83%D1%81%D1%82%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/havoc/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/havoc/",
+  "enDesc": "Play the top card of your draw pile and Exhaust it."
  },
  "cards:CARD.HEADBUTT": {
   "name": "Headbutt",
   "ru": "Таран",
   "desc": "Наносит 9 урона. Вы кладёте карту из стопки сброса на верх стопки добора.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Headbutt",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Headbutt",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Headbutt",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%82%D0%B0%D1%80%D0%B0%D0%BD",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/headbutt/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/headbutt/",
+  "enDesc": "Deal 9 damage. Put a card from your discard pile on top of your draw pile."
  },
  "cards:CARD.HEATSINKS": {
   "name": "Heatsinks",
   "ru": "Теплоотводы",
   "desc": "Вы берёте 1 карту, когда разыгрываете Талант.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Heatsinks",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Heatsinks",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Heatsinks",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%82%D0%B5%D0%BF%D0%BB%D0%BE%D0%BE%D1%82%D0%B2%D0%BE%D0%B4%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/heatsinks/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/heatsinks/",
+  "enDesc": "Whenever you play a Power card, draw 1 card."
  },
  "cards:CARD.HEAVY_BLADE": {
   "name": "Heavy Blade",
   "ru": "Увесистый клинок",
   "desc": "Наносит 14 урона. Сила влияет на эту карту 3 раза.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Heavy_Blade",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Heavy_Blade",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Heavy_Blade",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%83%D0%B2%D0%B5%D1%81%D0%B8%D1%81%D1%82%D1%8B%D0%B9-%D0%BA%D0%BB%D0%B8%D0%BD%D0%BE%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/heavy-blade/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/heavy-blade/",
+  "enDesc": "Deal 14 damage. Strength affects this card 3 times."
  },
  "cards:CARD.HEEL_HOOK": {
   "name": "Heel Hook",
   "ru": "Захват ноги",
-  "desc": "Наносит 5 урона. Если на врага наложена Слабость, то вы получаете и вы берёте 1 карту.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Heel_Hook",
+  "desc": "Наносит 5 урона. Если на врага наложена Слабость, то вы получаете 1 ед. энергии и вы берёте 1 карту.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Heel_Hook",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Heel_Hook",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B7%D0%B0%D1%85%D0%B2%D0%B0%D1%82-%D0%BD%D0%BE%D0%B3%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/heel-hook/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/heel-hook/",
+  "enDesc": "Deal 5 damage. If the enemy has Weak, gain 1 Energy and draw 1 card."
  },
  "cards:CARD.HELLO_WORLD": {
   "name": "Hello World",
   "ru": "Привет, мир",
   "desc": "Добавляет в руку случ. Обычную карту в начале каждого вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Hello_World",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Hello_World",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Hello_World",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D1%82-%D0%BC%D0%B8%D1%80",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/hello-world/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/hello-world/",
+  "enDesc": "At the start of your turn, add a random Common card into your hand."
  },
  "cards:CARD.HEMOKINESIS": {
   "name": "Hemokinesis",
   "ru": "Гемокинез",
   "desc": "Отнимает 2 ОЗ. Наносит 15 урона.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Hemokinesis",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Hemokinesis",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Hemokinesis",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B3%D0%B5%D0%BC%D0%BE%D0%BA%D0%B8%D0%BD%D0%B5%D0%B7",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/hemokinesis/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/hemokinesis/",
+  "enDesc": "Lose 2 HP. Deal 15 damage."
  },
  "cards:CARD.HOLOGRAM": {
   "name": "Hologram",
   "ru": "Голограмма",
   "desc": "Даёт 3 Защиты. Вы кладёте выбранную карту из стопки сброса в руку. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Hologram",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Hologram",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Hologram",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B3%D0%BE%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/hologram/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/hologram/",
+  "enDesc": "Gain 3 Block. Put a card from your discard pile into your hand. Exhaust."
  },
  "cards:CARD.HYPERBEAM": {
   "name": "Hyperbeam",
   "ru": "Гиперлуч",
   "desc": "Наносит 26 урона ВСЕМ врагам. Отнимает 3 Фокуса.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Hyperbeam",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Hyperbeam",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Hyperbeam",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B3%D0%B8%D0%BF%D0%B5%D1%80%D0%BB%D1%83%D1%87",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/hyperbeam/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/hyperbeam/",
+  "enDesc": "Deal 26 damage to ALL enemies. Lose 3 Focus."
  },
  "cards:CARD.IMMOLATE": {
   "name": "Immolate",
   "ru": "Жертвенный огонь",
   "desc": "Наносит 21 урона ВСЕМ врагам. Добавляет Ожог в стопку сброса.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Immolate",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Immolate",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Immolate",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B6%D0%B5%D1%80%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D0%BE%D0%B3%D0%BE%D0%BD%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/immolate/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/immolate/",
+  "enDesc": "Deal 21 damage to ALL enemies. Add a Burn into your discard pile."
  },
  "cards:CARD.IMPATIENCE": {
   "name": "Impatience",
   "ru": "Рвение",
   "desc": "Вы берёте 2 карты, если в вашей руке нет Атак.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Impatience",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Impatience",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Impatience",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%80%D0%B2%D0%B5%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/impatience/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/impatience/",
+  "enDesc": "If you have no Attacks in your hand, draw 2 cards."
  },
  "cards:CARD.IMPERVIOUS": {
   "name": "Impervious",
   "ru": "Непробиваемость",
   "desc": "Даёт 30 Защиты. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Impervious",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Impervious",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Impervious",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BD%D0%B5%D0%BF%D1%80%D0%BE%D0%B1%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D0%BE%D1%81%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/impervious/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/impervious/",
+  "enDesc": "Gain 30 Block. Exhaust."
  },
  "cards:CARD.INDIGNATION": {
   "name": "Indignation",
   "ru": "Выйти из себя",
   "desc": "Перейти в Гнев. Если вы в Гневе, накладывает 3 Уязвимости на ВСЕХ врагов.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Indignation",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Indignation",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Indignation",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B2%D1%8B%D0%B9%D1%82%D0%B8-%D0%B8%D0%B7-%D1%81%D0%B5%D0%B1%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/indignation/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/indignation/",
+  "enDesc": "If you are in Wrath, apply 3 Vulnerable to ALL enemies, otherwise enter Wrath."
  },
  "cards:CARD.INFERNAL_BLADE": {
   "name": "Infernal Blade",
   "ru": "Адский клинок",
   "desc": "Добавляет в руку случ. Атаку. В этом ходу она стоит 0. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Infernal_Blade",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Infernal_Blade",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Infernal_Blade",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B0%D0%B4%D1%81%D0%BA%D0%B8%D0%B9-%D0%BA%D0%BB%D0%B8%D0%BD%D0%BE%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/infernal-blade/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/infernal-blade/",
+  "enDesc": "Add a random Attack into your hand. It costs 0 this turn. Exhaust."
  },
  "cards:CARD.INFINITE_BLADES": {
   "name": "Infinite Blades",
   "ru": "Уйма клинков",
   "desc": "Добавляет в руку Заточку в начале каждого вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Infinite_Blades",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Infinite_Blades",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Infinite_Blades",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%83%D0%B9%D0%BC%D0%B0-%D0%BA%D0%BB%D0%B8%D0%BD%D0%BA%D0%BE%D0%B2",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/infinite-blades/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/infinite-blades/",
+  "enDesc": "At the start of your turn, add a Shiv into your hand."
  },
  "cards:CARD.INFLAME": {
   "name": "Inflame",
   "ru": "Воспламенение",
   "desc": "Даёт 2 Силы.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Inflame",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Inflame",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Inflame",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B2%D0%BE%D1%81%D0%BF%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/inflame/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/inflame/",
+  "enDesc": "Gain 2 Strength."
  },
  "cards:CARD.INNERPEACE": {
   "name": "Inner Peace",
   "ru": "Внутренний покой",
   "desc": "Перейти в Спокойствие. Если вы в Спокойствии, вы берёте 3 карты.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Inner_Peace",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Inner_Peace",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Inner_Peace",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%B9-%D0%BF%D0%BE%D0%BA%D0%BE%D0%B9",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/inner-peace/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/inner-peace/",
+  "enDesc": "If you are in Calm, draw 3 cards, otherwise enter Calm."
  },
  "cards:CARD.INTIMIDATE": {
   "name": "Intimidate",
   "ru": "Устрашение",
   "desc": "Накладывает 1 Слабости на ВСЕХ врагов. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Intimidate",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Intimidate",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Intimidate",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%83%D1%81%D1%82%D1%80%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/intimidate/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/intimidate/",
+  "enDesc": "Apply 1 Weak to ALL enemies. Exhaust."
  },
  "cards:CARD.IRON_WAVE": {
   "name": "Iron Wave",
   "ru": "Стальная волна",
   "desc": "Даёт 5 Защиты. Наносит 5 урона.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Iron_Wave",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Iron_Wave",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Iron_Wave",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%B2%D0%BE%D0%BB%D0%BD%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/iron-wave/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/iron-wave/",
+  "enDesc": "Gain 5 Block. Deal 5 damage."
  },
  "cards:CARD.JACK_OF_ALL_TRADES": {
   "name": "Jack of All Trades",
   "ru": "Мастер на все руки",
   "desc": "Добавляет в руку 1 случ. Бесцветную карту. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Jack_Of_All_Trades",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Jack_of_All_Trades",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Jack_Of_All_Trades",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80-%D0%BD%D0%B0-%D0%B2%D1%81%D0%B5-%D1%80%D1%83%D0%BA%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/jack-of-all-trades/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/jack-of-all-trades/",
+  "enDesc": "Add 1 random Colorless card into your hand. Exhaust."
  },
  "cards:CARD.JUDGEMENT": {
   "name": "Judgment",
   "ru": "Приговор",
   "desc": "Если ОЗ врага равно или меньше 30, снижает его ОЗ до 0.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Judgment",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Judgment",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Judgment",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D1%80%D0%B8%D0%B3%D0%BE%D0%B2%D0%BE%D1%80",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/judgment/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/judgment/",
+  "enDesc": "If the enemy has 30 or less HP, set their HP to 0."
  },
  "cards:CARD.JUGGERNAUT": {
   "name": "Juggernaut",
   "ru": "Джаггернаут",
   "desc": "Наносит 5 урона случ. врагу, когда вы получаете Защиту.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Juggernaut",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Juggernaut",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Juggernaut",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B4%D0%B6%D0%B0%D0%B3%D0%B3%D0%B5%D1%80%D0%BD%D0%B0%D1%83%D1%82",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/juggernaut/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/juggernaut/",
+  "enDesc": "Whenever you gain Block, deal 5 damage to a random enemy."
  },
  "cards:CARD.JUSTLUCKY": {
   "name": "Just Lucky",
   "ru": "Слепая удача",
   "desc": "Вы Предсказываете 1 карты. Даёт 2 Защиты. Наносит 3 урона.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Just_Lucky",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Just_Lucky",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Just_Lucky",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D0%BB%D0%B5%D0%BF%D0%B0%D1%8F-%D1%83%D0%B4%D0%B0%D1%87%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/just-lucky/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/just-lucky/",
+  "enDesc": "Scry 1. Gain 2 Block. Deal 3 damage."
  },
  "cards:CARD.LEAP": {
   "name": "Leap",
   "ru": "Прыжок",
   "desc": "Даёт 9 Защиты.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Leap",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Leap",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Leap",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D1%80%D1%8B%D0%B6%D0%BE%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/leap/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/leap/",
+  "enDesc": "Gain 9 Block."
  },
  "cards:CARD.LEG_SWEEP": {
   "name": "Leg Sweep",
   "ru": "Подсечка",
   "desc": "Накладывает 2 Слабости. Даёт 11 Защиты.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Leg_Sweep",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Leg_Sweep",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Leg_Sweep",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%BE%D0%B4%D1%81%D0%B5%D1%87%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/leg-sweep/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/leg-sweep/",
+  "enDesc": "Apply 2 Weak. Gain 11 Block."
  },
  "cards:CARD.LESSONLEARNED": {
   "name": "Lesson Learned",
   "ru": "Усвоенный урок",
   "desc": "Наносит 10 урона. Улучшает случайную карту в колоде, если Казнит врага. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Lesson_Learned",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Lesson_Learned",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Lesson_Learned",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%83%D1%81%D0%B2%D0%BE%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D1%83%D1%80%D0%BE%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/lesson-learned/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/lesson-learned/",
+  "enDesc": "Deal 10 damage. If Fatal, Upgrade a random card in your deck. Exhaust."
  },
  "cards:CARD.LIKEWATER": {
   "name": "Like Water",
   "ru": "Словно вода",
   "desc": "Если в конце вашего хода вы находитесь в Спокойствии, даёт 5 Защиты.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Like_Water",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Like_Water",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Like_Water",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D0%BB%D0%BE%D0%B2%D0%BD%D0%BE-%D0%B2%D0%BE%D0%B4%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/like-water/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/like-water/",
+  "enDesc": "At the end of your turn, if you are in Calm, gain 5 Block."
  },
  "cards:CARD.LIMIT_BREAK": {
   "name": "Limit Break",
   "ru": "Превзойти себя",
   "desc": "Удваивает вашу текущую Силу. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Limit_Break",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Limit_Break",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Limit_Break",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D1%80%D0%B5%D0%B2%D0%B7%D0%BE%D0%B9%D1%82%D0%B8-%D1%81%D0%B5%D0%B1%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/limit-break/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/limit-break/",
+  "enDesc": "Double your Strength. Exhaust."
  },
  "cards:CARD.LOCKON": {
   "name": "Bullseye",
   "ru": "В яблочко",
   "desc": "Наносит 8 урона. Накладывает 2 Захват цели.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Bullseye",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Bullseye",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Bullseye",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B2-%D1%8F%D0%B1%D0%BB%D0%BE%D1%87%D0%BA%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/bullseye/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/bullseye/",
+  "enDesc": "Deal 8 damage. Apply 2 Lock-On."
  },
  "cards:CARD.LOOP": {
   "name": "Loop",
   "ru": "Цикл",
   "desc": "Активирует пассивный эффект след. в очереди сферы в начале каждого вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Loop",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Loop",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Loop",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%86%D0%B8%D0%BA%D0%BB",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/loop/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/loop/",
+  "enDesc": "At the start of your turn, trigger the passive ability of your next Orb 1 time."
  },
  "cards:CARD.MACHINE_LEARNING": {
   "name": "Machine Learning",
   "ru": "Машинное обучение",
   "desc": "Вы берёте 1 доп. карту в начале каждого вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Machine_Learning",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Machine_Learning",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Machine_Learning",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%BD%D0%BE%D0%B5-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/machine-learning/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/machine-learning/",
+  "enDesc": "At the start of your turn, draw 1 additional card."
  },
  "cards:CARD.MADNESS": {
   "name": "Madness",
   "ru": "Безумие",
   "desc": "Уменьшает стоимость случ. карты в руке до 0 до конца боя. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Madness",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Madness",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Madness",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B1%D0%B5%D0%B7%D1%83%D0%BC%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/madness/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/madness/",
+  "enDesc": "Reduce the cost of a random card in your hand to 0 this combat. Exhaust."
  },
  "cards:CARD.MAGNETISM": {
   "name": "Magnetism",
   "ru": "Притяжение",
   "desc": "Добавляет в руку случ. Бесцветную карту в начале каждого вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Magnetism",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Magnetism",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Magnetism",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D1%80%D0%B8%D1%82%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/magnetism/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/magnetism/",
+  "enDesc": "At the start of your turn, add a random Colorless card into your hand."
  },
  "cards:CARD.MALAISE": {
   "name": "Malaise",
   "ru": "Хворь",
-  "desc": "Тратит всю . Враг теряет X Силы. Накладывает X Слабости. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Malaise",
+  "desc": "Тратит всю энергию. Враг теряет X Силы. Накладывает X Слабости. Сжигается.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Malaise",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Malaise",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%85%D0%B2%D0%BE%D1%80%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/malaise/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/malaise/",
+  "enDesc": "Enemy loses X Strength. Apply X Weak. Exhaust."
  },
  "cards:CARD.MASTERFUL_STAB": {
   "name": "Masterful Stab",
   "ru": "Искусный выпад",
-  "desc": "Стоит на 1 больше после каждой потери вами ОЗ в этом бою. Наносит 12 урона.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Masterful_Stab",
+  "desc": "Стоит на 1 ед. энергии больше после каждой потери вами ОЗ в этом бою. Наносит 12 урона.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Masterful_Stab",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Masterful_Stab",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B8%D1%81%D0%BA%D1%83%D1%81%D0%BD%D1%8B%D0%B9-%D0%B2%D1%8B%D0%BF%D0%B0%D0%B4",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/masterful-stab/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/masterful-stab/",
+  "enDesc": "Costs 1 additional Energy for each time you lose HP this combat. Deal 12 damage."
  },
  "cards:CARD.MASTERREALITY": {
   "name": "Master Reality",
   "ru": "Подчинить реальность",
   "desc": "Добавленные карты автоматически Улучшаются.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Master_Reality",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Master_Reality",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Master_Reality",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%BE%D0%B4%D1%87%D0%B8%D0%BD%D0%B8%D1%82%D1%8C-%D1%80%D0%B5%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/master-reality/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/master-reality/",
+  "enDesc": "Whenever a card is created during combat, Upgrade it."
  },
  "cards:CARD.MASTER_OF_STRATEGY": {
   "name": "Master of Strategy",
   "ru": "Гений тактики",
   "desc": "Вы берёте 3 карты. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Master_Of_Strategy",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Master_of_Strategy",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Master_Of_Strategy",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B3%D0%B5%D0%BD%D0%B8%D0%B9-%D1%82%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/master-of-strategy/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/master-of-strategy/",
+  "enDesc": "Draw 3 cards. Exhaust."
  },
  "cards:CARD.MAYHEM": {
   "name": "Mayhem",
   "ru": "Беспредел",
   "desc": "Вы разыгрываете карту с верха стопки добора в начале каждого вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Mayhem",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Mayhem",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Mayhem",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B1%D0%B5%D1%81%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/mayhem/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/mayhem/",
+  "enDesc": "At the start of your turn, play the top card of your draw pile."
  },
  "cards:CARD.MEDITATE": {
   "name": "Meditate",
   "ru": "Медитировать",
   "desc": "Положите карту из стопки сброса в руку и Оставьте её. Перейти в Спокойствие. Завершает ваш ход.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Meditate",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Meditate",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Meditate",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BC%D0%B5%D0%B4%D0%B8%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/meditate/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/meditate/",
+  "enDesc": "Put a card from your discard pile into your hand and Retain it. Enter Calm. End your turn."
  },
  "cards:CARD.MELTER": {
   "name": "Melter",
   "ru": "Расплавить",
   "desc": "Сбивает всю Защиту врага. Наносит 10 урона.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Melter",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Melter",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Melter",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%80%D0%B0%D1%81%D0%BF%D0%BB%D0%B0%D0%B2%D0%B8%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/melter/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/melter/",
+  "enDesc": "Remove all Block from the enemy. Deal 10 damage."
  },
  "cards:CARD.MENTALFORTRESS": {
   "name": "Mental Fortress",
   "ru": "Непоколебимость",
   "desc": "Даёт 4 Защиты при смене Стойки.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Mental_Fortress",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Mental_Fortress",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Mental_Fortress",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BD%D0%B5%D0%BF%D0%BE%D0%BA%D0%BE%D0%BB%D0%B5%D0%B1%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/mental-fortress/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/mental-fortress/",
+  "enDesc": "Whenever you switch Stances, gain 4 Block."
  },
  "cards:CARD.METALLICIZE": {
   "name": "Metallicize",
   "ru": "Металлизация",
   "desc": "Даёт 3 Защиты в конце каждого вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Metallicize",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Metallicize",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Metallicize",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/metallicize/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/metallicize/",
+  "enDesc": "At the end of your turn, gain 3 Block."
  },
  "cards:CARD.METAMORPHOSIS": {
   "name": "Metamorphosis",
   "ru": "Метаморфоз",
   "desc": "Добавляет 3 случ. Атак в стопку добора. Они стоят 0 в этом бою. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Metamorphosis",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Metamorphosis",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Metamorphosis",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BC%D0%B5%D1%82%D0%B0%D0%BC%D0%BE%D1%80%D1%84%D0%BE%D0%B7",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/metamorphosis/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/metamorphosis/",
+  "enDesc": "Shuffle 3 random Attacks into your draw pile. They cost 0 this combat. Exhaust."
  },
  "cards:CARD.METEOR_STRIKE": {
   "name": "Meteor Strike",
   "ru": "Метеоритный удар",
   "desc": "Наносит 24 урона. Заряжает 3 Сферы Плазмы.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Meteor_Strike",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Meteor_Strike",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Meteor_Strike",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BC%D0%B5%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%82%D0%BD%D1%8B%D0%B9-%D1%83%D0%B4%D0%B0%D1%80",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/meteor-strike/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/meteor-strike/",
+  "enDesc": "Deal 24 damage. Channel 3 Plasma."
  },
  "cards:CARD.MIND_BLAST": {
   "name": "Mind Blast",
   "ru": "Ментальный взрыв",
   "desc": "Начальная. Наносит урон, равный количеству карт в стопке добора.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Mind_Blast",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Mind_Blast",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Mind_Blast",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%B2%D0%B7%D1%80%D1%8B%D0%B2",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/mind-blast/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/mind-blast/",
+  "enDesc": "Innate. Deal damage equal to the number of cards in your draw pile."
  },
  "cards:CARD.MULTI_CAST": {
   "name": "Multi-Cast",
   "ru": "Цепная реакция",
   "desc": "Разряжает след. в очереди сферу X раз.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Multi_Cast",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Multi-Cast",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Multi_Cast",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%86%D0%B5%D0%BF%D0%BD%D0%B0%D1%8F-%D1%80%D0%B5%D0%B0%D0%BA%D1%86%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/multi-cast/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/multi-cast/",
+  "enDesc": "Evoke your next Orb X times."
  },
  "cards:CARD.NIGHT_TERROR": {
   "name": "Nightmare",
   "ru": "Кошмар",
   "desc": "Выберите карту в руке. Добавляет в руку 3 её копии в след. ходу. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Nightmare",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Nightmare",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Nightmare",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BA%D0%BE%D1%88%D0%BC%D0%B0%D1%80",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/nightmare/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/nightmare/",
+  "enDesc": "Choose a card. Next turn, add 3 copies of that card into your hand. Exhaust."
  },
  "cards:CARD.NIRVANA": {
   "name": "Nirvana",
   "ru": "Нирвана",
   "desc": "Даёт 3 Защиты, когда вы Предсказываете.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Nirvana",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Nirvana",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Nirvana",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BD%D0%B8%D1%80%D0%B2%D0%B0%D0%BD%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/nirvana/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/nirvana/",
+  "enDesc": "Whenever you Scry, gain 3 Block."
  },
  "cards:CARD.NOXIOUS_FUMES": {
   "name": "Noxious Fumes",
   "ru": "Едкие испарения",
   "desc": "Накладывает 2 Яда на ВСЕХ врагов в начале каждого вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Noxious_Fumes",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Noxious_Fumes",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Noxious_Fumes",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B5%D0%B4%D0%BA%D0%B8%D0%B5-%D0%B8%D1%81%D0%BF%D0%B0%D1%80%D0%B5%D0%BD%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/noxious-fumes/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/noxious-fumes/",
+  "enDesc": "At the start of your turn, apply 2 Poison to ALL enemies."
  },
  "cards:CARD.OFFERING": {
   "name": "Offering",
   "ru": "Подношение",
-  "desc": "Отнимает 6 О3 и даёт . Вы берёте 3 карты. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Offering",
+  "desc": "Отнимает 6 ОЗ и даёт 2 ед. энергии. Вы берёте 3 карты. Сжигается.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Offering",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Offering",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%BE%D0%B4%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/offering/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/offering/",
+  "enDesc": "Lose 6 HP. Gain 2 Energy. Draw 3 cards. Exhaust."
  },
  "cards:CARD.OMNISCIENCE": {
   "name": "Omniscience",
   "ru": "Всеведение",
   "desc": "Выберите карту в стопке добора. Разыграйте её дважды, а затем Сожгите. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Omniscience",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Omniscience",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Omniscience",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B2%D1%81%D0%B5%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/omniscience/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/omniscience/",
+  "enDesc": "Choose a card in your draw pile. Play the chosen card twice and Exhaust it. Exhaust."
  },
  "cards:CARD.OUTMANEUVER": {
   "name": "Outmaneuver",
   "ru": "Перехитрить",
-  "desc": "Даёт в вашем след. ходу.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Outmaneuver",
+  "desc": "Даёт 2 ед. энергии в вашем след. ходу.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Outmaneuver",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Outmaneuver",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%B5%D1%80%D0%B5%D1%85%D0%B8%D1%82%D1%80%D0%B8%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/outmaneuver/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/outmaneuver/",
+  "enDesc": "Next turn, gain 2 Energy."
  },
  "cards:CARD.PANACEA": {
   "name": "Panacea",
   "ru": "Панацея",
   "desc": "Даёт 1 Артефакта. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Panacea",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Panacea",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Panacea",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%B0%D0%BD%D0%B0%D1%86%D0%B5%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/panacea/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/panacea/",
+  "enDesc": "Gain 1 Artifact. Exhaust."
  },
  "cards:CARD.PANACHE": {
   "name": "Panache",
   "ru": "Харизма",
   "desc": "Наносит 10 урона ВСЕМ врагам, когда вы разыгрываете 5 карт в одном ходу.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Panache",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Panache",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Panache",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%85%D0%B0%D1%80%D0%B8%D0%B7%D0%BC%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/panache/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/panache/",
+  "enDesc": "Every time you play 5 cards in a single turn, deal 10 damage to ALL enemies."
  },
  "cards:CARD.PANICBUTTON": {
   "name": "Panic Button",
   "ru": "Тревожная кнопка",
   "desc": "Даёт 30 Защиты. Вы не можете получать Защиту от карт 2 хода. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Panic_Button",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Panic_Button",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Panic_Button",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%82%D1%80%D0%B5%D0%B2%D0%BE%D0%B6%D0%BD%D0%B0%D1%8F-%D0%BA%D0%BD%D0%BE%D0%BF%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/panic-button/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/panic-button/",
+  "enDesc": "Gain 30 Block. You cannot gain Block from cards for 2 turns. Exhaust."
  },
  "cards:CARD.PATHTOVICTORY": {
   "name": "Pressure Points",
   "ru": "Болевые точки",
   "desc": "Накладывает 8 Метки. ВСЕ враги теряют ОЗ равное кол-ву Меток на них.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Pressure_Points",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Pressure_Points",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Pressure_Points",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B1%D0%BE%D0%BB%D0%B5%D0%B2%D1%8B%D0%B5-%D1%82%D0%BE%D1%87%D0%BA%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/pressure-points/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/pressure-points/",
+  "enDesc": "Apply 8 Mark. ALL enemies lose HP equal to their Mark."
  },
  "cards:CARD.PERFECTED_STRIKE": {
   "name": "Perfected Strike",
   "ru": "Отточенный удар",
   "desc": "Наносит 6 урона. Наносит по 2 доп. урона за КАЖДУЮ карту в колоде, содержащую «Удар» в названии.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Perfected_Strike",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Perfected_Strike",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Perfected_Strike",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BE%D1%82%D1%82%D0%BE%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D1%83%D0%B4%D0%B0%D1%80",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/perfected-strike/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/perfected-strike/",
+  "enDesc": "Deal 6 damage. Deals 2 additional damage for ALL your cards containing \"Strike\"."
  },
  "cards:CARD.PERSEVERANCE": {
   "name": "Perseverance",
   "ru": "Стойкость",
   "desc": "Оставляется. Даёт 5 Защиты и повышает это кол-во на 2 в этом бою, когда Оставляется.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Perseverance",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Perseverance",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Perseverance",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D1%82%D0%BE%D0%B9%D0%BA%D0%BE%D1%81%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/perseverance/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/perseverance/",
+  "enDesc": "Retain. Gain 5 Block. Whenever this card is Retained, increase its Block by 2."
  },
  "cards:CARD.PHANTASMAL_KILLER": {
   "name": "Phantasmal Killer",
   "ru": "Фантом-убийца",
   "desc": "Удваивает урон ваших Атак в следующем ходу.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Phantasmal_Killer",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Phantasmal_Killer",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Phantasmal_Killer",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%84%D0%B0%D0%BD%D1%82%D0%BE%D0%BC-%D1%83%D0%B1%D0%B8%D0%B9%D1%86%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/phantasmal-killer/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/phantasmal-killer/",
+  "enDesc": "Next turn, your Attacks deal double damage."
  },
  "cards:CARD.PIERCINGWAIL": {
   "name": "Piercing Wail",
   "ru": "Оглушающий крик",
   "desc": "ВСЕ враги теряют 6 Силы до конца своего хода. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Piercing_Wail",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Piercing_Wail",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Piercing_Wail",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BE%D0%B3%D0%BB%D1%83%D1%88%D0%B0%D1%8E%D1%89%D0%B8%D0%B9-%D0%BA%D1%80%D0%B8%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/piercing-wail/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/piercing-wail/",
+  "enDesc": "ALL enemies lose 6 Strength this turn. Exhaust."
  },
  "cards:CARD.POISONED_STAB": {
   "name": "Poisoned Stab",
   "ru": "Отравленный нож",
   "desc": "Наносит 6 урона. Накладывает 3 Яда.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Poisoned_Stab",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Poisoned_Stab",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Poisoned_Stab",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BE%D1%82%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D0%BD%D0%BE%D0%B6",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/poisoned-stab/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/poisoned-stab/",
+  "enDesc": "Deal 6 damage. Apply 3 Poison."
  },
  "cards:CARD.POMMEL_STRIKE": {
   "name": "Pommel Strike",
   "ru": "Удар эфесом",
   "desc": "Наносит 9 урона. Вы берёте 1 карту.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Pommel_Strike",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Pommel_Strike",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Pommel_Strike",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%83%D0%B4%D0%B0%D1%80-%D1%8D%D1%84%D0%B5%D1%81%D0%BE%D0%BC",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/pommel-strike/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/pommel-strike/",
+  "enDesc": "Deal 9 damage. Draw 1 card."
  },
  "cards:CARD.POWER_THROUGH": {
   "name": "Power Through",
   "ru": "Стиснуть зубы",
   "desc": "Добавляет в руку 2 Раны. Даёт 15 Защиты.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Power_Through",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Power_Through",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Power_Through",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D1%82%D0%B8%D1%81%D0%BD%D1%83%D1%82%D1%8C-%D0%B7%D1%83%D0%B1%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/power-through/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/power-through/",
+  "enDesc": "Add 2 Wounds into your hand. Gain 15 Block."
  },
  "cards:CARD.PRAY": {
   "name": "Pray",
   "ru": "Молиться",
   "desc": "Даёт 3 Мантры. Добавляет карту Озарение в стопку добора.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Pray",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Pray",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Pray",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BC%D0%BE%D0%BB%D0%B8%D1%82%D1%8C%D1%81%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/pray/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/pray/",
+  "enDesc": "Gain 3 Mantra. Shuffle an Insight into your draw pile."
  },
  "cards:CARD.PREDATOR": {
   "name": "Predator",
   "ru": "Хищник",
   "desc": "Наносит 15 урона. В след. ходу вы возьмёте на 2 карты больше.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Predator",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Predator",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Predator",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%85%D0%B8%D1%89%D0%BD%D0%B8%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/predator/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/predator/",
+  "enDesc": "Deal 15 damage. Next turn, draw 2 additional cards."
  },
  "cards:CARD.PREPARED": {
   "name": "Prepared",
   "ru": "Всё схвачено",
   "desc": "Вы берёте 1 карту, затем сбрасываете 1 карту.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Prepared",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Prepared",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Prepared",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B2%D1%81%D1%91-%D1%81%D1%85%D0%B2%D0%B0%D1%87%D0%B5%D0%BD%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/prepared/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/prepared/",
+  "enDesc": "Draw 1 card. Discard 1 card."
  },
  "cards:CARD.PROSTRATE": {
   "name": "Prostrate",
   "ru": "Склониться",
   "desc": "Даёт 2 Мантры. Даёт 4 Защиты.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Prostrate",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Prostrate",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Prostrate",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D0%BA%D0%BB%D0%BE%D0%BD%D0%B8%D1%82%D1%8C%D1%81%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/prostrate/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/prostrate/",
+  "enDesc": "Gain 2 Mantra. Gain 4 Block."
  },
  "cards:CARD.PROTECT": {
   "name": "Protect",
   "ru": "Защититься",
   "desc": "Оставляется. Даёт 12 Защиты.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Protect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Protect",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Protect",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B8%D1%82%D1%8C%D1%81%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/protect/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/protect/",
+  "enDesc": "Retain. Gain 12 Block."
  },
  "cards:CARD.PUMMEL": {
   "name": "Pummel",
   "ru": "Избиение",
   "desc": "Наносит 2 урона 4 раза. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Pummel",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Pummel",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Pummel",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B8%D0%B7%D0%B1%D0%B8%D0%B5%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/pummel/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/pummel/",
+  "enDesc": "Deal 2 damage 4 times. Exhaust."
  },
  "cards:CARD.PURITY": {
   "name": "Purity",
   "ru": "Очищение",
   "desc": "Сжигает до 3 выбранных в руке карт. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Purity",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Purity",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Purity",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BE%D1%87%D0%B8%D1%89%D0%B5%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/purity/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/purity/",
+  "enDesc": "Exhaust up to 3 cards in your hand. Exhaust."
  },
  "cards:CARD.QUICK_SLASH": {
   "name": "Quick Slash",
   "ru": "Резкий замах",
   "desc": "Наносит 8 урона. Вы берёте 1 карту.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Quick_Slash",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Quick_Slash",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Quick_Slash",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%80%D0%B5%D0%B7%D0%BA%D0%B8%D0%B9-%D0%B7%D0%B0%D0%BC%D0%B0%D1%85",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/quick-slash/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/quick-slash/",
+  "enDesc": "Deal 8 damage. Draw 1 card."
  },
  "cards:CARD.RAGE": {
   "name": "Rage",
   "ru": "Ярость",
   "desc": "Даёт 3 Защиты, когда вы разыгрываете Атаки в этом ходу.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Rage",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Rage",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Rage",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%8F%D1%80%D0%BE%D1%81%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/rage/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/rage/",
+  "enDesc": "Whenever you play an Attack this turn, gain 3 Block."
  },
  "cards:CARD.RAGNAROK": {
   "name": "Ragnarok",
   "ru": "Рагнарёк",
   "desc": "Наносит 5 урона случ. врагу 5 раз.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Ragnarok",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Ragnarok",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Ragnarok",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%80%D0%B0%D0%B3%D0%BD%D0%B0%D1%80%D1%91%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/ragnarok/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/ragnarok/",
+  "enDesc": "Deal 5 damage to a random enemy 5 times."
  },
  "cards:CARD.RAINBOW": {
   "name": "Rainbow",
   "ru": "Радуга",
   "desc": "Заряжает 1 Сферу Молнии, 1 Сферу Льда и 1 Сферу Тьмы. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Rainbow",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Rainbow",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Rainbow",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%80%D0%B0%D0%B4%D1%83%D0%B3%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/rainbow/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/rainbow/",
+  "enDesc": "Channel 1 Lightning. Channel 1 Frost. Channel 1 Dark. Exhaust."
  },
  "cards:CARD.RAMPAGE": {
   "name": "Rampage",
   "ru": "Раж",
   "desc": "Наносит 8 урона. Урон, наносимый этой картой, повышается на 5 в этом бою.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Rampage",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Rampage",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Rampage",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%80%D0%B0%D0%B6",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/rampage/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/rampage/",
+  "enDesc": "Deal 8 damage. Increase this card's damage by 5 this combat."
  },
  "cards:CARD.REACHHEAVEN": {
   "name": "Reach Heaven",
   "ru": "Достичь небес",
   "desc": "Наносит 10 урона. Добавляет карту Путём насилия в стопку добора.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Reach_Heaven",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Reach_Heaven",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Reach_Heaven",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B4%D0%BE%D1%81%D1%82%D0%B8%D1%87%D1%8C-%D0%BD%D0%B5%D0%B1%D0%B5%D1%81",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/reach-heaven/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/reach-heaven/",
+  "enDesc": "Deal 10 damage. Shuffle a Through Violence into your draw pile."
  },
  "cards:CARD.REAPER": {
   "name": "Reaper",
   "ru": "Жнец",
   "desc": "Наносит 4 урона ВСЕМ врагам. Восполняет ОЗ за весь урон по ОЗ врагов. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Reaper",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Reaper",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Reaper",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B6%D0%BD%D0%B5%D1%86",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/reaper/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/reaper/",
+  "enDesc": "Deal 4 damage to ALL enemies. Heal HP equal to unblocked damage. Exhaust."
  },
  "cards:CARD.REBOOT": {
   "name": "Reboot",
   "ru": "Перезагрузка",
   "desc": "Вы перетасовываете ВСЕ свои карты в стопку добора. Вы берёте 4 карт. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Reboot",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Reboot",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Reboot",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%B5%D1%80%D0%B5%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/reboot/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/reboot/",
+  "enDesc": "Shuffle ALL your cards into your draw pile. Draw 4 cards. Exhaust."
  },
  "cards:CARD.REBOUND": {
   "name": "Rebound",
   "ru": "Рикошет",
   "desc": "Наносит 9 урона. Вы кладёте след. разыгранную в этом ходу карту на верх стопки добора.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Rebound",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Rebound",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Rebound",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%80%D0%B8%D0%BA%D0%BE%D1%88%D0%B5%D1%82",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/rebound/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/rebound/",
+  "enDesc": "Deal 9 damage. Put the next card you play this turn on top of your draw pile."
  },
  "cards:CARD.RECKLESS_CHARGE": {
   "name": "Reckless Charge",
   "ru": "Рывок в пекло",
   "desc": "Наносит 7 урона. Добавляет Головокружение в стопку добора.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Reckless_Charge",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Reckless_Charge",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Reckless_Charge",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%80%D1%8B%D0%B2%D0%BE%D0%BA-%D0%B2-%D0%BF%D0%B5%D0%BA%D0%BB%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/reckless-charge/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/reckless-charge/",
+  "enDesc": "Deal 7 damage. Shuffle a Dazed into your draw pile."
  },
  "cards:CARD.RECYCLE": {
   "name": "Recycle",
   "ru": "Утилизация",
-  "desc": "Сжигает выбранную карту. Даёт , равную её цене.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Recycle",
+  "desc": "Сжигает карту. Вы получаете столько энергии, сколько она стоит.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Recycle",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Recycle",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%83%D1%82%D0%B8%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/recycle/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/recycle/",
+  "enDesc": "Exhaust a card. Gain Energy equal to its cost."
  },
  "cards:CARD.REDO": {
   "name": "Recursion",
   "ru": "Рекурсия",
   "desc": "Разряжает след. в очереди сферу. Заряжает только что Разряженную сферу.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Recursion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Recursion",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Recursion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%80%D0%B5%D0%BA%D1%83%D1%80%D1%81%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/recursion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/recursion/",
+  "enDesc": "Evoke your next Orb. Channel the Orb that was just Evoked."
  },
  "cards:CARD.REFLEX": {
   "name": "Reflex",
   "ru": "Рефлекс",
   "desc": "Неиграбельная. Вы берёте 2 карты, когда эта карта сбрасывается.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Reflex",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Reflex",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Reflex",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%80%D0%B5%D1%84%D0%BB%D0%B5%D0%BA%D1%81",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/reflex/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/reflex/",
+  "enDesc": "Unplayable. If this card is discarded from your hand, draw 2 cards."
  },
  "cards:CARD.REINFORCED_BODY": {
   "name": "Reinforced Body",
   "ru": "Укрепить корпус",
   "desc": "Даёт 7 Защиты X раз.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Reinforced_Body",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Reinforced_Body",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Reinforced_Body",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%83%D0%BA%D1%80%D0%B5%D0%BF%D0%B8%D1%82%D1%8C-%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/reinforced-body/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/reinforced-body/",
+  "enDesc": "Gain 7 Block X times."
  },
  "cards:CARD.REPROGRAM": {
   "name": "Reprogram",
   "ru": "Программирование",
   "desc": "Отнимает 1 Фокуса. Даёт 1 Силы. Даёт 1 Ловкости.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Reprogram",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Reprogram",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Reprogram",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/reprogram/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/reprogram/",
+  "enDesc": "Lose 1 Focus. Gain 1 Strength. Gain 1 Dexterity."
  },
  "cards:CARD.RIDDLE_WITH_HOLES": {
   "name": "Riddle with Holes",
   "ru": "Изрешетить",
   "desc": "Наносит 3 урона 5 раз.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Riddle_With_Holes",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Riddle_with_Holes",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Riddle_With_Holes",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B8%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/riddle-with-holes/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/riddle-with-holes/",
+  "enDesc": "Deal 3 damage 5 times."
  },
  "cards:CARD.RIP_AND_TEAR": {
   "name": "Rip and Tear",
   "ru": "Рвать и терзать",
   "desc": "Наносит 7 урона случ. врагу дважды.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Rip_and_Tear",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Rip_and_Tear",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Rip_and_Tear",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%80%D0%B2%D0%B0%D1%82%D1%8C-%D0%B8-%D1%82%D0%B5%D1%80%D0%B7%D0%B0%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/rip-and-tear/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/rip-and-tear/",
+  "enDesc": "Deal 7 damage to a random enemy twice."
  },
  "cards:CARD.RUPTURE": {
   "name": "Rupture",
   "ru": "Разрыв",
   "desc": "Даёт 1 Силы, когда вы теряете ОЗ из-за карт.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Rupture",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Rupture",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Rupture",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%80%D0%B0%D0%B7%D1%80%D1%8B%D0%B2",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/rupture/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/rupture/",
+  "enDesc": "Whenever you lose HP from a card, gain 1 Strength."
  },
  "cards:CARD.SADISTIC_NATURE": {
   "name": "Sadistic Nature",
   "ru": "Садистская натура",
   "desc": "Враг получает 5 урона, когда вы накладываете на него отриц. эффект.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Sadistic_Nature",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Sadistic_Nature",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Sadistic_Nature",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D0%B0%D0%B4%D0%B8%D1%81%D1%82%D1%81%D0%BA%D0%B0%D1%8F-%D0%BD%D0%B0%D1%82%D1%83%D1%80%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/sadistic-nature/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/sadistic-nature/",
+  "enDesc": "Whenever you apply a debuff to an enemy, they take 5 damage."
  },
  "cards:CARD.SANCTITY": {
   "name": "Sanctity",
   "ru": "Святость",
   "desc": "Даёт 6 Защиты. Вы берёте 2 карты, если последняя разыгранная в бою карта — Навык.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Sanctity",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Sanctity",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Sanctity",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D0%B2%D1%8F%D1%82%D0%BE%D1%81%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/sanctity/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/sanctity/",
+  "enDesc": "Gain 6 Block. If the last card played this combat was a Skill, draw 2 cards."
  },
  "cards:CARD.SANDSOFTIME": {
   "name": "Sands of Time",
   "ru": "Пески времени",
   "desc": "Оставляется. Наносит 20 урона. Снижает свою стоимость в этом бою на 1, когда Оставляется.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Sands_of_Time",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Sands_of_Time",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Sands_of_Time",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%B5%D1%81%D0%BA%D0%B8-%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/sands-of-time/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/sands-of-time/",
+  "enDesc": "Retain. Deal 20 damage. When Retained, lower its cost by 1 this combat."
  },
  "cards:CARD.SASHWHIP": {
   "name": "Sash Whip",
   "ru": "Хлестнуть поясом",
   "desc": "Наносит 8 урона. Накладывает 1 Слабости, если последняя разыгранная в бою карта — Атака.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Sash_Whip",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Sash_Whip",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Sash_Whip",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%85%D0%BB%D0%B5%D1%81%D1%82%D0%BD%D1%83%D1%82%D1%8C-%D0%BF%D0%BE%D1%8F%D1%81%D0%BE%D0%BC",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/sash-whip/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/sash-whip/",
+  "enDesc": "Deal 8 damage. If the last card played this combat was an Attack, apply 1 Weak."
  },
  "cards:CARD.SCRAPE": {
   "name": "Scrape",
   "ru": "Ободрать",
   "desc": "Наносит 7 урона. Вы берёте 4 карты, сбрасывая те из них, цена которых больше 0.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Scrape",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Scrape",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Scrape",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D0%BE%D0%B4%D1%80%D0%B0%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/scrape/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/scrape/",
+  "enDesc": "Deal 7 damage. Draw 4 cards. Discard all cards drawn this way that do not cost 0."
  },
  "cards:CARD.SCRAWL": {
   "name": "Scrawl",
   "ru": "Испещрить",
   "desc": "Вы берёте карты, пока не наберёте полную руку. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Scrawl",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Scrawl",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Scrawl",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B8%D1%81%D0%BF%D0%B5%D1%89%D1%80%D0%B8%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/scrawl/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/scrawl/",
+  "enDesc": "Draw cards until your hand is full. Exhaust."
  },
  "cards:CARD.SEARING_BLOW": {
   "name": "Searing Blow",
   "ru": "Прожжение",
   "desc": "Наносит 12 урона. Можно Улучшать неограниченное количество раз.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Searing_Blow",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Searing_Blow",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Searing_Blow",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D1%80%D0%BE%D0%B6%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/searing-blow/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/searing-blow/",
+  "enDesc": "Deal 12 damage. Can be Upgraded any number of times."
  },
  "cards:CARD.SECOND_WIND": {
   "name": "Second Wind",
   "ru": "Второе дыхание",
   "desc": "Сжигает все карты в руке, кроме Атак. Даёт 5 Защиты за каждую Сожжённую карту.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Second_Wind",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Second_Wind",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Second_Wind",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%B5-%D0%B4%D1%8B%D1%85%D0%B0%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/second-wind/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/second-wind/",
+  "enDesc": "Exhaust all non-Attack cards in your hand. Gain 5 Block for each card Exhausted."
  },
  "cards:CARD.SECRET_TECHNIQUE": {
   "name": "Secret Technique",
   "ru": "Тайная техника",
   "desc": "Вы кладёте выбранный из стопки добора Навык в руку. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Secret_Technique",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Secret_Technique",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Secret_Technique",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%82%D0%B0%D0%B9%D0%BD%D0%B0%D1%8F-%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/secret-technique/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/secret-technique/",
+  "enDesc": "Put a Skill from your draw pile into your hand. Exhaust."
  },
  "cards:CARD.SECRET_WEAPON": {
   "name": "Secret Weapon",
   "ru": "Тайное оружие",
   "desc": "Вы кладёте выбранную из стопки добора Атаку в руку. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Secret_Weapon",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Secret_Weapon",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Secret_Weapon",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%82%D0%B0%D0%B9%D0%BD%D0%BE%D0%B5-%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/secret-weapon/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/secret-weapon/",
+  "enDesc": "Put an Attack from your draw pile into your hand. Exhaust."
  },
  "cards:CARD.SEEING_RED": {
   "name": "Seeing Red",
   "ru": "Красная пелена",
-  "desc": "Даёт . Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Seeing_Red",
+  "desc": "Даёт 2 ед. энергии. Сжигается.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Seeing_Red",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Seeing_Red",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F-%D0%BF%D0%B5%D0%BB%D0%B5%D0%BD%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/seeing-red/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/seeing-red/",
+  "enDesc": "Gain 2 Energy. Exhaust."
  },
  "cards:CARD.SEEK": {
   "name": "Seek",
   "ru": "Поиск",
   "desc": "Вы кладёте 1 выбранную карту из стопки добора в руку. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Seek",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Seek",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Seek",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%BE%D0%B8%D1%81%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/seek/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/seek/",
+  "enDesc": "Put 1 card from your draw pile into your hand. Exhaust."
  },
  "cards:CARD.SELF_REPAIR": {
   "name": "Self Repair",
   "ru": "Самопочинка",
   "desc": "Восполняет 7 ОЗ в конце боя.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Self_Repair",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Self_Repair",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Self_Repair",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D0%B0%D0%BC%D0%BE%D0%BF%D0%BE%D1%87%D0%B8%D0%BD%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/self-repair/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/self-repair/",
+  "enDesc": "At the end of combat, heal 7 HP."
  },
  "cards:CARD.SENTINEL": {
   "name": "Sentinel",
   "ru": "Страж",
-  "desc": "Даёт 5 Защиты. Даёт , когда Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Sentinel",
+  "desc": "Даёт 5 Защиты. Даёт 2 ед. энергии, когда Сжигается.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Sentinel",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Sentinel",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D1%82%D1%80%D0%B0%D0%B6",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/sentinel/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/sentinel/",
+  "enDesc": "Gain 5 Block. If this card is Exhausted, gain 2 Energy."
  },
  "cards:CARD.SETUP": {
   "name": "Setup",
   "ru": "Заготовка",
   "desc": "Вы кладёте карту из руки на верх стопки добора. Она стоит 0, пока не разыграна.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Setup",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Setup",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Setup",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B7%D0%B0%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/setup/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/setup/",
+  "enDesc": "Put a card from your hand on top of your draw pile. It costs 0 until played."
  },
  "cards:CARD.SEVER_SOUL": {
   "name": "Sever Soul",
   "ru": "Раскол души",
   "desc": "Сжигает все карты в руке, кроме Атак. Наносит 16 урона.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Sever_Soul",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Sever_Soul",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Sever_Soul",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%80%D0%B0%D1%81%D0%BA%D0%BE%D0%BB-%D0%B4%D1%83%D1%88%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/sever-soul/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/sever-soul/",
+  "enDesc": "Exhaust all non-Attack cards in your hand. Deal 16 damage."
  },
  "cards:CARD.SHOCKWAVE": {
   "name": "Shockwave",
   "ru": "Силовая волна",
   "desc": "Накладывает 3 Слабости и Уязвимости на ВСЕХ врагов. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Shockwave",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Shockwave",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Shockwave",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D0%B8%D0%BB%D0%BE%D0%B2%D0%B0%D1%8F-%D0%B2%D0%BE%D0%BB%D0%BD%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/shockwave/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/shockwave/",
+  "enDesc": "Apply 3 Weak and Vulnerable to ALL enemies. Exhaust."
  },
  "cards:CARD.SHRUG_IT_OFF": {
   "name": "Shrug It Off",
   "ru": "Ерунда",
   "desc": "Даёт 8 Защиты. Вы берёте 1 карту.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Shrug_it_Off",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Shrug_It_Off",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Shrug_it_Off",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B5%D1%80%D1%83%D0%BD%D0%B4%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/shrug-it-off/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/shrug-it-off/",
+  "enDesc": "Gain 8 Block. Draw 1 card."
  },
  "cards:CARD.SIGNATUREMOVE": {
   "name": "Signature Move",
   "ru": "Коронный приём",
   "desc": "Можно разыграть, только если это единственная Атака в руке. Наносит 30 урона.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Signature_Move",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Signature_Move",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Signature_Move",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BA%D0%BE%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9-%D0%BF%D1%80%D0%B8%D1%91%D0%BC",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/signature-move/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/signature-move/",
+  "enDesc": "Can only be played if this is the only Attack in your hand. Deal 30 damage."
  },
  "cards:CARD.SKEWER": {
   "name": "Skewer",
   "ru": "Пронзить",
-  "desc": "Тратит всю . Наносит 7 урона X раз.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Skewer",
+  "desc": "Тратит всю энергию. Наносит 7 урона X раз.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Skewer",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Skewer",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D1%80%D0%BE%D0%BD%D0%B7%D0%B8%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/skewer/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/skewer/",
+  "enDesc": "Deal 7 damage X times."
  },
  "cards:CARD.SKIM": {
   "name": "Skim",
   "ru": "Пролистать",
   "desc": "Вы берёте 3 карты.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Skim",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Skim",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Skim",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D1%80%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%B0%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/skim/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/skim/",
+  "enDesc": "Draw 3 cards."
  },
  "cards:CARD.SLICE": {
   "name": "Slice",
   "ru": "Разрез",
   "desc": "Наносит 6 урона.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Slice",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slice",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Slice",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D0%B7",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/slice/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/slice/",
+  "enDesc": "Deal 6 damage."
  },
  "cards:CARD.SPIRITSHIELD": {
   "name": "Spirit Shield",
   "ru": "Духовный щит",
   "desc": "Даёт 3 Защиты за каждую карту в руке.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Spirit_Shield",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Spirit_Shield",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Spirit_Shield",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B4%D1%83%D1%85%D0%BE%D0%B2%D0%BD%D1%8B%D0%B9-%D1%89%D0%B8%D1%82",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/spirit-shield/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/spirit-shield/",
+  "enDesc": "Gain 3 Block for each card in your hand."
  },
  "cards:CARD.SPOT_WEAKNESS": {
   "name": "Spot Weakness",
   "ru": "Слабое место",
   "desc": "Вы получаете 3 Силы, если выбранный враг собирается атаковать.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Spot_Weakness",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Spot_Weakness",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Spot_Weakness",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D0%BB%D0%B0%D0%B1%D0%BE%D0%B5-%D0%BC%D0%B5%D1%81%D1%82%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/spot-weakness/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/spot-weakness/",
+  "enDesc": "If the enemy intends to attack, gain 3 Strength."
  },
  "cards:CARD.STACK": {
   "name": "Stack",
   "ru": "Стек",
   "desc": "Даёт Защиту, равную кол-ву карт в стопке сброса.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Stack",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Stack",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Stack",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D1%82%D0%B5%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/stack/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/stack/",
+  "enDesc": "Gain Block equal to the number of cards in your discard pile."
  },
  "cards:CARD.STATIC_DISCHARGE": {
   "name": "Static Discharge",
   "ru": "Разряд статики",
   "desc": "Заряжает 1 Сферу Молнии, когда вы теряете ОЗ от атак.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Static_Discharge",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Static_Discharge",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Static_Discharge",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%80%D0%B0%D0%B7%D1%80%D1%8F%D0%B4-%D1%81%D1%82%D0%B0%D1%82%D0%B8%D0%BA%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/static-discharge/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/static-discharge/",
+  "enDesc": "Whenever you receive unblocked attack damage, Channel 1 Lightning."
  },
  "cards:CARD.STEAM": {
   "name": "Steam Barrier",
   "ru": "Паровая завеса",
   "desc": "Даёт 6 Защиты. Защита, даваемая этой картой, снижается на 1 в этом бою.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Steam_Barrier",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Steam_Barrier",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Steam_Barrier",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%B0%D1%80%D0%BE%D0%B2%D0%B0%D1%8F-%D0%B7%D0%B0%D0%B2%D0%B5%D1%81%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/steam-barrier/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/steam-barrier/",
+  "enDesc": "Gain 6 Block. Decrease this card's Block by 1 this combat."
  },
  "cards:CARD.STEAM_POWER": {
   "name": "Overclock",
   "ru": "Разгон",
   "desc": "Вы берёте 2 карты. Добавляет Ожог в стопку сброса.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Overclock",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Overclock",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Overclock",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%80%D0%B0%D0%B7%D0%B3%D0%BE%D0%BD",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/overclock/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/overclock/",
+  "enDesc": "Draw 2 cards. Add a Burn into your discard pile."
  },
  "cards:CARD.STORM": {
   "name": "Storm",
   "ru": "Шторм",
   "desc": "Заряжает 1 Сферу Молнии, когда вы разыгрываете Талант.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Storm",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Storm",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Storm",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%88%D1%82%D0%BE%D1%80%D0%BC",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/storm/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/storm/",
+  "enDesc": "Whenever you play a Power card, Channel 1 Lightning."
  },
  "cards:CARD.STORM_OF_STEEL": {
   "name": "Storm of Steel",
   "ru": "Ураган стали",
   "desc": "Вы сбрасываете все карты. Добавляет в руку по 1 Заточке за каждую из них.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Storm_of_Steel",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Storm_of_Steel",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Storm_of_Steel",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%83%D1%80%D0%B0%D0%B3%D0%B0%D0%BD-%D1%81%D1%82%D0%B0%D0%BB%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/storm-of-steel/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/storm-of-steel/",
+  "enDesc": "Discard your hand. Add 1 Shiv into your hand for each card discarded."
  },
  "cards:CARD.STREAMLINE": {
   "name": "Streamline",
   "ru": "Оптимизация",
   "desc": "Наносит 15 урона. Снижает свою стоимость на 1 в этом бою.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Streamline",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Streamline",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Streamline",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BE%D0%BF%D1%82%D0%B8%D0%BC%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/streamline/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/streamline/",
+  "enDesc": "Deal 15 damage. Reduce this card's cost by 1 this combat."
  },
  "cards:CARD.STUDY": {
   "name": "Study",
   "ru": "Изыскания",
   "desc": "Добавляет в стопку добора карту Озарение в конце каждого вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Study",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Study",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Study",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B8%D0%B7%D1%8B%D1%81%D0%BA%D0%B0%D0%BD%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/study/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/study/",
+  "enDesc": "At the end of your turn, shuffle an Insight into your draw pile."
  },
  "cards:CARD.SUCKER_PUNCH": {
   "name": "Sucker Punch",
   "ru": "Выбить дух",
   "desc": "Наносит 7 урона. Накладывает 1 Слабости.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Sucker_Punch",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Sucker_Punch",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Sucker_Punch",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B2%D1%8B%D0%B1%D0%B8%D1%82%D1%8C-%D0%B4%D1%83%D1%85",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/sucker-punch/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/sucker-punch/",
+  "enDesc": "Deal 7 damage. Apply 1 Weak."
  },
  "cards:CARD.SUNDER": {
   "name": "Sunder",
   "ru": "Разлом",
-  "desc": "Наносит 24 урона. Убив врага, даёт .",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Sunder",
+  "desc": "Наносит 24 урона. Убив врага, даёт 3 ед. энергии.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Sunder",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Sunder",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%80%D0%B0%D0%B7%D0%BB%D0%BE%D0%BC",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/sunder/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/sunder/",
+  "enDesc": "Deal 24 damage. If this kills an enemy, gain 3 Energy."
  },
  "cards:CARD.SWEEPING_BEAM": {
   "name": "Sweeping Beam",
   "ru": "Сметающий луч",
   "desc": "Наносит 6 урона ВСЕМ врагам. Вы берёте 1 карту.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Sweeping_Beam",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Sweeping_Beam",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Sweeping_Beam",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D0%BC%D0%B5%D1%82%D0%B0%D1%8E%D1%89%D0%B8%D0%B9-%D0%BB%D1%83%D1%87",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/sweeping-beam/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/sweeping-beam/",
+  "enDesc": "Deal 6 damage to ALL enemies. Draw 1 card."
  },
  "cards:CARD.SWIFT_STRIKE": {
   "name": "Swift Strike",
   "ru": "Мгновенный удар",
   "desc": "Наносит 7 урона.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Swift_Strike",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Swift_Strike",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Swift_Strike",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BC%D0%B3%D0%BD%D0%BE%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D1%83%D0%B4%D0%B0%D1%80",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/swift-strike/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/swift-strike/",
+  "enDesc": "Deal 7 damage."
  },
  "cards:CARD.SWIVEL": {
   "name": "Swivel",
   "ru": "Вполоборота",
   "desc": "Даёт 8 Защиты. След. разыгранная Атака стоит 0.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Swivel",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Swivel",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Swivel",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B2%D0%BF%D0%BE%D0%BB%D0%BE%D0%B1%D0%BE%D1%80%D0%BE%D1%82%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/swivel/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/swivel/",
+  "enDesc": "Gain 8 Block. The next Attack you play costs 0."
  },
  "cards:CARD.SWORD_BOOMERANG": {
   "name": "Sword Boomerang",
   "ru": "Меч-бумеранг",
   "desc": "Наносит 3 урона случ. врагу 3 раза.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Sword_Boomerang",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Sword_Boomerang",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Sword_Boomerang",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BC%D0%B5%D1%87-%D0%B1%D1%83%D0%BC%D0%B5%D1%80%D0%B0%D0%BD%D0%B3",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/sword-boomerang/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/sword-boomerang/",
+  "enDesc": "Deal 3 damage to a random enemy 3 times."
  },
  "cards:CARD.TACTICIAN": {
   "name": "Tactician",
   "ru": "Стратег",
-  "desc": "Неиграбельная. Даёт , когда сбрасывается.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Tactician",
+  "desc": "Неиграбельная. Даёт 1 ед. энергии, когда сбрасывается.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Tactician",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Tactician",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/tactician/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/tactician/",
+  "enDesc": "Unplayable. If this card is discarded from your hand, gain 1 Energy."
  },
  "cards:CARD.TALKTOTHEHAND": {
   "name": "Talk to the Hand",
   "ru": "Поговори с рукой",
   "desc": "Наносит 5 урона. Даёт 2 Защиты, когда вы атакуете выбранного врага. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Talk_to_the_Hand",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Talk_to_the_Hand",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Talk_to_the_Hand",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8-%D1%81-%D1%80%D1%83%D0%BA%D0%BE%D0%B9",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/talk-to-the-hand/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/talk-to-the-hand/",
+  "enDesc": "Deal 5 damage. Whenever you attack this enemy, gain 2 Block. Exhaust."
  },
  "cards:CARD.TANTRUM": {
   "name": "Tantrum",
   "ru": "Истерика",
   "desc": "Наносит 3 урона 3 раза. Перейти в Гнев. Сбрасывается в стопку добора.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Tantrum",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Tantrum",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Tantrum",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B8%D1%81%D1%82%D0%B5%D1%80%D0%B8%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/tantrum/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/tantrum/",
+  "enDesc": "Deal 3 damage 3 times. Enter Wrath. Shuffle this card into your draw pile."
  },
  "cards:CARD.TEMPEST": {
   "name": "Tempest",
   "ru": "Буря",
   "desc": "Заряжает X Сфер Молнии. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Tempest",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Tempest",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Tempest",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B1%D1%83%D1%80%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/tempest/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/tempest/",
+  "enDesc": "Channel X Lightning. Exhaust."
  },
  "cards:CARD.TERROR": {
   "name": "Terror",
   "ru": "Ужас",
   "desc": "Накладывает 99 Уязвимости. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Terror",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Terror",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Terror",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%83%D0%B6%D0%B0%D1%81",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/terror/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/terror/",
+  "enDesc": "Apply 99 Vulnerable. Exhaust."
  },
  "cards:CARD.THE_BOMB": {
   "name": "The Bomb",
   "ru": "Бомба",
   "desc": "Нанесёт 40 урона ВСЕМ врагам через 3 хода.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/The_Bomb",
+  "wiki": "https://slaythespire.wiki.gg/wiki/The_Bomb",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/The_Bomb",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B1%D0%BE%D0%BC%D0%B1%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/the-bomb/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/the-bomb/",
+  "enDesc": "At the end of 3 turns, deal 40 damage to ALL enemies."
  },
  "cards:CARD.THINKING_AHEAD": {
   "name": "Thinking Ahead",
   "ru": "На шаг впереди",
   "desc": "Вы берёте 2 карты, затем кладёте карту из руки на верх стопки добора. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Thinking_Ahead",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Thinking_Ahead",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Thinking_Ahead",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BD%D0%B0-%D1%88%D0%B0%D0%B3-%D0%B2%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/thinking-ahead/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/thinking-ahead/",
+  "enDesc": "Draw 2 cards. Put a card from your hand on top of your draw pile. Exhaust."
  },
  "cards:CARD.THIRDEYE": {
   "name": "Third Eye",
   "ru": "Третий глаз",
   "desc": "Даёт 7 Защиты. Вы Предсказываете 3 карт.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Third_Eye",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Third_Eye",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Third_Eye",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%82%D1%80%D0%B5%D1%82%D0%B8%D0%B9-%D0%B3%D0%BB%D0%B0%D0%B7",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/third-eye/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/third-eye/",
+  "enDesc": "Gain 7 Block. Scry 3."
  },
  "cards:CARD.THUNDERCLAP": {
   "name": "Thunderclap",
   "ru": "Раскат грома",
   "desc": "Наносит 4 урона и накладывает 1 Уязвимости на ВСЕХ врагов.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Thunderclap",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Thunderclap",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Thunderclap",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%80%D0%B0%D1%81%D0%BA%D0%B0%D1%82-%D0%B3%D1%80%D0%BE%D0%BC%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/thunderclap/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/thunderclap/",
+  "enDesc": "Deal 4 damage and apply 1 Vulnerable to ALL enemies."
  },
  "cards:CARD.THUNDER_STRIKE": {
   "name": "Thunder Strike",
   "ru": "Громовой удар",
   "desc": "Наносит по 7 урона случ. врагу за каждую Заряженную в этом бою Сферу Молнии.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Thunder_Strike",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Thunder_Strike",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Thunder_Strike",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B3%D1%80%D0%BE%D0%BC%D0%BE%D0%B2%D0%BE%D0%B9-%D1%83%D0%B4%D0%B0%D1%80",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/thunder-strike/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/thunder-strike/",
+  "enDesc": "Deal 7 damage to a random enemy for each Lightning Channeled this combat."
  },
  "cards:CARD.TOOLS_OF_THE_TRADE": {
   "name": "Tools of the Trade",
   "ru": "Знаток дела",
   "desc": "Вы берёте 1 карту, затем сбрасываете 1 карту в начале каждого вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Tools_of_the_Trade",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Tools_of_the_Trade",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Tools_of_the_Trade",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B7%D0%BD%D0%B0%D1%82%D0%BE%D0%BA-%D0%B4%D0%B5%D0%BB%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/tools-of-the-trade/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/tools-of-the-trade/",
+  "enDesc": "At the start of your turn, draw 1 card and discard 1 card."
  },
  "cards:CARD.TRANSMUTATION": {
   "name": "Transmutation",
   "ru": "Трансмутация",
   "desc": "Добавляет в руку Х случ. Бесцветных карт. Они стоят 0 в этом ходу. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Transmutation",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Transmutation",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Transmutation",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BC%D1%83%D1%82%D0%B0%D1%86%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/transmutation/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/transmutation/",
+  "enDesc": "Add X random Colorless cards into your hand. They cost 0 this turn. Exhaust."
  },
  "cards:CARD.TRIP": {
   "name": "Trip",
   "ru": "Подножка",
   "desc": "Накладывает 2 Уязвимости.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Trip",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Trip",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Trip",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%BE%D0%B4%D0%BD%D0%BE%D0%B6%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/trip/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/trip/",
+  "enDesc": "Apply 2 Vulnerable."
  },
  "cards:CARD.TRUE_GRIT": {
   "name": "True Grit",
   "ru": "Железная воля",
   "desc": "Даёт 7 Защиты. Сжигает 1 случ. карту в руке.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/True_Grit",
+  "wiki": "https://slaythespire.wiki.gg/wiki/True_Grit",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/True_Grit",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B6%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D0%B0%D1%8F-%D0%B2%D0%BE%D0%BB%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/true-grit/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/true-grit/",
+  "enDesc": "Gain 7 Block. Exhaust 1 card at random."
  },
  "cards:CARD.TURBO": {
   "name": "TURBO",
   "ru": "ТУРБО",
-  "desc": "Даёт . Добавляет Бездну в стопку сброса.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/TURBO",
+  "desc": "Даёт 2 ед. энергии. Добавляет Бездну в стопку сброса.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/TURBO",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/TURBO",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%82%D1%83%D1%80%D0%B1%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/turbo/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/turbo/",
+  "enDesc": "Gain 2 Energy. Add a Void into your discard pile."
  },
  "cards:CARD.TWIN_STRIKE": {
   "name": "Twin Strike",
   "ru": "Двойной удар",
   "desc": "Наносит 5 урона дважды.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Twin_Strike",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Twin_Strike",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Twin_Strike",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B4%D0%B2%D0%BE%D0%B9%D0%BD%D0%BE%D0%B9-%D1%83%D0%B4%D0%B0%D1%80",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/twin-strike/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/twin-strike/",
+  "enDesc": "Deal 5 damage twice."
  },
  "cards:CARD.UNDERHANDED_STRIKE": {
   "name": "Sneaky Strike",
   "ru": "Коварный удар",
-  "desc": "Наносит 12 урона. Даёт , если вы сбрасывали карты в этом ходу.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Sneaky_Strike",
+  "desc": "Наносит 12 урона. Даёт 2 ед. энергии, если вы сбрасывали карты в этом ходу.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Sneaky_Strike",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Sneaky_Strike",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BA%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D1%83%D0%B4%D0%B0%D1%80",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/sneaky-strike/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/sneaky-strike/",
+  "enDesc": "Deal 12 damage. If you have discarded a card this turn, gain 2 Energy."
  },
  "cards:CARD.UNDO": {
   "name": "Equilibrium",
   "ru": "Эквилибриум",
   "desc": "Даёт 13 Защиты. Вы Оставляете все карты в руке в конце вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/Equilibrium",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Equilibrium",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/Equilibrium",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%8D%D0%BA%D0%B2%D0%B8%D0%BB%D0%B8%D0%B1%D1%80%D0%B8%D1%83%D0%BC",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/equilibrium/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/equilibrium/",
+  "enDesc": "Gain 13 Block. Retain your hand this turn."
  },
  "cards:CARD.UNLOAD": {
   "name": "Unload",
   "ru": "Во все тяжкие",
   "desc": "Наносит 14 урона. Вы сбрасываете из руки все карты в руке, кроме Атак.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Unload",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Unload",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Unload",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B2%D0%BE-%D0%B2%D1%81%D0%B5-%D1%82%D1%8F%D0%B6%D0%BA%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/unload/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/unload/",
+  "enDesc": "Deal 14 damage. Discard all non-Attack cards in your hand."
  },
  "cards:CARD.UPPERCUT": {
   "name": "Uppercut",
   "ru": "Апперкот",
   "desc": "Наносит 13 урона. Накладывает 1 Слабости. Накладывает 1 Уязвимости.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Uppercut",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Uppercut",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Uppercut",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B0%D0%BF%D0%BF%D0%B5%D1%80%D0%BA%D0%BE%D1%82",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/uppercut/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/uppercut/",
+  "enDesc": "Deal 13 damage. Apply 1 Weak. Apply 1 Vulnerable."
  },
  "cards:CARD.VAULT": {
   "name": "Vault",
   "ru": "Кульбит",
   "desc": "Вы получаете дополнительный ход. Завершает ваш ход. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Vault",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Vault",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Vault",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BA%D1%83%D0%BB%D1%8C%D0%B1%D0%B8%D1%82",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/vault/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/vault/",
+  "enDesc": "Take an extra turn after this one. End your turn. Exhaust."
  },
  "cards:CARD.VENGEANCE": {
   "name": "Simmering Fury",
   "ru": "Закипающий гнев",
   "desc": "В след. ходу вы перейдёте в Гнев и возьмёте на 2 карт больше.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Simmering_Fury",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Simmering_Fury",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Simmering_Fury",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B7%D0%B0%D0%BA%D0%B8%D0%BF%D0%B0%D1%8E%D1%89%D0%B8%D0%B9-%D0%B3%D0%BD%D0%B5%D0%B2",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/simmering-fury/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/simmering-fury/",
+  "enDesc": "At the start of your next turn, enter Wrath and draw 2 cards."
  },
  "cards:CARD.VENOMOLOGY": {
   "name": "Alchemize",
   "ru": "Алхимия",
   "desc": "Даёт случ. зелье. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Alchemize",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Alchemize",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Alchemize",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B0%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/alchemize/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/alchemize/",
+  "enDesc": "Obtain a random potion. Exhaust."
  },
  "cards:CARD.VIOLENCE": {
   "name": "Violence",
   "ru": "Воинственность",
   "desc": "Вы кладёте в руку 3 случ. Атак из стопки добора. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Violence",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Violence",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Violence",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B2%D0%BE%D0%B8%D0%BD%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/violence/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/violence/",
+  "enDesc": "Put 3 random Attacks from your draw pile into your hand. Exhaust."
  },
  "cards:CARD.WALLOP": {
   "name": "Wallop",
   "ru": "Врезать",
   "desc": "Наносит 9 урона. Даёт Защиту, равную кол-ву нанесённого урона по ОЗ врага.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Wallop",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Wallop",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Wallop",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B2%D1%80%D0%B5%D0%B7%D0%B0%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/wallop/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/wallop/",
+  "enDesc": "Deal 9 damage. Gain Block equal to unblocked damage dealt."
  },
  "cards:CARD.WARCRY": {
   "name": "Warcry",
   "ru": "Боевой клич",
   "desc": "Вы берёте 1 карту и кладёте карту из руки на верх стопки добора. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Warcry",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Warcry",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Warcry",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B1%D0%BE%D0%B5%D0%B2%D0%BE%D0%B9-%D0%BA%D0%BB%D0%B8%D1%87",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/warcry/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/warcry/",
+  "enDesc": "Draw 1 card. Put a card from your hand onto the top of your draw pile. Exhaust."
  },
  "cards:CARD.WAVEOFTHEHAND": {
   "name": "Wave of the Hand",
   "ru": "По мановению руки",
   "desc": "Накладывает 1 Слабости на ВСЕХ врагов, когда вы получаете Защиту в этом ходу.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Wave_of_the_Hand",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Wave_of_the_Hand",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Wave_of_the_Hand",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%BE-%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D0%B5%D0%BD%D0%B8%D1%8E-%D1%80%D1%83%D0%BA%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/wave-of-the-hand/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/wave-of-the-hand/",
+  "enDesc": "Whenever you gain Block this turn, apply 1 Weak to ALL enemies."
  },
  "cards:CARD.WEAVE": {
   "name": "Weave",
   "ru": "Сплести",
   "desc": "Наносит 4 урона. Возвращается в руку из Стопки сброса после того, как вы Предсказываете.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Weave",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Weave",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Weave",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%81%D0%BF%D0%BB%D0%B5%D1%81%D1%82%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/weave/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/weave/",
+  "enDesc": "Deal 4 damage. Whenever you Scry, return this from the discard pile to your hand."
  },
  "cards:CARD.WELL_LAID_PLANS": {
   "name": "Well-Laid Plans",
   "ru": "Всё по плану",
   "desc": "Вы оставляете до 1 карты в руке в конце вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Well_Laid_Plans",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Well-Laid_Plans",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Well_Laid_Plans",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B2%D1%81%D1%91-%D0%BF%D0%BE-%D0%BF%D0%BB%D0%B0%D0%BD%D1%83",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/well-laid-plans/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/well-laid-plans/",
+  "enDesc": "At the end of your turn, Retain up to 1 card."
  },
  "cards:CARD.WHEELKICK": {
   "name": "Wheel Kick",
   "ru": "Ногой с разворота",
   "desc": "Наносит 15 урона. Вы берёте 2 карты.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Wheel_Kick",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Wheel_Kick",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Wheel_Kick",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BD%D0%BE%D0%B3%D0%BE%D0%B9-%D1%81-%D1%80%D0%B0%D0%B7%D0%B2%D0%BE%D1%80%D0%BE%D1%82%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/wheel-kick/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/wheel-kick/",
+  "enDesc": "Deal 15 damage. Draw 2 cards."
  },
  "cards:CARD.WHIRLWIND": {
   "name": "Whirlwind",
   "ru": "Вихрь",
-  "desc": "Тратит всю . Наносит 5 урона ВСЕМ врагам X раз.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Whirlwind",
+  "desc": "Тратит всю энергию. Наносит 5 урона ВСЕМ врагам X раз.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Whirlwind",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Whirlwind",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B2%D0%B8%D1%85%D1%80%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/whirlwind/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/whirlwind/",
+  "enDesc": "Deal 5 damage to ALL enemies X times."
  },
  "cards:CARD.WHITE_NOISE": {
   "name": "White Noise",
   "ru": "Белый шум",
   "desc": "Добавляет в руку случ. Талант. Он стоит 0 до конца вашего хода. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/defect/White_Noise",
+  "wiki": "https://slaythespire.wiki.gg/wiki/White_Noise",
+  "otherWiki": "https://www.slaythespire.gg/cards/defect/White_Noise",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B1%D0%B5%D0%BB%D1%8B%D0%B9-%D1%88%D1%83%D0%BC",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/white-noise/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/defect/cards/white-noise/",
+  "enDesc": "Add a random Power card into your hand. It costs 0 this turn. Exhaust."
  },
  "cards:CARD.WILD_STRIKE": {
   "name": "Wild Strike",
   "ru": "Неистовый  удар",
   "desc": "Наносит 12 урона. Добавляет Рану в стопку добора.",
-  "wiki": "https://www.slaythespire.gg/cards/ironclad/Wild_Strike",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Wild_Strike",
+  "otherWiki": "https://www.slaythespire.gg/cards/ironclad/Wild_Strike",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BD%D0%B5%D0%B8%D1%81%D1%82%D0%BE%D0%B2%D1%8B%D0%B9-%D1%83%D0%B4%D0%B0%D1%80",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/wild-strike/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/ironclad/cards/wild-strike/",
+  "enDesc": "Deal 12 damage. Shuffle a Wound into your draw pile."
  },
  "cards:CARD.WINDMILLSTRIKE": {
   "name": "Windmill Strike",
   "ru": "Молотящий удар",
   "desc": "Оставляется. Наносит 7 урона. Повышает свой урон на 4 в этом бою, когда Оставляется.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Windmill_Strike",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Windmill_Strike",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Windmill_Strike",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BC%D0%BE%D0%BB%D0%BE%D1%82%D1%8F%D1%89%D0%B8%D0%B9-%D1%83%D0%B4%D0%B0%D1%80",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/windmill-strike/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/windmill-strike/",
+  "enDesc": "Retain. Deal 7 damage. When Retained, increase its damage by 4 this combat."
  },
  "cards:CARD.WIREHEADING": {
   "name": "Foresight",
   "ru": "Прозрение",
   "desc": "Вы Предсказываете 3 карты в начале каждого вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Foresight",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Foresight",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Foresight",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D1%80%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/foresight/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/foresight/",
+  "enDesc": "At the start of your turn, Scry 3."
  },
  "cards:CARD.WISH": {
   "name": "Wish",
   "ru": "Желание",
   "desc": "Выберите 1: 6 Панциря, 3 Силы или 25 Золота. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Wish",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Wish",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Wish",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B6%D0%B5%D0%BB%D0%B0%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/wish/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/wish/",
+  "enDesc": "Choose one: Gain 6 Plated Armor, 3 Strength, or 25 Gold. Exhaust."
  },
  "cards:CARD.WORSHIP": {
   "name": "Worship",
   "ru": "Поклонение",
   "desc": "Даёт 5 Мантры.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Worship",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Worship",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Worship",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D0%BE%D0%BA%D0%BB%D0%BE%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/worship/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/worship/",
+  "enDesc": "Gain 5 Mantra."
  },
  "cards:CARD.WRAITH_FORM_V2": {
   "name": "Wraith Form",
   "ru": "Облик призрака",
   "desc": "Даёт 2 Неосязаемости. Отнимает 1 Ловкости в конце каждого вашего хода.",
-  "wiki": "https://www.slaythespire.gg/cards/silent/Wraith_Form",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Wraith_Form",
+  "otherWiki": "https://www.slaythespire.gg/cards/silent/Wraith_Form",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BE%D0%B1%D0%BB%D0%B8%D0%BA-%D0%BF%D1%80%D0%B8%D0%B7%D1%80%D0%B0%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/wraith-form/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/silent/cards/wraith-form/",
+  "enDesc": "Gain 2 Intangible. At the end of your turn, lose 1 Dexterity."
  },
  "cards:CARD.WREATHOFFLAME": {
   "name": "Wreath of Flame",
   "ru": "Венец пламени",
   "desc": "Ваша след. Атака наносит 5 доп. урона.",
-  "wiki": "https://www.slaythespire.gg/cards/watcher/Wreath_of_Flame",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Wreath_of_Flame",
+  "otherWiki": "https://www.slaythespire.gg/cards/watcher/Wreath_of_Flame",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%B2%D0%B5%D0%BD%D0%B5%D1%86-%D0%BF%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/wreath-of-flame/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/watcher/cards/wreath-of-flame/",
+  "enDesc": "Your next Attack deals 5 additional damage."
  },
  "characters:ironclad": {
   "name": "Ironclad",
   "ru": "Латоносец",
   "desc": "Последний солдат Латоносцев. Продал свою душу, чтобы овладеть демонической силой.",
-  "wiki": "https://www.slaythespire.gg/characters/Ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Ironclad",
+  "otherWiki": "https://www.slaythespire.gg/characters/Ironclad",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B8/%D0%BB%D0%B0%D1%82%D0%BE%D0%BD%D0%BE%D1%81%D0%B5%D1%86",
-  "sourceLabel": "Описание на русском"
+  "sourceLabel": "Описание на русском",
+  "enDesc": "The last Ironclad. Sold his soul to harness demonic energies."
  },
  "characters:silent": {
   "name": "Silent",
   "ru": "Безмолвная",
   "desc": "Охотница из туманных земель. Уничтожает врагов с помощью кинжалов и ядов.",
-  "wiki": "https://www.slaythespire.gg/characters/Silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Silent",
+  "otherWiki": "https://www.slaythespire.gg/characters/Silent",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B8/%D0%B1%D0%B5%D0%B7%D0%BC%D0%BE%D0%BB%D0%B2%D0%BD%D0%B0%D1%8F",
-  "sourceLabel": "Описание на русском"
+  "sourceLabel": "Описание на русском",
+  "enDesc": "A huntress from the Foglands who fights with daggers and poison."
  },
  "characters:defect": {
   "name": "Defect",
   "ru": "Дефект",
   "desc": "Боевой автоматон, который обрёл самосознание. Древние технологии позволяют ему манипулировать сферами.",
-  "wiki": "https://www.slaythespire.gg/characters/Defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Defect",
+  "otherWiki": "https://www.slaythespire.gg/characters/Defect",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B8/%D0%B4%D0%B5%D1%84%D0%B5%D0%BA%D1%82",
-  "sourceLabel": "Описание на русском"
+  "sourceLabel": "Описание на русском",
+  "enDesc": "A self-aware combat automaton that channels orbs using ancient technology."
  },
  "characters:watcher": {
   "name": "Watcher",
   "ru": "Созерцающая",
   "desc": "Слепой аскет, пришедшая дабы \"Оценить\" Шпиль. Мастерски владеет божественными Стойками.",
-  "wiki": "https://www.slaythespire.gg/characters/Watcher",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Watcher",
+  "otherWiki": "https://www.slaythespire.gg/characters/Watcher",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B8/%D1%81%D0%BE%D0%B7%D0%B5%D1%80%D1%86%D0%B0%D1%8E%D1%89%D0%B0%D1%8F",
-  "sourceLabel": "Описание на русском"
+  "sourceLabel": "Описание на русском",
+  "enDesc": "A blind ascetic who uses divine stances to evaluate the Spire."
  },
  "relics:RELIC.AKABEKO": {
   "name": "Akabeko",
   "ru": "Акабеко",
   "desc": "Первая разыгранная в каждом бою Атака наносит на 8 больше урона.",
-  "wiki": "https://www.slaythespire.gg/relics/akabeko",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Akabeko",
+  "otherWiki": "https://www.slaythespire.gg/relics/akabeko",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B0%D0%BA%D0%B0%D0%B1%D0%B5%D0%BA%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/akabeko/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/akabeko/",
+  "enDesc": "Your first Attack each combat deals 8 additional damage"
  },
  "relics:RELIC.ANCHOR": {
   "name": "Anchor",
   "ru": "Якорь",
   "desc": "Даёт 10 Защиты в начале боя.",
-  "wiki": "https://www.slaythespire.gg/relics/anchor",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Anchor",
+  "otherWiki": "https://www.slaythespire.gg/relics/anchor",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%8F%D0%BA%D0%BE%D1%80%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/anchor/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/anchor/",
+  "enDesc": "Start each combat with 10 Block."
  },
  "relics:RELIC.ANCIENT_TEA_SET": {
   "name": "Ancient Tea Set",
   "ru": "Древний чайный сервиз",
-  "desc": "Даёт в начале первого боя после лагеря.",
-  "wiki": "https://www.slaythespire.gg/relics/ancient_tea_set",
+  "desc": "Даёт 2 ед. энергии в начале первого боя после лагеря.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Ancient_Tea_Set",
+  "otherWiki": "https://www.slaythespire.gg/relics/ancient_tea_set",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B4%D1%80%D0%B5%D0%B2%D0%BD%D0%B8%D0%B9-%D1%87%D0%B0%D0%B9%D0%BD%D1%8B%D0%B9-%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D0%B7",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/ancient-tea-set/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/ancient-tea-set/",
+  "enDesc": "Whenever you enter a Rest Site, start the next combat with 2 extra Energy."
  },
  "relics:RELIC.ART_OF_WAR": {
   "name": "Art of War",
   "ru": "Искусство войны",
-  "desc": "Даёт в след. ходу, если в текущем не разыгрывались Атаки.",
-  "wiki": "https://www.slaythespire.gg/relics/art_of_war",
+  "desc": "Даёт 1 ед. энергии в след. ходу, если в текущем не разыгрывались Атаки.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Art_of_War",
+  "otherWiki": "https://www.slaythespire.gg/relics/art_of_war",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%BE-%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/art-of-war/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/art-of-war/",
+  "enDesc": "If you do not play any Attacks during your turn, gain an additional Energy next turn."
  },
  "relics:RELIC.ASTROLABE": {
   "name": "Astrolabe",
   "ru": "Астролябия",
   "desc": "При получении вы преобразуете, а затем улучшите 3 выбранные карты.",
-  "wiki": "https://www.slaythespire.gg/relics/astrolabe",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Astrolabe",
+  "otherWiki": "https://www.slaythespire.gg/relics/astrolabe",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%BB%D1%8F%D0%B1%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/astrolabe/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/astrolabe/",
+  "enDesc": "Upon pickup, Transform 3 cards, then Upgrade them."
  },
  "relics:RELIC.BAG_OF_MARBLES": {
   "name": "Bag of Marbles",
   "ru": "Мешочек с шариками",
   "desc": "Накладывает 1 Уязвимости на ВСЕХ врагов в начале боя.",
-  "wiki": "https://www.slaythespire.gg/relics/bag_of_marbles",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Bag_of_Marbles",
+  "otherWiki": "https://www.slaythespire.gg/relics/bag_of_marbles",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BC%D0%B5%D1%88%D0%BE%D1%87%D0%B5%D0%BA-%D1%81-%D1%88%D0%B0%D1%80%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/bag-of-marbles/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/bag-of-marbles/",
+  "enDesc": "At the start of each combat, apply 1 Vulnerable to ALL enemies."
  },
  "relics:RELIC.BAG_OF_PREPARATION": {
   "name": "Bag of Preparation",
   "ru": "Сумка готовности",
   "desc": "Вы берёте на 2 карты больше в начале боя.",
-  "wiki": "https://www.slaythespire.gg/relics/bag_of_preparation",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Bag_of_Preparation",
+  "otherWiki": "https://www.slaythespire.gg/relics/bag_of_preparation",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%81%D1%83%D0%BC%D0%BA%D0%B0-%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/bag-of-preparation/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/bag-of-preparation/",
+  "enDesc": "At the start of each combat, draw 2 additional cards."
  },
  "relics:RELIC.BIRD_FACED_URN": {
   "name": "Bird-Faced Urn",
   "ru": "Птицевидная урна",
   "desc": "Восполняет 2 ОЗ, когда разыгрывается Талант.",
-  "wiki": "https://www.slaythespire.gg/relics/bird_faced_urn",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Bird-Faced_Urn",
+  "otherWiki": "https://www.slaythespire.gg/relics/bird_faced_urn",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BF%D1%82%D0%B8%D1%86%D0%B5%D0%B2%D0%B8%D0%B4%D0%BD%D0%B0%D1%8F-%D1%83%D1%80%D0%BD%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/bird-faced-urn/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/bird-faced-urn/",
+  "enDesc": "Whenever you play a Power card, heal 2 HP."
  },
  "relics:RELIC.BLACK_BLOOD": {
   "name": "Black Blood",
   "ru": "Чёрная кровь",
   "desc": "Заменяет «Пылающую кровь». Восполняет 12 ОЗ в конце боя.",
-  "wiki": "https://www.slaythespire.gg/relics/black_blood",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Black_Blood",
+  "otherWiki": "https://www.slaythespire.gg/relics/black_blood",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%87%D1%91%D1%80%D0%BD%D0%B0%D1%8F-%D0%BA%D1%80%D0%BE%D0%B2%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/black-blood/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/black-blood/",
+  "enDesc": "Replaces Burning Blood. At the end of combat, heal 12 HP."
  },
  "relics:RELIC.BLACK_STAR": {
   "name": "Black Star",
   "ru": "Чёрная звезда",
   "desc": "Даёт дополнительную реликвию за победу над элитными врагами.",
-  "wiki": "https://www.slaythespire.gg/relics/black_star",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Black_Star",
+  "otherWiki": "https://www.slaythespire.gg/relics/black_star",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%87%D1%91%D1%80%D0%BD%D0%B0%D1%8F-%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/black-star/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/black-star/",
+  "enDesc": "Elites now drop an additional relic when defeated."
  },
  "relics:RELIC.BLOODY_IDOL": {
   "name": "Bloody Idol",
   "ru": "Кровавый идол",
   "desc": "Восполняет 5 ОЗ, когда вы получаете золото.",
-  "wiki": "https://www.slaythespire.gg/relics/bloody_idol",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Bloody_Idol",
+  "otherWiki": "https://www.slaythespire.gg/relics/bloody_idol",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D1%80%D0%BE%D0%B2%D0%B0%D0%B2%D1%8B%D0%B9-%D0%B8%D0%B4%D0%BE%D0%BB",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/bloody-idol/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/bloody-idol/",
+  "enDesc": "Whenever you gain Gold, heal 5 HP."
  },
  "relics:RELIC.BLOOD_VIAL": {
   "name": "Blood Vial",
   "ru": "Пузырёк с кровью",
   "desc": "Восполняет 2 ОЗ в начале боя.",
-  "wiki": "https://www.slaythespire.gg/relics/blood_vial",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Blood_Vial",
+  "otherWiki": "https://www.slaythespire.gg/relics/blood_vial",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BF%D1%83%D0%B7%D1%8B%D1%80%D1%91%D0%BA-%D1%81-%D0%BA%D1%80%D0%BE%D0%B2%D1%8C%D1%8E",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/blood-vial/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/blood-vial/",
+  "enDesc": "At the start of each combat, heal 2 HP."
  },
  "relics:RELIC.BLUE_CANDLE": {
   "name": "Blue Candle",
   "ru": "Синяя свеча",
   "desc": "Позволяет разыгрывать Неиграбельные Проклятия — они Сжигаются и отнимают 1 ОЗ.",
-  "wiki": "https://www.slaythespire.gg/relics/blue_candle",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Blue_Candle",
+  "otherWiki": "https://www.slaythespire.gg/relics/blue_candle",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%81%D0%B8%D0%BD%D1%8F%D1%8F-%D1%81%D0%B2%D0%B5%D1%87%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/blue-candle/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/blue-candle/",
+  "enDesc": "Unplayable Curse cards can now be played. Whenever you play a Curse, lose 1 HP and Exhaust it."
  },
  "relics:RELIC.BOOT": {
   "name": "The Boot",
   "ru": "Могучий ботинок",
   "desc": "Повышает наносимый атаками урон с 4 или менее до 5.",
-  "wiki": "https://www.slaythespire.gg/relics/the_boot",
+  "wiki": "https://slaythespire.wiki.gg/wiki/The_Boot",
+  "otherWiki": "https://www.slaythespire.gg/relics/the_boot",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BC%D0%BE%D0%B3%D1%83%D1%87%D0%B8%D0%B9-%D0%B1%D0%BE%D1%82%D0%B8%D0%BD%D0%BE%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/the-boot/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/the-boot/",
+  "enDesc": "Whenever you would deal 4 or less unblocked Attack damage, increase it to 5."
  },
  "relics:RELIC.BOTTLED_FLAME": {
   "name": "Bottled Flame",
   "ru": "Закупоренное пламя",
   "desc": "При получении вы выберете Атаку. Вы начинаете каждый бой с этой картой в руке.",
-  "wiki": "https://www.slaythespire.gg/relics/bottled_flame",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Bottled_Flame",
+  "otherWiki": "https://www.slaythespire.gg/relics/bottled_flame",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%D0%BE%D1%80%D0%B5%D0%BD%D0%BD%D0%BE%D0%B5-%D0%BF%D0%BB%D0%B0%D0%BC%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/bottled-flame/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/bottled-flame/",
+  "enDesc": "Upon pickup, choose an Attack card. At the start of each combat, this card will be in your hand."
  },
  "relics:RELIC.BOTTLED_LIGHTNING": {
   "name": "Bottled Lightning",
   "ru": "Закупоренная молния",
   "desc": "При получении вы выберете Навык. Вы начинаете каждый бой с этой картой в руке.",
-  "wiki": "https://www.slaythespire.gg/relics/bottled_lightning",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Bottled_Lightning",
+  "otherWiki": "https://www.slaythespire.gg/relics/bottled_lightning",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%D0%BE%D1%80%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%BC%D0%BE%D0%BB%D0%BD%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/bottled-lightning/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/bottled-lightning/",
+  "enDesc": "Upon pickup, choose a Skill card. At the start of each combat, this card will be in your hand."
  },
  "relics:RELIC.BOTTLED_TORNADO": {
   "name": "Bottled Tornado",
   "ru": "Закупоренное торнадо",
   "desc": "При получении вы выберете Талант. Вы начинаете каждый бой с этой картой в руке.",
-  "wiki": "https://www.slaythespire.gg/relics/bottled_tornado",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Bottled_Tornado",
+  "otherWiki": "https://www.slaythespire.gg/relics/bottled_tornado",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%D0%BE%D1%80%D0%B5%D0%BD%D0%BD%D0%BE%D0%B5-%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D0%B4%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/bottled-tornado/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/bottled-tornado/",
+  "enDesc": "Upon pickup, choose a Power card. At the start of each combat, this card will be in your hand."
  },
  "relics:RELIC.BRIMSTONE": {
   "name": "Brimstone",
   "ru": "Сера",
   "desc": "Даёт 2 Силы вам и 1 Силы ВСЕМ врагам в начале вашего хода.",
-  "wiki": "https://www.slaythespire.gg/relics/brimstone",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Brimstone",
+  "otherWiki": "https://www.slaythespire.gg/relics/brimstone",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%81%D0%B5%D1%80%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/brimstone/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/brimstone/",
+  "enDesc": "At the start of your turn, gain 2 Strength and ALL enemies gain 1 Strength."
  },
  "relics:RELIC.BRONZE_SCALES": {
   "name": "Bronze Scales",
   "ru": "Бронзовая чешуя",
   "desc": "Вы начинаете каждый бой с 3 Шипов.",
-  "wiki": "https://www.slaythespire.gg/relics/bronze_scales",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Bronze_Scales",
+  "otherWiki": "https://www.slaythespire.gg/relics/bronze_scales",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B1%D1%80%D0%BE%D0%BD%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F-%D1%87%D0%B5%D1%88%D1%83%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/bronze-scales/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/bronze-scales/",
+  "enDesc": "Start each combat with 3 Thorns."
  },
  "relics:RELIC.BURNING_BLOOD": {
   "name": "Burning Blood",
   "ru": "Пылающая кровь",
   "desc": "Восполняет 6 ОЗ в конце боя.",
-  "wiki": "https://www.slaythespire.gg/relics/burning_blood",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Burning_Blood",
+  "otherWiki": "https://www.slaythespire.gg/relics/burning_blood",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BF%D1%8B%D0%BB%D0%B0%D1%8E%D1%89%D0%B0%D1%8F-%D0%BA%D1%80%D0%BE%D0%B2%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/burning-blood/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/burning-blood/",
+  "enDesc": "At the end of combat, heal 6 HP."
  },
  "relics:RELIC.BUSTED_CROWN": {
   "name": "Busted Crown",
   "ru": "Разбитая корона",
-  "desc": "Даёт в начале вашего хода. Уменьшает число доступных карт при получении наград на 2.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/busted-crown/",
+  "desc": "Даёт 1 ед. энергии в начале вашего хода. Уменьшает число доступных карт при получении наград на 2.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Busted_Crown",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/busted-crown/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%80%D0%B0%D0%B7%D0%B1%D0%B8%D1%82%D0%B0%D1%8F-%D0%BA%D0%BE%D1%80%D0%BE%D0%BD%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/busted-crown/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/busted-crown/",
+  "enDesc": "Gain 1 Energy at the start of your turn. Future card rewards have 2 less cards to choose from."
  },
  "relics:RELIC.CABLES": {
   "name": "Gold-Plated Cables",
   "ru": "Позолоченные провода",
   "desc": "Пассивный эффект самой правой сферы активируется дважды.",
-  "wiki": "https://www.slaythespire.gg/relics/gold_plated_cables",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Gold-Plated_Cables",
+  "otherWiki": "https://www.slaythespire.gg/relics/gold_plated_cables",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BF%D0%BE%D0%B7%D0%BE%D0%BB%D0%BE%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/gold-plated-cables/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/gold-plated-cables/",
+  "enDesc": "Your rightmost Orb triggers its passive an additional time."
  },
  "relics:RELIC.CALIPERS": {
   "name": "Calipers",
   "ru": "Кронциркуль",
   "desc": "В начале вашего хода пропадает только 15 Защиты.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/calipers/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Calipers",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/calipers/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D1%80%D0%BE%D0%BD%D1%86%D0%B8%D1%80%D0%BA%D1%83%D0%BB%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/calipers/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/calipers/",
+  "enDesc": "At the start of your turn, lose 15 Block rather than all of your Block."
  },
  "relics:RELIC.CALLING_BELL": {
   "name": "Calling Bell",
   "ru": "Призывающий колокол",
   "desc": "При получении даёт особое Проклятие и 3 реликвии.",
-  "wiki": "https://www.slaythespire.gg/relics/calling_bell",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Calling_Bell",
+  "otherWiki": "https://www.slaythespire.gg/relics/calling_bell",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BF%D1%80%D0%B8%D0%B7%D1%8B%D0%B2%D0%B0%D1%8E%D1%89%D0%B8%D0%B9-%D0%BA%D0%BE%D0%BB%D0%BE%D0%BA%D0%BE%D0%BB",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/calling-bell/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/calling-bell/",
+  "enDesc": "Upon pickup, obtain a unique Curse and 3 relics."
  },
  "relics:RELIC.CAPTAINSWHEEL": {
   "name": "Captain's Wheel",
   "ru": "Штурвал капитана",
   "desc": "Даёт 18 Защиты в начале вашего третьего хода.",
-  "wiki": "https://www.slaythespire.gg/relics/captains_wheel",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Captain%27s_Wheel",
+  "otherWiki": "https://www.slaythespire.gg/relics/captains_wheel",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%88%D1%82%D1%83%D1%80%D0%B2%D0%B0%D0%BB-%D0%BA%D0%B0%D0%BF%D0%B8%D1%82%D0%B0%D0%BD%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/captains-wheel/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/captains-wheel/",
+  "enDesc": "At the start of your 3rd turn, gain 18 Block."
  },
  "relics:RELIC.CAULDRON": {
   "name": "Cauldron",
   "ru": "Котёл",
   "desc": "При получении даёт 5 случайных зелий.",
-  "wiki": "https://www.slaythespire.gg/relics/cauldron",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Cauldron",
+  "otherWiki": "https://www.slaythespire.gg/relics/cauldron",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D0%BE%D1%82%D1%91%D0%BB",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/cauldron/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/cauldron/",
+  "enDesc": "When obtained, brews 5 random potions."
  },
  "relics:RELIC.CENTENNIAL_PUZZLE": {
   "name": "Centennial Puzzle",
   "ru": "Столетняя головоломка",
   "desc": "Вы берёте 3 карты при первой потере ОЗ в бою.",
-  "wiki": "https://www.slaythespire.gg/relics/centennial_puzzle",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Centennial_Puzzle",
+  "otherWiki": "https://www.slaythespire.gg/relics/centennial_puzzle",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%81%D1%82%D0%BE%D0%BB%D0%B5%D1%82%D0%BD%D1%8F%D1%8F-%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%BE%D0%BB%D0%BE%D0%BC%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/centennial-puzzle/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/centennial-puzzle/",
+  "enDesc": "The first time you lose HP each combat, draw 3 cards."
  },
  "relics:RELIC.CERAMICFISH": {
   "name": "Ceramic Fish",
   "ru": "Глиняная рыбка",
   "desc": "Даёт 9 Золота, когда вы добавляете карту в колоду.",
-  "wiki": "https://www.slaythespire.gg/relics/ceramic_fish",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Ceramic_Fish",
+  "otherWiki": "https://www.slaythespire.gg/relics/ceramic_fish",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B3%D0%BB%D0%B8%D0%BD%D1%8F%D0%BD%D0%B0%D1%8F-%D1%80%D1%8B%D0%B1%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/ceramic-fish/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/ceramic-fish/",
+  "enDesc": "Whenever you add a card to your deck, gain 9 Gold."
  },
  "relics:RELIC.CHAMPION_BELT": {
   "name": "Champion Belt",
   "ru": "Пояс чемпиона",
   "desc": "При наложении Уязвимости вы также накладываете 1 Слабости.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/champion-belt/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Champion_Belt",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/champion-belt/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BF%D0%BE%D1%8F%D1%81-%D1%87%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/champion-belt/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/champion-belt/",
+  "enDesc": "Whenever you apply Vulnerable, also apply 1 Weak."
  },
  "relics:RELIC.CHARON_S_ASHES": {
   "name": "Charon's Ashes",
   "ru": "Прах Харона",
   "desc": "Наносит 3 урона ВСЕМ врагам, когда Сжигается карта.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/charons-ashes/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Charon%27s_Ashes",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/charons-ashes/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BF%D1%80%D0%B0%D1%85-%D1%85%D0%B0%D1%80%D0%BE%D0%BD%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/charons-ashes/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/charons-ashes/",
+  "enDesc": "Whenever you Exhaust a card, deal 3 damage to ALL enemies."
  },
  "relics:RELIC.CHEMICAL_X": {
   "name": "Chemical X",
   "ru": "Вещество X",
   "desc": "Когда вы разыгрываете карту ценой в X, её эффекты усиливаются на 2.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/chemical-x/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Chemical_X",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/chemical-x/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B2%D0%B5%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE-x",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/chemical-x/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/chemical-x/",
+  "enDesc": "The effects of your cost X cards are increased by 2."
  },
  "relics:RELIC.CIRCLET": {
   "name": "Circlet",
   "ru": "Обруч",
   "desc": "Соберите столько, сколько сможете.",
-  "wiki": "https://www.slaythespire.gg/relics/circlet",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Circlet",
+  "otherWiki": "https://www.slaythespire.gg/relics/circlet",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BE%D0%B1%D1%80%D1%83%D1%87",
-  "sourceLabel": "Описание на русском"
+  "sourceLabel": "Описание на русском",
+  "enDesc": "Collect as many as you can."
  },
  "relics:RELIC.CLOAKCLASP": {
   "name": "Cloak Clasp",
   "ru": "Фибула",
   "desc": "Даёт 1 Защиты за каждую карту в руке в конце вашего хода.",
-  "wiki": "https://www.slaythespire.gg/relics/cloak_clasp",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Cloak_Clasp",
+  "otherWiki": "https://www.slaythespire.gg/relics/cloak_clasp",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%84%D0%B8%D0%B1%D1%83%D0%BB%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/cloak-clasp/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/cloak-clasp/",
+  "enDesc": "At the end of your turn, gain 1 Block for each card in your hand."
  },
  "relics:RELIC.CLOCKWORKSOUVENIR": {
   "name": "Clockwork Souvenir",
   "ru": "Заводная безделушка",
   "desc": "Вы начинаете каждый бой с 1 Артефакта.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/clockwork-souvenir/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Clockwork_Souvenir",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/clockwork-souvenir/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F-%D0%B1%D0%B5%D0%B7%D0%B4%D0%B5%D0%BB%D1%83%D1%88%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/clockwork-souvenir/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/clockwork-souvenir/",
+  "enDesc": "Start each combat with 1 Artifact."
  },
  "relics:RELIC.COFFEE_DRIPPER": {
   "name": "Coffee Dripper",
   "ru": "Кофейная воронка",
-  "desc": "Даёт в начале вашего хода. Вы не можете Отдыхать в лагере.",
-  "wiki": "https://www.slaythespire.gg/relics/coffee_dripper",
+  "desc": "Даёт 1 ед. энергии в начале вашего хода. Вы не можете Отдыхать в лагере.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Coffee_Dripper",
+  "otherWiki": "https://www.slaythespire.gg/relics/coffee_dripper",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D0%BE%D1%84%D0%B5%D0%B9%D0%BD%D0%B0%D1%8F-%D0%B2%D0%BE%D1%80%D0%BE%D0%BD%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/coffee-dripper/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/coffee-dripper/",
+  "enDesc": "Gain 1 Energy at the start of your turn. You can no longer Rest at Rest Sites."
  },
  "relics:RELIC.CRACKED_CORE": {
   "name": "Cracked Core",
   "ru": "Треснувшее ядро",
   "desc": "Заряжает 1 Сферу Молнии в начале каждого боя.",
-  "wiki": "https://www.slaythespire.gg/relics/cracked_core",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Cracked_Core",
+  "otherWiki": "https://www.slaythespire.gg/relics/cracked_core",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%82%D1%80%D0%B5%D1%81%D0%BD%D1%83%D0%B2%D1%88%D0%B5%D0%B5-%D1%8F%D0%B4%D1%80%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/cracked-core/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/cracked-core/",
+  "enDesc": "At the start of each combat, Channel 1 Lightning."
  },
  "relics:RELIC.CULTISTMASK": {
   "name": "Cultist Headpiece",
   "ru": "Маска культиста",
   "desc": "Вы стали на редкость болтливы.",
-  "wiki": "https://www.slaythespire.gg/relics/cultist_headpiece",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Cultist_Headpiece",
+  "otherWiki": "https://www.slaythespire.gg/relics/cultist_headpiece",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BC%D0%B0%D1%81%D0%BA%D0%B0-%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D0%B8%D1%81%D1%82%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/cultist-headpiece/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/cultist-headpiece/",
+  "enDesc": "You feel more talkative."
  },
  "relics:RELIC.CURSED_KEY": {
   "name": "Cursed Key",
   "ru": "Проклятый ключ",
-  "desc": "Даёт в начале вашего хода. Даёт Проклятие, когда вы открываете сундуки (исключая сундуки боссов).",
-  "wiki": "https://www.slaythespire.gg/relics/cursed_key",
+  "desc": "Даёт 1 ед. энергии в начале вашего хода. Даёт Проклятие, когда вы открываете сундуки (исключая сундуки боссов).",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Cursed_Key",
+  "otherWiki": "https://www.slaythespire.gg/relics/cursed_key",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BF%D1%80%D0%BE%D0%BA%D0%BB%D1%8F%D1%82%D1%8B%D0%B9-%D0%BA%D0%BB%D1%8E%D1%87",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/cursed-key/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/cursed-key/",
+  "enDesc": "Gain 1 Energy at the start of your turn. Whenever you open a non-Boss chest, obtain a Curse."
  },
  "relics:RELIC.DAMARU": {
   "name": "Damaru",
   "ru": "Дамару",
   "desc": "Даёт 1 Мантры в начале вашего хода.",
-  "wiki": "https://www.slaythespire.gg/relics/damaru",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Damaru",
+  "otherWiki": "https://www.slaythespire.gg/relics/damaru",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B4%D0%B0%D0%BC%D0%B0%D1%80%D1%83",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/damaru/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/damaru/",
+  "enDesc": "At the start of your turn, gain 1 Mantra."
  },
  "relics:RELIC.DARKSTONE_PERIAPT": {
   "name": "Darkstone Periapt",
   "ru": "Амулет из тёмного камня",
   "desc": "Каждый раз, когда вы получаете Проклятие, увеличивает Макс. ОЗ на 6.",
-  "wiki": "https://www.slaythespire.gg/relics/darkstone_periapt",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Darkstone_Periapt",
+  "otherWiki": "https://www.slaythespire.gg/relics/darkstone_periapt",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B0%D0%BC%D1%83%D0%BB%D0%B5%D1%82-%D0%B8%D0%B7-%D1%82%D1%91%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BA%D0%B0%D0%BC%D0%BD%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/darkstone-periapt/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/darkstone-periapt/",
+  "enDesc": "Whenever you obtain a Curse, increase your Max HP by 6"
  },
  "relics:RELIC.DATADISK": {
   "name": "Data Disk",
   "ru": "Диск с данными",
   "desc": "Даёт 1 Фокуса в начале каждого боя.",
-  "wiki": "https://www.slaythespire.gg/relics/data_disk",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Data_Disk",
+  "otherWiki": "https://www.slaythespire.gg/relics/data_disk",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B4%D0%B8%D1%81%D0%BA-%D1%81-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/data-disk/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/data-disk/",
+  "enDesc": "Start each combat with 1 Focus."
  },
  "relics:RELIC.DEAD_BRANCH": {
   "name": "Dead Branch",
   "ru": "Сухая ветка",
   "desc": "Добавляет в руку случайную карту, когда Сжигается карта.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/dead-branch/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Dead_Branch",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/dead-branch/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%81%D1%83%D1%85%D0%B0%D1%8F-%D0%B2%D0%B5%D1%82%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/dead-branch/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/dead-branch/",
+  "enDesc": "Whenever you Exhaust a card, add a random card to your hand."
  },
  "relics:RELIC.DOLLYSMIRROR": {
   "name": "Dolly's Mirror",
   "ru": "Зеркало Долли",
   "desc": "При получении вы выберете и скопируете карту в колоде.",
-  "wiki": "https://www.slaythespire.gg/relics/dollys_mirror",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Dolly%27s_Mirror",
+  "otherWiki": "https://www.slaythespire.gg/relics/dollys_mirror",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B7%D0%B5%D1%80%D0%BA%D0%B0%D0%BB%D0%BE-%D0%B4%D0%BE%D0%BB%D0%BB%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/dollys-mirror/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/dollys-mirror/",
+  "enDesc": "Upon pickup, obtain an additional copy of a card in your deck."
  },
  "relics:RELIC.DREAM_CATCHER": {
   "name": "Dream Catcher",
   "ru": "Ловец снов",
   "desc": "Позволяет добавлять карты в колоду при Отдыхе в лагере.",
-  "wiki": "https://www.slaythespire.gg/relics/dream_catcher",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Dream_Catcher",
+  "otherWiki": "https://www.slaythespire.gg/relics/dream_catcher",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BB%D0%BE%D0%B2%D0%B5%D1%86-%D1%81%D0%BD%D0%BE%D0%B2",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/dream-catcher/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/dream-catcher/",
+  "enDesc": "Whenever you Rest, you may add a card to your deck."
  },
  "relics:RELIC.DU_VU_DOLL": {
   "name": "Du-Vu Doll",
   "ru": "Кукла ду-ву",
   "desc": "Даёт по 1 Силы за каждое Проклятие в колоде в начале боя.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/du-vu-doll/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Du-Vu_Doll",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/du-vu-doll/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D1%83%D0%BA%D0%BB%D0%B0-%D0%B4%D1%83-%D0%B2%D1%83",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/du-vu-doll/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/du-vu-doll/",
+  "enDesc": "For each Curse in your deck, start each combat with 1 Strength."
  },
  "relics:RELIC.ECTOPLASM": {
   "name": "Ectoplasm",
   "ru": "Эктоплазма",
-  "desc": "Даёт в начале вашего хода. Вы не можете получать золото.",
-  "wiki": "https://www.slaythespire.gg/relics/ectoplasm",
+  "desc": "Даёт 1 ед. энергии в начале вашего хода. Вы не можете получать золото.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Ectoplasm",
+  "otherWiki": "https://www.slaythespire.gg/relics/ectoplasm",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%8D%D0%BA%D1%82%D0%BE%D0%BF%D0%BB%D0%B0%D0%B7%D0%BC%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/ectoplasm/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/ectoplasm/",
+  "enDesc": "Gain 1 Energy at the start of your turn. You can no longer gain Gold."
  },
  "relics:RELIC.EMOTION_CHIP": {
   "name": "Emotion Chip",
   "ru": "Чип эмоций",
   "desc": "Активирует пассивный эффект всех сфер в начале вашего хода, если вы теряли ОЗ в предыдущем ходу.",
-  "wiki": "https://www.slaythespire.gg/relics/emotion_chip",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Emotion_Chip",
+  "otherWiki": "https://www.slaythespire.gg/relics/emotion_chip",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%87%D0%B8%D0%BF-%D1%8D%D0%BC%D0%BE%D1%86%D0%B8%D0%B9",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/emotion-chip/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/emotion-chip/",
+  "enDesc": "If you lost HP during the previous turn, trigger the passive ability of all Orbs at the start of your turn."
  },
  "relics:RELIC.EMPTY_CAGE": {
   "name": "Empty Cage",
   "ru": "Пустая клетка",
   "desc": "При получении вы удалите 2 выбранные карты.",
-  "wiki": "https://www.slaythespire.gg/relics/empty_cage",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Empty_Cage",
+  "otherWiki": "https://www.slaythespire.gg/relics/empty_cage",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BF%D1%83%D1%81%D1%82%D0%B0%D1%8F-%D0%BA%D0%BB%D0%B5%D1%82%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/empty-cage/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/empty-cage/",
+  "enDesc": "Upon pickup, remove 2 cards from your deck."
  },
  "relics:RELIC.ENCHIRIDION": {
   "name": "Enchiridion",
   "ru": "Энхиридион",
   "desc": "Добавляет в руку случайный Талант в начале боя. Он стоит 0 в этом ходу.",
-  "wiki": "https://www.slaythespire.gg/relics/enchiridion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Enchiridion",
+  "otherWiki": "https://www.slaythespire.gg/relics/enchiridion",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%8D%D0%BD%D1%85%D0%B8%D1%80%D0%B8%D0%B4%D0%B8%D0%BE%D0%BD",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/enchiridion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/enchiridion/",
+  "enDesc": "At the start of each combat, add a random Power card into your hand. It costs 0 for that turn."
  },
  "relics:RELIC.ETERNAL_FEATHER": {
   "name": "Eternal Feather",
   "ru": "Вечное перо",
   "desc": "За каждые 5 карт в колоде вы восполняете по 3 ОЗ, посещая лагерь.",
-  "wiki": "https://www.slaythespire.gg/relics/eternal_feather",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Eternal_Feather",
+  "otherWiki": "https://www.slaythespire.gg/relics/eternal_feather",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B2%D0%B5%D1%87%D0%BD%D0%BE%D0%B5-%D0%BF%D0%B5%D1%80%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/eternal-feather/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/eternal-feather/",
+  "enDesc": "For every 5 cards in your deck, heal 3 HP whenever you enter a Rest Site."
  },
  "relics:RELIC.FACEOFCLERIC": {
   "name": "Face Of Cleric",
   "ru": "Лицо Клирика",
   "desc": "Увеличивает Макс. ОЗ на 1 в конце боя.",
-  "wiki": "https://www.slaythespire.gg/relics/face_of_cleric",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Face_of_Cleric",
+  "otherWiki": "https://www.slaythespire.gg/relics/face_of_cleric",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BB%D0%B8%D1%86%D0%BE-%D0%BA%D0%BB%D0%B8%D1%80%D0%B8%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/face-of-cleric/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/face-of-cleric/",
+  "enDesc": "At the end of combat, raise your Max HP by 1."
  },
  "relics:RELIC.FOSSILIZEDHELIX": {
   "name": "Fossilized Helix",
   "ru": "Окаменевшая раковина",
   "desc": "Предотвращает первую потерю ОЗ в каждом бою.",
-  "wiki": "https://www.slaythespire.gg/relics/fossilized_helix",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Fossilized_Helix",
+  "otherWiki": "https://www.slaythespire.gg/relics/fossilized_helix",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BE%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D0%B5%D0%B2%D1%88%D0%B0%D1%8F-%D1%80%D0%B0%D0%BA%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/fossilized-helix/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/fossilized-helix/",
+  "enDesc": "Prevent the first time you would lose HP in combat."
  },
  "relics:RELIC.FROZENCORE": {
   "name": "Frozen Core",
   "ru": "Замёрзшее ядро",
   "desc": "Заменяет «Треснувшее ядро». Заряжает 1 Сферу Льда, если в конце вашего хода есть пустые слоты для сфер.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/frozen-core/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Frozen_Core",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/frozen-core/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B7%D0%B0%D0%BC%D1%91%D1%80%D0%B7%D1%88%D0%B5%D0%B5-%D1%8F%D0%B4%D1%80%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/frozen-core/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/frozen-core/",
+  "enDesc": "Replaces Cracked Core. If you end your turn with any empty Orb slots, Channel 1 Frost."
  },
  "relics:RELIC.FROZEN_EGG_2": {
   "name": "Frozen Egg",
   "ru": "Замёрзшее яйцо",
   "desc": "Улучшает добавляемые в колоду Таланты.",
-  "wiki": "https://www.slaythespire.gg/relics/frozen_egg",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Frozen_Egg",
+  "otherWiki": "https://www.slaythespire.gg/relics/frozen_egg",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B7%D0%B0%D0%BC%D1%91%D1%80%D0%B7%D1%88%D0%B5%D0%B5-%D1%8F%D0%B9%D1%86%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/frozen-egg/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/frozen-egg/",
+  "enDesc": "Whenever you add a Power card to your deck, Upgrade it."
  },
  "relics:RELIC.FROZEN_EYE": {
   "name": "Frozen Eye",
   "ru": "Замёрзший глаз",
   "desc": "Позволяет видеть порядок карт в стопке добора.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/frozen-eye/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Frozen_Eye",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/frozen-eye/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B7%D0%B0%D0%BC%D1%91%D1%80%D0%B7%D1%88%D0%B8%D0%B9-%D0%B3%D0%BB%D0%B0%D0%B7",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/frozen-eye/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/frozen-eye/",
+  "enDesc": "When viewing your Draw Pile, the cards are now shown in order."
  },
  "relics:RELIC.FUSION_HAMMER": {
   "name": "Fusion Hammer",
   "ru": "Молот слияния",
-  "desc": "Даёт в начале вашего хода. Вы не можете Ковать в лагере.",
-  "wiki": "https://www.slaythespire.gg/relics/fusion_hammer",
+  "desc": "Даёт 1 ед. энергии в начале вашего хода. Вы не можете Ковать в лагере.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Fusion_Hammer",
+  "otherWiki": "https://www.slaythespire.gg/relics/fusion_hammer",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BC%D0%BE%D0%BB%D0%BE%D1%82-%D1%81%D0%BB%D0%B8%D1%8F%D0%BD%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/fusion-hammer/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/fusion-hammer/",
+  "enDesc": "Gain 1 Energy at the start of your turn. You can no longer Smith at Rest Sites."
  },
  "relics:RELIC.GAMBLING_CHIP": {
   "name": "Gambling Chip",
   "ru": "Игровая фишка",
   "desc": "Позволяет сбросить любое кол-во карт и взять столько же в начале боя.",
-  "wiki": "https://www.slaythespire.gg/relics/gambling_chip",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Gambling_Chip",
+  "otherWiki": "https://www.slaythespire.gg/relics/gambling_chip",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B8%D0%B3%D1%80%D0%BE%D0%B2%D0%B0%D1%8F-%D1%84%D0%B8%D1%88%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/gambling-chip/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/gambling-chip/",
+  "enDesc": "At the start of each combat, discard any number of cards, then draw that many cards."
  },
  "relics:RELIC.GINGER": {
   "name": "Ginger",
   "ru": "Имбирь",
   "desc": "Даёт иммунитет к Слабости.",
-  "wiki": "https://www.slaythespire.gg/relics/ginger",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Ginger",
+  "otherWiki": "https://www.slaythespire.gg/relics/ginger",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B8%D0%BC%D0%B1%D0%B8%D1%80%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/ginger/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/ginger/",
+  "enDesc": "You can no longer become Weakened."
  },
  "relics:RELIC.GIRYA": {
   "name": "Girya",
   "ru": "Гиря",
   "desc": "Позволяет получать Силу в лагере (до 3 раз).",
-  "wiki": "https://www.slaythespire.gg/relics/girya",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Girya",
+  "otherWiki": "https://www.slaythespire.gg/relics/girya",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B3%D0%B8%D1%80%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/girya/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/girya/",
+  "enDesc": "You can now gain Strength at Rest Sites (up to 3 times)."
  },
  "relics:RELIC.GOLDENEYE": {
   "name": "Golden Eye",
   "ru": "Золотое око",
   "desc": "Когда вы Предсказываете, вы Предсказываете на 2 карты больше.",
-  "wiki": "https://www.slaythespire.gg/relics/golden_eye",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Golden_Eye",
+  "otherWiki": "https://www.slaythespire.gg/relics/golden_eye",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B7%D0%BE%D0%BB%D0%BE%D1%82%D0%BE%D0%B5-%D0%BE%D0%BA%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/golden-eye/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/golden-eye/",
+  "enDesc": "Whenever you Scry, Scry 2 additional cards."
  },
  "relics:RELIC.GOLDEN_IDOL": {
   "name": "Golden Idol",
   "ru": "Золотой идол",
   "desc": "Вы получаете на 25% больше золота от врагов.",
-  "wiki": "https://www.slaythespire.gg/relics/golden_idol",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Golden_Idol_(Relic)",
+  "otherWiki": "https://www.slaythespire.gg/relics/golden_idol",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B7%D0%BE%D0%BB%D0%BE%D1%82%D0%BE%D0%B9-%D0%B8%D0%B4%D0%BE%D0%BB",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/golden-idol/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/golden-idol/",
+  "enDesc": "Enemies drop 25% more Gold."
  },
  "relics:RELIC.GREMLINMASK": {
   "name": "Gremlin Visage",
   "ru": "Лик гремлина",
   "desc": "Накладывает на вас 1 Слабости в начале каждого боя.",
-  "wiki": "https://www.slaythespire.gg/relics/gremlin_visage",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Gremlin_Visage",
+  "otherWiki": "https://www.slaythespire.gg/relics/gremlin_visage",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BB%D0%B8%D0%BA-%D0%B3%D1%80%D0%B5%D0%BC%D0%BB%D0%B8%D0%BD%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/gremlin-visage/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/gremlin-visage/",
+  "enDesc": "Start each combat with 1 Weak."
  },
  "relics:RELIC.GREMLIN_HORN": {
   "name": "Gremlin Horn",
   "ru": "Рог гремлина",
-  "desc": "Вы получаете и берёте 1 карту, когда умирает враг.",
-  "wiki": "https://www.slaythespire.gg/relics/gremlin_horn",
+  "desc": "Вы получаете 1 ед. энергии и берёте 1 карту, когда умирает враг.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Gremlin_Horn",
+  "otherWiki": "https://www.slaythespire.gg/relics/gremlin_horn",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%80%D0%BE%D0%B3-%D0%B3%D1%80%D0%B5%D0%BC%D0%BB%D0%B8%D0%BD%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/gremlin-horn/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/gremlin-horn/",
+  "enDesc": "Whenever an enemy dies, gain 1 Energy and draw 1 card."
  },
  "relics:RELIC.HANDDRILL": {
   "name": "Hand Drill",
   "ru": "Ручной бур",
   "desc": "Накладывает на врага 2 Уязвимости, когда вы сбиваете всю его Защиту.",
-  "wiki": "https://www.slaythespire.gg/relics/hand_drill",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Hand_Drill",
+  "otherWiki": "https://www.slaythespire.gg/relics/hand_drill",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%80%D1%83%D1%87%D0%BD%D0%BE%D0%B9-%D0%B1%D1%83%D1%80",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/hand-drill/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/hand-drill/",
+  "enDesc": "Whenever you break an enemy's Block, apply 2 Vulnerable."
  },
  "relics:RELIC.HAPPY_FLOWER": {
   "name": "Happy Flower",
   "ru": "Счастливый цветок",
-  "desc": "Даёт каждый 3 ход.",
-  "wiki": "https://www.slaythespire.gg/relics/happy_flower",
+  "desc": "Даёт 1 ед. энергии каждый 3 ход.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Happy_Flower",
+  "otherWiki": "https://www.slaythespire.gg/relics/happy_flower",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%81%D1%87%D0%B0%D1%81%D1%82%D0%BB%D0%B8%D0%B2%D1%8B%D0%B9-%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/happy-flower/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/happy-flower/",
+  "enDesc": "Every 3 turns, gain 1 Energy."
  },
  "relics:RELIC.HOLYWATER": {
   "name": "Holy Water",
   "ru": "Святая вода",
   "desc": "Заменяет «Чистую воду». Добавляет в руку 3 карты Чудо в начале каждого боя.",
-  "wiki": "https://www.slaythespire.gg/relics/holy_water",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Holy_Water",
+  "otherWiki": "https://www.slaythespire.gg/relics/holy_water",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%81%D0%B2%D1%8F%D1%82%D0%B0%D1%8F-%D0%B2%D0%BE%D0%B4%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/holy-water/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/holy-water/",
+  "enDesc": "Replaces Pure Water. At the start of each combat, add 3 Miracles into your hand."
  },
  "relics:RELIC.HORNCLEAT": {
   "name": "Horn Cleat",
   "ru": "Швартовочный кнехт",
   "desc": "Даёт 14 Защиты в начале вашего второго хода.",
-  "wiki": "https://www.slaythespire.gg/relics/horn_cleat",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Horn_Cleat",
+  "otherWiki": "https://www.slaythespire.gg/relics/horn_cleat",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%88%D0%B2%D0%B0%D1%80%D1%82%D0%BE%D0%B2%D0%BE%D1%87%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BD%D0%B5%D1%85%D1%82",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/horn-cleat/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/horn-cleat/",
+  "enDesc": "At the start of your 2nd turn, gain 14 Block."
  },
  "relics:RELIC.HOVERINGKITE": {
   "name": "Hovering Kite",
   "ru": "Парящий воздушный змей",
-  "desc": "Вы получаете при первом за ход сбросе карты.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/hovering-kite/",
+  "desc": "Вы получаете 1 ед. энергии при первом за ход сбросе карты.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Hovering_Kite",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/hovering-kite/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BF%D0%B0%D1%80%D1%8F%D1%89%D0%B8%D0%B9-%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%88%D0%BD%D1%8B%D0%B9-%D0%B7%D0%BC%D0%B5%D0%B9",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/hovering-kite/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/hovering-kite/",
+  "enDesc": "The first time you discard a card each turn, gain 1 Energy."
  },
  "relics:RELIC.ICE_CREAM": {
   "name": "Ice Cream",
   "ru": "Мороженое",
   "desc": "Сохраняет энергию в конце вашего хода.",
-  "wiki": "https://www.slaythespire.gg/relics/ice_cream",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Ice_Cream",
+  "otherWiki": "https://www.slaythespire.gg/relics/ice_cream",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BC%D0%BE%D1%80%D0%BE%D0%B6%D0%B5%D0%BD%D0%BE%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/ice-cream/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/ice-cream/",
+  "enDesc": "Energy is now conserved between turns."
  },
  "relics:RELIC.INCENSE_BURNER": {
   "name": "Incense Burner",
   "ru": "Курительница",
   "desc": "Даёт 1 Неосязаемости каждый 6-ой ход.",
-  "wiki": "https://www.slaythespire.gg/relics/incense_burner",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Incense_Burner",
+  "otherWiki": "https://www.slaythespire.gg/relics/incense_burner",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D1%83%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D1%86%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/incense-burner/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/incense-burner/",
+  "enDesc": "Every 6 turns, gain 1 Intangible."
  },
  "relics:RELIC.INKBOTTLE": {
   "name": "Ink Bottle",
   "ru": "Бутыль чернил",
   "desc": "Разыгрывая каждую 10-ую карту, вы берёте 1 карту.",
-  "wiki": "https://www.slaythespire.gg/relics/ink_bottle",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Ink_Bottle",
+  "otherWiki": "https://www.slaythespire.gg/relics/ink_bottle",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B1%D1%83%D1%82%D1%8B%D0%BB%D1%8C-%D1%87%D0%B5%D1%80%D0%BD%D0%B8%D0%BB",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/ink-bottle/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/ink-bottle/",
+  "enDesc": "Whenever you play 10 cards, draw 1 card."
  },
  "relics:RELIC.INSERTER": {
   "name": "Inserter",
   "ru": "Манипулятор",
   "desc": "Добавляет 1 слот для сфер каждые 2 хода.",
-  "wiki": "https://www.slaythespire.gg/relics/inserter",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Inserter",
+  "otherWiki": "https://www.slaythespire.gg/relics/inserter",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BC%D0%B0%D0%BD%D0%B8%D0%BF%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/inserter/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/inserter/",
+  "enDesc": "Every 2 turns, gain 1 Orb slot."
  },
  "relics:RELIC.JUZU_BRACELET": {
   "name": "Juzu Bracelet",
   "ru": "Браслет дзюдзу",
   "desc": "В ?-комнатах нет случайных боёв.",
-  "wiki": "https://www.slaythespire.gg/relics/juzu_bracelet",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Juzu_Bracelet",
+  "otherWiki": "https://www.slaythespire.gg/relics/juzu_bracelet",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B1%D1%80%D0%B0%D1%81%D0%BB%D0%B5%D1%82-%D0%B4%D0%B7%D1%8E%D0%B4%D0%B7%D1%83",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/juzu-bracelet/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/juzu-bracelet/",
+  "enDesc": "Regular enemy combats are no longer encountered in ? rooms."
  },
  "relics:RELIC.KUNAI": {
   "name": "Kunai",
   "ru": "Кунай",
   "desc": "Разыгрывая 3 Атаки за ход, вы получаете 1 Ловкости.",
-  "wiki": "https://www.slaythespire.gg/relics/kunai",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Kunai",
+  "otherWiki": "https://www.slaythespire.gg/relics/kunai",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D1%83%D0%BD%D0%B0%D0%B9",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/kunai/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/kunai/",
+  "enDesc": "Every time you play 3 Attacks in a single turn, gain 1 Dexterity"
  },
  "relics:RELIC.LANTERN": {
   "name": "Lantern",
   "ru": "Фонарь",
-  "desc": "Даёт в начале каждого боя.",
-  "wiki": "https://www.slaythespire.gg/relics/lantern",
+  "desc": "Даёт 1 ед. энергии в начале каждого боя.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Lantern",
+  "otherWiki": "https://www.slaythespire.gg/relics/lantern",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%84%D0%BE%D0%BD%D0%B0%D1%80%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/lantern/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/lantern/",
+  "enDesc": "Gain 1 Energy on the first turn of each combat."
  },
  "relics:RELIC.LEE_S_WAFFLE": {
   "name": "Lee's Waffle",
   "ru": "Вафля Ли",
   "desc": "При получении повышает Макс. ОЗ на 7 и полностью восполняет их запас.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/lees-waffle/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Lee%27s_Waffle",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/lees-waffle/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B2%D0%B0%D1%84%D0%BB%D1%8F-%D0%BB%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/lees-waffle/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/lees-waffle/",
+  "enDesc": "Upon pickup, raise your Max HP by 7 and heal all of your HP."
  },
  "relics:RELIC.LETTER_OPENER": {
   "name": "Letter Opener",
   "ru": "Нож для писем",
   "desc": "Наносит 5 урона ВСЕМ врагам, когда вы разыгрываете 3 Навыка в одном ходу.",
-  "wiki": "https://www.slaythespire.gg/relics/letter_opener",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Letter_Opener",
+  "otherWiki": "https://www.slaythespire.gg/relics/letter_opener",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BD%D0%BE%D0%B6-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%B8%D1%81%D0%B5%D0%BC",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/letter-opener/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/letter-opener/",
+  "enDesc": "Every time you play 3 Skills in a single turn, deal 5 damage to ALL enemies."
  },
  "relics:RELIC.LIZARD_TAIL": {
   "name": "Lizard Tail",
   "ru": "Хвост ящерицы",
   "desc": "Вместо того, чтобы умереть, вы восполняете 50% Макс. ОЗ (один раз).",
-  "wiki": "https://www.slaythespire.gg/relics/lizard_tail",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Lizard_Tail",
+  "otherWiki": "https://www.slaythespire.gg/relics/lizard_tail",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%85%D0%B2%D0%BE%D1%81%D1%82-%D1%8F%D1%89%D0%B5%D1%80%D0%B8%D1%86%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/lizard-tail/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/lizard-tail/",
+  "enDesc": "When you would die, heal to 50% of your Max HP instead (works once)."
  },
  "relics:RELIC.MAGIC_FLOWER": {
   "name": "Magic Flower",
   "ru": "Волшебный цветок",
   "desc": "В бою вы восполняете на 50% больше ОЗ.",
-  "wiki": "https://www.slaythespire.gg/relics/magic_flower",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Magic_Flower",
+  "otherWiki": "https://www.slaythespire.gg/relics/magic_flower",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B2%D0%BE%D0%BB%D1%88%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/magic-flower/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/magic-flower/",
+  "enDesc": "Healing is 50% more effective during combat."
  },
  "relics:RELIC.MANGO": {
   "name": "Mango",
   "ru": "Манго",
   "desc": "При получении повышает Макс. ОЗ на 14.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/mango/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Mango",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/mango/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BC%D0%B0%D0%BD%D0%B3%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/mango/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/mango/",
+  "enDesc": "Upon pickup, raise your Max HP by 14."
  },
  "relics:RELIC.MARK_OF_PAIN": {
   "name": "Mark of Pain",
   "ru": "Метка боли",
-  "desc": "Даёт в начале вашего хода. Добавляет в стопку добора 2 Раны в начале боя.",
-  "wiki": "https://www.slaythespire.gg/relics/mark_of_pain",
+  "desc": "Даёт 1 ед. энергии в начале вашего хода. Добавляет в стопку добора 2 Раны в начале боя.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Mark_of_Pain",
+  "otherWiki": "https://www.slaythespire.gg/relics/mark_of_pain",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BC%D0%B5%D1%82%D0%BA%D0%B0-%D0%B1%D0%BE%D0%BB%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/mark-of-pain/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/mark-of-pain/",
+  "enDesc": "Gain 1 Energy at the start of your turn. At the start of combat, shuffle 2 Wounds into your draw pile."
  },
  "relics:RELIC.MARK_OF_THE_BLOOM": {
   "name": "Mark of the Bloom",
   "ru": "Метка расцвета",
   "desc": "Вы не можете восполнять здоровье.",
-  "wiki": "https://www.slaythespire.gg/relics/mark_of_the_bloom",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Mark_of_the_Bloom",
+  "otherWiki": "https://www.slaythespire.gg/relics/mark_of_the_bloom",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BC%D0%B5%D1%82%D0%BA%D0%B0-%D1%80%D0%B0%D1%81%D1%86%D0%B2%D0%B5%D1%82%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/mark-of-the-bloom/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/mark-of-the-bloom/",
+  "enDesc": "You can no longer heal."
  },
  "relics:RELIC.MATRYOSHKA": {
   "name": "Matryoshka",
   "ru": "Матрёшка",
   "desc": "В след. 2 сундуках, которые вы откроете, будет по 2 реликвии (исключая сундуки боссов).",
-  "wiki": "https://www.slaythespire.gg/relics/matryoshka",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Matryoshka",
+  "otherWiki": "https://www.slaythespire.gg/relics/matryoshka",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BC%D0%B0%D1%82%D1%80%D1%91%D1%88%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/matryoshka/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/matryoshka/",
+  "enDesc": "The next 2 non-boss chests you open contain 2 Relics."
  },
  "relics:RELIC.MAWBANK": {
   "name": "Maw Bank",
   "ru": "Пасть-копилка",
   "desc": "При переходе на новый уровень даёт 12 Золота. Перестанет работать, если вы потратите Золото в магазине.",
-  "wiki": "https://www.slaythespire.gg/relics/maw_bank",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Maw_Bank",
+  "otherWiki": "https://www.slaythespire.gg/relics/maw_bank",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BF%D0%B0%D1%81%D1%82%D1%8C-%D0%BA%D0%BE%D0%BF%D0%B8%D0%BB%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/maw-bank/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/maw-bank/",
+  "enDesc": "Whenever you climb a floor, gain 12 Gold. No longer works when you spend any Gold at a shop."
  },
  "relics:RELIC.MEALTICKET": {
   "name": "Meal Ticket",
   "ru": "Талон на питание",
   "desc": "Восполняет 15 ОЗ при каждом посещении магазина.",
-  "wiki": "https://www.slaythespire.gg/relics/meal_ticket",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Meal_Ticket",
+  "otherWiki": "https://www.slaythespire.gg/relics/meal_ticket",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%82%D0%B0%D0%BB%D0%BE%D0%BD-%D0%BD%D0%B0-%D0%BF%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/meal-ticket/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/meal-ticket/",
+  "enDesc": "Whenever you enter a shop, heal 15 HP."
  },
  "relics:RELIC.MEAT_ON_THE_BONE": {
   "name": "Meat on the Bone",
   "ru": "Мясо на кости",
   "desc": "Восполняет 12 ОЗ в конце боя, если у вас не более 50% ОЗ.",
-  "wiki": "https://www.slaythespire.gg/relics/meat_on_the_bone",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Meat_on_the_Bone",
+  "otherWiki": "https://www.slaythespire.gg/relics/meat_on_the_bone",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BC%D1%8F%D1%81%D0%BE-%D0%BD%D0%B0-%D0%BA%D0%BE%D1%81%D1%82%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/meat-on-the-bone/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/meat-on-the-bone/",
+  "enDesc": "If your HP is at or below 50% at the end of combat, heal 12 HP."
  },
  "relics:RELIC.MEDICAL_KIT": {
   "name": "Medical Kit",
   "ru": "Аптечка",
   "desc": "Позволяет разыгрывать Неиграбельные Статусы — они Сжигаются.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/medical-kit/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Medical_Kit",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/medical-kit/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B0%D0%BF%D1%82%D0%B5%D1%87%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/medical-kit/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/medical-kit/",
+  "enDesc": "Unplayable Status cards can now be played. Whenever you play a Status card, Exhaust it."
  },
  "relics:RELIC.MELANGE": {
   "name": "Melange",
   "ru": "Меланж",
   "desc": "Вы Предсказываете 3 карты при каждой перетасовке стопки добора.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/melange/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Melange",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/melange/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BC%D0%B5%D0%BB%D0%B0%D0%BD%D0%B6",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/melange/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/melange/",
+  "enDesc": "Whenever you shuffle your draw pile, Scry 3."
  },
  "relics:RELIC.MEMBERSHIP_CARD": {
   "name": "Membership Card",
   "ru": "Абонемент",
   "desc": "Скидка 50% на все товары!",
-  "wiki": "https://www.slaythespire.gg/relics/membership_card",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Membership_Card",
+  "otherWiki": "https://www.slaythespire.gg/relics/membership_card",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B0%D0%B1%D0%BE%D0%BD%D0%B5%D0%BC%D0%B5%D0%BD%D1%82",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/membership-card/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/membership-card/",
+  "enDesc": "50% discount on all products!"
  },
  "relics:RELIC.MERCURY_HOURGLASS": {
   "name": "Mercury Hourglass",
   "ru": "Ртутные часы",
   "desc": "Наносит 3 урона ВСЕМ врагам в начале вашего хода.",
-  "wiki": "https://www.slaythespire.gg/relics/mercury_hourglass",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Mercury_Hourglass",
+  "otherWiki": "https://www.slaythespire.gg/relics/mercury_hourglass",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%80%D1%82%D1%83%D1%82%D0%BD%D1%8B%D0%B5-%D1%87%D0%B0%D1%81%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/mercury-hourglass/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/mercury-hourglass/",
+  "enDesc": "At the start of your turn, deal 3 damage to ALL enemies."
  },
  "relics:RELIC.MOLTEN_EGG_2": {
   "name": "Molten Egg",
   "ru": "Раскалённое яйцо",
   "desc": "Улучшает добавляемые в колоду Атаки.",
-  "wiki": "https://www.slaythespire.gg/relics/molten_egg",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Molten_Egg",
+  "otherWiki": "https://www.slaythespire.gg/relics/molten_egg",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%80%D0%B0%D1%81%D0%BA%D0%B0%D0%BB%D1%91%D0%BD%D0%BD%D0%BE%D0%B5-%D1%8F%D0%B9%D1%86%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/molten-egg/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/molten-egg/",
+  "enDesc": "Whenever you add an Attack card to your deck, Upgrade it."
  },
  "relics:RELIC.MUMMIFIED_HAND": {
   "name": "Mummified Hand",
   "ru": "Мумифицированная рука",
   "desc": "Когда вы разыгрываете Талант, снижает стоимость случайной карты в руке до 0 до конца хода.",
-  "wiki": "https://www.slaythespire.gg/relics/mummified_hand",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Mummified_Hand",
+  "otherWiki": "https://www.slaythespire.gg/relics/mummified_hand",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BC%D1%83%D0%BC%D0%B8%D1%84%D0%B8%D1%86%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F-%D1%80%D1%83%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/mummified-hand/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/mummified-hand/",
+  "enDesc": "Whenever you play a Power card, a random card in your hand costs 0 that turn."
  },
  "relics:RELIC.MUTAGENICSTRENGTH": {
   "name": "Mutagenic Strength",
   "ru": "Мутаген силы",
   "desc": "Даёт 3 Силы в начале боя. Отнимает 3 Силы в конце первого хода.",
-  "wiki": "https://www.slaythespire.gg/relics/mutagenic_strength",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Mutagenic_Strength",
+  "otherWiki": "https://www.slaythespire.gg/relics/mutagenic_strength",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BC%D1%83%D1%82%D0%B0%D0%B3%D0%B5%D0%BD-%D1%81%D0%B8%D0%BB%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/mutagenic-strength/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/mutagenic-strength/",
+  "enDesc": "Start each combat with 3 Strength. At the end of your first turn, lose 3 Strength."
  },
  "relics:RELIC.NECRONOMICON": {
   "name": "Necronomicon",
   "ru": "Некрономикон",
   "desc": "Первая в ходу Атака с ценой не менее 2 разыгрывается дважды. При получении даёт Проклятие.",
-  "wiki": "https://www.slaythespire.gg/relics/necronomicon",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Necronomicon",
+  "otherWiki": "https://www.slaythespire.gg/relics/necronomicon",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BD%D0%B5%D0%BA%D1%80%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D0%BE%D0%BD",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/necronomicon/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/necronomicon/",
+  "enDesc": "The first Attack played each turn that costs 2 or more is played twice. Upon pickup, obtain a special Curse."
  },
  "relics:RELIC.NEOWSBLESSING": {
   "name": "Neow's Lament",
   "ru": "Скорбь Ньяу",
   "desc": "Враги в 3 первых боях будут иметь лишь 1 ОЗ.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/neows-lament/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Neow%27s_Lament",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/neows-lament/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%81%D0%BA%D0%BE%D1%80%D0%B1%D1%8C-%D0%BD%D1%8C%D1%8F%D1%83",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/neows-lament/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/neows-lament/",
+  "enDesc": "Enemies in your first 3 combats will have 1 HP."
  },
  "relics:RELIC.NILRY_S_CODEX": {
   "name": "Nilry's Codex",
   "ru": "Кодекс Нилри",
   "desc": "Позволяет добавить 1 из 3 случайных карт в стопку добора в конце вашего хода.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/nilrys-codex/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Nilry%27s_Codex",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/nilrys-codex/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D0%BD%D0%B8%D0%BB%D1%80%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/nilrys-codex/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/nilrys-codex/",
+  "enDesc": "At the end of each turn, you may shuffle 1 of 3 random cards to shuffle into your draw pile."
  },
  "relics:RELIC.NINJA_SCROLL": {
   "name": "Ninja Scroll",
   "ru": "Свиток ниндзя",
   "desc": "Добавляет в руку 3 Заточки в начале боя.",
-  "wiki": "https://www.slaythespire.gg/relics/ninja_scroll",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Ninja_Scroll",
+  "otherWiki": "https://www.slaythespire.gg/relics/ninja_scroll",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%81%D0%B2%D0%B8%D1%82%D0%BE%D0%BA-%D0%BD%D0%B8%D0%BD%D0%B4%D0%B7%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/ninja-scroll/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/ninja-scroll/",
+  "enDesc": "At the start each combat, add 3 Shivs into your hand."
  },
  "relics:RELIC.NLOTHSMASK": {
   "name": "N'loth's Hungry Face",
   "ru": "Голодный рот Н'лота",
   "desc": "В след. сундуке, который вы откроете, не будет реликвий (исключая сундук босса).",
-  "wiki": "https://www.slaythespire.gg/relics/nloths_hungry_face",
+  "wiki": "https://slaythespire.wiki.gg/wiki/N%27loth%27s_Hungry_Face",
+  "otherWiki": "https://www.slaythespire.gg/relics/nloths_hungry_face",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B3%D0%BE%D0%BB%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9-%D1%80%D0%BE%D1%82-%D0%BD-%D0%BB%D0%BE%D1%82%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/nloths-hungry-face/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/nloths-hungry-face/",
+  "enDesc": "The next non-Boss chest you open is empty."
  },
  "relics:RELIC.NLOTH_S_GIFT": {
   "name": "N'loth's Gift",
   "ru": "Дар Н'лота",
   "desc": "Утраивает вероятность нахождения Редких карт в награду за убийство врагов.",
-  "wiki": "https://www.slaythespire.gg/relics/nloths_gift",
+  "wiki": "https://slaythespire.wiki.gg/wiki/N%27loth%27s_Gift",
+  "otherWiki": "https://www.slaythespire.gg/relics/nloths_gift",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B4%D0%B0%D1%80-%D0%BD-%D0%BB%D0%BE%D1%82%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/nloths-gift/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/nloths-gift/",
+  "enDesc": "Triples the chance of finding Rare cards from combat rewards."
  },
  "relics:RELIC.NUCLEAR_BATTERY": {
   "name": "Nuclear Battery",
   "ru": "Атомная батарея",
   "desc": "Заряжает 1 Сферу Плазмы в начале каждого боя.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/nuclear-battery/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Nuclear_Battery",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/nuclear-battery/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B0%D1%82%D0%BE%D0%BC%D0%BD%D0%B0%D1%8F-%D0%B1%D0%B0%D1%82%D0%B0%D1%80%D0%B5%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/nuclear-battery/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/nuclear-battery/",
+  "enDesc": "At the start of each combat, Channel 1 Plasma."
  },
  "relics:RELIC.NUNCHAKU": {
   "name": "Nunchaku",
   "ru": "Нунчаки",
-  "desc": "Разыгрывая каждую 10-ую Атаку, вы получаете .",
-  "wiki": "https://www.slaythespire.gg/relics/nunchaku",
+  "desc": "Разыгрывая каждую 10-ую Атаку, вы получаете 1 ед. энергии.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Nunchaku",
+  "otherWiki": "https://www.slaythespire.gg/relics/nunchaku",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BD%D1%83%D0%BD%D1%87%D0%B0%D0%BA%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/nunchaku/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/nunchaku/",
+  "enDesc": "Every time you play 10 Attacks, gain 1 Energy."
  },
  "relics:RELIC.ODDLY_SMOOTH_STONE": {
   "name": "Oddly Smooth Stone",
   "ru": "Подозрительная галька",
   "desc": "Даёт 1 Ловкости в начале боя.",
-  "wiki": "https://www.slaythespire.gg/relics/oddly_smooth_stone",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Oddly_Smooth_Stone",
+  "otherWiki": "https://www.slaythespire.gg/relics/oddly_smooth_stone",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BF%D0%BE%D0%B4%D0%BE%D0%B7%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%B3%D0%B0%D0%BB%D1%8C%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/oddly-smooth-stone/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/oddly-smooth-stone/",
+  "enDesc": "At the start of each combat, gain 1 Dexterity."
  },
  "relics:RELIC.ODD_MUSHROOM": {
   "name": "Odd Mushroom",
   "ru": "Странный гриб",
   "desc": "Вы получаете только 25% доп. урона от атак из-за Уязвимости (вместо 50%).",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/odd-mushroom/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Odd_Mushroom",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/odd-mushroom/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9-%D0%B3%D1%80%D0%B8%D0%B1",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/odd-mushroom/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/odd-mushroom/",
+  "enDesc": "When Vulnerable, take 25% more attack damage rather than 50%."
  },
  "relics:RELIC.OLD_COIN": {
   "name": "Old Coin",
   "ru": "Старая монета",
   "desc": "При получении даёт 300 золота.",
-  "wiki": "https://www.slaythespire.gg/relics/old_coin",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Old_Coin",
+  "otherWiki": "https://www.slaythespire.gg/relics/old_coin",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%81%D1%82%D0%B0%D1%80%D0%B0%D1%8F-%D0%BC%D0%BE%D0%BD%D0%B5%D1%82%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/old-coin/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/old-coin/",
+  "enDesc": "Upon pickup, gain 300 Gold."
  },
  "relics:RELIC.OMAMORI": {
   "name": "Omamori",
   "ru": "Омамори",
   "desc": "Вы игнорируете 2 следующих полученных Проклятия.",
-  "wiki": "https://www.slaythespire.gg/relics/omamori",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Omamori",
+  "otherWiki": "https://www.slaythespire.gg/relics/omamori",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BE%D0%BC%D0%B0%D0%BC%D0%BE%D1%80%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/omamori/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/omamori/",
+  "enDesc": "Negate the next 2 Curses you obtain."
  },
  "relics:RELIC.ORANGEPELLETS": {
   "name": "Orange Pellets",
   "ru": "Оранжевые пилюли",
   "desc": "Снимает все отриц. эффекты, когда вы разыгрываете Талант, Атаку и Навык в одном ходу.",
-  "wiki": "https://www.slaythespire.gg/relics/orange_pellets",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Orange_Pellets",
+  "otherWiki": "https://www.slaythespire.gg/relics/orange_pellets",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BE%D1%80%D0%B0%D0%BD%D0%B6%D0%B5%D0%B2%D1%8B%D0%B5-%D0%BF%D0%B8%D0%BB%D1%8E%D0%BB%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/orange-pellets/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/orange-pellets/",
+  "enDesc": "Whenever you play a Power, Attack, and Skill in the same turn, remove all of your debuffs."
  },
  "relics:RELIC.ORICHALCUM": {
   "name": "Orichalcum",
   "ru": "Орихалк",
   "desc": "Даёт 6 Защиты в конце вашего хода, если у вас её нет.",
-  "wiki": "https://www.slaythespire.gg/relics/orichalcum",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Orichalcum",
+  "otherWiki": "https://www.slaythespire.gg/relics/orichalcum",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BE%D1%80%D0%B8%D1%85%D0%B0%D0%BB%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/orichalcum/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/orichalcum/",
+  "enDesc": "If you end your turn without Block, gain 6 Block."
  },
  "relics:RELIC.ORNAMENTAL_FAN": {
   "name": "Ornamental Fan",
   "ru": "Узорчатый веер",
   "desc": "Даёт 4 Защиты, когда в одном ходу разыгрывается 3 Атаки.",
-  "wiki": "https://www.slaythespire.gg/relics/ornamental_fan",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Ornamental_Fan",
+  "otherWiki": "https://www.slaythespire.gg/relics/ornamental_fan",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%83%D0%B7%D0%BE%D1%80%D1%87%D0%B0%D1%82%D1%8B%D0%B9-%D0%B2%D0%B5%D0%B5%D1%80",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/ornamental-fan/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/ornamental-fan/",
+  "enDesc": "Every time you play 3 Attacks in a single turn, gain 4 Block."
  },
  "relics:RELIC.ORRERY": {
   "name": "Orrery",
   "ru": "Оррери",
   "desc": "При получении позволяет добавить в колоду 5 выбранных карт.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/orrery/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Orrery",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/orrery/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BE%D1%80%D1%80%D0%B5%D1%80%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/orrery/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/orrery/",
+  "enDesc": "Upon pickup, choose and add 5 cards to your deck."
  },
  "relics:RELIC.PANDORA_S_BOX": {
   "name": "Pandora's Box",
   "ru": "Ящик Пандоры",
   "desc": "При получении Преобразует все карты «Удар» и «Оборона».",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/pandoras-box/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Pandora%27s_Box",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/pandoras-box/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%8F%D1%89%D0%B8%D0%BA-%D0%BF%D0%B0%D0%BD%D0%B4%D0%BE%D1%80%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/pandoras-box/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/pandoras-box/",
+  "enDesc": "Upon pickup, Transform all Strike and Defend cards."
  },
  "relics:RELIC.PANTOGRAPH": {
   "name": "Pantograph",
   "ru": "Пантограф",
   "desc": "Восполняет 25 ОЗ в начале боя с боссом.",
-  "wiki": "https://www.slaythespire.gg/relics/pantograph",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Pantograph",
+  "otherWiki": "https://www.slaythespire.gg/relics/pantograph",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BF%D0%B0%D0%BD%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/pantograph/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/pantograph/",
+  "enDesc": "At the start of Boss combats, heal 25 HP."
  },
  "relics:RELIC.PAPER_CRANE": {
   "name": "Paper Krane",
   "ru": "Бумажный журафль",
   "desc": "Ослабленные враги наносят на 40% меньше урона (вместо 25%).",
-  "wiki": "https://www.slaythespire.gg/relics/paper_krane",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Paper_Krane",
+  "otherWiki": "https://www.slaythespire.gg/relics/paper_krane",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B1%D1%83%D0%BC%D0%B0%D0%B6%D0%BD%D1%8B%D0%B9-%D0%B6%D1%83%D1%80%D0%B0%D1%84%D0%BB%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/paper-krane/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/paper-krane/",
+  "enDesc": "Enemies with Weak deal 40% less damage rather than 25%."
  },
  "relics:RELIC.PAPER_FROG": {
   "name": "Paper Phrog",
   "ru": "Бумажная лягуфка",
   "desc": "Уязвимые враги получают на 75% больше урона (вместо 50%).",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/paper-phrog/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Paper_Phrog",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/paper-phrog/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B1%D1%83%D0%BC%D0%B0%D0%B6%D0%BD%D0%B0%D1%8F-%D0%BB%D1%8F%D0%B3%D1%83%D1%84%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/paper-phrog/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/paper-phrog/",
+  "enDesc": "Enemies with Vulnerable take 75% more damage rather than 50%."
  },
  "relics:RELIC.PEACE_PIPE": {
   "name": "Peace Pipe",
   "ru": "Трубка мира",
   "desc": "Позволяет убирать карты из колоды в лагере.",
-  "wiki": "https://www.slaythespire.gg/relics/peace_pipe",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Peace_Pipe",
+  "otherWiki": "https://www.slaythespire.gg/relics/peace_pipe",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%82%D1%80%D1%83%D0%B1%D0%BA%D0%B0-%D0%BC%D0%B8%D1%80%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/peace-pipe/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/peace-pipe/",
+  "enDesc": "You can now remove cards from your deck at Rest Sites."
  },
  "relics:RELIC.PEAR": {
   "name": "Pear",
   "ru": "Груша",
   "desc": "При получении повышает Макс. ОЗ на 10.",
-  "wiki": "https://www.slaythespire.gg/relics/pear",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Pear",
+  "otherWiki": "https://www.slaythespire.gg/relics/pear",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B3%D1%80%D1%83%D1%88%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/pear/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/pear/",
+  "enDesc": "Upon pickup, raise your Max HP by 10."
  },
  "relics:RELIC.PEN_NIB": {
   "name": "Pen Nib",
   "ru": "Наконечник пера",
   "desc": "Удваивает урон каждой 10 Атаки.",
-  "wiki": "https://www.slaythespire.gg/relics/pen_nib",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Pen_Nib",
+  "otherWiki": "https://www.slaythespire.gg/relics/pen_nib",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BD%D0%B0%D0%BA%D0%BE%D0%BD%D0%B5%D1%87%D0%BD%D0%B8%D0%BA-%D0%BF%D0%B5%D1%80%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/pen-nib/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/pen-nib/",
+  "enDesc": "Every 10th Attack you play deals double damage."
  },
  "relics:RELIC.PHILOSOPHER_S_STONE": {
   "name": "Philosopher's Stone",
   "ru": "Философский камень",
-  "desc": "Даёт в начале вашего хода. ВСЕ враги начинают бой с 1 Силы.",
-  "wiki": "https://www.slaythespire.gg/relics/philosophers_stone",
+  "desc": "Даёт 1 ед. энергии в начале вашего хода. ВСЕ враги начинают бой с 1 Силы.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Philosopher%27s_Stone",
+  "otherWiki": "https://www.slaythespire.gg/relics/philosophers_stone",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%84%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D1%81%D0%BA%D0%B8%D0%B9-%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/philosophers-stone/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/philosophers-stone/",
+  "enDesc": "Gain 1 Energy at the start of your turn. ALL enemies start combat with 1 Strength."
  },
  "relics:RELIC.POCKETWATCH": {
   "name": "Pocketwatch",
   "ru": "Карманные часы",
   "desc": "Если вы разыграли 3 или менее карты за ход, в след. ходу вы возьмёте на 3 карты больше",
-  "wiki": "https://www.slaythespire.gg/relics/pocketwatch",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Pocketwatch",
+  "otherWiki": "https://www.slaythespire.gg/relics/pocketwatch",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D0%B0%D1%80%D0%BC%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D1%87%D0%B0%D1%81%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/pocketwatch/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/pocketwatch/",
+  "enDesc": "Whenever you play 3 or less cards during your turn, draw 3 additional cards at the start of your next turn."
  },
  "relics:RELIC.POTION_BELT": {
   "name": "Potion Belt",
   "ru": "Пояс для зелий",
   "desc": "При получении добавляет 2 места для зелий.",
-  "wiki": "https://www.slaythespire.gg/relics/potion_belt",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Potion_Belt",
+  "otherWiki": "https://www.slaythespire.gg/relics/potion_belt",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BF%D0%BE%D1%8F%D1%81-%D0%B4%D0%BB%D1%8F-%D0%B7%D0%B5%D0%BB%D0%B8%D0%B9",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/potion-belt/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/potion-belt/",
+  "enDesc": "Upon pickup, gain 2 Potion slots."
  },
  "relics:RELIC.PRAYER_WHEEL": {
   "name": "Prayer Wheel",
   "ru": "Молитвенный барабан",
   "desc": "Даёт дополнительную наградную карту за победу над обычными врагами.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/prayer-wheel/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Prayer_Wheel",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/prayer-wheel/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BC%D0%BE%D0%BB%D0%B8%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D0%B1%D0%B0%D1%80%D0%B0%D0%B1%D0%B0%D0%BD",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/prayer-wheel/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/prayer-wheel/",
+  "enDesc": "Normal enemies drop an additional card reward."
  },
  "relics:RELIC.PRESERVEDINSECT": {
   "name": "Preserved Insect",
   "ru": "Сохранённое насекомое",
   "desc": "Во время боя с элитными врагами у всех врагов на 25% меньше ОЗ.",
-  "wiki": "https://www.slaythespire.gg/relics/preserved_insect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Preserved_Insect",
+  "otherWiki": "https://www.slaythespire.gg/relics/preserved_insect",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%81%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D1%91%D0%BD%D0%BD%D0%BE%D0%B5-%D0%BD%D0%B0%D1%81%D0%B5%D0%BA%D0%BE%D0%BC%D0%BE%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/preserved-insect/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/preserved-insect/",
+  "enDesc": "Enemies in Elite combats have 25% less HP."
  },
  "relics:RELIC.PRISMATICSHARD": {
   "name": "Prismatic Shard",
   "ru": "Радужный осколок",
   "desc": "Награды теперь содержат Бесцветные карты, а также карты других персонажей.",
-  "wiki": "https://www.slaythespire.gg/relics/prismatic_shard",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Prismatic_Shard",
+  "otherWiki": "https://www.slaythespire.gg/relics/prismatic_shard",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%80%D0%B0%D0%B4%D1%83%D0%B6%D0%BD%D1%8B%D0%B9-%D0%BE%D1%81%D0%BA%D0%BE%D0%BB%D0%BE%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/prismatic-shard/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/prismatic-shard/",
+  "enDesc": "Combat reward screens now contain Colorless cards and cards from other colors."
  },
  "relics:RELIC.PUREWATER": {
   "name": "Pure Water",
   "ru": "Чистая вода",
   "desc": "Добавляет в руку карту Чудо в начале каждого боя.",
-  "wiki": "https://www.slaythespire.gg/relics/pure_water",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Pure_Water",
+  "otherWiki": "https://www.slaythespire.gg/relics/pure_water",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%87%D0%B8%D1%81%D1%82%D0%B0%D1%8F-%D0%B2%D0%BE%D0%B4%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/pure-water/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/pure-water/",
+  "enDesc": "At the start of each combat, add 1 Miracle into your hand."
  },
  "relics:RELIC.QUESTION_CARD": {
   "name": "Question Card",
   "ru": "Карта «Вопрос»",
   "desc": "Увеличивает число доступных карт при получении наград на 1.",
-  "wiki": "https://www.slaythespire.gg/relics/question_card",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Question_Card",
+  "otherWiki": "https://www.slaythespire.gg/relics/question_card",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D0%B0%D1%80%D1%82%D0%B0-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/question-card/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/question-card/",
+  "enDesc": "Future card rewards have 1 additional card to choose from."
  },
  "relics:RELIC.RED_MASK": {
   "name": "Red Mask",
   "ru": "Красная маска",
   "desc": "Накладывает 1 Слабости на ВСЕХ врагов в начале боя.",
-  "wiki": "https://www.slaythespire.gg/relics/red_mask",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Red_Mask",
+  "otherWiki": "https://www.slaythespire.gg/relics/red_mask",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F-%D0%BC%D0%B0%D1%81%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/red-mask/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/red-mask/",
+  "enDesc": "At the start of each combat, apply 1 Weak to ALL enemies."
  },
  "relics:RELIC.RED_SKULL": {
   "name": "Red Skull",
   "ru": "Красный череп",
   "desc": "Даёт 3 Силы, если ваш запас ОЗ не более 50%.",
-  "wiki": "https://www.slaythespire.gg/relics/red_skull",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Red_Skull",
+  "otherWiki": "https://www.slaythespire.gg/relics/red_skull",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9-%D1%87%D0%B5%D1%80%D0%B5%D0%BF",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/red-skull/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/red-skull/",
+  "enDesc": "While your HP is at or below 50%, you have 3 additional Strength."
  },
  "relics:RELIC.REGAL_PILLOW": {
   "name": "Regal Pillow",
   "ru": "Королевская подушка",
   "desc": "Отдых в лагере восполняет на 15 ОЗ больше.",
-  "wiki": "https://www.slaythespire.gg/relics/regal_pillow",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Regal_Pillow",
+  "otherWiki": "https://www.slaythespire.gg/relics/regal_pillow",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F-%D0%BF%D0%BE%D0%B4%D1%83%D1%88%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/regal-pillow/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/regal-pillow/",
+  "enDesc": "Whenever you Rest, heal an additional 15 HP."
  },
  "relics:RELIC.RING_OF_THE_SERPENT": {
   "name": "Ring of the Serpent",
   "ru": "Кольцо аспида",
   "desc": "Заменяет «Кольцо змеи». Вы берёте 1 доп. карту в начале вашего хода.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/ring-of-the-serpent/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Ring_of_the_Serpent",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/ring-of-the-serpent/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D0%BE%D0%BB%D1%8C%D1%86%D0%BE-%D0%B0%D1%81%D0%BF%D0%B8%D0%B4%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/ring-of-the-serpent/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/ring-of-the-serpent/",
+  "enDesc": "Replaces Ring of the Snake. At the start of your turn, draw 1 additional card."
  },
  "relics:RELIC.RING_OF_THE_SNAKE": {
   "name": "Ring of the Snake",
   "ru": "Кольцо змеи",
   "desc": "Вы берёте на 2 карты больше в начале боя.",
-  "wiki": "https://www.slaythespire.gg/relics/ring_of_the_snake",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Ring_of_the_Snake",
+  "otherWiki": "https://www.slaythespire.gg/relics/ring_of_the_snake",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D0%BE%D0%BB%D1%8C%D1%86%D0%BE-%D0%B7%D0%BC%D0%B5%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/ring-of-the-snake/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/ring-of-the-snake/",
+  "enDesc": "At the start of each combat, draw 2 additional cards."
  },
  "relics:RELIC.RUNIC_CAPACITOR": {
   "name": "Runic Capacitor",
   "ru": "Рунический конденсатор",
   "desc": "Добавляет 3 слота для сфер в начале боя.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/runic-capacitor/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Runic_Capacitor",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/runic-capacitor/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%80%D1%83%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%BA%D0%BE%D0%BD%D0%B4%D0%B5%D0%BD%D1%81%D0%B0%D1%82%D0%BE%D1%80",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/runic-capacitor/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/runic-capacitor/",
+  "enDesc": "Start each combat with 3 additional Orb Slots."
  },
  "relics:RELIC.RUNIC_CUBE": {
   "name": "Runic Cube",
   "ru": "Рунический куб",
   "desc": "Вы берёте 1 карту, когда теряете ОЗ.",
-  "wiki": "https://www.slaythespire.gg/relics/runic_cube",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Runic_Cube",
+  "otherWiki": "https://www.slaythespire.gg/relics/runic_cube",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%80%D1%83%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%BA%D1%83%D0%B1",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/runic-cube/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/runic-cube/",
+  "enDesc": "Whenever you lose HP, draw 1 card."
  },
  "relics:RELIC.RUNIC_DOME": {
   "name": "Runic Dome",
   "ru": "Рунический купол",
-  "desc": "Даёт в начале вашего хода. Намерения врагов неизвестны.",
-  "wiki": "https://www.slaythespire.gg/relics/runic_dome",
+  "desc": "Даёт 1 ед. энергии в начале вашего хода. Намерения врагов неизвестны.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Runic_Dome",
+  "otherWiki": "https://www.slaythespire.gg/relics/runic_dome",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%80%D1%83%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%BA%D1%83%D0%BF%D0%BE%D0%BB",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/runic-dome/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/runic-dome/",
+  "enDesc": "Gain 1 Energy at the start of your turn. You can no longer see enemy intents."
  },
  "relics:RELIC.RUNIC_PYRAMID": {
   "name": "Runic Pyramid",
   "ru": "Руническая пирамида",
   "desc": "Вы не сбрасываете карты в конце вашего хода.",
-  "wiki": "https://www.slaythespire.gg/relics/runic_pyramid",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Runic_Pyramid",
+  "otherWiki": "https://www.slaythespire.gg/relics/runic_pyramid",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%80%D1%83%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D0%BF%D0%B8%D1%80%D0%B0%D0%BC%D0%B8%D0%B4%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/runic-pyramid/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/runic-pyramid/",
+  "enDesc": "At the end of your turn, you no longer discard your hand."
  },
  "relics:RELIC.SACREDBARK": {
   "name": "Sacred Bark",
   "ru": "Святая кора",
   "desc": "Удваивает эффект зелий.",
-  "wiki": "https://www.slaythespire.gg/relics/sacred_bark",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Sacred_Bark",
+  "otherWiki": "https://www.slaythespire.gg/relics/sacred_bark",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%81%D0%B2%D1%8F%D1%82%D0%B0%D1%8F-%D0%BA%D0%BE%D1%80%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/sacred-bark/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/sacred-bark/",
+  "enDesc": "Double the effectiveness of potions."
  },
  "relics:RELIC.SELF_FORMING_CLAY": {
   "name": "Self-Forming Clay",
   "ru": "Самолепящаяся глина",
   "desc": "Даёт по 3 Защиты в след. ходу за каждую потерю ОЗ.",
-  "wiki": "https://www.slaythespire.gg/relics/self_forming_clay",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Self-Forming_Clay",
+  "otherWiki": "https://www.slaythespire.gg/relics/self_forming_clay",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D0%B5%D0%BF%D1%8F%D1%89%D0%B0%D1%8F%D1%81%D1%8F-%D0%B3%D0%BB%D0%B8%D0%BD%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/self-forming-clay/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/self-forming-clay/",
+  "enDesc": "Whenever you lose HP, gain 3 Block next turn."
  },
  "relics:RELIC.SHOVEL": {
   "name": "Shovel",
   "ru": "Лопата",
   "desc": "Позволяет выкапывать реликвии в лагере.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/shovel/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Shovel",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/shovel/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BB%D0%BE%D0%BF%D0%B0%D1%82%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/shovel/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/shovel/",
+  "enDesc": "You can now Dig for relics at Rest Sites."
  },
  "relics:RELIC.SHURIKEN": {
   "name": "Shuriken",
   "ru": "Сюрикен",
   "desc": "Разыгрывая 3 Атаки за ход, вы получаете 1 Силы.",
-  "wiki": "https://www.slaythespire.gg/relics/shuriken",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Shuriken",
+  "otherWiki": "https://www.slaythespire.gg/relics/shuriken",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%81%D1%8E%D1%80%D0%B8%D0%BA%D0%B5%D0%BD",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/shuriken/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/shuriken/",
+  "enDesc": "Every time you play 3 Attacks in a single turn, gain 1 Strength."
  },
  "relics:RELIC.SINGING_BOWL": {
   "name": "Singing Bowl",
   "ru": "Поющая чаша",
   "desc": "Вместо того, чтобы добавить карту в колоду, вы можете увеличить Макс. ОЗ на 2.",
-  "wiki": "https://www.slaythespire.gg/relics/singing_bowl",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Singing_Bowl",
+  "otherWiki": "https://www.slaythespire.gg/relics/singing_bowl",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BF%D0%BE%D1%8E%D1%89%D0%B0%D1%8F-%D1%87%D0%B0%D1%88%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/singing-bowl/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/singing-bowl/",
+  "enDesc": "When adding cards to your deck, you may raise your Max HP by 2 instead."
  },
  "relics:RELIC.SLAVERSCOLLAR": {
   "name": "Slaver's Collar",
   "ru": "Ошейник рабовладельца",
-  "desc": "Даёт в начале вашего хода в бою с Элитными врагами и Боссами.",
-  "wiki": "https://www.slaythespire.gg/relics/slavers_collar",
+  "desc": "Даёт 1 ед. энергии в начале вашего хода в бою с Элитными врагами и Боссами.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slaver%27s_Collar",
+  "otherWiki": "https://www.slaythespire.gg/relics/slavers_collar",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BE%D1%88%D0%B5%D0%B9%D0%BD%D0%B8%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D0%B2%D0%BB%D0%B0%D0%B4%D0%B5%D0%BB%D1%8C%D1%86%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/slavers-collar/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/slavers-collar/",
+  "enDesc": "During Boss and Elite combats, gain 1 Energy at the start of your turn."
  },
  "relics:RELIC.SLING": {
   "name": "Sling of Courage",
   "ru": "Праща отваги",
   "desc": "Даёт 2 Силы в начале боя с элитным врагом.",
-  "wiki": "https://www.slaythespire.gg/relics/sling_of_courage",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Sling_of_Courage",
+  "otherWiki": "https://www.slaythespire.gg/relics/sling_of_courage",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BF%D1%80%D0%B0%D1%89%D0%B0-%D0%BE%D1%82%D0%B2%D0%B0%D0%B3%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/sling-of-courage/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/sling-of-courage/",
+  "enDesc": "Start each Elite combat with 2 Strength."
  },
  "relics:RELIC.SMILING_MASK": {
   "name": "Smiling Mask",
   "ru": "Улыбающаяся маска",
   "desc": "Услуга удаления карты у Торговца всегда стоит 50 золота.",
-  "wiki": "https://www.slaythespire.gg/relics/smiling_mask",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Smiling_Mask",
+  "otherWiki": "https://www.slaythespire.gg/relics/smiling_mask",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%83%D0%BB%D1%8B%D0%B1%D0%B0%D1%8E%D1%89%D0%B0%D1%8F%D1%81%D1%8F-%D0%BC%D0%B0%D1%81%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/smiling-mask/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/smiling-mask/",
+  "enDesc": "The merchant's card removal service now always costs 50 Gold."
  },
  "relics:RELIC.SNAKE_SKULL": {
   "name": "Snecko Skull",
   "ru": "Череп змекко",
   "desc": "Накладывает ещё 1 Яда, когда вы отравляете врага.",
-  "wiki": "https://www.slaythespire.gg/relics/snecko_skull",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Snecko_Skull",
+  "otherWiki": "https://www.slaythespire.gg/relics/snecko_skull",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%87%D0%B5%D1%80%D0%B5%D0%BF-%D0%B7%D0%BC%D0%B5%D0%BA%D0%BA%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/snecko-skull/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/snecko-skull/",
+  "enDesc": "Whenever you apply Poison, apply an additional 1 Poison."
  },
  "relics:RELIC.SNECKO_EYE": {
   "name": "Snecko Eye",
   "ru": "Глаз змекко",
   "desc": "В начале каждого хода вы берёте на 2 карты больше. Накладывает на вас Замешательство в начале боя.",
-  "wiki": "https://www.slaythespire.gg/relics/snecko_eye",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Snecko_Eye",
+  "otherWiki": "https://www.slaythespire.gg/relics/snecko_eye",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B3%D0%BB%D0%B0%D0%B7-%D0%B7%D0%BC%D0%B5%D0%BA%D0%BA%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/snecko-eye/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/snecko-eye/",
+  "enDesc": "At the start of your turn, draw 2 additional cards. Start each combat Confused."
  },
  "relics:RELIC.SOZU": {
   "name": "Sozu",
   "ru": "Содзу",
-  "desc": "Даёт в начале вашего хода. Вы не можете получать зелья.",
-  "wiki": "https://www.slaythespire.gg/relics/sozu",
+  "desc": "Даёт 1 ед. энергии в начале вашего хода. Вы не можете получать зелья.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Sozu",
+  "otherWiki": "https://www.slaythespire.gg/relics/sozu",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%81%D0%BE%D0%B4%D0%B7%D1%83",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/sozu/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/sozu/",
+  "enDesc": "Gain 1 Energy at the start of your turn. You can no longer obtain potions."
  },
  "relics:RELIC.SPIRIT_POOP": {
   "name": "Spirit Poop",
   "ru": "Испражнения духов",
   "desc": "Неприятное зрелище.",
-  "wiki": "https://www.slaythespire.gg/relics/spirit_poop",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Spirit_Poop",
+  "otherWiki": "https://www.slaythespire.gg/relics/spirit_poop",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B8%D1%81%D0%BF%D1%80%D0%B0%D0%B6%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D1%83%D1%85%D0%BE%D0%B2",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/spirit-poop/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/spirit-poop/",
+  "enDesc": "It's unpleasant."
  },
  "relics:RELIC.SSSERPENTHEAD": {
   "name": "Ssserpent Head",
   "ru": "Голова З-з-з-з-змея",
   "desc": "Даёт 50 золота при входе в Тайные комнаты.",
-  "wiki": "https://www.slaythespire.gg/relics/ssserpent_head",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Ssserpent_Head",
+  "otherWiki": "https://www.slaythespire.gg/relics/ssserpent_head",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%B0-%D0%B7-%D0%B7-%D0%B7-%D0%B7-%D0%B7%D0%BC%D0%B5%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/ssserpent-head/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/ssserpent-head/",
+  "enDesc": "Whenever you enter a ? room, gain 50 Gold."
  },
  "relics:RELIC.STONECALENDAR": {
   "name": "Stone Calendar",
   "ru": "Каменный календарь",
   "desc": "В конце 7-го хода, наносит 52 урона ВСЕМ врагам.",
-  "wiki": "https://www.slaythespire.gg/relics/stone_calendar",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Stone_Calendar",
+  "otherWiki": "https://www.slaythespire.gg/relics/stone_calendar",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/stone-calendar/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/stone-calendar/",
+  "enDesc": "At the end of turn 7, deal 52 damage to ALL enemies."
  },
  "relics:RELIC.STRANGE_SPOON": {
   "name": "Strange Spoon",
   "ru": "Странная ложка",
   "desc": "Карты, которые при разыгрывании Сжигаются, с 50%-й вероятностью вместо этого сбрасываются.",
-  "wiki": "https://www.slaythespire.gg/relics/strange_spoon",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Strange_Spoon",
+  "otherWiki": "https://www.slaythespire.gg/relics/strange_spoon",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F-%D0%BB%D0%BE%D0%B6%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/strange-spoon/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/strange-spoon/",
+  "enDesc": "Cards which Exhaust when played will instead discard 50% of the time."
  },
  "relics:RELIC.STRAWBERRY": {
   "name": "Strawberry",
   "ru": "Клубника",
   "desc": "При получении повышает Макс. ОЗ на 7.",
-  "wiki": "https://www.slaythespire.gg/relics/strawberry",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Strawberry",
+  "otherWiki": "https://www.slaythespire.gg/relics/strawberry",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D0%BB%D1%83%D0%B1%D0%BD%D0%B8%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/strawberry/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/strawberry/",
+  "enDesc": "Upon pickup, raise your Max HP by 7."
  },
  "relics:RELIC.STRIKEDUMMY": {
   "name": "Strike Dummy",
   "ru": "Побитый манекен",
   "desc": "Карты, содержащие слово \"Удар\", наносят на 3 больше урона.",
-  "wiki": "https://www.slaythespire.gg/relics/strike_dummy",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Strike_Dummy",
+  "otherWiki": "https://www.slaythespire.gg/relics/strike_dummy",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BF%D0%BE%D0%B1%D0%B8%D1%82%D1%8B%D0%B9-%D0%BC%D0%B0%D0%BD%D0%B5%D0%BA%D0%B5%D0%BD",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/strike-dummy/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/strike-dummy/",
+  "enDesc": "Cards containing \"Strike\" deal 3 additional damage."
  },
  "relics:RELIC.SUNDIAL": {
   "name": "Sundial",
   "ru": "Солнечные часы",
-  "desc": "За каждую 3 перетасовку колоды вы получаете .",
-  "wiki": "https://www.slaythespire.gg/relics/sundial",
+  "desc": "За каждую 3 перетасовку колоды вы получаете 2 ед. энергии.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Sundial",
+  "otherWiki": "https://www.slaythespire.gg/relics/sundial",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%81%D0%BE%D0%BB%D0%BD%D0%B5%D1%87%D0%BD%D1%8B%D0%B5-%D1%87%D0%B0%D1%81%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/sundial/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/sundial/",
+  "enDesc": "Every 3 times you shuffle your draw pile, gain 2 Energy."
  },
  "relics:RELIC.SYMBIOTIC_VIRUS": {
   "name": "Symbiotic Virus",
   "ru": "Вирус-симбионт",
   "desc": "Заряжает 1 Сферу Тьмы в начале каждого боя.",
-  "wiki": "https://www.slaythespire.gg/relics/symbiotic_virus",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Symbiotic_Virus",
+  "otherWiki": "https://www.slaythespire.gg/relics/symbiotic_virus",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B2%D0%B8%D1%80%D1%83%D1%81-%D1%81%D0%B8%D0%BC%D0%B1%D0%B8%D0%BE%D0%BD%D1%82",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/symbiotic-virus/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/symbiotic-virus/",
+  "enDesc": "At the start of each combat, Channel 1 Dark."
  },
  "relics:RELIC.TEARDROPLOCKET": {
   "name": "Teardrop Locket",
   "ru": "Кулон-слеза",
   "desc": "Вы начинаете каждый бой в Спокойствии.",
-  "wiki": "https://www.slaythespire.gg/relics/teardrop_locket",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Teardrop_Locket",
+  "otherWiki": "https://www.slaythespire.gg/relics/teardrop_locket",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D1%83%D0%BB%D0%BE%D0%BD-%D1%81%D0%BB%D0%B5%D0%B7%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/teardrop-locket/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/teardrop-locket/",
+  "enDesc": "Start each combat in Calm."
  },
  "relics:RELIC.THEABACUS": {
   "name": "The Abacus",
   "ru": "Счёты",
   "desc": "Даёт 6 Защиты при перетасовке колоды.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/the-abacus/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/The_Abacus",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/the-abacus/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%81%D1%87%D1%91%D1%82%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/the-abacus/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/the-abacus/",
+  "enDesc": "Whenever you shuffle your draw pile, gain 6 Block."
  },
  "relics:RELIC.THE_COURIER": {
   "name": "The Courier",
   "ru": "Курьер",
   "desc": "Цены Торговца снижены на 20%. Его запас карт, реликвий и зелий не иссякает.",
-  "wiki": "https://www.slaythespire.gg/relics/the_courier",
+  "wiki": "https://slaythespire.wiki.gg/wiki/The_Courier",
+  "otherWiki": "https://www.slaythespire.gg/relics/the_courier",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D1%83%D1%80%D1%8C%D0%B5%D1%80",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/the-courier/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/the-courier/",
+  "enDesc": "The Merchant restocks cards, relics, and potions. All prices are reduced by 20%."
  },
  "relics:RELIC.THE_SPECIMEN": {
   "name": "The Specimen",
   "ru": "Экземпляр",
   "desc": "Когда враг умирает, весь его Яд передаётся другому, случайному, врагу.",
-  "wiki": "https://www.slaythespire.gg/relics/the_specimen",
+  "wiki": "https://slaythespire.wiki.gg/wiki/The_Specimen",
+  "otherWiki": "https://www.slaythespire.gg/relics/the_specimen",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%8D%D0%BA%D0%B7%D0%B5%D0%BC%D0%BF%D0%BB%D1%8F%D1%80",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/the-specimen/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/the-specimen/",
+  "enDesc": "Whenever an enemy dies, transfer any Poison it has to a random enemy."
  },
  "relics:RELIC.THREAD_AND_NEEDLE": {
   "name": "Thread and Needle",
   "ru": "Нитка с иголкой",
   "desc": "Вы начинаете каждый бой с 4 «Панциря».",
-  "wiki": "https://www.slaythespire.gg/relics/thread_and_needle",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Thread_and_Needle",
+  "otherWiki": "https://www.slaythespire.gg/relics/thread_and_needle",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BD%D0%B8%D1%82%D0%BA%D0%B0-%D1%81-%D0%B8%D0%B3%D0%BE%D0%BB%D0%BA%D0%BE%D0%B9",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/thread-and-needle/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/thread-and-needle/",
+  "enDesc": "At the start of each combat, gain 4 Plated Armor."
  },
  "relics:RELIC.TINGSHA": {
   "name": "Tingsha",
   "ru": "Тингша",
   "desc": "Наносит по 3 урона случайному врагу за каждую сбрасываемую в вашем ходу карту.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/tingsha/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Tingsha",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/tingsha/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%82%D0%B8%D0%BD%D0%B3%D1%88%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/tingsha/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/tingsha/",
+  "enDesc": "Whenever you discard a card during your turn, deal 3 damage to a random enemy."
  },
  "relics:RELIC.TINY_CHEST": {
   "name": "Tiny Chest",
   "ru": "Крохотный сундук",
   "desc": "Каждая 4-ая Тайная комната становится комнатой Сокровищ.",
-  "wiki": "https://www.slaythespire.gg/relics/tiny_chest",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Tiny_Chest",
+  "otherWiki": "https://www.slaythespire.gg/relics/tiny_chest",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D1%80%D0%BE%D1%85%D0%BE%D1%82%D0%BD%D1%8B%D0%B9-%D1%81%D1%83%D0%BD%D0%B4%D1%83%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/tiny-chest/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/tiny-chest/",
+  "enDesc": "Every 4th ? room is a Treasure room."
  },
  "relics:RELIC.TINY_HOUSE": {
   "name": "Tiny House",
   "ru": "Крохотный дом",
   "desc": "При получении даёт 1 зелье. Даёт 50 золота. Повышает Макс. ОЗ на 5. Даёт 1 карту. Улучшает 1 случайную карту.",
-  "wiki": "https://www.slaythespire.gg/relics/tiny_house",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Tiny_House",
+  "otherWiki": "https://www.slaythespire.gg/relics/tiny_house",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D1%80%D0%BE%D1%85%D0%BE%D1%82%D0%BD%D1%8B%D0%B9-%D0%B4%D0%BE%D0%BC",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/tiny-house/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/tiny-house/",
+  "enDesc": "Upon pickup, obtain 1 Potion. Gain 50 Gold. Raise your Max HP by 5. Obtain 1 card. Upgrade 1 random card."
  },
  "relics:RELIC.TOOLBOX": {
   "name": "Toolbox",
   "ru": "Набор инструментов",
   "desc": "Выберите 1 из 3 случайных Бесцветных карт и добавьте её в руку в начале боя.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/toolbox/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Toolbox",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/toolbox/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BD%D0%B0%D0%B1%D0%BE%D1%80-%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/toolbox/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/toolbox/",
+  "enDesc": "At the start of each combat, choose 1 of 3 random Colorless cards and add the chosen card into your hand."
  },
  "relics:RELIC.TORII": {
   "name": "Torii",
   "ru": "Тории",
   "desc": "Снижает получаемый от Атак урон по ОЗ с 5 или менее до 1.",
-  "wiki": "https://www.slaythespire.gg/relics/torii",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Torii",
+  "otherWiki": "https://www.slaythespire.gg/relics/torii",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%82%D0%BE%D1%80%D0%B8%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/torii/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/torii/",
+  "enDesc": "Whenever you would receive 5 or less unblocked Attack damage, reduce it to 1."
  },
  "relics:RELIC.TOUGH_BANDAGES": {
   "name": "Tough Bandages",
   "ru": "Крепкие бинты",
   "desc": "Даёт 3 Защиты за каждую сброшенную в вашем ходу карту.",
-  "wiki": "https://www.slaythespire.gg/relics/tough_bandages",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Tough_Bandages",
+  "otherWiki": "https://www.slaythespire.gg/relics/tough_bandages",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D1%80%D0%B5%D0%BF%D0%BA%D0%B8%D0%B5-%D0%B1%D0%B8%D0%BD%D1%82%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/tough-bandages/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/tough-bandages/",
+  "enDesc": "Whenever you discard a card during your turn, gain 3 Block."
  },
  "relics:RELIC.TOXIC_EGG_2": {
   "name": "Toxic Egg",
   "ru": "Ядовитое яйцо",
   "desc": "Улучшает добавляемые в колоду Навыки.",
-  "wiki": "https://www.slaythespire.gg/relics/toxic_egg",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Toxic_Egg",
+  "otherWiki": "https://www.slaythespire.gg/relics/toxic_egg",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%8F%D0%B4%D0%BE%D0%B2%D0%B8%D1%82%D0%BE%D0%B5-%D1%8F%D0%B9%D1%86%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/toxic-egg/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/toxic-egg/",
+  "enDesc": "Whenever you add a Skill card to your deck, Upgrade it."
  },
  "relics:RELIC.TOY_ORNITHOPTER": {
   "name": "Toy Ornithopter",
   "ru": "Игрушечный махолёт",
   "desc": "Восполняет 5 ОЗ, когда вы используете зелье.",
-  "wiki": "https://www.slaythespire.gg/relics/toy_ornithopter",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Toy_Ornithopter",
+  "otherWiki": "https://www.slaythespire.gg/relics/toy_ornithopter",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B8%D0%B3%D1%80%D1%83%D1%88%D0%B5%D1%87%D0%BD%D1%8B%D0%B9-%D0%BC%D0%B0%D1%85%D0%BE%D0%BB%D1%91%D1%82",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/toy-ornithopter/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/toy-ornithopter/",
+  "enDesc": "Whenever you use a potion, heal 5 HP."
  },
  "relics:RELIC.TUNGSTENROD": {
   "name": "Tungsten Rod",
   "ru": "Вольфрамовый стержень",
   "desc": "Снижает любую потерю ОЗ на 1.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/tungsten-rod/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Tungsten_Rod",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/tungsten-rod/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B2%D0%BE%D0%BB%D1%8C%D1%84%D1%80%D0%B0%D0%BC%D0%BE%D0%B2%D1%8B%D0%B9-%D1%81%D1%82%D0%B5%D1%80%D0%B6%D0%B5%D0%BD%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/tungsten-rod/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/tungsten-rod/",
+  "enDesc": "Whenever you would lose HP, lose 1 less."
  },
  "relics:RELIC.TURNIP": {
   "name": "Turnip",
   "ru": "Кормовая репа",
   "desc": "Даёт иммунитет к Хрупкости.",
-  "wiki": "https://www.slaythespire.gg/relics/turnip",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Turnip",
+  "otherWiki": "https://www.slaythespire.gg/relics/turnip",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D0%BE%D1%80%D0%BC%D0%BE%D0%B2%D0%B0%D1%8F-%D1%80%D0%B5%D0%BF%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/turnip/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/turnip/",
+  "enDesc": "You can no longer become Frail."
  },
  "relics:RELIC.TWISTEDFUNNEL": {
   "name": "Twisted Funnel",
   "ru": "Искажённая воронка",
   "desc": "Накладывает 4 Яда на ВСЕХ врагов в начале каждого боя.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/twisted-funnel/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Twisted_Funnel",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/twisted-funnel/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B8%D1%81%D0%BA%D0%B0%D0%B6%D1%91%D0%BD%D0%BD%D0%B0%D1%8F-%D0%B2%D0%BE%D1%80%D0%BE%D0%BD%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/twisted-funnel/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/twisted-funnel/",
+  "enDesc": "At the start of each combat, apply 4 Poison to ALL enemies."
  },
  "relics:RELIC.UNCEASING_TOP": {
   "name": "Unceasing Top",
   "ru": "Вечный волчок",
   "desc": "Если в течение вашего хода карты в руке заканчиваются, вы добираете 1 карту.",
-  "wiki": "https://www.slaythespire.gg/relics/unceasing_top",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Unceasing_Top",
+  "otherWiki": "https://www.slaythespire.gg/relics/unceasing_top",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B2%D0%B5%D1%87%D0%BD%D1%8B%D0%B9-%D0%B2%D0%BE%D0%BB%D1%87%D0%BE%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/unceasing-top/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/unceasing-top/",
+  "enDesc": "Whenever you have no cards in hand during your turn, draw a card."
  },
  "relics:RELIC.VAJRA": {
   "name": "Vajra",
   "ru": "Ваджра",
   "desc": "Даёт 1 Силы в начале боя.",
-  "wiki": "https://www.slaythespire.gg/relics/vajra",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Vajra",
+  "otherWiki": "https://www.slaythespire.gg/relics/vajra",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B2%D0%B0%D0%B4%D0%B6%D1%80%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/vajra/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/vajra/",
+  "enDesc": "At the start of each combat, gain 1 Strength."
  },
  "relics:RELIC.VELVET_CHOKER": {
   "name": "Velvet Choker",
   "ru": "Бархатный чокер",
-  "desc": "Даёт в начале вашего хода. Вы можете разыграть не более 6 карт за ход.",
-  "wiki": "https://www.slaythespire.gg/relics/velvet_choker",
+  "desc": "Даёт 1 ед. энергии в начале вашего хода. Вы можете разыграть не более 6 карт за ход.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Velvet_Choker",
+  "otherWiki": "https://www.slaythespire.gg/relics/velvet_choker",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B1%D0%B0%D1%80%D1%85%D0%B0%D1%82%D0%BD%D1%8B%D0%B9-%D1%87%D0%BE%D0%BA%D0%B5%D1%80",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/velvet-choker/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/velvet-choker/",
+  "enDesc": "Gain 1 Energy at the start of your turn. You cannot play more than 6 cards per turn."
  },
  "relics:RELIC.VIOLETLOTUS": {
   "name": "Violet Lotus",
   "ru": "Пурпурный лотос",
-  "desc": "Даёт доп. при выходе из Спокойствия.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/violet-lotus/",
+  "desc": "Даёт 1 ед. энергии при выходе из Спокойствия.",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Violet_Lotus",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/violet-lotus/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BF%D1%83%D1%80%D0%BF%D1%83%D1%80%D0%BD%D1%8B%D0%B9-%D0%BB%D0%BE%D1%82%D0%BE%D1%81",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/violet-lotus/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/violet-lotus/",
+  "enDesc": "Whenever you exit Calm, gain an additional Energy."
  },
  "relics:RELIC.WARPEDTONGS": {
   "name": "Warped Tongs",
   "ru": "Кривые щипцы",
   "desc": "В начале вашего хода Улучшает случайную карту в руке до конца боя.",
-  "wiki": "https://www.slaythespire.gg/relics/warped_tongs",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Warped_Tongs",
+  "otherWiki": "https://www.slaythespire.gg/relics/warped_tongs",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D1%80%D0%B8%D0%B2%D1%8B%D0%B5-%D1%89%D0%B8%D0%BF%D1%86%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/warped-tongs/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/warped-tongs/",
+  "enDesc": "At the start of your turn, Upgrade a random card in your hand for the rest of combat."
  },
  "relics:RELIC.WAR_PAINT": {
   "name": "War Paint",
   "ru": "Боевая раскраска",
   "desc": "При получении вы улучшите 2 случайных Навыка.",
-  "wiki": "https://www.slaythespire.gg/relics/war_paint",
+  "wiki": "https://slaythespire.wiki.gg/wiki/War_Paint",
+  "otherWiki": "https://www.slaythespire.gg/relics/war_paint",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B1%D0%BE%D0%B5%D0%B2%D0%B0%D1%8F-%D1%80%D0%B0%D1%81%D0%BA%D1%80%D0%B0%D1%81%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/war-paint/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/war-paint/",
+  "enDesc": "Upon pick up, Upgrade 2 random Skills."
  },
  "relics:RELIC.WHETSTONE": {
   "name": "Whetstone",
   "ru": "Точильный камень",
   "desc": "При получении вы улучшите 2 случайные Атаки.",
-  "wiki": "https://www.slaythespire.gg/relics/whetstone",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Whetstone",
+  "otherWiki": "https://www.slaythespire.gg/relics/whetstone",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%82%D0%BE%D1%87%D0%B8%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/whetstone/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/whetstone/",
+  "enDesc": "Upon pickup, Upgrade 2 random Attacks."
  },
  "relics:RELIC.WHITE_BEAST_STATUE": {
   "name": "White Beast Statue",
   "ru": "Статуэтка белого зверя",
   "desc": "Гарантирует выпадение зелья после боя.",
-  "wiki": "https://www.slaythespire.gg/relics/white_beast_statue",
+  "wiki": "https://slaythespire.wiki.gg/wiki/White_Beast_Statue",
+  "otherWiki": "https://www.slaythespire.gg/relics/white_beast_statue",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%8D%D1%82%D0%BA%D0%B0-%D0%B1%D0%B5%D0%BB%D0%BE%D0%B3%D0%BE-%D0%B7%D0%B2%D0%B5%D1%80%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/white-beast-statue/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/white-beast-statue/",
+  "enDesc": "Potions always appear in combat rewards."
  },
  "relics:RELIC.WINGEDGREAVES": {
   "name": "Wing Boots",
   "ru": "Крылатые ботинки",
   "desc": "Позволяет 3 раза выбрать следующую комнату, находящуюся на недоступном пути.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/wing-boots/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Wing_Boots",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/wing-boots/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BA%D1%80%D1%8B%D0%BB%D0%B0%D1%82%D1%8B%D0%B5-%D0%B1%D0%BE%D1%82%D0%B8%D0%BD%D0%BA%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/wing-boots/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/wing-boots/",
+  "enDesc": "You may ignore paths when choosing the next room to travel to 3 times."
  },
  "relics:RELIC.WRISTBLADE": {
   "name": "Wrist Blade",
   "ru": "Наручный клинок",
   "desc": "Карты Атаки, которые стоят 0, наносят на 4 урона больше.",
-  "wiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/wrist-blade/",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Wrist_Blade",
+  "otherWiki": "https://teemo.dev/game-design/slay-the-spire/wiki/relics/wrist-blade/",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%BD%D0%B0%D1%80%D1%83%D1%87%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BB%D0%B8%D0%BD%D0%BE%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/wrist-blade/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/wrist-blade/",
+  "enDesc": "Attacks that cost 0 deal 4 additional damage."
  },
  "relics:RELIC.YANG": {
   "name": "Duality",
   "ru": "Дуальность",
   "desc": "Даёт 1 временную Ловкость, когда вы разыгрываете Атаку.",
-  "wiki": "https://www.slaythespire.gg/relics/duality",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Duality",
+  "otherWiki": "https://www.slaythespire.gg/relics/duality",
   "source": "https://slayspiredb.com/ru/sts1/%D1%80%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8/%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/relics/duality/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/relics/duality/",
+  "enDesc": "Whenever you play an Attack, gain 1 temporary Dexterity."
  },
  "potions:POTION.AMBROSIA": {
   "name": "Ambrosia",
   "ru": "Амброзия",
   "desc": "Вы переходите в Божественность.",
-  "wiki": "https://www.slaythespire.gg/potions/Ambrosia",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Ambrosia",
+  "otherWiki": "https://www.slaythespire.gg/potions/Ambrosia",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B0%D0%BC%D0%B1%D1%80%D0%BE%D0%B7%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/ambrosia/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/ambrosia/",
+  "enDesc": "Enter Divinity."
  },
  "potions:POTION.ANCIENT_POTION": {
   "name": "Ancient Potion",
   "ru": "Древнее зелье",
   "desc": "Даёт 1 Артефакта.",
-  "wiki": "https://www.slaythespire.gg/potions/Ancient_Potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Ancient_Potion",
+  "otherWiki": "https://www.slaythespire.gg/potions/Ancient_Potion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B4%D1%80%D0%B5%D0%B2%D0%BD%D0%B5%D0%B5-%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/ancient-potion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/ancient-potion/",
+  "enDesc": "Gain 1 (2) Artifact."
  },
  "potions:POTION.ATTACKPOTION": {
   "name": "Attack Potion",
   "ru": "Зелье атаки",
   "desc": "Вы выбираете 1 из 3 случайных Атак и добавляете её в руку. В этом ходу она стоит 0.",
-  "wiki": "https://www.slaythespire.gg/potions/Attack_Potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Attack_Potion",
+  "otherWiki": "https://www.slaythespire.gg/potions/Attack_Potion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5-%D0%B0%D1%82%D0%B0%D0%BA%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/attack-potion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/attack-potion/",
+  "enDesc": "Choose 1 of 3 random Attack cards to add (two copies of it) to your hand. It costs (They cost) 0 this turn."
  },
  "potions:POTION.BLESSINGOFTHEFORGE": {
   "name": "Blessing of the Forge",
   "ru": "Благословение Кузницы",
   "desc": "Улучшает все карты в руке до конца боя.",
-  "wiki": "https://www.slaythespire.gg/potions/Blessing_of_the_Forge",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Blessing_of_the_Forge",
+  "otherWiki": "https://www.slaythespire.gg/potions/Blessing_of_the_Forge",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D1%83%D0%B7%D0%BD%D0%B8%D1%86%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/blessing-of-the-forge/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/blessing-of-the-forge/",
+  "enDesc": "Upgrade all cards in your hand for the rest of combat."
  },
  "potions:POTION.BLOCK_POTION": {
   "name": "Block Potion",
   "ru": "Зелье защиты",
   "desc": "Даёт 12 Защиты.",
-  "wiki": "https://www.slaythespire.gg/potions/Block_Potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Block_Potion",
+  "otherWiki": "https://www.slaythespire.gg/potions/Block_Potion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5-%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/block-potion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/block-potion/",
+  "enDesc": "Gain 12 (24) Block."
  },
  "potions:POTION.BLOODPOTION": {
   "name": "Blood Potion",
   "ru": "Зелье крови",
   "desc": "Восполняет 20% от Макс. ОЗ.",
-  "wiki": "https://www.slaythespire.gg/potions/Blood_Potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Blood_Potion",
+  "otherWiki": "https://www.slaythespire.gg/potions/Blood_Potion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5-%D0%BA%D1%80%D0%BE%D0%B2%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/blood-potion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/blood-potion/",
+  "enDesc": "Heal for 20% (40%) of your Max HP."
  },
  "potions:POTION.BOTTLEDMIRACLE": {
   "name": "Bottled Miracle",
   "ru": "Закупоренное чудо",
   "desc": "Добавляет 2 карты Чудо в руку.",
-  "wiki": "https://www.slaythespire.gg/potions/Bottled_Miracle",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Bottled_Miracle",
+  "otherWiki": "https://www.slaythespire.gg/potions/Bottled_Miracle",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%D0%BE%D1%80%D0%B5%D0%BD%D0%BD%D0%BE%D0%B5-%D1%87%D1%83%D0%B4%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/bottled-miracle/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/bottled-miracle/",
+  "enDesc": "Add 2 (4) Miracles to your hand."
  },
  "potions:POTION.COLORLESSPOTION": {
   "name": "Colorless Potion",
   "ru": "Бесцветное зелье",
   "desc": "Вы выбираете 1 из 3 случайных Бесцветных карт и добавляете её в руку. В этом ходу она стоит 0.",
-  "wiki": "https://www.slaythespire.gg/potions/Colorless_Potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Colorless_Potion",
+  "otherWiki": "https://www.slaythespire.gg/potions/Colorless_Potion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B1%D0%B5%D1%81%D1%86%D0%B2%D0%B5%D1%82%D0%BD%D0%BE%D0%B5-%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/colorless-potion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/colorless-potion/",
+  "enDesc": "Choose 1 of 3 random Colorless cards to add (2 copies of) to your hand. It costs (They cost) 0 this turn."
  },
  "potions:POTION.CULTISTPOTION": {
   "name": "Cultist Potion",
   "ru": "Зелье культиста",
   "desc": "Даёт 1 Ритуала.",
-  "wiki": "https://www.slaythespire.gg/potions/Cultist_Potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Cultist_Potion",
+  "otherWiki": "https://www.slaythespire.gg/potions/Cultist_Potion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5-%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D0%B8%D1%81%D1%82%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/cultist-potion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/cultist-potion/",
+  "enDesc": "Gain 1 (2) Ritual."
  },
  "potions:POTION.CUNNINGPOTION": {
   "name": "Cunning Potion",
   "ru": "Зелье хитростей",
   "desc": "Добавляет 3 Заточки+ в руку.",
-  "wiki": "https://www.slaythespire.gg/potions/Cunning_Potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Cunning_Potion",
+  "otherWiki": "https://www.slaythespire.gg/potions/Cunning_Potion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5-%D1%85%D0%B8%D1%82%D1%80%D0%BE%D1%81%D1%82%D0%B5%D0%B9",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/cunning-potion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/cunning-potion/",
+  "enDesc": "Add 3 (6) Shivs+ to your hand."
  },
  "potions:POTION.DEXTERITY_POTION": {
   "name": "Dexterity Potion",
   "ru": "Зелье ловкости",
   "desc": "Даёт 2 Ловкости.",
-  "wiki": "https://www.slaythespire.gg/potions/Dexterity_Potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Dexterity_Potion",
+  "otherWiki": "https://www.slaythespire.gg/potions/Dexterity_Potion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5-%D0%BB%D0%BE%D0%B2%D0%BA%D0%BE%D1%81%D1%82%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/dexterity-potion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/dexterity-potion/",
+  "enDesc": "Gain 2 (4) Dexterity."
  },
  "potions:POTION.DISTILLEDCHAOS": {
   "name": "Distilled Chaos",
   "ru": "Перегнанный хаос",
   "desc": "Вы разыгрываете 3 карты с верха стопки добора.",
-  "wiki": "https://www.slaythespire.gg/potions/Distilled_Chaos",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Distilled_Chaos",
+  "otherWiki": "https://www.slaythespire.gg/potions/Distilled_Chaos",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%BF%D0%B5%D1%80%D0%B5%D0%B3%D0%BD%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9-%D1%85%D0%B0%D0%BE%D1%81",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/distilled-chaos/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/distilled-chaos/",
+  "enDesc": "Play the top 3 (6) cards of your draw pile."
  },
  "potions:POTION.DUPLICATIONPOTION": {
   "name": "Duplication Potion",
   "ru": "Зелье удвоения",
   "desc": "След. карта, разыгранная в этом ходу, разыгрывается дважды.",
-  "wiki": "https://www.slaythespire.gg/potions/Duplication_Potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Duplication_Potion",
+  "otherWiki": "https://www.slaythespire.gg/potions/Duplication_Potion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5-%D1%83%D0%B4%D0%B2%D0%BE%D0%B5%D0%BD%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/duplication-potion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/duplication-potion/",
+  "enDesc": "This turn, your next card is (two cards are) played twice."
  },
  "potions:POTION.ELIXIRPOTION": {
   "name": "Elixir",
   "ru": "Эликсир",
   "desc": "Сожгите любое количество выбранных в руке карт.",
-  "wiki": "https://www.slaythespire.gg/potions/Elixir",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Elixir",
+  "otherWiki": "https://www.slaythespire.gg/potions/Elixir",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D1%8D%D0%BB%D0%B8%D0%BA%D1%81%D0%B8%D1%80",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/elixir/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/elixir/",
+  "enDesc": "Exhaust any number of cards in your hand."
  },
  "potions:POTION.ENERGY_POTION": {
   "name": "Energy Potion",
   "ru": "Зелье энергии",
   "desc": "Даёт 2 Энергии.",
-  "wiki": "https://www.slaythespire.gg/potions/Energy_Potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Energy_Potion",
+  "otherWiki": "https://www.slaythespire.gg/potions/Energy_Potion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5-%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%B8%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/energy-potion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/energy-potion/",
+  "enDesc": "Gain 2 (4) Energy."
  },
  "potions:POTION.ENTROPICBREW": {
   "name": "Entropic Brew",
   "ru": "Настой энтропии",
   "desc": "Заполняет все пустые места для зелий случайными зельями.",
-  "wiki": "https://www.slaythespire.gg/potions/Entropic_Brew",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Entropic_Brew",
+  "otherWiki": "https://www.slaythespire.gg/potions/Entropic_Brew",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%BD%D0%B0%D1%81%D1%82%D0%BE%D0%B9-%D1%8D%D0%BD%D1%82%D1%80%D0%BE%D0%BF%D0%B8%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/entropic-brew/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/entropic-brew/",
+  "enDesc": "Fill all your empty potion slots with random potions."
  },
  "potions:POTION.ESSENCEOFDARKNESS": {
   "name": "Essence Of Darkness",
   "ru": "Эссенция тьмы",
   "desc": "Заряжает по 1 Сфере Тьмы за каждый слот для сфер.",
-  "wiki": "https://www.slaythespire.gg/potions/Essence_of_Darkness",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Essence_of_Darkness",
+  "otherWiki": "https://www.slaythespire.gg/potions/Essence_of_Darkness",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D1%8D%D1%81%D1%81%D0%B5%D0%BD%D1%86%D0%B8%D1%8F-%D1%82%D1%8C%D0%BC%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/essence-of-darkness/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/essence-of-darkness/",
+  "enDesc": "Channel 1 (2) Dark for each orb slot."
  },
  "potions:POTION.ESSENCEOFSTEEL": {
   "name": "Essence of Steel",
   "ru": "Экстракт стали",
   "desc": "Даёт 4 Панциря.",
-  "wiki": "https://www.slaythespire.gg/potions/Essence_of_Steel",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Essence_of_Steel",
+  "otherWiki": "https://www.slaythespire.gg/potions/Essence_of_Steel",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D1%8D%D0%BA%D1%81%D1%82%D1%80%D0%B0%D0%BA%D1%82-%D1%81%D1%82%D0%B0%D0%BB%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/essence-of-steel/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/essence-of-steel/",
+  "enDesc": "Gain 4 (8) Plated Armor."
  },
  "potions:POTION.EXPLOSIVE_POTION": {
   "name": "Explosive Potion",
   "ru": "Взрывное зелье",
   "desc": "Наносит 10 урона ВСЕМ врагам.",
-  "wiki": "https://www.slaythespire.gg/potions/Explosive_Potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Explosive_Potion",
+  "otherWiki": "https://www.slaythespire.gg/potions/Explosive_Potion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B2%D0%B7%D1%80%D1%8B%D0%B2%D0%BD%D0%BE%D0%B5-%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/explosive-potion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/explosive-potion/",
+  "enDesc": "Deal 10 (20) damage to all enemies."
  },
  "potions:POTION.FAIRYPOTION": {
   "name": "Fairy in a Bottle",
   "ru": "Фея в бутылке",
   "desc": "Вместо того, чтобы умереть, вы исцеляетесь до 30% от Макс. ОЗ и сбрасываете это зелье.",
-  "wiki": "https://www.slaythespire.gg/potions/Fairy_in_a_Bottle",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Fairy_in_a_Bottle",
+  "otherWiki": "https://www.slaythespire.gg/potions/Fairy_in_a_Bottle",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D1%84%D0%B5%D1%8F-%D0%B2-%D0%B1%D1%83%D1%82%D1%8B%D0%BB%D0%BA%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/fairy-in-a-bottle/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/fairy-in-a-bottle/",
+  "enDesc": "When you would die, heal to 30% (60%) of your Max HP instead and discard this potion."
  },
  "potions:POTION.FEARPOTION": {
   "name": "Fear Potion",
   "ru": "Зелье ужаса",
   "desc": "Накладывает 3 Уязвимости.",
-  "wiki": "https://www.slaythespire.gg/potions/Fear_Potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Fear_Potion",
+  "otherWiki": "https://www.slaythespire.gg/potions/Fear_Potion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5-%D1%83%D0%B6%D0%B0%D1%81%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/fear-potion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/fear-potion/",
+  "enDesc": "Apply 3 (6) Vulnerable to target enemy."
  },
  "potions:POTION.FIRE_POTION": {
   "name": "Fire Potion",
   "ru": "Огненное зелье",
   "desc": "Наносит 20 урона.",
-  "wiki": "https://www.slaythespire.gg/potions/Fire_Potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Fire_Potion",
+  "otherWiki": "https://www.slaythespire.gg/potions/Fire_Potion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%BE%D0%B3%D0%BD%D0%B5%D0%BD%D0%BD%D0%BE%D0%B5-%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/fire-potion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/fire-potion/",
+  "enDesc": "Deal 20 (40) damage to target enemy."
  },
  "potions:POTION.FOCUSPOTION": {
   "name": "Focus Potion",
   "ru": "Зелье фокуса",
   "desc": "Даёт 2 Фокуса.",
-  "wiki": "https://www.slaythespire.gg/potions/Focus_Potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Focus_Potion",
+  "otherWiki": "https://www.slaythespire.gg/potions/Focus_Potion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5-%D1%84%D0%BE%D0%BA%D1%83%D1%81%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/focus-potion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/focus-potion/",
+  "enDesc": "Gain 2 (4) Focus."
  },
  "potions:POTION.FRUIT_JUICE": {
   "name": "Fruit Juice",
   "ru": "Фруктовый сок",
   "desc": "Повышает Макс. ОЗ на 5.",
-  "wiki": "https://www.slaythespire.gg/potions/Fruit_Juice",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Fruit_Juice",
+  "otherWiki": "https://www.slaythespire.gg/potions/Fruit_Juice",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D1%84%D1%80%D1%83%D0%BA%D1%82%D0%BE%D0%B2%D1%8B%D0%B9-%D1%81%D0%BE%D0%BA",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/fruit-juice/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/fruit-juice/",
+  "enDesc": "Gain 5 (10) Max HP."
  },
  "potions:POTION.GAMBLERSBREW": {
   "name": "Gambler's Brew",
   "ru": "Настойка игрока",
   "desc": "Сбросьте любое количество карт и возьмите столько же.",
-  "wiki": "https://www.slaythespire.gg/potions/Gambler_s_Brew",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Gambler%27s_Brew",
+  "otherWiki": "https://www.slaythespire.gg/potions/Gambler_s_Brew",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%BD%D0%B0%D1%81%D1%82%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%B3%D1%80%D0%BE%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/gamblers-brew/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/gamblers-brew/",
+  "enDesc": "Discard any number of cards, then draw that many."
  },
  "potions:POTION.GHOSTINAJAR": {
   "name": "Ghost in a Jar",
   "ru": "Призрак в банке",
   "desc": "Даёт 1 Неосязаемости.",
-  "wiki": "https://www.slaythespire.gg/potions/Ghost_In_A_Jar",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Ghost_in_a_Jar",
+  "otherWiki": "https://www.slaythespire.gg/potions/Ghost_In_A_Jar",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%BF%D1%80%D0%B8%D0%B7%D1%80%D0%B0%D0%BA-%D0%B2-%D0%B1%D0%B0%D0%BD%D0%BA%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/ghost-in-a-jar/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/ghost-in-a-jar/",
+  "enDesc": "Gain 1 (2) Intangible."
  },
  "potions:POTION.HEARTOFIRON": {
   "name": "Heart of Iron",
   "ru": "Стальное сердце",
   "desc": "Даёт 6 Металлизации.",
-  "wiki": "https://www.slaythespire.gg/potions/Heart_of_Iron",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Heart_of_Iron",
+  "otherWiki": "https://www.slaythespire.gg/potions/Heart_of_Iron",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D1%81%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B5",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/heart-of-iron/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/heart-of-iron/",
+  "enDesc": "Gain 6 (12) Metallicize."
  },
  "potions:POTION.LIQUIDBRONZE": {
   "name": "Liquid Bronze",
   "ru": "Жидкая бронза",
   "desc": "Даёт 3 Шипов.",
-  "wiki": "https://www.slaythespire.gg/potions/Liquid_Bronze",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Liquid_Bronze",
+  "otherWiki": "https://www.slaythespire.gg/potions/Liquid_Bronze",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B6%D0%B8%D0%B4%D0%BA%D0%B0%D1%8F-%D0%B1%D1%80%D0%BE%D0%BD%D0%B7%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/liquid-bronze/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/liquid-bronze/",
+  "enDesc": "Gain 3 (6) Thorns."
  },
  "potions:POTION.LIQUIDMEMORIES": {
   "name": "Liquid Memories",
   "ru": "Жидкие воспоминания",
   "desc": "Положите карту из стопки сброса в руку. В этом ходу она стоит 0.",
-  "wiki": "https://www.slaythespire.gg/potions/Liquid_Memories",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Liquid_Memories",
+  "otherWiki": "https://www.slaythespire.gg/potions/Liquid_Memories",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B6%D0%B8%D0%B4%D0%BA%D0%B8%D0%B5-%D0%B2%D0%BE%D1%81%D0%BF%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D0%BD%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/liquid-memories/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/liquid-memories/",
+  "enDesc": "Choose a card (2 cards) in your discard pile and return it to your hand. It costs (They cost) 0 this turn."
  },
  "potions:POTION.POISON_POTION": {
   "name": "Poison Potion",
   "ru": "Зелье отравления",
   "desc": "Накладывает 6 Яда.",
-  "wiki": "https://www.slaythespire.gg/potions/Poison_Potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Poison_Potion",
+  "otherWiki": "https://www.slaythespire.gg/potions/Poison_Potion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5-%D0%BE%D1%82%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/poison-potion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/poison-potion/",
+  "enDesc": "Apply 6 (12) Poison to target enemy."
  },
  "potions:POTION.POTIONOFCAPACITY": {
   "name": "Potion Of Capacity",
   "ru": "Зелье ёмкости",
   "desc": "Добавляет 2 слота для сфер.",
-  "wiki": "https://www.slaythespire.gg/potions/Potion_of_Capacity",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Potion_of_Capacity",
+  "otherWiki": "https://www.slaythespire.gg/potions/Potion_of_Capacity",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5-%D1%91%D0%BC%D0%BA%D0%BE%D1%81%D1%82%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/potion-of-capacity/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/potion-of-capacity/",
+  "enDesc": "Gain 2 (4) Orb Slots."
  },
  "potions:POTION.POWERPOTION": {
   "name": "Power Potion",
   "ru": "Зелье таланта",
   "desc": "Вы выбираете 1 из 3 случайных Талантов и добавляете его в руку. В этом ходу он стоит 0.",
-  "wiki": "https://www.slaythespire.gg/potions/Power_Potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Power_Potion",
+  "otherWiki": "https://www.slaythespire.gg/potions/Power_Potion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5-%D1%82%D0%B0%D0%BB%D0%B0%D0%BD%D1%82%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/power-potion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/power-potion/",
+  "enDesc": "Choose 1 of 3 random Power cards to add (two copies of it) to your hand. It costs (They cost) 0 this turn."
  },
  "potions:POTION.REGEN_POTION": {
   "name": "Regen Potion",
   "ru": "Зелье регенерации",
   "desc": "Даёт 5 Регенерации.",
-  "wiki": "https://www.slaythespire.gg/potions/Regen_Potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Regen_Potion",
+  "otherWiki": "https://www.slaythespire.gg/potions/Regen_Potion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5-%D1%80%D0%B5%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/regen-potion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/regen-potion/",
+  "enDesc": "Gain 5 (10) Regen."
  },
  "potions:POTION.SKILLPOTION": {
   "name": "Skill Potion",
   "ru": "Зелье навыка",
   "desc": "Вы выбираете 1 из 3 случайных Навыков и добавляете его в руку. В этом ходу он стоит 0.",
-  "wiki": "https://www.slaythespire.gg/potions/Skill_Potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Skill_Potion",
+  "otherWiki": "https://www.slaythespire.gg/potions/Skill_Potion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5-%D0%BD%D0%B0%D0%B2%D1%8B%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/skill-potion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/skill-potion/",
+  "enDesc": "Choose 1 of 3 random Skill cards to add (two copies of) to your hand. It costs (They cost) 0 this turn."
  },
  "potions:POTION.SMOKEBOMB": {
   "name": "Smoke Bomb",
   "ru": "Дымовая шашка",
   "desc": "Позволяет сбежать из боя, не получив наград. Не работает на боссов.",
-  "wiki": "https://www.slaythespire.gg/potions/Smoke_Bomb",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Smoke_Bomb",
+  "otherWiki": "https://www.slaythespire.gg/potions/Smoke_Bomb",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B4%D1%8B%D0%BC%D0%BE%D0%B2%D0%B0%D1%8F-%D1%88%D0%B0%D1%88%D0%BA%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/smoke-bomb/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/smoke-bomb/",
+  "enDesc": "Escape from a non-boss combat. Receive no rewards."
  },
  "potions:POTION.SNECKOOIL": {
   "name": "Snecko Oil",
   "ru": "Жир змекко",
   "desc": "Вы берёте 5 карт. Все карты в вашей руке получают случайную стоимость.",
-  "wiki": "https://www.slaythespire.gg/potions/Snecko_Oil",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Snecko_Oil",
+  "otherWiki": "https://www.slaythespire.gg/potions/Snecko_Oil",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B6%D0%B8%D1%80-%D0%B7%D0%BC%D0%B5%D0%BA%D0%BA%D0%BE",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/snecko-oil/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/snecko-oil/",
+  "enDesc": "Draw 5 (10) Cards. Randomize the cost of cards in your hand"
  },
  "potions:POTION.SPEEDPOTION": {
   "name": "Speed Potion",
   "ru": "Зелье проворства",
   "desc": "Даёт 5 Ловкости. Отнимает 5 Ловкости в конце хода.",
-  "wiki": "https://www.slaythespire.gg/potions/Speed_Potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Speed_Potion",
+  "otherWiki": "https://www.slaythespire.gg/potions/Speed_Potion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5-%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D1%80%D1%81%D1%82%D0%B2%D0%B0",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/speed-potion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/speed-potion/",
+  "enDesc": "Gain 5 (10) Dexterity. At the end of your turn, lose 5 (10) Dexterity."
  },
  "potions:POTION.STANCEPOTION": {
   "name": "Stance Potion",
   "ru": "Зелье стойки",
   "desc": "Перейти в Спокойствие или Гнев.",
-  "wiki": "https://www.slaythespire.gg/potions/Stance_Potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Stance_Potion",
+  "otherWiki": "https://www.slaythespire.gg/potions/Stance_Potion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5-%D1%81%D1%82%D0%BE%D0%B9%D0%BA%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/stance-potion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/stance-potion/",
+  "enDesc": "Enter Calm or Wrath."
  },
  "potions:POTION.STEROIDPOTION": {
   "name": "Flex Potion",
   "ru": "Зелье богатыря",
   "desc": "Даёт 5 Силы. Отнимает 5 Силы в конце хода.",
-  "wiki": "https://www.slaythespire.gg/potions/Flex_Potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Flex_Potion",
+  "otherWiki": "https://www.slaythespire.gg/potions/Flex_Potion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5-%D0%B1%D0%BE%D0%B3%D0%B0%D1%82%D1%8B%D1%80%D1%8F",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/flex-potion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/flex-potion/",
+  "enDesc": "Gain 5 (10) Strength. At the end of your turn, lose 5 (10) Strength."
  },
  "potions:POTION.STRENGTH_POTION": {
   "name": "Strength Potion",
   "ru": "Зелье силы",
   "desc": "Даёт 2 Силы.",
-  "wiki": "https://www.slaythespire.gg/potions/Strength_Potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Strength_Potion",
+  "otherWiki": "https://www.slaythespire.gg/potions/Strength_Potion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5-%D1%81%D0%B8%D0%BB%D1%8B",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/strength-potion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/strength-potion/",
+  "enDesc": "Gain 2 (4) Strength."
  },
  "potions:POTION.SWIFT_POTION": {
   "name": "Swift Potion",
   "ru": "Зелье скорости",
   "desc": "Вы берёте 3 карты.",
-  "wiki": "https://www.slaythespire.gg/potions/Swift_Potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Swift_Potion",
+  "otherWiki": "https://www.slaythespire.gg/potions/Swift_Potion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5-%D1%81%D0%BA%D0%BE%D1%80%D0%BE%D1%81%D1%82%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/swift-potion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/swift-potion/",
+  "enDesc": "Draw 3 (6) cards."
  },
  "potions:POTION.WEAK_POTION": {
   "name": "Weak Potion",
   "ru": "Зелье слабости",
   "desc": "Накладывает 3 Слабости.",
-  "wiki": "https://www.slaythespire.gg/potions/Weak_Potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Weak_Potion",
+  "otherWiki": "https://www.slaythespire.gg/potions/Weak_Potion",
   "source": "https://slayspiredb.com/ru/sts1/%D0%B7%D0%B5%D0%BB%D1%8C%D1%8F/%D0%B7%D0%B5%D0%BB%D1%8C%D0%B5-%D1%81%D0%BB%D0%B0%D0%B1%D0%BE%D1%81%D1%82%D0%B8",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/potions/weak-potion/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/potions/weak-potion/",
+  "enDesc": "Apply 3 (6) Weak to target enemy."
  },
  "eventCards:CARD.BITE": {
   "name": "Bite",
   "ru": "Укус",
   "desc": "Наносит 7 урона. Восполняет 2 ОЗ.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Bite",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Bite",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Bite",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%83%D0%BA%D1%83%D1%81",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/bite/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/bite/",
+  "enDesc": "Deal 7 damage. Heal 2 HP."
  },
  "eventCards:CARD.GHOSTLY": {
   "name": "Apparition",
   "ru": "Призрачность",
   "desc": "Эфирная. Даёт 1 Неосязаемости. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Apparition",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Apparition",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Apparition",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BF%D1%80%D0%B8%D0%B7%D1%80%D0%B0%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/apparition/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/apparition/",
+  "enDesc": "Ethereal. Gain 1 Intangible. Exhaust."
  },
  "eventCards:CARD.J_A_X": {
   "name": "J.A.X.",
   "ru": "К.А.Ч.",
   "desc": "Отнимает 3 ОЗ и даёт 2 Силы.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/J_A_X",
+  "wiki": "https://slaythespire.wiki.gg/wiki/J.A.X.",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/J_A_X",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D0%BA-%D0%B0-%D1%87",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/jax/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/jax/",
+  "enDesc": "Lose 3 HP. Gain 2 Strength."
  },
  "eventCards:CARD.RITUALDAGGER": {
   "name": "Ritual Dagger",
   "ru": "Ритуальный кинжал",
   "desc": "Наносит 15 урона. Повышает свой урон на 3, если Казнит врага. Сжигается.",
-  "wiki": "https://www.slaythespire.gg/cards/colorless/Ritual_Dagger",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Ritual_Dagger",
+  "otherWiki": "https://www.slaythespire.gg/cards/colorless/Ritual_Dagger",
   "source": "https://slayspiredb.com/ru/sts1/%D0%BA%D0%B0%D1%80%D1%82%D1%8B/%D1%80%D0%B8%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BA%D0%B8%D0%BD%D0%B6%D0%B0%D0%BB",
   "sourceLabel": "Описание на русском",
-  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/ritual-dagger/"
+  "extraLink": "https://dood.gg/en/slay-the-spire/colorless/cards/ritual-dagger/",
+  "enDesc": "Deal 15 damage. If Fatal, permanently increase this card's damage by 3. Exhaust."
  }
 };

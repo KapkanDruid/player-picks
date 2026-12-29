@@ -2,8 +2,9 @@
 (() => {
   const $ = (id) => document.getElementById(id),
     { text, number, pct, link, params } = Site;
-  const { calculate, first, percent, sts1, sts2, dice } = statistics(RECORDS);
-  const { modes, lists, captions, meta } = RECORDS;
+  const { calculate, first, percent, sts1, sts2, dice, lists } =
+    statistics(RECORDS);
+  const { modes, captions, meta } = RECORDS;
   const heroNames = Object.fromEntries(
     lists.characters.map((z) => [dice ? z.en : z.id, z.ru]),
   );
@@ -16,11 +17,11 @@
     : {};
   const pools = {
     ...heroNames,
-    shared: "Общие",
-    colorless: "Бесцветные",
-    event: "События",
-    ancient: "Древние",
-    shop: "Магазин",
+    shared: L("Общие"),
+    colorless: L("Бесцветные"),
+    event: L("События"),
+    ancient: L("Древние"),
+    shop: L("Магазин"),
   };
   const valid = (obj, v) => Object.hasOwn(obj, v);
   let tab = valid(modes, params.get("tab"))
@@ -41,115 +42,157 @@
   const dict = (field) =>
     Object.fromEntries(
       [...new Set(lists[tab].map((r) => r[field]).filter(Boolean))]
-        .sort((a, b) => a.localeCompare(b, "ru"))
-        .map((k) => [k, field === "pool" ? pools[k] || k : k]),
+        .sort((a, b) => a.localeCompare(b, Locale.code))
+        .map((k) => [k, field === "pool" ? pools[k] || k : L(k)]),
     );
   const metaLabels = {
     sampleHero: [
-      "Забеги по героям",
-      "Распределение 5 517 забегов с победами и поражениями за 1 ноября 2020 года. В других режимах можно свериться с опросом и забегами до этажей 50–51.",
+      L("Забеги по героям"),
+      L(
+        "Распределение 5 517 забегов с победами и поражениями за 1 ноября 2020 года. В других режимах можно свериться с опросом и забегами до этажей 50–51.",
+      ),
     ],
     evCard: sts1
       ? [
-          "Выбор карт событий",
-          "Доля встреч с событием, в которых взяли карту. В архиве за 1 ноября 2020 года 5 517 забегов. Повторные копии считаются один раз.",
+          L("Выбор карт событий"),
+          L(
+            "Доля встреч с событием, в которых взяли карту. В архиве за 1 ноября 2020 года 5 517 забегов. Повторные копии считаются один раз.",
+          ),
         ]
       : [
-          "Выбор карт событий",
-          "Для 8 из 23 карт известен ответ, дающий карту. Доля считается от всех ответов в событии. Не все варианты доступны каждому игроку.",
+          L("Выбор карт событий"),
+          L(
+            "Для 8 из 23 карт известен ответ, дающий карту. Доля считается от всех ответов в событии. Не все варианты доступны каждому игроку.",
+          ),
         ],
     stream: [
-      "Карты событий у стримеров",
-      "Доля встреч с событием, в которых взяли карту. Учтены 565 забегов опытных игроков на A20 за 2022–2024 годы.",
+      L("Карты событий у стримеров"),
+      L(
+        "Доля встреч с событием, в которых взяли карту. Учтены 565 забегов опытных игроков на A20 за 2022–2024 годы.",
+      ),
     ],
     win20: [
-      "Карты событий в победах на A20",
-      "Доля встреч с событием, в которых взяли карту. Выборка включает 6 916 побед с достижением 55-го этажа или выше.",
+      L("Карты событий в победах на A20"),
+      L(
+        "Доля встреч с событием, в которых взяли карту. Выборка включает 6 916 побед с достижением 55-го этажа или выше.",
+      ),
     ],
     via: [
-      "Выбор реликвий Древних",
-      "Для 8 из 21 карты можно измерить, как часто брали связанную с ней реликвию. Выбор реликвии не гарантирует получение карты.",
+      L("Выбор реликвий Древних"),
+      L(
+        "Для 8 из 21 карты можно измерить, как часто брали связанную с ней реликвию. Выбор реликвии не гарантирует получение карты.",
+      ),
     ],
     pick: [
-      "Частота выбора",
-      "Сколько раз взяли из числа предложений. " +
+      L("Частота выбора"),
+      L("Сколько раз взяли из числа предложений. ") +
         (sts1
-          ? "В архиве действует порог в 10 показов."
+          ? L("В архиве действует порог в 10 показов.")
           : tab === "cards"
-            ? "Из расчёта исключены торговые этажи. Для разбивки по героям выберите «Все показы»."
-            : "Учитываются развилки вне магазина, когда игрок не забрал всё."),
+            ? L(
+                "Из расчёта исключены торговые этажи. Для разбивки по героям выберите «Все показы».",
+              )
+            : L(
+                "Учитываются развилки вне магазина, когда игрок не забрал всё.",
+              )),
     ],
     raw: [
-      "Все показы карт",
-      "Как часто брали карту при показе в наградах или магазине.",
+      L("Все показы карт"),
+      L("Как часто брали карту при показе в наградах или магазине."),
     ],
     held: [
-      "Частота получения",
-      "Доля партий, где предмет получили хотя бы раз. У отдельных героев показано абсолютное число партий.",
+      L("Частота получения"),
+      L(
+        "Доля партий, где предмет получили хотя бы раз. У отдельных героев показано абсолютное число партий.",
+      ),
     ],
     shop: [
-      "Покупки в магазине",
-      "Доля покупок среди показов товара. Частота выбора в наградах рассчитывается отдельно.",
+      L("Покупки в магазине"),
+      L(
+        "Доля покупок среди показов товара. Частота выбора в наградах рассчитывается отдельно.",
+      ),
     ],
     smith: [
-      "Улучшения карт",
-      "Сколько раз игроки улучшали карту. Результаты боёв зависят в том числе от длины забега.",
+      L("Улучшения карт"),
+      L(
+        "Сколько раз игроки улучшали карту. Результаты боёв зависят в том числе от длины забега.",
+      ),
     ],
     used: [
-      "Применение зелий",
-      "Доля участий с хотя бы одним применением среди тех, в которых зелье было получено.",
+      L("Применение зелий"),
+      L(
+        "Доля участий с хотя бы одним применением среди тех, в которых зелье было получено.",
+      ),
     ],
     anc: [
-      "Выбор у Древних",
-      "Сколько раз взяли реликвию из числа предложений Древних.",
+      L("Выбор у Древних"),
+      L("Сколько раз взяли реликвию из числа предложений Древних."),
     ],
     event: [
-      "Решения в событиях",
-      "Доля варианта среди решений в конкретном событии. Условия доступности могут различаться.",
+      L("Решения в событиях"),
+      L(
+        "Доля варианта среди решений в конкретном событии. Условия доступности могут различаться.",
+      ),
     ],
     fire: [
-      "Действия у костра",
-      "Доля действия среди всех зарегистрированных действий у костра.",
+      L("Действия у костра"),
+      L("Доля действия среди всех зарегистрированных действий у костра."),
     ],
     char: [
-      "Выбор героя",
-      "На каждого участника партии приходится одна запись. Учитываются и досрочно оставленные забеги.",
+      L("Выбор героя"),
+      L(
+        "На каждого участника партии приходится одна запись. Учитываются и досрочно оставленные забеги.",
+      ),
     ],
     survey: [
-      "За кого играют регулярно",
-      "Опрос сообщества, 579 ответов. Участники могли указать нескольких героев.",
+      L("За кого играют регулярно"),
+      L(
+        "Опрос сообщества, 579 ответов. Участники могли указать нескольких героев.",
+      ),
     ],
     main: [
-      "Кого выбирают постоянно",
-      "Доля из 579 участников опроса, которые играют только за одного героя.",
+      L("Кого выбирают постоянно"),
+      L(
+        "Доля из 579 участников опроса, которые играют только за одного героя.",
+      ),
     ],
     late: [
-      "Забеги до этажей 50–51",
-      "Какая доля забегов, завершившихся на этих этажах, приходится на каждого героя.",
+      L("Забеги до этажей 50–51"),
+      L(
+        "Какая доля забегов, завершившихся на этих этажах, приходится на каждого героя.",
+      ),
     ],
     gain: [
-      "Прирост кубиков",
-      "В какой доле колод кубиков этого типа оказалось больше, чем было у героя на старте. Учитываются только снимки после релиза.",
+      L("Прирост кубиков"),
+      L(
+        "В какой доле колод кубиков этого типа оказалось больше, чем было у героя на старте. Учитываются только снимки после релиза.",
+      ),
     ],
     shot: [
-      "На итоговых экранах",
-      "В какой доле снимков видна эта сущность. Несколько копий на одном экране засчитываются один раз.",
+      L("На итоговых экранах"),
+      L(
+        "В какой доле снимков видна эта сущность. Несколько копий на одном экране засчитываются один раз.",
+      ),
     ],
     copies: [
-      "Количество копий",
-      "Сумма всех распознанных копий на выбранных экранах.",
+      L("Количество копий"),
+      L("Сумма всех распознанных копий на выбранных экранах."),
     ],
     speed: [
-      "Спидраны Any%",
-      "Доля героя среди опубликованных забегов с указанным персонажем. У одного игрока может быть несколько результатов.",
+      L("Спидраны Any%"),
+      L(
+        "Доля героя среди опубликованных забегов с указанным персонажем. У одного игрока может быть несколько результатов.",
+      ),
     ],
     steam: [
-      "Достижения Steam",
-      "Доля игроков, выполнивших условие хотя бы раз.",
+      L("Достижения Steam"),
+      L("Доля игроков, выполнивших условие хотя бы раз."),
     ],
     catalog: [
-      "Справочник",
-      "По этой категории нет статистики выбора. Откройте строку, чтобы сверить эффект.",
+      L("Справочник"),
+      L(
+        "По этой категории нет статистики выбора. Откройте строку, чтобы сверить эффект.",
+      ),
     ],
   };
   function start(reset = true, keepSearch = false) {
@@ -173,74 +216,80 @@
       if (Object.keys(values).length > 1)
         inputs += Site.options(id, label, values);
     }
-    add("mode", "Показатель", modes[tab]);
+    add("mode", L("Показатель"), modes[tab]);
     if (sts1 && tab !== "characters" && !special())
-      add("asc", "Вознесение", {
-        all: "Все уровни",
-        a0: "Только A0",
-        a10plus: "A10 и выше",
-        a20: "Только A20",
+      add("asc", L("Вознесение"), {
+        all: L("Все уровни"),
+        a0: L("Только A0"),
+        a10plus: L("A10 и выше"),
+        a20: L("Только A20"),
       });
     if (sts2 && lists[tab].some((z) => z.beta))
-      add("edition", "Версия", {
-        "": "Вместе с β",
-        base: "Основная",
-        beta: "Только дополнения β",
+      add("edition", L("Версия"), {
+        "": L("Вместе с β"),
+        base: L("Основная"),
+        beta: L("Только дополнения β"),
       });
     if (sts2 && tab === "cards")
-      add("multi", "Кооператив", {
-        "": "Все карты",
-        no: "Без карт для кооператива",
-        only: "Только для кооператива",
+      add("multi", L("Кооператив"), {
+        "": L("Все карты"),
+        no: L("Без карт для кооператива"),
+        only: L("Только для кооператива"),
       });
     if (tab === "extra")
-      add("batch", "Группа", {
-        "": "Все группы",
-        enemy: "Противники",
-        config: "Варианты зелий",
-        corrupted: "Искажённые реликвии",
-        technical: "Служебные записи",
+      add("batch", L("Группа"), {
+        "": L("Все группы"),
+        enemy: L("Противники"),
+        config: L("Варианты зелий"),
+        corrupted: L("Искажённые реликвии"),
+        technical: L("Служебные записи"),
       });
     if (snapshot()) {
       if (mode !== "gain")
-        add("period", "Период", {
-          new: "После релиза",
-          ea: "Ранний доступ",
-          both: "Оба периода",
+        add("period", L("Период"), {
+          new: L("После релиза"),
+          ea: L("Ранний доступ"),
+          both: L("Оба периода"),
         });
-      add("single", "Авторы", { "": "Все снимки", one: "По одному на автора" });
+      add("single", L("Авторы"), {
+        "": L("Все снимки"),
+        one: L("По одному на автора"),
+      });
       if (["relics", "curse"].includes(tab))
-        add("complete", "Панель реликвий", {
-          "": "Все панели",
-          yes: "Только без прокрутки",
+        add("complete", L("Панель реликвий"), {
+          "": L("Все панели"),
+          yes: L("Только без прокрутки"),
         });
-      add("outcome", "Исход", {
-        "": "Все исходы",
-        win: "Победа",
-        loss: "Поражение",
+      add("outcome", L("Исход"), {
+        "": L("Все исходы"),
+        win: L("Победа"),
+        loss: L("Поражение"),
       });
     }
     if (
       tab !== "characters" &&
       (sts1 || (sts2 && ["raw", "held", "smith"].includes(mode)) || snapshot())
     )
-      add("hero", "Герой забега", { "": "Все герои", ...heroNames });
+      add("hero", L("Герой забега"), { "": L("Все герои"), ...heroNames });
     if (!dice && !special())
-      add("pool", "Пул", { "": "Все пулы", ...dict("pool") });
-    add("kind", "Тип", { "": "Все типы", ...dict("type") });
-    add("rarity", "Редкость", { "": "Любая редкость", ...dict("rarity") });
+      add("pool", L("Пул"), { "": L("Все пулы"), ...dict("pool") });
+    add("kind", L("Тип"), { "": L("Все типы"), ...dict("type") });
+    add("rarity", L("Редкость"), {
+      "": L("Любая редкость"),
+      ...dict("rarity"),
+    });
     if (tab === "events")
-      add("evt", "Событие", {
-        "": "Все события",
+      add("evt", L("Событие"), {
+        "": L("Все события"),
         ...Object.fromEntries(
           lists.events
             .map((z) => [z.event, z.eventRu])
-            .sort((a, b) => a[1].localeCompare(b[1], "ru")),
+            .sort((a, b) => a[1].localeCompare(b[1], Locale.code)),
         ),
       });
     if (["shop", "raw", "anc", "pick"].includes(mode))
-      add("minimum", "Минимум показов", {
-        0: "Без порога",
+      add("minimum", L("Минимум показов"), {
+        0: L("Без порога"),
         100: "100",
         1000: "1 000",
         10000: "10 000",
@@ -248,9 +297,11 @@
       });
     $("filters").innerHTML =
       inputs +
-      '<label class="grow">Поиск<input id="q" type="search" placeholder="Название или эффект"></label>' +
-      (inputs ? '<button id="reset">Сбросить</button>' : "") +
-      '<button id="csv">Скачать CSV</button>';
+      L(
+        '<label class="grow">Поиск<input id="q" type="search" placeholder="Название или эффект"></label>',
+      ) +
+      (inputs ? L('<button id="reset">Сбросить</button>') : "") +
+      L('<button id="csv">Скачать CSV</button>');
     if (!reset) {
       Site.restore($("filters"));
       limit = Math.max(
@@ -300,7 +351,7 @@
       {
         k: "name",
         kind: "name",
-        title: tab === "events" ? "Событие и решение" : "Название",
+        title: tab === "events" ? L("Событие и решение") : L("Название"),
       },
     ];
     const add = (k, title, kind = "num", extra = {}) =>
@@ -308,87 +359,90 @@
     const bonus = (title, pc = false) =>
       add("bonus", title, "num", pc ? { html: (r) => pct(r.bonus) } : {});
     if (catalog) {
-      add("group", "Группа", "meta");
+      add("group", L("Группа"), "meta");
       return cols;
     }
     if (["survey", "main", "steam"].includes(mode)) {
-      add("pc", mode === "steam" ? "Игроки Steam" : "Доля", "pct");
+      add("pc", mode === "steam" ? L("Игроки Steam") : L("Доля"), "pct");
       if (mode !== "steam")
-        bonus(mode === "survey" ? "Только им" : "Регулярно", true);
-      if (mode === "steam" && tab === "characters") bonus("Открыли", true);
+        bonus(mode === "survey" ? L("Только им") : L("Регулярно"), true);
+      if (mode === "steam" && tab === "characters") bonus(L("Открыли"), true);
       return cols;
     }
     const counts = {
-      evCard: sts1 ? "Взяли" : "Ответы за карту",
-      via: "Взяли реликвию",
-      stream: "Взяли",
-      win20: "Взяли",
-      sampleHero: "Забеги",
-      pick: "Взяли",
-      anc: "Взяли",
-      raw: "Взяли",
-      shop: "Купили",
-      char: "Участия",
-      held: sts1 ? "Забеги" : "Участия",
-      used: "Применили",
-      fire: "Действия",
-      event: "Решения",
-      speed: "Заявки",
-      shot: "Снимки",
-      gain: "Колоды",
-      copies: "Копии",
-      smith: "Улучшения",
-      late: "Забеги",
+      evCard: sts1 ? L("Взяли") : L("Ответы за карту"),
+      via: L("Взяли реликвию"),
+      stream: L("Взяли"),
+      win20: L("Взяли"),
+      sampleHero: L("Забеги"),
+      pick: L("Взяли"),
+      anc: L("Взяли"),
+      raw: L("Взяли"),
+      shop: L("Купили"),
+      char: L("Участия"),
+      held: sts1 ? L("Забеги") : L("Участия"),
+      used: L("Применили"),
+      fire: L("Действия"),
+      event: L("Решения"),
+      speed: L("Заявки"),
+      shot: L("Снимки"),
+      gain: L("Колоды"),
+      copies: L("Копии"),
+      smith: L("Улучшения"),
+      late: L("Забеги"),
     };
     add("n", counts[mode]);
     if (mode === "copies") {
-      bonus("Снимки");
+      bonus(L("Снимки"));
       return cols;
     }
     if (mode === "smith" || (mode === "held" && filters.hero)) {
-      bonus("Победы", true);
+      bonus(L("Победы"), true);
       return cols;
     }
     add(
       "den",
       ["evCard", "stream", "win20"].includes(mode)
         ? sts1
-          ? "Встречи"
-          : "Все ответы"
+          ? L("Встречи")
+          : L("Все ответы")
         : mode === "via"
-          ? "Показы"
+          ? L("Показы")
           : choice
-            ? "Показы"
+            ? L("Показы")
             : mode === "used"
-              ? "Получали"
+              ? L("Получали")
               : mode === "event"
-                ? "В событии"
-                : "Всего",
+                ? L("В событии")
+                : L("Всего"),
     );
-    add("pc", choice ? "Частота" : "Доля", "pct");
+    add("pc", choice ? L("Частота") : L("Доля"), "pct");
     if (
       ["held", "shop", "char", "event", "fire"].includes(mode) ||
       (mode === "pick" && sts1)
     )
-      bonus("Победы", true);
-    else if (choice) bonus(tab === "cards" ? "В колодах" : "Получали");
-    else if (mode === "speed") bonus("Авторы");
-    else if (mode === "gain") bonus("Прирост, шт.");
-    else if (mode === "shot") bonus(tab === "characters" ? "Победы" : "Копии");
+      bonus(L("Победы"), true);
+    else if (choice) bonus(tab === "cards" ? L("В колодах") : L("Получали"));
+    else if (mode === "speed") bonus(L("Авторы"));
+    else if (mode === "gain") bonus(L("Прирост, шт."));
+    else if (mode === "shot")
+      bonus(tab === "characters" ? L("Победы") : L("Копии"));
     return cols;
   }
   const groups = {
-    basic: ["Стартовые карты", "С ними герой начинает забег."],
+    basic: [L("Стартовые карты"), L("С ними герой начинает забег.")],
     token: [
-      "Создаваемые карты",
-      "Появляются благодаря другим картам или эффектам.",
+      L("Создаваемые карты"),
+      L("Появляются благодаря другим картам или эффектам."),
     ],
     curse: [
-      "Проклятия",
-      "Попадают в колоду по особым правилам, в том числе как плата за награду.",
+      L("Проклятия"),
+      L(
+        "Попадают в колоду по особым правилам, в том числе как плата за награду.",
+      ),
     ],
-    status: ["Статусы", "Их добавляют эффекты боя."],
-    quest: ["Задания", "Отражают ход задания."],
+    status: [L("Статусы"), L("Их добавляют эффекты боя.")],
+    quest: [L("Задания"), L("Отражают ход задания.")],
   };
   function explainCards(result) {
     const skipped = $("omitted"),
@@ -404,11 +458,15 @@
         : "";
     });
     coverage.innerHTML =
-      '<details class="method"><summary>Какие карты входят в рейтинг?</summary><p>В обычных наградах учтены ' +
+      L(
+        '<details class="method"><summary>Какие карты входят в рейтинг?</summary><p>В обычных наградах учтены ',
+      ) +
       lists.cards.length +
-      " карт с данными о показах и выборе. Карты событий" +
-      (sts2 ? " и Древних" : "") +
-      " вынесены в отдельные вкладки. При смене показателя остаются только строки с данными. Отсутствие записи не означает нулевую частоту.</p>" +
+      L(" карт с данными о показах и выборе. Карты событий") +
+      (sts2 ? L(" и Древних") : "") +
+      L(
+        " вынесены в отдельные вкладки. При смене показателя остаются только строки с данными. Отсутствие записи не означает нулевую частоту.</p>",
+      ) +
       entries.join("") +
       "</details>";
     const q = Site.clean(query);
@@ -419,11 +477,11 @@
     for (const z of RECORDS.omitted.filter(matches)) {
       const [label, why] = groups[z.family];
       const reason =
-        why + (z.smith ? " Улучшений у костра — " + num(z.smith) + "." : "");
+        why + (z.smith ? L(" Улучшений у костра — ") + num(z.smith) + "." : "");
       hits.set(
         z.ru + label,
         "<p><strong>" +
-          text(z.ru + " · " + z.en) +
+          text(Locale.en ? z.en : z.ru + " · " + z.en) +
           "</strong> — " +
           label.toLowerCase() +
           ". " +
@@ -443,15 +501,15 @@
           show: z.id,
         });
         const reason = missing
-          ? "Нет данных о выборе. "
+          ? L("Нет данных о выборе. ")
           : tab === t
-            ? "Не входит в текущую выборку. "
+            ? L("Не входит в текущую выборку. ")
             : "";
-        const dest = captions[t] + (missing ? " · в финальной колоде" : "");
+        const dest = captions[t] + (missing ? L(" · в финальной колоде") : "");
         hits.set(
           z.id,
           "<p><strong>" +
-            text(z.ru + " · " + z.en) +
+            text(Locale.en ? z.en : z.ru + " · " + z.en) +
             "</strong> — " +
             reason +
             '<a href="#' +
@@ -466,10 +524,10 @@
     }
     if (hits.size)
       skipped.innerHTML =
-        '<div class="why"><strong>Вне текущего рейтинга</strong>' +
+        L('<div class="why"><strong>Вне текущего рейтинга</strong>') +
         Array.from(hits.values()).slice(0, 5).join("") +
         (hits.size > 5
-          ? "<details><summary>Ещё " +
+          ? L("<details><summary>Ещё ") +
             (hits.size - 5) +
             "</summary>" +
             Array.from(hits.values()).slice(5).join("") +
@@ -504,51 +562,65 @@
     }
     let [title, note] = metaLabels[mode];
     if (mode === "steam" && tab === "characters") {
-      title = "Прошли игру за героя";
-      note =
-        "Доля игроков Steam, прошедших игру этим героем хотя бы раз. Синдер доступна со старта.";
+      title = L("Прошли игру за героя");
+      note = L(
+        "Доля игроков Steam, прошедших игру этим героем хотя бы раз. Синдер доступна со старта.",
+      );
     }
     if (mode === "held" && cards()) {
-      title = "Карты в финальной колоде";
-      note =
-        "Учитывается хотя бы одна копия к концу партии. Для отдельного героя показано число участий.";
+      title = L("Карты в финальной колоде");
+      note = L(
+        "Учитывается хотя бы одна копия к концу партии. Для отдельного героя показано число участий.",
+      );
     }
-    if (mode === "catalog") title = captions[tab] + " · справочник";
+    if (mode === "catalog") title = captions[tab] + L(" · справочник");
     if (mode === "pick" && tab === "relics" && sts2)
-      note =
-        "Учитываются развилки вне магазина, когда игроку предложили несколько реликвий и он взял не все. При малом числе показов доли нестабильны.";
+      note = L(
+        "Учитываются развилки вне магазина, когда игроку предложили несколько реликвий и он взял не все. При малом числе показов доли нестабильны.",
+      );
     if (mode === "pick" && tab === "cards" && sts2)
-      note =
-        "Оценка по журналам. Из общих показов и выборов вычтены записи магазинов. Фильтр кооператива меняет набор карт, статистика забегов остаётся общей.";
+      note = L(
+        "Оценка по журналам. Из общих показов и выборов вычтены записи магазинов. Фильтр кооператива меняет набор карт, статистика забегов остаётся общей.",
+      );
     if (mode === "pick")
-      title = tab === "cards" ? "Выбор карт в наградах" : "Выбор реликвий";
+      title =
+        tab === "cards" ? L("Выбор карт в наградах") : L("Выбор реликвий");
     if (sts1 && mode === "late")
-      note += " Достигшие этих этажей отличаются от всех стартовавших игроков.";
+      note += L(
+        " Достигшие этих этажей отличаются от всех стартовавших игроков.",
+      );
     if (sts2 && mode === "shop")
-      note += " Покупки в старых версиях могли записываться неполно.";
+      note += L(" Покупки в старых версиях могли записываться неполно.");
+    if ((sts1 || sts2) && tab === "relics")
+      note += L(
+        " Стартовые реликвии героев исключены. Их улучшения учитываются.",
+      );
     if (snapshot())
-      note +=
-        " Итоговые экраны публикуют сами игроки. Значок на снимке не показывает, сколько раз предмет предлагали.";
+      note += L(
+        " Итоговые экраны публикуют сами игроки. Значок на снимке не показывает, сколько раз предмет предлагали.",
+      );
     $("title").textContent = title;
     $("note").textContent = note;
     $("metric").textContent = snapshot()
-      ? "Снимков — " +
+      ? L("Снимков — ") +
         shots.length +
-        " · авторов — " +
+        L(" · авторов — ") +
         new Set(shots.map((x) => x.p)).size +
-        " · побед — " +
+        L(" · побед — ") +
         shots.filter((x) => x.w === "win").length
       : sts1 && filters.asc
-        ? "Забегов в архиве для выбранной сложности — " +
+        ? L("Забегов в архиве для выбранной сложности — ") +
           num(meta[filters.asc].n)
         : sts2 && mode === "char"
-          ? "Всего участий — " + num(meta.runs)
+          ? L("Всего участий — ") + num(meta.runs)
           : "";
     if (sts2 && special() && mode !== "held") {
       const button = document.createElement("button");
       button.className = "next";
       button.textContent =
-        "Показать все карты в итоговых колодах · " + lists[tab].length + " →";
+        L("Показать все карты в итоговых колодах · ") +
+        lists[tab].length +
+        " →";
       button.onclick = () => {
         mode = "held";
         start();
@@ -559,17 +631,17 @@
       .map((r) => {
         const z = r.z;
         r.group =
-          [...(z.tags || []), z.rarity].filter(Boolean).join(" · ") ||
+          [...(z.tags || []).map(L), L(z.rarity)].filter(Boolean).join(" · ") ||
           captions[tab];
         r.sub = [
           tab === "events" ? z.en : z.en === r.name ? "" : z.en,
           special() ? z.origin : pools[z.pool] || z.pool,
-          z.type,
-          z.rarity,
-          z.mp ? "Кооператив" : "",
+          L(z.type),
+          L(z.rarity),
+          z.mp ? L("Кооператив") : "",
           z.beta ? "β" : "",
-          z.group === "legacy" ? "Ранний доступ" : "",
-          !dice && r.den > 0 && r.den < 30 ? "Меньше 30 наблюдений" : "",
+          z.group === "legacy" ? L("Ранний доступ") : "",
+          !dice && r.den > 0 && r.den < 30 ? L("Меньше 30 наблюдений") : "",
         ]
           .filter(Boolean)
           .join(" · ");
@@ -582,6 +654,7 @@
             r.sub,
             r.group,
             r.z.id,
+            r.z.localName,
             r.z.how,
             r.z.originEn,
             Site.find(r.refs),
@@ -590,7 +663,7 @@
       );
     explainCards(result);
     Site.sortRows(result, order, dir);
-    $("count").textContent = result.length + " из " + lists[tab].length;
+    $("count").textContent = result.length + L(" из ") + lists[tab].length;
     const restore = result.findIndex((r) => r.id === params.get("show"));
     if (restore >= limit && location.hash.includes("show="))
       limit = restore + 1;
@@ -619,11 +692,13 @@
     });
     $("bottom").innerHTML =
       result.length > limit
-        ? "<span>Показано " +
+        ? L("<span>Показано ") +
           limit +
-          " из " +
+          L(" из ") +
           result.length +
-          '</span><button id="more">Показать ещё</button><button id="all">Все строки</button>'
+          L(
+            '</span><button id="more">Показать ещё</button><button id="all">Все строки</button>',
+          )
         : "";
     if ($("more")) {
       $("more").onclick = () => {
@@ -638,15 +713,16 @@
     $("csv").onclick = () => {
       const paper = [
         [
-          "Игра",
-          "Раздел",
-          "Показатель",
-          "Фильтры",
+          L("Игра"),
+          L("Раздел"),
+          L("Показатель"),
+          L("Фильтры"),
           ...cols.map((c) => c.title),
-          "Название EN",
-          "Описание",
-          "Вики",
-          "Источник",
+          L("Название EN"),
+          L("Описание"),
+          L("Вики"),
+          ...(!dice ? [L("Дополнительный справочник")] : []),
+          L("Источник"),
         ],
       ];
       const opt = [...$("filters").querySelectorAll("select:not(#mode)")]
@@ -665,6 +741,7 @@
           r.z.en,
           [item.desc, item.extra].filter(Boolean).join(" "),
           item.wiki,
+          ...(!dice ? [item.otherWiki] : []),
           item.source,
         ]);
       }
@@ -683,43 +760,44 @@
     };
     const pair = (name, n, d) => {
       if (n != null && d > 0)
-        add(name, num(n) + " из " + num(d) + " · " + pct(percent(n, d)));
+        add(name, num(n) + L(" из ") + num(d) + " · " + pct(percent(n, d)));
     };
     if (!dice) {
       if (z.cost != null)
         add(
-          "Стоимость",
+          L("Стоимость"),
           (z.cost < 0 ? "X" : z.cost) +
-            " эн." +
+            L(" эн.") +
             (z.stars ? " · " + z.stars + " ★" : ""),
         );
-      if (z.mp) add("Режим", "Совместный");
+      if (z.mp) add(L("Режим"), L("Совместный"));
       if (special()) {
-        add(tab === "ancientCards" ? "Реликвия" : "Событие", z.origin);
-        add("Ответ", z.condition);
-        add("Как получить", z.how);
+        add(tab === "ancientCards" ? L("Реликвия") : L("Событие"), z.origin);
+        add(L("Ответ"), z.condition);
+        add(L("Как получить"), z.how);
         if (z.originURL)
           links =
             '<div class="cites">' +
             link(
               z.originURL,
               tab === "ancientCards"
-                ? "Реликвия в Spire Codex"
-                : "Условия события",
+                ? L("Реликвия в Spire Codex")
+                : L("Условия события"),
             ) +
             "</div>";
         if (sts2)
           pair(
-            tab === "ancientCards" ? "Выбор реликвии" : "Доля ответов",
+            tab === "ancientCards" ? L("Выбор реликвии") : L("Доля ответов"),
             z.at,
             z.outOf,
           );
-        if (sts2 && !z.outOf) add("Выбор", "Нет данных о выборе этой карты.");
+        if (sts2 && !z.outOf)
+          add(L("Выбор"), L("Нет данных о выборе этой карты."));
         if (sts1) {
           for (const [label, s] of [
-            ["Архив 2020 года", z.mainsample],
-            ["Стримеры · A20", z.special],
-            ["Победы · A20", z.won20],
+            [L("Архив 2020 года"), z.mainsample],
+            [L("Стримеры · A20"), z.special],
+            [L("Победы · A20"), z.won20],
           ]) {
             const counts = filters.hero
               ? s.by[filters.hero]
@@ -728,12 +806,12 @@
           }
           if (mode === "stream" && !filters.hero)
             links =
-              "<details><summary>Журналы забегов · " +
+              L("<details><summary>Журналы забегов · ") +
               z.special.refs.length +
               '</summary><div class="cites report-refs">' +
               z.special.refs
                 .map(([t, , u], i) =>
-                  link(u, i + 1 + " · " + (t ? "Взяли" : "Отказ")),
+                  link(u, i + 1 + " · " + (t ? L("Взяли") : L("Отказ"))),
                 )
                 .join("") +
               "</div></details>";
@@ -742,22 +820,22 @@
       if (sts1) {
         const v = z[filters.asc]?.[filters.hero || "all"];
         if (v) {
-          pair("Выбор", v.p, v.o);
-          pair("Победы при выборе", v.w, v.p);
-          if (v.h) add("Забеги с предметом", num(v.h));
-          v.a?.forEach(([n, d], i) => pair("Акт " + (i + 1), n, d));
+          pair(L("Выбор"), v.p, v.o);
+          pair(L("Победы при выборе"), v.w, v.p);
+          if (v.h) add(L("Забеги с предметом"), num(v.h));
+          v.a?.forEach(([n, d], i) => pair(L("Акт ") + (i + 1), n, d));
         }
         if (tab === "characters") {
-          pair("Архив 2020 года", z.sample, RECORDS.sampleTotal);
-          add("Играют регулярно", pct(z.survey));
-          add("Только им", pct(z.main));
-          pair("Этажи 50–51", z.late, meta.lateTotal || 552317);
+          pair(L("Архив 2020 года"), z.sample, RECORDS.sampleTotal);
+          add(L("Играют регулярно"), pct(z.survey));
+          add(L("Только им"), pct(z.main));
+          pair(L("Этажи 50–51"), z.late, meta.lateTotal || 552317);
         }
       } else {
         const x = filters.hero ? z.by?.[filters.hero] : z;
         if (tab === "characters") {
-          pair("Победы", z.wins, z.runs);
-          pair("Оставили партию", z.abandoned, z.runs);
+          pair(L("Победы"), z.wins, z.runs);
+          pair(L("Оставили партию"), z.abandoned, z.runs);
           if (z.rest)
             for (const [id, p] of Object.entries(z.rest))
               add(lists.campfires.find((y) => y.id === id)?.ru || id, pct(p));
@@ -765,43 +843,48 @@
         if (tab === "cards" || tab === "relics") {
           if (!filters.hero)
             pair(
-              tab === "cards" ? "Награды" : "Среди альтернатив",
+              tab === "cards" ? L("Награды") : L("Среди альтернатив"),
               z.picked,
               z.offered,
             );
           if (tab === "cards")
             pair(
-              "Все показы",
+              L("Все показы"),
               filters.hero ? x?.picked : z.allPicked,
               filters.hero ? x?.offered : z.allOffered,
             );
-          pair("У Древних", z.ancientPicked, z.ancientOffered);
+          pair(L("У Древних"), z.ancientPicked, z.ancientOffered);
         }
         if (!filters.hero && !special()) {
-          pair("Купили", z.bought, z.seen);
-          pair("Применили", z.used, z.held);
+          pair(L("Купили"), z.bought, z.seen);
+          pair(L("Применили"), z.used, z.held);
         }
         if (x?.smith != null) {
-          add("Улучшения", num(x.smith));
-          pair("Победы с улучшением", x.smithWins, x.smith);
+          add(L("Улучшения"), num(x.smith));
+          pair(L("Победы с улучшением"), x.smithWins, x.smith);
         }
         if (x?.held != null) {
-          add(cards() ? "В колодах" : "Получали", num(x.held));
-          pair("Победы", x.wins, x.held);
+          add(cards() ? L("В колодах") : L("Получали"), num(x.held));
+          pair(L("Победы"), x.wins, x.held);
         }
         if (tab === "cards")
           x?.acts?.forEach((v, i) => {
-            if (v != null) add("Акт " + (i + 1) + " с магазинами", pct(v));
+            if (v != null)
+              add(L("Акт ") + (i + 1) + L(" с магазинами"), pct(v));
           });
         if (!filters.hero && tab === "cards" && z.by)
           for (let [id, v] of Object.entries(z.by))
-            pair((heroNames[id] || id) + " с магазинами", v.picked, v.offered);
+            pair(
+              (heroNames[id] || id) + L(" с магазинами"),
+              v.picked,
+              v.offered,
+            );
         if (["events", "campfires"].includes(tab))
-          pair("Победы", z.wins, z.chosen);
+          pair(L("Победы"), z.wins, z.chosen);
       }
     } else if (tab === "characters") {
-      add("Прошли за героя", pct(z.steam));
-      pair("Спидраны", z.speed, RECORDS.speed.length);
+      add(L("Прошли за героя"), pct(z.steam));
+      pair(L("Спидраны"), z.speed, RECORDS.speed.length);
     }
     if (r.matches?.length && snapshot() && tab !== "characters") {
       const counts = {};
@@ -816,7 +899,7 @@
         .slice(0, 4);
       if (pairs.length)
         add(
-          "На тех же снимках",
+          L("На тех же снимках"),
           pairs.map(([k, n]) => dieNames[k] + " (" + n + ")").join(", "),
         );
     }
@@ -829,7 +912,7 @@
       '<button data-proof="' +
       text(r.id) +
       '" class="next">' +
-      (mode === "speed" ? "Забеги" : "Снимки") +
+      (mode === "speed" ? L("Забеги") : L("Снимки")) +
       " · " +
       r.matches.length +
       " →</button>"
@@ -850,17 +933,24 @@
             '<p class="proof">' +
             link(
               s.url,
-              i + 1 + ". " + s.date + " · " + num(s.time) + " с · " + s.Version,
+              i +
+                1 +
+                ". " +
+                s.date +
+                " · " +
+                num(s.time) +
+                L(" с · ") +
+                s.Version,
             ) +
             "</p>"
           );
         const caption = [
           i + 1,
-          (heroNames[s.h] || "Герой неизвестен") +
-            (s.y === "starter" ? " (по реликвии)" : ""),
-          s.w === "win" ? "Победа" : "Поражение",
-          s.ea ? "Ранний доступ" : "После релиза",
-          s.more ? "Панель обрезана" : "",
+          (heroNames[s.h] || L("Герой неизвестен")) +
+            (s.y === "starter" ? L(" (по реликвии)") : ""),
+          s.w === "win" ? L("Победа") : L("Поражение"),
+          s.ea ? L("Ранний доступ") : L("После релиза"),
+          s.more ? L("Панель обрезана") : "",
         ]
           .filter(Boolean)
           .join(" · ");
@@ -874,13 +964,14 @@
         )
           .map(
             ([id, n]) =>
-              text(dieNames[id] || "Не распознано") + (n > 1 ? " × " + n : ""),
+              text(dieNames[id] || L("Не распознано")) +
+              (n > 1 ? " × " + n : ""),
           )
           .join(" · ");
         return (
           '<figure class="proof">' +
           (img
-            ? '<img loading="lazy" alt="Итоговый экран ' +
+            ? L('<img loading="lazy" alt="Итоговый экран ') +
               (i + 1) +
               '" src="' +
               img +

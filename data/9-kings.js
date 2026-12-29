@@ -3,492 +3,562 @@ const BOOK = {
  "Adrenaline": {
   "name": "Adrenaline",
   "ru": "Адреналин",
-  "desc": "During battle, troop gains +1% attack speed per second.",
+  "desc": "В бою отряд каждую секунду получает +1% к скорости атаки.",
   "source": "https://loadoutgg.com/9-kings/items/#adrenaline",
-  "wiki": "https://www.9kings.wiki/database#:~:text=Adrenaline"
+  "wiki": "https://www.9kings.wiki/database#:~:text=Adrenaline",
+  "enDesc": "During battle, troop gains +1% attack speed per second."
  },
  "Amplifier": {
   "name": "Amplifier",
   "ru": "Усилитель",
-  "desc": "Gives every buff it gains to one adjacent plot. Amplifies one extra plot per level.",
+  "desc": "Передаёт каждое полученное усиление одному соседнему участку. Каждый уровень добавляет ещё один участок.",
   "source": "https://loadoutgg.com/9-kings/items/#amplifier",
-  "wiki": "https://www.9kings.wiki/database/amplifier"
+  "wiki": "https://www.9kings.wiki/database/amplifier",
+  "enDesc": "Gives every buff it gains to one adjacent plot. Amplifies one extra plot per level."
  },
  "Archer": {
   "name": "Archer",
   "ru": "Лучник",
-  "desc": "Deals weak but fast ranged damage.",
+  "desc": "Часто стреляет издалека, но наносит мало урона.",
   "source": "https://loadoutgg.com/9-kings/items/#archer",
-  "wiki": "https://9kingswiki.org/cards/archer/"
+  "wiki": "https://9kingswiki.org/cards/archer/",
+  "enDesc": "Deals weak but fast ranged damage."
  },
  "Balance": {
   "name": "Balance",
   "ru": "Равновесие",
-  "desc": "Target's HP and Damage are now equal to whichever is higher.",
+  "desc": "Здоровье и урон цели становятся равны большему из этих двух значений.",
   "source": "https://loadoutgg.com/9-kings/items/#balance",
-  "wiki": "https://www.9kings.wiki/database#:~:text=Balance"
+  "wiki": "https://www.9kings.wiki/database#:~:text=Balance",
+  "enDesc": "Target's HP and Damage are now equal to whichever is higher."
  },
  "Ballista": {
   "name": "Ballista",
   "ru": "Баллиста",
-  "desc": "Ranged machine that shoots huge bolts with piercing damage.",
+  "desc": "Стреляет огромными болтами, которые пробивают врагов насквозь.",
   "source": "https://loadoutgg.com/9-kings/items/#ballista",
-  "wiki": "https://9kingswiki.org/cards/ballista/"
+  "wiki": "https://9kingswiki.org/cards/ballista/",
+  "enDesc": "Ranged machine that shoots huge bolts with piercing damage."
  },
  "Bastion": {
   "name": "Bastion",
   "ru": "Бастион",
-  "desc": "Casts rifts that warp each enemy to the backline once. Rifts deal damage when cast.",
+  "desc": "Создаёт разломы, которые наносят урон при появлении и один раз переносят каждого врага в тыл.",
   "source": "https://loadoutgg.com/9-kings/items/#bastion",
-  "wiki": "https://www.9kings.wiki/database#:~:text=Bastion"
+  "wiki": "https://www.9kings.wiki/database#:~:text=Bastion",
+  "enDesc": "Casts rifts that warp each enemy to the backline once. Rifts deal damage when cast."
  },
  "Beacon": {
   "name": "Beacon",
   "ru": "Маяк",
-  "desc": "Every year, adds +2% attack speed and movement speed to all adjacent plots.",
+  "desc": "Каждый год повышает скорость атаки и передвижения всех соседних участков на 2%.",
   "source": "https://loadoutgg.com/9-kings/items/#beacon",
-  "wiki": "https://9kingswiki.org/cards/beacon/"
+  "wiki": "https://9kingswiki.org/cards/beacon/",
+  "enDesc": "Every year, adds +2% attack speed and movement speed to all adjacent plots."
  },
  "Blacksmith": {
   "name": "Blacksmith",
   "ru": "Кузница",
-  "desc": "Every year, adds +2% damage to adjacent plots.",
+  "desc": "Каждый год повышает урон соседних участков на 2%.",
   "source": "https://loadoutgg.com/9-kings/items/#blacksmith",
-  "wiki": "https://www.9kings.wiki/database/blacksmith"
+  "wiki": "https://www.9kings.wiki/database/blacksmith",
+  "enDesc": "Every year, adds +2% damage to adjacent plots."
  },
  "Boar": {
   "name": "Boar",
   "ru": "Кабан",
-  "desc": "Can be mounted by adjacent troops. For each HP it has, increases rider stats by +1%.",
+  "desc": "Соседние отряды могут оседлать кабана. Каждая единица его здоровья повышает характеристики наездника на 1%.",
   "source": "https://loadoutgg.com/9-kings/items/#boar",
-  "wiki": "https://www.9kings.wiki/database/boar"
+  "wiki": "https://www.9kings.wiki/database/boar",
+  "enDesc": "Can be mounted by adjacent troops. For each HP it has, increases rider stats by +1%."
  },
  "Bomber": {
   "name": "Bomber",
   "ru": "Подрывник",
-  "desc": "Runs towards the enemy and explodes, dealing area damage.",
+  "desc": "Бежит к противнику и взрывается, нанося урон по площади.",
   "source": "https://loadoutgg.com/9-kings/items/#bomber",
-  "wiki": "https://9kingswiki.org/cards/bomber/"
+  "wiki": "https://9kingswiki.org/cards/bomber/",
+  "enDesc": "Runs towards the enemy and explodes, dealing area damage."
  },
  "Bone Pile": {
   "name": "Bone Pile",
   "ru": "Куча костей",
-  "desc": "This pile of bones once was a scary army. It does nothing now.",
+  "desc": "Когда-то эта груда костей была грозной армией. Теперь она ничего не делает.",
   "source": "https://loadoutgg.com/9-kings/items/#bone-pile",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Cards#:~:text=Bone%20Pile"
+  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Cards#:~:text=Bone%20Pile",
+  "enDesc": "This pile of bones once was a scary army. It does nothing now."
  },
  "Camp": {
   "name": "Camp",
   "ru": "Лагерь",
-  "desc": "When a card is placed on an empty plot, Camp's adjacent plots gain +2% to all stats.",
+  "desc": "При размещении карты на пустом участке все характеристики соседних с лагерем участков растут на 2%.",
   "source": "https://loadoutgg.com/9-kings/items/#camp",
-  "wiki": "https://www.9kings.wiki/database#:~:text=Camp"
+  "wiki": "https://www.9kings.wiki/database#:~:text=Camp",
+  "enDesc": "When a card is placed on an empty plot, Camp's adjacent plots gain +2% to all stats."
  },
  "Carnage": {
   "name": "Carnage",
   "ru": "Бойня",
-  "desc": "Unit explodes when killed, dealing +10% HP as area damage.",
+  "desc": "При гибели боец взрывается, нанося по площади урон в размере 10% своего здоровья.",
   "source": "https://loadoutgg.com/9-kings/items/#carnage",
-  "wiki": "https://9kingswiki.org/cards/carnage/"
+  "wiki": "https://9kingswiki.org/cards/carnage/",
+  "enDesc": "Unit explodes when killed, dealing +10% HP as area damage."
  },
  "Castle": {
   "name": "Castle",
   "ru": "Замок",
-  "desc": "Hurls a stone projectile at your enemies.",
+  "desc": "Бросает во врагов каменный снаряд.",
   "source": "https://loadoutgg.com/9-kings/items/#castle",
-  "wiki": "https://9kingswiki.org/cards/castle/"
+  "wiki": "https://9kingswiki.org/cards/castle/",
+  "enDesc": "Hurls a stone projectile at your enemies."
  },
  "Cauldron": {
   "name": "Cauldron",
   "ru": "Котёл",
-  "desc": "Adjacent plots' attacks now deal poison damage. +3 poison stacks per level.",
+  "desc": "Атаки с соседних участков накладывают яд. Каждый уровень добавляет 3 заряда яда.",
   "source": "https://loadoutgg.com/9-kings/items/#cauldron",
-  "wiki": "https://9kingswiki.org/cards/cauldron/"
+  "wiki": "https://9kingswiki.org/cards/cauldron/",
+  "enDesc": "Adjacent plots' attacks now deal poison damage. +3 poison stacks per level."
  },
  "Cemetery": {
   "name": "Cemetery",
   "ru": "Кладбище",
-  "desc": "If an adjacent unit dies in battle, summons a Skeleton to fight in its place.",
+  "desc": "Когда соседний боец погибает в бою, на его месте появляется скелет.",
   "source": "https://loadoutgg.com/9-kings/items/#cemetery",
-  "wiki": "https://9kingswiki.org/cards/cemetery/"
+  "wiki": "https://9kingswiki.org/cards/cemetery/",
+  "enDesc": "If an adjacent unit dies in battle, summons a Skeleton to fight in its place."
  },
  "Citadel": {
   "name": "Citadel",
   "ru": "Цитадель",
-  "desc": "Strikes your opponents with chaining lightning bolts.",
+  "desc": "Поражает врагов цепной молнией.",
   "source": "https://loadoutgg.com/9-kings/items/#citadel",
-  "wiki": "https://9kingswiki.org/cards/citadel/"
+  "wiki": "https://9kingswiki.org/cards/citadel/",
+  "enDesc": "Strikes your opponents with chaining lightning bolts."
  },
  "Clone": {
   "name": "Clone",
   "ru": "Клонирование",
-  "desc": "Clones the card of the target plot.",
+  "desc": "Копирует карту выбранного участка.",
   "source": "https://loadoutgg.com/9-kings/items/#clone",
-  "wiki": "https://9kingswiki.org/cards/clone/"
+  "wiki": "https://9kingswiki.org/cards/clone/",
+  "enDesc": "Clones the card of the target plot."
  },
  "Combustion": {
   "name": "Combustion",
   "ru": "Воспламенение",
-  "desc": "Enemies killed by the bearer explode, dealing +20% of its damage to nearby foes.",
+  "desc": "Убитые носителем враги взрываются и наносят ближайшим противникам 20% от урона носителя.",
   "source": "https://loadoutgg.com/9-kings/items/#combustion",
-  "wiki": "https://9kingswiki.org/cards/combustion/"
+  "wiki": "https://9kingswiki.org/cards/combustion/",
+  "enDesc": "Enemies killed by the bearer explode, dealing +20% of its damage to nearby foes."
  },
  "Concabulator": {
   "name": "Concabulator",
   "ru": "Конкабулятор",
-  "desc": "When this building reaches max level, it levels up all your plots.",
+  "desc": "На максимальном уровне повышает уровень всех ваших участков.",
   "source": "https://loadoutgg.com/9-kings/items/#concabulator",
-  "wiki": "https://9kingswiki.org/cards/concabulator/"
+  "wiki": "https://9kingswiki.org/cards/concabulator/",
+  "enDesc": "When this building reaches max level, it levels up all your plots."
  },
  "Converter": {
   "name": "Converter",
   "ru": "Преобразователь",
-  "desc": "Turns enemies into rats fighting for you. Rats inherit Converter's stats.",
+  "desc": "Превращает противников в союзных крыс. Крысы наследуют характеристики преобразователя.",
   "source": "https://loadoutgg.com/9-kings/items/#converter",
-  "wiki": "https://9kingswiki.org/cards/converter/"
+  "wiki": "https://9kingswiki.org/cards/converter/",
+  "enDesc": "Turns enemies into rats fighting for you. Rats inherit Converter's stats."
  },
  "Defender": {
   "name": "Defender",
   "ru": "Защитник",
-  "desc": "Tank warrior that doesn't attack but reflects all taken damage.",
+  "desc": "Защитник не атакует, но отражает весь полученный урон.",
   "source": "https://loadoutgg.com/9-kings/items/#defender",
-  "wiki": "https://9kingswiki.org/cards/defender/"
+  "wiki": "https://9kingswiki.org/cards/defender/",
+  "enDesc": "Tank warrior that doesn't attack but reflects all taken damage."
  },
  "Demon Altar": {
   "name": "Demon Altar",
   "ru": "Алтарь демонов",
-  "desc": "Summons one demon per level. For each dead ally, grows permanently +0.1 stronger.",
+  "desc": "Призывает по демону за каждый уровень. Каждый погибший союзник навсегда усиливает алтарь на 0,1.",
   "source": "https://loadoutgg.com/9-kings/items/#demon-altar",
-  "wiki": "https://www.9kings.wiki/database/demon-altar"
+  "wiki": "https://www.9kings.wiki/database/demon-altar",
+  "enDesc": "Summons one demon per level. For each dead ally, grows permanently +0.1 stronger."
  },
  "Dispenser": {
   "name": "Dispenser",
   "ru": "Скорострельная башня",
-  "desc": "Single-target tower. Gains +0.5% attack speed for each gold you earn.",
+  "desc": "Атакует одну цель. Каждая заработанная монета увеличивает скорость атаки башни на 0,5%.",
   "source": "https://loadoutgg.com/9-kings/items/#dispenser",
-  "wiki": "https://9kingswiki.org/cards/dispenser/"
+  "wiki": "https://9kingswiki.org/cards/dispenser/",
+  "enDesc": "Single-target tower. Gains +0.5% attack speed for each gold you earn."
  },
  "Dragon Den": {
   "name": "Dragon Den",
   "ru": "Логово дракона",
-  "desc": "Summons powerful single-strike dragons. Gets +20% stronger each time a plot is destroyed.",
+  "desc": "Призывает могучих драконов, которые атакуют один раз. Усиливается на 20% при разрушении любого участка.",
   "source": "https://loadoutgg.com/9-kings/items/#dragon-den",
-  "wiki": "https://www.9kings.wiki/database/dragon-den"
+  "wiki": "https://www.9kings.wiki/database/dragon-den",
+  "enDesc": "Summons powerful single-strike dragons. Gets +20% stronger each time a plot is destroyed."
  },
  "Dwarf": {
   "name": "Dwarf",
   "ru": "Гном",
-  "desc": "Melee warrior. Moves to an adjacent plot every year. Gains +50% to all stats if the plot is locked.",
+  "desc": "Боец ближнего боя. Каждый год переходит на соседний участок. Если он закрыт, получает +50% ко всем характеристикам.",
   "source": "https://loadoutgg.com/9-kings/items/#dwarf",
-  "wiki": "https://www.9kings.wiki/database#:~:text=Dwarf"
+  "wiki": "https://www.9kings.wiki/database#:~:text=Dwarf",
+  "enDesc": "Melee warrior. Moves to an adjacent plot every year. Gains +50% to all stats if the plot is locked."
  },
  "Earthworks": {
   "name": "Earthworks",
   "ru": "Земляные работы",
-  "desc": "Unlocks target's adjacent plots. Target's cards return to your hand, up to 3 copies.",
+  "desc": "Открывает соседние с целью участки. Возвращает в руку до трёх копий карты цели.",
   "source": "https://loadoutgg.com/9-kings/items/#earthworks",
-  "wiki": "https://9kingswiki.org/cards/earthworks/"
+  "wiki": "https://9kingswiki.org/cards/earthworks/",
+  "enDesc": "Unlocks target's adjacent plots. Target's cards return to your hand, up to 3 copies."
  },
  "Echoform": {
   "name": "Echoform",
   "ru": "Эхо-форма",
-  "desc": "Duplicates target plot and all its stats to one empty adjacent plot.",
+  "desc": "Создаёт на пустом соседнем участке копию цели со всеми её характеристиками.",
   "source": "https://loadoutgg.com/9-kings/items/#echoform",
-  "wiki": "https://9kingswiki.org/cards/echoform/"
+  "wiki": "https://9kingswiki.org/cards/echoform/",
+  "enDesc": "Duplicates target plot and all its stats to one empty adjacent plot."
  },
  "Elf": {
   "name": "Elf",
   "ru": "Эльф",
-  "desc": "Ranged sniper. Always attacks the most distant target.",
+  "desc": "Стрелок, который всегда атакует самую дальнюю цель.",
   "source": "https://loadoutgg.com/9-kings/items/#elf",
-  "wiki": "https://9kingswiki.org/cards/elf/"
+  "wiki": "https://9kingswiki.org/cards/elf/",
+  "enDesc": "Ranged sniper. Always attacks the most distant target."
  },
  "Executioner": {
   "name": "Executioner",
   "ru": "Палач",
-  "desc": "Ranged fighter. Always targets the enemy with the lowest health.",
+  "desc": "Стрелок, который всегда выбирает противника с наименьшим запасом здоровья.",
   "source": "https://loadoutgg.com/9-kings/items/#executioner",
-  "wiki": "https://9kingswiki.org/cards/executioner/"
+  "wiki": "https://9kingswiki.org/cards/executioner/",
+  "enDesc": "Ranged fighter. Always targets the enemy with the lowest health."
  },
  "Farm": {
   "name": "Farm",
   "ru": "Ферма",
-  "desc": "Every year, adds +1 unit to one adjacent troop per level.",
+  "desc": "Каждый год добавляет в один соседний отряд по бойцу за каждый уровень фермы.",
   "source": "https://loadoutgg.com/9-kings/items/#farm",
-  "wiki": "https://www.9kings.wiki/database/farm"
+  "wiki": "https://www.9kings.wiki/database/farm",
+  "enDesc": "Every year, adds +1 unit to one adjacent troop per level."
  },
  "Flametower": {
   "name": "Flametower",
   "ru": "Огненная башня",
-  "desc": "A mobile tower that moves onto the battlefield to burn enemies.",
+  "desc": "Передвижная башня выходит на поле боя и поджигает врагов.",
   "source": "https://loadoutgg.com/9-kings/items/#flametower",
-  "wiki": "https://9kingswiki.org/cards/flametower/"
+  "wiki": "https://9kingswiki.org/cards/flametower/",
+  "enDesc": "A mobile tower that moves onto the battlefield to burn enemies."
  },
  "Forest": {
   "name": "Forest",
   "ru": "Лес",
-  "desc": "Every year, adds +2% HP to adjacent plots.",
+  "desc": "Каждый год даёт соседним участкам +2% к здоровью.",
   "source": "https://loadoutgg.com/9-kings/items/#forest",
-  "wiki": "https://9kingswiki.org/cards/forest/"
+  "wiki": "https://9kingswiki.org/cards/forest/",
+  "enDesc": "Every year, adds +2% HP to adjacent plots."
  },
  "Frost": {
   "name": "Frost",
   "ru": "Мороз",
-  "desc": "Attacks slow the enemy's movement and attack speed by +20%.",
+  "desc": "Атаки снижают скорость передвижения и атаки противника на 20%.",
   "source": "https://loadoutgg.com/9-kings/items/#frost",
-  "wiki": "https://www.9kings.wiki/database#:~:text=Frost"
+  "wiki": "https://www.9kings.wiki/database#:~:text=Frost",
+  "enDesc": "Attacks slow the enemy's movement and attack speed by +20%."
  },
  "Gacha": {
   "name": "Gacha",
   "ru": "Гача",
-  "desc": "When it reaches max level, triggers a Rainbow loot event.",
+  "desc": "На максимальном уровне запускает событие с радужной добычей.",
   "source": "https://loadoutgg.com/9-kings/items/#gacha",
-  "wiki": "https://www.9kings.wiki/database#:~:text=Gacha"
+  "wiki": "https://www.9kings.wiki/database#:~:text=Gacha",
+  "enDesc": "When it reaches max level, triggers a Rainbow loot event."
  },
  "Gigantify": {
   "name": "Gigantify",
   "ru": "Гигантизм",
-  "desc": "Doubles the size, damage, and HP of target troop.",
+  "desc": "Удваивает размер, урон и здоровье выбранного отряда.",
   "source": "https://loadoutgg.com/9-kings/items/#gigantify",
-  "wiki": "https://9kingswiki.org/cards/gigantify/"
+  "wiki": "https://9kingswiki.org/cards/gigantify/",
+  "enDesc": "Doubles the size, damage, and HP of target troop."
  },
  "Golem": {
   "name": "Golem",
   "ru": "Голем",
-  "desc": "Magic tanker. Any tome used on it has double effect.",
+  "desc": "Магический танк. Любой применённый к нему фолиант действует вдвое сильнее.",
   "source": "https://loadoutgg.com/9-kings/items/#golem",
-  "wiki": "https://www.9kings.wiki/database#:~:text=Golem"
+  "wiki": "https://www.9kings.wiki/database#:~:text=Golem",
+  "enDesc": "Magic tanker. Any tome used on it has double effect."
  },
  "Haste": {
   "name": "Haste",
   "ru": "Ускорение",
-  "desc": "Increases target's movement speed by +200%.",
+  "desc": "Повышает скорость передвижения цели на 200%.",
   "source": "https://loadoutgg.com/9-kings/items/#haste",
-  "wiki": "https://9kingswiki.org/cards/haste/"
+  "wiki": "https://9kingswiki.org/cards/haste/",
+  "enDesc": "Increases target's movement speed by +200%."
  },
  "Hourglass": {
   "name": "Hourglass",
   "ru": "Песочные часы",
-  "desc": "Extremely slow tower. Releases a massive explosion when fully charged.",
+  "desc": "Очень медленная башня. Полностью зарядившись, производит мощный взрыв.",
   "source": "https://loadoutgg.com/9-kings/items/#hourglass",
-  "wiki": "https://www.9kings.wiki/database/hourglass"
+  "wiki": "https://www.9kings.wiki/database/hourglass",
+  "enDesc": "Extremely slow tower. Releases a massive explosion when fully charged."
  },
  "Imp": {
   "name": "Imp",
   "ru": "Бес",
-  "desc": "Fast and aggressive minion with many small units.",
+  "desc": "Многочисленный отряд мелких, быстрых и агрессивных бойцов.",
   "source": "https://loadoutgg.com/9-kings/items/#imp",
-  "wiki": "https://9kingswiki.org/cards/imp/"
+  "wiki": "https://9kingswiki.org/cards/imp/",
+  "enDesc": "Fast and aggressive minion with many small units."
  },
  "Lab Rat": {
   "name": "Lab Rat",
   "ru": "Лабораторная крыса",
-  "desc": "Disposable melee pawn. Levels up whenever adjacent plots level up, with no max level.",
+  "desc": "Расходный боец ближнего боя. Повышает уровень вместе с соседними участками без верхнего предела.",
   "source": "https://loadoutgg.com/9-kings/items/#lab-rat",
-  "wiki": "https://www.9kings.wiki/database/lab-rat"
+  "wiki": "https://www.9kings.wiki/database/lab-rat",
+  "enDesc": "Disposable melee pawn. Levels up whenever adjacent plots level up, with no max level."
  },
  "Library": {
   "name": "Library",
   "ru": "Библиотека",
-  "desc": "Every year, has a 50% chance of duplicating an enchantment of one adjacent troop.",
+  "desc": "Каждый год с вероятностью 50% копирует одно зачарование соседнего отряда.",
   "source": "https://loadoutgg.com/9-kings/items/#library",
-  "wiki": "https://www.9kings.wiki/database/library"
+  "wiki": "https://www.9kings.wiki/database/library",
+  "enDesc": "Every year, has a 50% chance of duplicating an enchantment of one adjacent troop."
  },
  "Mangler": {
   "name": "Mangler",
   "ru": "Дробилка",
-  "desc": "Summons meat trolls. Every year, sacrifices an adjacent unit to gain +2 damage and HP.",
+  "desc": "Призывает мясных троллей. Каждый год жертвует соседним бойцом и получает по 2 единицы урона и здоровья.",
   "source": "https://loadoutgg.com/9-kings/items/#mangler",
-  "wiki": "https://9kingswiki.org/cards/mangler/"
+  "wiki": "https://9kingswiki.org/cards/mangler/",
+  "enDesc": "Summons meat trolls. Every year, sacrifices an adjacent unit to gain +2 damage and HP."
  },
  "Mantra": {
   "name": "Mantra",
   "ru": "Мантра",
-  "desc": "Every time any plot levels up, bearer gains +3% to all stats per stack.",
+  "desc": "При повышении уровня любого участка каждый заряд даёт носителю +3% ко всем характеристикам.",
   "source": "https://loadoutgg.com/9-kings/items/#mantra",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Cards#:~:text=Mantra"
+  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Cards#:~:text=Mantra",
+  "enDesc": "Every time any plot levels up, bearer gains +3% to all stats per stack."
  },
  "Mercenary": {
   "name": "Mercenary",
   "ru": "Наёмник",
-  "desc": "Strong but fickle warrior for hire. You always have +1 unit for each 9 gold you have.",
+  "desc": "Сильный, но непостоянный наёмник. На каждые 9 монет в казне у вас есть один дополнительный боец.",
   "source": "https://loadoutgg.com/9-kings/items/#mercenary",
-  "wiki": "https://9kingswiki.org/cards/mercenary/"
+  "wiki": "https://9kingswiki.org/cards/mercenary/",
+  "enDesc": "Strong but fickle warrior for hire. You always have +1 unit for each 9 gold you have."
  },
  "Midas Touch": {
   "name": "Midas Touch",
   "ru": "Прикосновение Мидаса",
-  "desc": "When this troop kills an enemy, there's a 2% chance to earn 1 gold.",
+  "desc": "При убийстве противника отряд с вероятностью 2% приносит 1 монету.",
   "source": "https://loadoutgg.com/9-kings/items/#midas-touch",
-  "wiki": "https://9kingswiki.org/cards/midas-touch/"
+  "wiki": "https://9kingswiki.org/cards/midas-touch/",
+  "enDesc": "When this troop kills an enemy, there's a 2% chance to earn 1 gold."
  },
  "Migration": {
   "name": "Migration",
   "ru": "Миграция",
-  "desc": "Moves target to an empty adjacent plot. Moved card gains +10% damage and HP.",
+  "desc": "Перемещает цель на пустой соседний участок. Перемещённая карта получает +10% к урону и здоровью.",
   "source": "https://loadoutgg.com/9-kings/items/#migration",
-  "wiki": "https://www.9kings.wiki/database#:~:text=Migration"
+  "wiki": "https://www.9kings.wiki/database#:~:text=Migration",
+  "enDesc": "Moves target to an empty adjacent plot. Moved card gains +10% damage and HP."
  },
  "Mob": {
   "name": "Mob",
   "ru": "Толпа",
-  "desc": "Stone-throwing rebel. Gain a unit whenever a different adjacent card gains one.",
+  "desc": "Мятежники бросают камни. Когда другая соседняя карта получает бойца, отряд тоже получает одного.",
   "source": "https://loadoutgg.com/9-kings/items/#mob",
-  "wiki": "https://www.9kings.wiki/database/mob"
+  "wiki": "https://www.9kings.wiki/database/mob",
+  "enDesc": "Stone-throwing rebel. Gain a unit whenever a different adjacent card gains one."
  },
  "Mortgage": {
   "name": "Mortgage",
   "ru": "Ипотека",
-  "desc": "Destroys target plot and gives you +30 gold for each level it had.",
+  "desc": "Разрушает выбранный участок и даёт по 30 монет за каждый его уровень.",
   "source": "https://loadoutgg.com/9-kings/items/#mortgage",
-  "wiki": "https://9kingswiki.org/cards/mortgage/"
+  "wiki": "https://9kingswiki.org/cards/mortgage/",
+  "enDesc": "Destroys target plot and gives you +30 gold for each level it had."
  },
  "Mothership": {
   "name": "Mothership",
   "ru": "Материнский корабль",
-  "desc": "Flies toward enemies like a unit. Can be controlled on the battlefield.",
+  "desc": "Летит к противникам подобно бойцу. На поле боя кораблём можно управлять.",
   "source": "https://loadoutgg.com/9-kings/items/#mothership",
-  "wiki": "https://9kingswiki.org/cards/mothership/"
+  "wiki": "https://9kingswiki.org/cards/mothership/",
+  "enDesc": "Flies toward enemies like a unit. Can be controlled on the battlefield."
  },
  "Mycelium": {
   "name": "Mycelium",
   "ru": "Грибница",
-  "desc": "Summons a fighting spore every 5 seconds in battle. Spores accumulate every battle.",
+  "desc": "Каждые 5 секунд боя призывает боевую спору. Споры накапливаются от боя к бою.",
   "source": "https://loadoutgg.com/9-kings/items/#mycelium",
-  "wiki": "https://www.9kings.wiki/database/mycelium"
+  "wiki": "https://www.9kings.wiki/database/mycelium",
+  "enDesc": "Summons a fighting spore every 5 seconds in battle. Spores accumulate every battle."
  },
  "Oblation": {
   "name": "Oblation",
   "ru": "Подношение",
-  "desc": "When thrown into the pit, all troops get +1 unit for every card thrown into the pit so far. Effect increases whenever the pit is used.",
+  "desc": "При сбросе в яму каждый отряд получает по бойцу за каждую карту, сброшенную туда с начала игры. Эффект растёт при каждом использовании ямы.",
   "source": "https://loadoutgg.com/9-kings/items/#oblation",
-  "wiki": "https://www.9kings.wiki/database/oblation"
+  "wiki": "https://www.9kings.wiki/database/oblation",
+  "enDesc": "When thrown into the pit, all troops get +1 unit for every card thrown into the pit so far. Effect increases whenever the pit is used."
  },
  "Offering": {
   "name": "Offering",
   "ru": "Дар",
-  "desc": "Destroys target plot and gives you 3 random tome cards.",
+  "desc": "Разрушает выбранный участок и даёт 3 случайных фолианта.",
   "source": "https://loadoutgg.com/9-kings/items/#offering",
-  "wiki": "https://9kingswiki.org/cards/offering/"
+  "wiki": "https://9kingswiki.org/cards/offering/",
+  "enDesc": "Destroys target plot and gives you 3 random tome cards."
  },
  "Ogre": {
   "name": "Ogre",
   "ru": "Огр",
-  "desc": "Slow, strong tank. Every year, increases all stats by +5% for each adjacent empty plot.",
+  "desc": "Медленный и крепкий танк. Каждый год получает +5% ко всем характеристикам за каждый пустой соседний участок.",
   "source": "https://loadoutgg.com/9-kings/items/#ogre",
-  "wiki": "https://9kingswiki.org/cards/ogre/"
+  "wiki": "https://9kingswiki.org/cards/ogre/",
+  "enDesc": "Slow, strong tank. Every year, increases all stats by +5% for each adjacent empty plot."
  },
  "Orbiter": {
   "name": "Orbiter",
   "ru": "Орбитер",
-  "desc": "Magnetic spellcaster. When an adjacent plot gets an enchantment, it gets it too.",
+  "desc": "Маг с силой магнетизма. Копирует каждое зачарование, которое получает соседний участок.",
   "source": "https://loadoutgg.com/9-kings/items/#orbiter",
-  "wiki": "https://www.9kings.wiki/database/orbiter"
+  "wiki": "https://www.9kings.wiki/database/orbiter",
+  "enDesc": "Magnetic spellcaster. When an adjacent plot gets an enchantment, it gets it too."
  },
  "Orchard": {
   "name": "Orchard",
   "ru": "Фруктовый сад",
-  "desc": "Creates roots that trap enemies. +3 roots per level.",
+  "desc": "Опутывает противников корнями. Каждый уровень добавляет 3 корня.",
   "source": "https://loadoutgg.com/9-kings/items/#orchard",
-  "wiki": "https://9kingswiki.org/cards/orchard/"
+  "wiki": "https://9kingswiki.org/cards/orchard/",
+  "enDesc": "Creates roots that trap enemies. +3 roots per level."
  },
  "Osmosis": {
   "name": "Osmosis",
   "ru": "Осмос",
-  "desc": "All plots of the same card as the target plot get +30% to all stats.",
+  "desc": "Все участки с той же картой, что и у цели, получают +30% ко всем характеристикам.",
   "source": "https://loadoutgg.com/9-kings/items/#osmosis",
-  "wiki": "https://www.9kings.wiki/database#:~:text=Osmosis"
+  "wiki": "https://www.9kings.wiki/database#:~:text=Osmosis",
+  "enDesc": "All plots of the same card as the target plot get +30% to all stats."
  },
  "Over-invest": {
   "name": "Over-invest",
   "ru": "Сверхинвестиция",
-  "desc": "Spend 30 gold to increase every stat of a plot by +15%.",
+  "desc": "За 30 монет повышает все характеристики участка на 15%.",
   "source": "https://loadoutgg.com/9-kings/items/#over-invest",
-  "wiki": "https://9kingsbuilds.wiki/cards/over-invest/"
+  "wiki": "https://9kingsbuilds.wiki/cards/over-invest/",
+  "enDesc": "Spend 30 gold to increase every stat of a plot by +15%."
  },
  "Overhaul": {
   "name": "Overhaul",
   "ru": "Капремонт",
-  "desc": "Destroys target plot to level up +2 random plots. Effect increases with each use.",
+  "desc": "Разрушает выбранный участок и повышает уровень двух случайных участков. С каждым применением эффект усиливается.",
   "source": "https://loadoutgg.com/9-kings/items/#overhaul",
-  "wiki": "https://9kingswiki.org/cards/overhaul/"
+  "wiki": "https://9kingswiki.org/cards/overhaul/",
+  "enDesc": "Destroys target plot to level up +2 random plots. Effect increases with each use."
  },
  "Pagoda": {
   "name": "Pagoda",
   "ru": "Пагода",
-  "desc": "Summons invincible Ghosts of deceased troops onto the battlefield.",
+  "desc": "Призывает на поле боя неуязвимых призраков погибших бойцов.",
   "source": "https://loadoutgg.com/9-kings/items/#pagoda",
-  "wiki": "https://9kingswiki.org/cards/pagoda/"
+  "wiki": "https://9kingswiki.org/cards/pagoda/",
+  "enDesc": "Summons invincible Ghosts of deceased troops onto the battlefield."
  },
  "Palace": {
   "name": "Palace",
   "ru": "Дворец",
-  "desc": "Casts a ray that insta-kills target. Golden enemies drop gold.",
+  "desc": "Луч мгновенно убивает цель. Из золотых противников выпадают монеты.",
   "source": "https://loadoutgg.com/9-kings/items/#palace",
-  "wiki": "https://9kingswiki.org/cards/palace/"
+  "wiki": "https://9kingswiki.org/cards/palace/",
+  "enDesc": "Casts a ray that insta-kills target. Golden enemies drop gold."
  },
  "Paladin": {
   "name": "Paladin",
   "ru": "Паладин",
-  "desc": "Melee tank. Damage buffs also increase its HP.",
+  "desc": "Танк ближнего боя. Усиления урона также увеличивают его здоровье.",
   "source": "https://loadoutgg.com/9-kings/items/#paladin",
-  "wiki": "https://www.9kings.wiki/database/paladin"
+  "wiki": "https://www.9kings.wiki/database/paladin",
+  "enDesc": "Melee tank. Damage buffs also increase its HP."
  },
  "Poison Vial": {
   "name": "Poison Vial",
   "ru": "Склянка яда",
-  "desc": "Unit's attacks apply +3 poison stacks to the enemy.",
+  "desc": "Каждая атака бойца накладывает на противника 3 заряда яда.",
   "source": "https://loadoutgg.com/9-kings/items/#poison-vial",
-  "wiki": "https://9kingswiki.org/cards/poison-vial/"
+  "wiki": "https://9kingswiki.org/cards/poison-vial/",
+  "enDesc": "Unit's attacks apply +3 poison stacks to the enemy."
  },
  "Portal": {
   "name": "Portal",
   "ru": "Портал",
-  "desc": "When this building reaches max level, your kingdom travels 2 years back in time.",
+  "desc": "При достижении максимального уровня переносит королевство на 2 года назад.",
   "source": "https://loadoutgg.com/9-kings/items/#portal",
-  "wiki": "https://www.9kings.wiki/database/portal"
+  "wiki": "https://www.9kings.wiki/database/portal",
+  "enDesc": "When this building reaches max level, your kingdom travels 2 years back in time."
  },
  "Procreate": {
   "name": "Procreate",
   "ru": "Размножение",
-  "desc": "Adds +9 units to the target troop.",
+  "desc": "Добавляет в выбранный отряд 9 бойцов.",
   "source": "https://loadoutgg.com/9-kings/items/#procreate",
-  "wiki": "https://9kingswiki.org/cards/procreate/"
+  "wiki": "https://9kingswiki.org/cards/procreate/",
+  "enDesc": "Adds +9 units to the target troop."
  },
  "Quarry": {
   "name": "Quarry",
   "ru": "Каменоломня",
-  "desc": "Adds +2% damage to all buildings every year.",
+  "desc": "Каждый год повышает урон всех построек на 2%.",
   "source": "https://loadoutgg.com/9-kings/items/#quarry",
-  "wiki": "https://9kingswiki.org/cards/quarry/"
+  "wiki": "https://9kingswiki.org/cards/quarry/",
+  "enDesc": "Adds +2% damage to all buildings every year."
  },
  "Raptor": {
   "name": "Raptor",
   "ru": "Раптор",
-  "desc": "Mounted by adjacent units. Sums its stats with its rider and pierces through the frontline.",
+  "desc": "Соседние бойцы могут оседлать раптора. Он складывает характеристики со всадником и прорывает переднюю линию.",
   "source": "https://loadoutgg.com/9-kings/items/#raptor",
-  "wiki": "https://www.9kings.wiki/database/raptor"
+  "wiki": "https://www.9kings.wiki/database/raptor",
+  "enDesc": "Mounted by adjacent units. Sums its stats with its rider and pierces through the frontline."
  },
  "Recycler": {
   "name": "Recycler",
   "ru": "Переработчик",
-  "desc": "Every time you throw a card into the pit, adjacent plots get +2% damage and HP.",
+  "desc": "При каждом сбросе карты в яму соседние участки получают +2% к урону и здоровью.",
   "source": "https://loadoutgg.com/9-kings/items/#recycler",
-  "wiki": "https://www.9kings.wiki/database/recycler"
+  "wiki": "https://www.9kings.wiki/database/recycler",
+  "enDesc": "Every time you throw a card into the pit, adjacent plots get +2% damage and HP."
  },
  "Regression": {
   "name": "Regression",
   "ru": "Регрессия",
-  "desc": "Brings plot back 1 level but retains all its current stats and effects.",
+  "desc": "Снижает уровень участка на 1, сохраняя все текущие характеристики и эффекты.",
   "source": "https://loadoutgg.com/9-kings/items/#regression",
-  "wiki": "https://www.9kings.wiki/database#:~:text=Regression"
+  "wiki": "https://www.9kings.wiki/database#:~:text=Regression",
+  "enDesc": "Brings plot back 1 level but retains all its current stats and effects."
  },
  "Reinforce": {
   "name": "Reinforce",
   "ru": "Укрепление",
-  "desc": "Troop gains +2% HP per second during battle. Heals beyond max HP.",
+  "desc": "В бою отряд каждую секунду получает +2% здоровья. Лечение может превысить максимальный запас здоровья.",
   "source": "https://loadoutgg.com/9-kings/items/#reinforce",
-  "wiki": "https://www.9kings.wiki/database/reinforce"
+  "wiki": "https://www.9kings.wiki/database/reinforce",
+  "enDesc": "Troop gains +2% HP per second during battle. Heals beyond max HP."
  },
  "Repeater": {
   "name": "Repeater",
@@ -497,1457 +567,1636 @@ const BOOK = {
   "source": "https://steamcommunity.com/app/2784470/discussions/0/592889900452346758/?ctp=44#c530969587393526421",
   "wiki": "https://wiki.hoodedhorse.com/9_Kings/Cards",
   "warn": "Демо • исходное название и эффект не подтверждены",
-  "general": true
+  "general": true,
+  "enDesc": "A player in the April 10, 2025 discussion placed this unit between plots that received Blacksmith bonuses. Its original name and effect remain unconfirmed."
  },
  "Replicator": {
   "name": "Replicator",
   "ru": "Репликатор",
-  "desc": "A melee troop that gains 9 units each year.",
-  "wiki": "https://www.9kings.wiki/database#:~:text=Replicator"
+  "desc": "Отряд ближнего боя. Каждый год получает 9 бойцов.",
+  "wiki": "https://www.9kings.wiki/database#:~:text=Replicator",
+  "enDesc": "A melee troop that gains 9 units each year."
  },
  "Rewind": {
   "name": "Rewind",
   "ru": "Перемотка",
-  "desc": "Throw this into the pit to replace your current hand with copies of your last played cards.",
+  "desc": "Сбросьте карту в яму, чтобы заменить руку копиями последних сыгранных карт.",
   "source": "https://loadoutgg.com/9-kings/items/#rewind",
-  "wiki": "https://www.9kings.wiki/database#:~:text=Rewind"
+  "wiki": "https://www.9kings.wiki/database#:~:text=Rewind",
+  "enDesc": "Throw this into the pit to replace your current hand with copies of your last played cards."
  },
  "Sacrifice": {
   "name": "Sacrifice",
   "ru": "Жертвоприношение",
-  "desc": "Destroys target plot to level up adjacent plots.",
+  "desc": "Разрушает выбранный участок и повышает уровень соседних.",
   "source": "https://loadoutgg.com/9-kings/items/#sacrifice",
-  "wiki": "https://9kingswiki.org/cards/sacrifice/"
+  "wiki": "https://9kingswiki.org/cards/sacrifice/",
+  "enDesc": "Destroys target plot to level up adjacent plots."
  },
  "Scapegoat": {
   "name": "Scapegoat",
   "ru": "Козёл отпущения",
-  "desc": "Passively grazes in the backline. If killed in battle, generates +3 gold per level.",
+  "desc": "Мирно пасётся в тылу. Если погибает в бою, приносит по 3 монеты за каждый уровень.",
   "source": "https://loadoutgg.com/9-kings/items/#scapegoat",
-  "wiki": "https://9kingswiki.org/cards/scapegoat/"
+  "wiki": "https://9kingswiki.org/cards/scapegoat/",
+  "enDesc": "Passively grazes in the backline. If killed in battle, generates +3 gold per level."
  },
  "Scout Tower": {
   "name": "Scout Tower",
   "ru": "Дозорная башня",
-  "desc": "Shoots powerful single-target arrows.",
+  "desc": "Стреляет мощными стрелами по одной цели.",
   "source": "https://loadoutgg.com/9-kings/items/#scout-tower",
-  "wiki": "https://9kingswiki.org/cards/scout-tower/"
+  "wiki": "https://9kingswiki.org/cards/scout-tower/",
+  "enDesc": "Shoots powerful single-target arrows."
  },
  "Shaman": {
   "name": "Shaman",
   "ru": "Шаман",
-  "desc": "Buffs allies' damage based on its own damage.",
+  "desc": "Повышает урон союзников в зависимости от собственного урона.",
   "source": "https://loadoutgg.com/9-kings/items/#shaman",
-  "wiki": "https://9kingswiki.org/cards/shaman/"
+  "wiki": "https://9kingswiki.org/cards/shaman/",
+  "enDesc": "Buffs allies' damage based on its own damage."
  },
  "Shields": {
   "name": "Shields",
   "ru": "Щиты",
-  "desc": "Adds +10 HP or +10% HP to target, whichever's higher.",
+  "desc": "Даёт цели 10 единиц здоровья или 10% здоровья, в зависимости от того, что больше.",
   "source": "https://loadoutgg.com/9-kings/items/#shields",
-  "wiki": "https://www.9kings.wiki/database#:~:text=Shields"
+  "wiki": "https://www.9kings.wiki/database#:~:text=Shields",
+  "enDesc": "Adds +10 HP or +10% HP to target, whichever's higher."
  },
  "Shrine": {
   "name": "Shrine",
   "ru": "Святилище",
-  "desc": "Spends 9 gold every year to level up one random plot. Costs -3 gold per level.",
+  "desc": "Каждый год тратит 9 монет на повышение уровня случайного участка. Стоимость снижается на 3 монеты за уровень.",
   "source": "https://loadoutgg.com/9-kings/items/#shrine",
-  "wiki": "https://9kingswiki.org/cards/shrine/"
+  "wiki": "https://9kingswiki.org/cards/shrine/",
+  "enDesc": "Spends 9 gold every year to level up one random plot. Costs -3 gold per level."
  },
  "Singularity": {
   "name": "Singularity",
   "ru": "Сингулярность",
-  "desc": "All cards identical to target are unified, summing all stats and effects beyond any cap.",
+  "desc": "Объединяет все карты, одинаковые с целью. Их характеристики и эффекты складываются без ограничений.",
   "source": "https://loadoutgg.com/9-kings/items/#singularity",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Cards#:~:text=Singularity"
+  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Cards#:~:text=Singularity",
+  "enDesc": "All cards identical to target are unified, summing all stats and effects beyond any cap."
  },
  "Slime": {
   "name": "Slime",
   "ru": "Слизень",
-  "desc": "Proliferating troop that multiplies itself onto one empty adjacent plot every year.",
+  "desc": "Каждый год создаёт свою копию на одном пустом соседнем участке.",
   "source": "https://loadoutgg.com/9-kings/items/#slime",
-  "wiki": "https://9kingswiki.org/cards/slime/"
+  "wiki": "https://9kingswiki.org/cards/slime/",
+  "enDesc": "Proliferating troop that multiplies itself onto one empty adjacent plot every year."
  },
  "Soldier": {
   "name": "Soldier",
   "ru": "Солдат",
-  "desc": "Balanced melee warrior. Gains +1% damage for each new unit.",
+  "desc": "Универсальный боец ближнего боя. Каждый новый боец повышает урон отряда на 1%.",
   "source": "https://loadoutgg.com/9-kings/items/#soldier",
-  "wiki": "https://9kingswiki.org/cards/soldier/"
+  "wiki": "https://9kingswiki.org/cards/soldier/",
+  "enDesc": "Balanced melee warrior. Gains +1% damage for each new unit."
  },
  "Spire": {
   "name": "Spire",
   "ru": "Шпиль",
-  "desc": "Heals your units that are closest to death during battle.",
+  "desc": "В бою лечит союзников, которые ближе всего к гибели.",
   "source": "https://loadoutgg.com/9-kings/items/#spire",
-  "wiki": "https://9kingswiki.org/cards/spire/"
+  "wiki": "https://9kingswiki.org/cards/spire/",
+  "enDesc": "Heals your units that are closest to death during battle."
  },
  "Static": {
   "name": "Static",
   "ru": "Статика",
-  "desc": "It will now deal a flat 9 damage and each stack will make its effect chain +1 time.",
+  "desc": "Цепная молния наносит 9 урона. Каждый заряд добавляет одну цель в цепь.",
   "source": "https://steamcommunity.com/games/2784470/announcements/detail/536616216701175456",
   "wiki": "https://9kingsbuilds.wiki/cards/static/",
-  "extra": "В патче №18 атаки отряда вызывают цепную молнию с фиксированным уроном. Каждый дополнительный эффект удлиняет цепь на одну цель.",
-  "sourceLabel": "Правки разработчиков"
+  "sourceLabel": "Правки разработчиков",
+  "enDesc": "It will now deal a flat 9 damage and each stack will make its effect chain +1 time."
  },
  "Steel Coat": {
   "name": "Steel Coat",
   "ru": "Стальная броня",
-  "desc": "Cancels the first hit the target unit takes every battle.",
+  "desc": "Каждый бой отменяет первое попадание по бойцу.",
   "source": "https://loadoutgg.com/9-kings/items/#steel-coat",
-  "wiki": "https://9kingswiki.org/cards/steel-coat/"
+  "wiki": "https://9kingswiki.org/cards/steel-coat/",
+  "enDesc": "Cancels the first hit the target unit takes every battle."
  },
  "Stronghold": {
   "name": "Stronghold",
   "ru": "Крепость",
-  "desc": "Summons towers that shoot nearby enemies.",
+  "desc": "Призывает башни, которые стреляют по ближайшим противникам.",
   "source": "https://loadoutgg.com/9-kings/items/#stronghold",
-  "wiki": "https://9kingswiki.org/cards/stronghold/"
+  "wiki": "https://9kingswiki.org/cards/stronghold/",
+  "enDesc": "Summons towers that shoot nearby enemies."
  },
  "Temple": {
   "name": "Temple",
   "ru": "Храм",
-  "desc": "Increases +9% of a random stat of a random plot.",
+  "desc": "Повышает случайную характеристику случайного участка на 9%.",
   "source": "https://loadoutgg.com/9-kings/items/#temple",
-  "wiki": "https://9kingswiki.org/cards/temple/"
+  "wiki": "https://9kingswiki.org/cards/temple/",
+  "enDesc": "Increases +9% of a random stat of a random plot."
  },
  "Thief": {
   "name": "Thief",
   "ru": "Вор",
-  "desc": "Fast assassin that jumps straight to the enemy's backline.",
+  "desc": "Быстрый убийца, который прыгает прямо в тыл врага.",
   "source": "https://loadoutgg.com/9-kings/items/#thief",
-  "wiki": "https://9kingswiki.org/cards/thief/"
+  "wiki": "https://9kingswiki.org/cards/thief/",
+  "enDesc": "Fast assassin that jumps straight to the enemy's backline."
  },
  "Trapper": {
   "name": "Trapper",
   "ru": "Ловчий",
-  "desc": "Builds traps that stun and deal damage to enemies.",
+  "desc": "Ставит ловушки, которые оглушают врагов и наносят им урон.",
   "source": "https://loadoutgg.com/9-kings/items/#trapper",
-  "wiki": "https://9kingswiki.org/cards/trapper/"
+  "wiki": "https://9kingswiki.org/cards/trapper/",
+  "enDesc": "Builds traps that stun and deal damage to enemies."
  },
  "Treant": {
   "name": "Treant",
   "ru": "Энт",
-  "desc": "Creates a field on the ground that heals allies and damages enemies.",
+  "desc": "Создаёт область, которая лечит союзников и наносит урон врагам.",
   "source": "https://loadoutgg.com/9-kings/items/#treant",
-  "wiki": "https://9kingswiki.org/cards/treant/"
+  "wiki": "https://9kingswiki.org/cards/treant/",
+  "enDesc": "Creates a field on the ground that heals allies and damages enemies."
  },
  "Trebuchet": {
   "name": "Trebuchet",
   "ru": "Требушет",
-  "desc": "Multi-projectile tower. Shoots +1 extra projectile per construction in your kingdom.",
+  "desc": "Выпускает несколько снарядов. Каждая постройка в королевстве добавляет ещё один снаряд.",
   "source": "https://loadoutgg.com/9-kings/items/#trebuchet",
-  "wiki": "https://9kingswiki.org/cards/trebuchet/"
+  "wiki": "https://9kingswiki.org/cards/trebuchet/",
+  "enDesc": "Multi-projectile tower. Shoots +1 extra projectile per construction in your kingdom."
  },
  "Unify": {
   "name": "Unify",
   "ru": "Объединение",
-  "desc": "Sacrifices all troops adjacent to target. Target plot gains the number of units sacrificed.",
+  "desc": "Жертвует всеми соседними с целью отрядами. Цель получает столько бойцов, сколько было принесено в жертву.",
   "source": "https://loadoutgg.com/9-kings/items/#unify",
-  "wiki": "https://9kingswiki.org/cards/unify/"
+  "wiki": "https://9kingswiki.org/cards/unify/",
+  "enDesc": "Sacrifices all troops adjacent to target. Target plot gains the number of units sacrificed."
  },
  "Vampirism": {
   "name": "Vampirism",
   "ru": "Вампиризм",
-  "desc": "Unit's attacks heal it for 25% of damage dealt.",
+  "desc": "Атаки восстанавливают бойцу здоровье в размере 25% нанесённого урона.",
   "source": "https://loadoutgg.com/9-kings/items/#vampirism",
-  "wiki": "https://9kingswiki.org/cards/vampirism/"
+  "wiki": "https://9kingswiki.org/cards/vampirism/",
+  "enDesc": "Unit's attacks heal it for 25% of damage dealt."
  },
  "Vault": {
   "name": "Vault",
   "ru": "Хранилище",
-  "desc": "Every year, gives you +3 gold per level. Automatically levels up.",
+  "desc": "Каждый год приносит по 3 монеты за уровень. Повышает уровень автоматически.",
   "source": "https://loadoutgg.com/9-kings/items/#vault",
-  "wiki": "https://9kingswiki.org/cards/vault/"
+  "wiki": "https://9kingswiki.org/cards/vault/",
+  "enDesc": "Every year, gives you +3 gold per level. Automatically levels up."
  },
  "Wallmaker": {
   "name": "Wallmaker",
   "ru": "Строитель стен",
-  "desc": "Builds defensive walls in your kingdom. Its HP increases by +10% every year.",
+  "desc": "Возводит оборонительные стены. Каждый год получает +10% к здоровью.",
   "source": "https://loadoutgg.com/9-kings/items/#wallmaker",
-  "wiki": "https://9kingswiki.org/cards/wallmaker/"
+  "wiki": "https://9kingswiki.org/cards/wallmaker/",
+  "enDesc": "Builds defensive walls in your kingdom. Its HP increases by +10% every year."
  },
  "Warlock": {
   "name": "Warlock",
   "ru": "Чернокнижник",
-  "desc": "Melee tank that deals area damage. Gains +5% HP whenever a tome is used.",
+  "desc": "Танк ближнего боя с уроном по площади. При каждом использовании фолианта получает +5% к здоровью.",
   "source": "https://loadoutgg.com/9-kings/items/#warlock",
-  "wiki": "https://9kingswiki.org/cards/warlock/"
+  "wiki": "https://9kingswiki.org/cards/warlock/",
+  "enDesc": "Melee tank that deals area damage. Gains +5% HP whenever a tome is used."
  },
  "Warlord": {
   "name": "Warlord",
   "ru": "Военачальник",
-  "desc": "Base and ranged troop. Shoots banners that add Warlord's stats to target allies.",
+  "desc": "База и стрелковый отряд. Выпускает знамёна, которые добавляют союзникам характеристики военачальника.",
   "source": "https://loadoutgg.com/9-kings/items/#warlord",
-  "wiki": "https://www.9kings.wiki/database#:~:text=Warlord"
+  "wiki": "https://www.9kings.wiki/database#:~:text=Warlord",
+  "enDesc": "Base and ranged troop. Shoots banners that add Warlord's stats to target allies."
  },
  "Warper": {
   "name": "Warper",
   "ru": "Искривитель",
-  "desc": "Summons melee units that inherit half its stats.",
+  "desc": "Призывает бойцов ближнего боя, которые наследуют половину его характеристик.",
   "source": "https://loadoutgg.com/9-kings/items/#warper",
-  "wiki": "https://www.9kings.wiki/database#:~:text=Warper"
+  "wiki": "https://www.9kings.wiki/database#:~:text=Warper",
+  "enDesc": "Summons melee units that inherit half its stats."
  },
  "Wildcard": {
   "name": "Wildcard",
   "ru": "Джокер",
-  "desc": "Levels up target plot.",
+  "desc": "Повышает уровень выбранного участка.",
   "source": "https://loadoutgg.com/9-kings/items/#wildcard",
-  "wiki": "https://9kingswiki.org/cards/wildcard/"
+  "wiki": "https://9kingswiki.org/cards/wildcard/",
+  "enDesc": "Levels up target plot."
  },
  "Wizard": {
   "name": "Wizard",
   "ru": "Волшебник",
-  "desc": "Ranged spellcaster. Damage increases +5% for each enchantment it bears.",
+  "desc": "Боевой маг дальнего боя. Каждое наложенное на него зачарование увеличивает урон на 5%.",
   "source": "https://loadoutgg.com/9-kings/items/#wizard",
-  "wiki": "https://9kingswiki.org/cards/wizard/"
+  "wiki": "https://9kingswiki.org/cards/wizard/",
+  "enDesc": "Ranged spellcaster. Damage increases +5% for each enchantment it bears."
  },
  "Bargain": {
   "name": "Bargain",
   "ru": "Выгодная сделка",
-  "desc": "Merchant's cards cost half the price.",
+  "desc": "Карты торговца стоят вдвое дешевле.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-bargain",
-  "wiki": "https://9kingswiki.org/decrees/#:~:text=Bargain"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Bargain",
+  "enDesc": "Merchant's cards cost half the price."
  },
  "Bunker": {
   "name": "Bunker",
   "ru": "Бункер",
-  "desc": "Increases the attack speed of your towers by +50%.",
+  "desc": "Повышает скорость атаки ваших башен на 50%.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-bunker",
-  "wiki": "https://9kingswiki.org/decrees/#:~:text=Bunker"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Bunker",
+  "enDesc": "Increases the attack speed of your towers by +50%."
  },
  "Catharsis": {
   "name": "Catharsis",
   "ru": "Катарсис",
-  "desc": "All troops on the field now have the same damage as your strongest troop's current damage.",
+  "desc": "Урон всех отрядов на поле становится равен текущему урону самого сильного отряда.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-catharsis",
-  "wiki": "https://9kingswiki.org/decrees/#:~:text=Catharsis"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Catharsis",
+  "enDesc": "All troops on the field now have the same damage as your strongest troop's current damage."
  },
  "Conscription": {
   "name": "Conscription",
   "ru": "Призыв",
-  "desc": "Every plot with troops now gains +1 unit every year.",
+  "desc": "Каждый участок с отрядом ежегодно получает ещё одного бойца.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-conscription",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Conscription"
+  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Conscription",
+  "enDesc": "Every plot with troops now gains +1 unit every year."
  },
  "Diversification": {
   "name": "Diversification",
   "ru": "Диверсификация",
-  "desc": "Can now choose between +3 loot cards. Get loot from all enemy kings.",
+  "desc": "При выборе добычи доступно на 3 карты больше. Можно получать добычу всех вражеских королей.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-diversification",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Diversification"
+  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Diversification",
+  "enDesc": "Can now choose between +3 loot cards. Get loot from all enemy kings."
  },
  "Embalming": {
   "name": "Embalming",
   "ru": "Бальзамирование",
-  "desc": "Enemies killed have a +10% chance to be summoned back to life as allies.",
+  "desc": "Каждый убитый противник с вероятностью 10% возвращается в бой на вашей стороне.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-embalming",
-  "wiki": "https://9kingswiki.org/decrees/#:~:text=Embalming"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Embalming",
+  "enDesc": "Enemies killed have a +10% chance to be summoned back to life as allies."
  },
  "Evil Pact": {
   "name": "Evil Pact",
   "ru": "Зловещая сделка",
-  "desc": "Doubles the maximum quantity of Pagoda's summoned Ghosts.",
+  "desc": "Удваивает предел числа призраков, которых может призвать пагода.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-evil-pact",
-  "wiki": "https://9kingswiki.org/decrees/#:~:text=Evil%20Pact"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Evil%20Pact",
+  "enDesc": "Doubles the maximum quantity of Pagoda's summoned Ghosts."
  },
  "Feast": {
   "name": "Feast",
   "ru": "Пир",
-  "desc": "Doubles the maximum HP of all troops.",
+  "desc": "Удваивает максимальное здоровье всех отрядов.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-feast",
-  "wiki": "https://9kingswiki.org/decrees/#:~:text=Feast"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Feast",
+  "enDesc": "Doubles the maximum HP of all troops."
  },
  "Fireball": {
   "name": "Fireball",
   "ru": "Огненный шар",
-  "desc": "Castle hits now leave a damaging area of fire on the ground.",
-  "wiki": "https://9kingswiki.org/decrees/#:~:text=Fireball"
+  "desc": "Попадания замка оставляют на земле огонь, который наносит урон.",
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Fireball",
+  "enDesc": "Castle hits now leave a damaging area of fire on the ground."
  },
  "Fireworks": {
   "name": "Fireworks",
   "ru": "Фейерверки",
-  "desc": "Bombers have their attack range area doubled.",
+  "desc": "Удваивает область поражения подрывников.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-fireworks",
-  "wiki": "https://9kingswiki.org/decrees/#:~:text=Fireworks"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Fireworks",
+  "enDesc": "Bombers have their attack range area doubled."
  },
  "Futurism": {
   "name": "Futurism",
   "ru": "Футуризм",
-  "desc": "All troops can now level up to level 99.",
+  "desc": "Все отряды могут достичь 99-го уровня.",
   "source": "https://loadoutgg.com/9-kings/skills/#decree-futurism",
-  "wiki": "https://www.9kings.wiki/guide/9-kings-royal-decrees#:~:text=Futurism"
+  "wiki": "https://www.9kings.wiki/guide/9-kings-royal-decrees#:~:text=Futurism",
+  "enDesc": "All troops can now level up to level 99."
  },
  "Gambling": {
   "name": "Gambling",
   "ru": "Азартные игры",
-  "desc": "Gives you two cards after every battle. You can no longer choose your loot.",
+  "desc": "После каждого боя вы получаете две карты. Выбирать добычу больше нельзя.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-gambling",
-  "wiki": "https://9kingswiki.org/decrees/#:~:text=Gambling"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Gambling",
+  "enDesc": "Gives you two cards after every battle. You can no longer choose your loot."
  },
  "Gunpowder": {
   "name": "Gunpowder",
   "ru": "Порох",
-  "desc": "Increases the area of AoE attacks by +30%.",
+  "desc": "Увеличивает область поражения массовых атак на 30%.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-gunpowder",
-  "wiki": "https://9kingswiki.org/decrees/#:~:text=Gunpowder"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Gunpowder",
+  "enDesc": "Increases the area of AoE attacks by +30%."
  },
  "Havoc": {
   "name": "Havoc",
   "ru": "Хаос",
-  "desc": "Gives you a random destruction card every time you destroy a plot.",
+  "desc": "При разрушении участка вы получаете случайную карту разрушения.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-havoc",
-  "wiki": "https://www.9kings.wiki/guide/9-kings-royal-decrees#:~:text=Havoc"
+  "wiki": "https://www.9kings.wiki/guide/9-kings-royal-decrees#:~:text=Havoc",
+  "enDesc": "Gives you a random destruction card every time you destroy a plot."
  },
  "Insurance": {
   "name": "Insurance",
   "ru": "Страховка",
-  "desc": "Gives you +1 gold for every 9 allied unit deaths.",
+  "desc": "Даёт 1 монету за каждых 9 погибших союзников.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-insurance",
-  "wiki": "https://9kingswiki.org/decrees/#:~:text=Insurance"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Insurance",
+  "enDesc": "Gives you +1 gold for every 9 allied unit deaths."
  },
  "Overwork": {
   "name": "Overwork",
   "ru": "Сверхурочная работа",
-  "desc": "Your support buildings apply their effects one more time.",
+  "desc": "Вспомогательные постройки применяют свои эффекты ещё один раз.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-overwork",
-  "wiki": "https://9kingswiki.org/decrees/#:~:text=Overwork"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Overwork",
+  "enDesc": "Your support buildings apply their effects one more time."
  },
  "Poison Thorns": {
   "name": "Poison Thorns",
   "ru": "Ядовитые шипы",
-  "desc": "Every time enemies attack your units, those enemies gain +1 poison stack.",
+  "desc": "Каждая атака по вашим бойцам накладывает на атакующего 1 заряд яда.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-poison-thorns",
-  "wiki": "https://9kingswiki.org/decrees/#:~:text=Poison%20Thorns"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Poison%20Thorns",
+  "enDesc": "Every time enemies attack your units, those enemies gain +1 poison stack."
  },
  "Populate": {
   "name": "Populate",
   "ru": "Заселение",
-  "desc": "Whenever any unit is added to any plot, adds +1 extra unit.",
+  "desc": "При добавлении бойца на любой участок туда добавляется ещё один.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-populate",
-  "wiki": "https://9kingswiki.org/decrees/#:~:text=Populate"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Populate",
+  "enDesc": "Whenever any unit is added to any plot, adds +1 extra unit."
  },
  "Rare Goods": {
   "name": "Rare Goods",
   "ru": "Редкие товары",
-  "desc": "Every merchant shop always sells one rainbow card.",
+  "desc": "Каждый торговец всегда продаёт одну радужную карту.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-rare-goods",
-  "wiki": "https://www.9kings.wiki/guide/9-kings-royal-decrees#:~:text=Rare%20Goods"
+  "wiki": "https://www.9kings.wiki/guide/9-kings-royal-decrees#:~:text=Rare%20Goods",
+  "enDesc": "Every merchant shop always sells one rainbow card."
  },
  "Re-enchant": {
   "name": "Re-enchant",
   "ru": "Повторное зачарование",
-  "desc": "Doubles all enchantments of all your active troops.",
+  "desc": "Удваивает все зачарования действующих отрядов.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-re-enchant",
-  "wiki": "https://9kingswiki.org/decrees/#:~:text=Re-enchant"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Re-enchant",
+  "enDesc": "Doubles all enchantments of all your active troops."
  },
  "Ritual": {
   "name": "Ritual",
   "ru": "Ритуал",
-  "desc": "All your troops are turned into demons with ranged piercing attacks. Current stats are maintained.",
+  "desc": "Превращает все ваши отряды в демонов с пробивающими дальними атаками. Текущие характеристики сохраняются.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-ritual",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Ritual"
+  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Ritual",
+  "enDesc": "All your troops are turned into demons with ranged piercing attacks. Current stats are maintained."
  },
  "Salvage": {
   "name": "Salvage",
   "ru": "Утилизация",
-  "desc": "Cards thrown into the pit give you triple gold.",
+  "desc": "Карты, сброшенные в яму, приносят втрое больше золота.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-salvage",
-  "wiki": "https://9kingswiki.org/decrees/#:~:text=Salvage"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Salvage",
+  "enDesc": "Cards thrown into the pit give you triple gold."
  },
  "Sharp Blades": {
   "name": "Sharp Blades",
   "ru": "Острые клинки",
-  "desc": "Increases the damage of all your units and towers by +50%.",
+  "desc": "Повышает урон всех ваших бойцов и башен на 50%.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-sharp-blades",
-  "wiki": "https://9kingswiki.org/decrees/#:~:text=Sharp%20Blades"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Sharp%20Blades",
+  "enDesc": "Increases the damage of all your units and towers by +50%."
  },
  "Shuffle": {
   "name": "Shuffle",
   "ru": "Перемешивание",
-  "desc": "Scrambles all your plot locations. All plots gain +99% to all stats.",
+  "desc": "Перемешивает расположение всех участков и повышает все их характеристики на 99%.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-shuffle",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Shuffle"
+  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Shuffle",
+  "enDesc": "Scrambles all your plot locations. All plots gain +99% to all stats."
  },
  "Speculation": {
   "name": "Speculation",
   "ru": "Спекуляция",
-  "desc": "Vaults' level cap is now 99.",
+  "desc": "Максимальный уровень хранилищ повышается до 99.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-speculation",
-  "wiki": "https://www.9kings.wiki/guide/9-kings-royal-decrees#:~:text=Speculation"
+  "wiki": "https://www.9kings.wiki/guide/9-kings-royal-decrees#:~:text=Speculation",
+  "enDesc": "Vaults' level cap is now 99."
  },
  "Splicing": {
   "name": "Splicing",
   "ru": "Сращивание",
-  "desc": "Doubles the level of all active Lab Rats.",
+  "desc": "Удваивает уровень всех действующих лабораторных крыс.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-splicing",
-  "wiki": "https://9kingswiki.org/decrees/#:~:text=Splicing"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Splicing",
+  "enDesc": "Doubles the level of all active Lab Rats."
  },
  "Transcendence": {
   "name": "Transcendence",
   "ru": "Выход за пределы",
-  "desc": "Your base now has no max level.",
+  "desc": "Снимает ограничение уровня базы.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-transcendence",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Transcendence"
+  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Transcendence",
+  "enDesc": "Your base now has no max level."
  },
  "Ultragravity": {
   "name": "Ultragravity",
   "ru": "Сверхгравитация",
-  "desc": "Doubles the attack range of your Mothership.",
+  "desc": "Удваивает дальность атаки материнского корабля.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-ultragravity",
-  "wiki": "https://9kingswiki.org/decrees/#:~:text=Ultragravity"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Ultragravity",
+  "enDesc": "Doubles the attack range of your Mothership."
  },
  "Venom": {
   "name": "Venom",
   "ru": "Яд",
-  "desc": "Every poison effect is now applied twice.",
+  "desc": "Все эффекты яда накладываются дважды.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-venom",
-  "wiki": "https://9kingswiki.org/decrees/#:~:text=Venom"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=Venom",
+  "enDesc": "Every poison effect is now applied twice."
  },
  "War Horns": {
   "name": "War Horns",
   "ru": "Боевые рога",
-  "desc": "Summons are +50% stronger.",
+  "desc": "Призванные существа становятся на 50% сильнее.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-war-horns",
-  "wiki": "https://9kingswiki.org/decrees/#:~:text=War%20Horns"
+  "wiki": "https://9kingswiki.org/decrees/#:~:text=War%20Horns",
+  "enDesc": "Summons are +50% stronger."
  },
  "Witchcraft": {
   "name": "Witchcraft",
   "ru": "Колдовство",
-  "desc": "Each enchantment you place on a unit generates +3 extra stacks.",
+  "desc": "Каждое зачарование, которое вы накладываете на бойца, даёт 3 дополнительных заряда.",
   "source": "https://loadoutgg.com/9-kings/skills/#policy-witchcraft",
-  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Witchcraft"
+  "wiki": "https://wiki.hoodedhorse.com/9_Kings/Decrees#:~:text=Witchcraft",
+  "enDesc": "Each enchantment you place on a unit generates +3 extra stacks."
  },
  "Innovator": {
   "name": "Innovator",
   "ru": "Новатор",
-  "desc": "Start with +1 Concabulator card in hand.",
+  "desc": "В начале игры вы получаете в руку одну дополнительную карту Concabulator.",
   "source": "https://loadoutgg.com/9-kings/skills/#perk-innovator",
-  "wiki": "https://9kingswiki.org/perks/#:~:text=Innovator"
+  "wiki": "https://9kingswiki.org/perks/#:~:text=Innovator",
+  "enDesc": "Start with +1 Concabulator card in hand."
  },
  "Leftist": {
   "name": "Leftist",
   "ru": "Левый",
-  "desc": "The perk to its left is applied +1 time.",
+  "desc": "Перк слева срабатывает ещё раз.",
   "source": "https://loadoutgg.com/9-kings/skills/#perk-leftist",
-  "wiki": "https://9kingswiki.org/perks/#:~:text=Leftist"
+  "wiki": "https://9kingswiki.org/perks/#:~:text=Leftist",
+  "enDesc": "The perk to its left is applied +1 time."
  },
  "Lunatic": {
   "name": "Lunatic",
   "ru": "Безумец",
-  "desc": "If this is your only perk, you start at war against the Jack of Rainbows.",
+  "desc": "Если это ваш единственный перк, вы начинаете войну против Радужного валета.",
   "source": "https://loadoutgg.com/9-kings/skills/#perk-lunatic",
-  "wiki": "https://9kingswiki.org/perks/#:~:text=Lunatic"
+  "wiki": "https://9kingswiki.org/perks/#:~:text=Lunatic",
+  "enDesc": "If this is your only perk, you start at war against the Jack of Rainbows."
  },
  "Nationalist": {
   "name": "Nationalist",
   "ru": "Националист",
-  "desc": "All adjacent king perks are applied +1 time.",
+  "desc": "Все соседние королевские перки срабатывают ещё раз.",
   "source": "https://loadoutgg.com/9-kings/skills/#perk-nationalist",
-  "wiki": "https://9kingswiki.org/perks/#:~:text=Nationalist"
+  "wiki": "https://9kingswiki.org/perks/#:~:text=Nationalist",
+  "enDesc": "All adjacent king perks are applied +1 time."
  },
  "Oligarch": {
   "name": "Oligarch",
   "ru": "Олигарх",
-  "desc": "Start with +1 Vault card in your hand.",
+  "desc": "В начале игры вы получаете в руку дополнительную карту хранилища.",
   "source": "https://loadoutgg.com/9-kings/skills/#perk-oligarch",
-  "wiki": "https://9kingswiki.org/perks/#:~:text=Oligarch"
+  "wiki": "https://9kingswiki.org/perks/#:~:text=Oligarch",
+  "enDesc": "Start with +1 Vault card in your hand."
  },
  "Opportunist": {
   "name": "Opportunist",
   "ru": "Оппортунист",
-  "desc": "Gives you +1 gold for each level up.",
+  "desc": "Даёт 1 монету при каждом повышении уровня.",
   "source": "https://loadoutgg.com/9-kings/skills/#perk-opportunist",
-  "wiki": "https://9kingswiki.org/perks/#:~:text=Opportunist"
+  "wiki": "https://9kingswiki.org/perks/#:~:text=Opportunist",
+  "enDesc": "Gives you +1 gold for each level up."
  },
  "Planner": {
   "name": "Planner",
   "ru": "Планировщик",
-  "desc": "Losing a life gives you +50 gold.",
+  "desc": "Потеря жизни приносит 50 монет.",
   "source": "https://loadoutgg.com/9-kings/skills/#perk-planner",
-  "wiki": "https://9kingswiki.org/perks/#:~:text=Planner"
+  "wiki": "https://9kingswiki.org/perks/#:~:text=Planner",
+  "enDesc": "Losing a life gives you +50 gold."
  },
  "Tycoon": {
   "name": "Tycoon",
   "ru": "Магнат",
-  "desc": "Mercenaries cost -1 gold.",
-  "wiki": "https://9kings.wiki.gg/wiki/Perks#:~:text=Tycoon"
+  "desc": "Наёмники стоят на 1 монету дешевле.",
+  "wiki": "https://9kings.wiki.gg/wiki/Perks#:~:text=Tycoon",
+  "enDesc": "Mercenaries cost -1 gold."
  },
  "Verticalist": {
   "name": "Verticalist",
   "ru": "Вертикалист",
-  "desc": "Vertically adjacent perks are applied +1 time.",
+  "desc": "Соседние по вертикали перки срабатывают ещё раз.",
   "source": "https://loadoutgg.com/9-kings/skills/#perk-verticalist",
-  "wiki": "https://9kingswiki.org/perks/#:~:text=Verticalist"
+  "wiki": "https://9kingswiki.org/perks/#:~:text=Verticalist",
+  "enDesc": "Vertically adjacent perks are applied +1 time."
  },
  "Wise": {
   "name": "Wise",
   "ru": "Мудрец",
-  "desc": "Grants +0.1% to all stats for all plots per year played.",
+  "desc": "Каждый прожитый год добавляет 0,1% ко всем характеристикам всех участков.",
   "source": "https://9kingsgame.wiki/perks/#:~:text=Wise",
-  "wiki": "https://9kingswiki.org/perks/#:~:text=Wise"
+  "wiki": "https://9kingswiki.org/perks/#:~:text=Wise",
+  "enDesc": "Grants +0.1% to all stats for all plots per year played."
  },
  "Nothing": {
   "name": "King of Nothing",
   "ru": "Небытие",
   "wiki": "https://9kingswiki.org/kings/king-of-nothing/",
-  "desc": "Beginner deck with a balanced gameplay with steady progression.\nУсловие открытия — Available from the start\nСтартовая колода — Castle, Soldier, Paladin, Archer, Farm, Blacksmith, Scout Tower, Wildcard, Steel Coat.",
-  "source": "https://loadoutgg.com/9-kings/characters/king-of-nothing/"
+  "desc": "Сбалансированная колода для начинающих с постепенным развитием.\nУсловие открытия — Доступен сразу.\nСтартовая колода — Замок, Солдат, Паладин, Лучник, Ферма, Кузница, Дозорная башня, Джокер, Стальная броня.",
+  "source": "https://loadoutgg.com/9-kings/characters/king-of-nothing/",
+  "enDesc": "Beginner deck with a balanced gameplay with steady progression.\nUnlock — Available from the start\nStarting deck — Castle, Soldier, Paladin, Archer, Farm, Blacksmith, Scout Tower, Wildcard, Steel Coat."
  },
  "Greed": {
   "name": "King of Greed",
   "ru": "Алчность",
   "wiki": "https://9kingswiki.org/kings/king-of-greed/",
-  "desc": "Getting gold at all costs is the main playstyle for this king.\nУсловие открытия — Spend 999 gold\nСтартовая колода — Palace, Thief, Mercenary, Vault, Beacon, Dispenser, Mortgage, Over-invest, Midas Touch.",
-  "source": "https://loadoutgg.com/9-kings/characters/king-of-greed/"
+  "desc": "Главная цель короля — добывать золото любой ценой.\nУсловие открытия — Потратить 999 монет.\nСтартовая колода — Дворец, Вор, Наёмник, Хранилище, Маяк, Скорострельная башня, Ипотека, Сверхинвестиция, Прикосновение Мидаса.",
+  "source": "https://loadoutgg.com/9-kings/characters/king-of-greed/",
+  "enDesc": "Getting gold at all costs is the main playstyle for this king.\nUnlock — Spend 999 gold\nStarting deck — Palace, Thief, Mercenary, Vault, Beacon, Dispenser, Mortgage, Over-invest, Midas Touch."
  },
  "Blood": {
   "name": "King of Blood",
   "ru": "Кровь",
   "wiki": "https://9kingswiki.org/kings/king-of-blood/",
-  "desc": "Focuses on sacrifices and large armies of expendable units.\nУсловие открытия — Kill 9999 enemy units in battle\nСтартовая колода — Pagoda, Bomber, Imp, Mangler, Cemetery, Demon Altar, Sacrifice, Oblation, Carnage.",
-  "source": "https://loadoutgg.com/9-kings/characters/king-of-blood/"
+  "desc": "Делает ставку на жертвы и многочисленные армии расходных бойцов.\nУсловие открытия — Убить 9 999 врагов в бою.\nСтартовая колода — Пагода, Подрывник, Бес, Дробилка, Кладбище, Алтарь демонов, Жертвоприношение, Подношение, Бойня.",
+  "source": "https://loadoutgg.com/9-kings/characters/king-of-blood/",
+  "enDesc": "Focuses on sacrifices and large armies of expendable units.\nUnlock — Kill 9999 enemy units in battle\nStarting deck — Pagoda, Bomber, Imp, Mangler, Cemetery, Demon Altar, Sacrifice, Oblation, Carnage."
  },
  "Spells": {
   "name": "King of Spells",
   "ru": "Заклинания",
   "wiki": "https://9kingswiki.org/kings/king-of-spells/",
-  "desc": "Focused on enchantments, perfect for creating small armies of super soldiers.\nУсловие открытия — Use 9 spells\nСтартовая колода — Citadel, Wizard, Warlock, Shaman, Library, Spire, Offering, Static, Combustion.",
-  "source": "https://loadoutgg.com/9-kings/characters/king-of-spells/"
+  "desc": "Использует зачарования, чтобы собрать небольшую армию сверхсильных бойцов.\nУсловие открытия — Применить 9 заклинаний.\nСтартовая колода — Цитадель, Волшебник, Чернокнижник, Шаман, Библиотека, Шпиль, Дар, Статика, Воспламенение.",
+  "source": "https://loadoutgg.com/9-kings/characters/king-of-spells/",
+  "enDesc": "Focused on enchantments, perfect for creating small armies of super soldiers.\nUnlock — Use 9 spells\nStarting deck — Citadel, Wizard, Warlock, Shaman, Library, Spire, Offering, Static, Combustion."
  },
  "Nature": {
   "name": "King of Nature",
   "ru": "Природа",
   "wiki": "https://9kingswiki.org/kings/king-of-nature/",
-  "desc": "Support focused, it excels on making otherdecks more powerful.\nУсловие открытия — Train 999 units\nСтартовая колода — Treant, Elf, Boar, Forest, Mycelium, Orchard, Clone, Procreate, Poison Vial.",
-  "source": "https://loadoutgg.com/9-kings/characters/king-of-nature/"
+  "desc": "Поддерживает и усиливает другие колоды.\nУсловие открытия — Обучить 999 бойцов.\nСтартовая колода — Энт, Эльф, Кабан, Лес, Грибница, Фруктовый сад, Клонирование, Размножение, Склянка яда.",
+  "source": "https://loadoutgg.com/9-kings/characters/king-of-nature/",
+  "enDesc": "Support focused, it excels on making other decks more powerful.\nUnlock — Train 999 units\nStarting deck — Treant, Elf, Boar, Forest, Mycelium, Orchard, Clone, Procreate, Poison Vial."
  },
  "Progress": {
   "name": "King of Progress",
   "ru": "Прогресс",
   "wiki": "https://9kingswiki.org/kings/king-of-progress/",
-  "desc": "High-tech, with builds focused levels andlong-term synergies.\nУсловие открытия — Level up 299 plots\nСтартовая колода — Mothership, Executioner, Defender, Lab Rat, Concabulator, Converter, Overhaul, Reinforce, Recycler.",
-  "source": "https://loadoutgg.com/9-kings/characters/king-of-progress/"
+  "desc": "Технологичная колода с упором на повышение уровней и долгосрочные комбинации.\nУсловие открытия — Повысить уровень 299 участков.\nСтартовая колода — Материнский корабль, Палач, Защитник, Лабораторная крыса, Конкабулятор, Преобразователь, Капремонт, Укрепление, Переработчик.",
+  "source": "https://loadoutgg.com/9-kings/characters/king-of-progress/",
+  "enDesc": "High-tech, with builds focused on levels and long-term synergies.\nUnlock — Level up 299 plots\nStarting deck — Mothership, Executioner, Defender, Lab Rat, Concabulator, Converter, Overhaul, Reinforce, Recycler."
  },
  "Stone": {
   "name": "King of Stone",
   "ru": "Камень",
   "wiki": "https://9kingswiki.org/kings/king-of-stone/",
-  "desc": "Towers and walls are his focus, with troops that stall the enemies.\nУсловие открытия — Build 99 buildings\nСтартовая колода — Stronghold, Ballista, Trapper, Wallmaker, Trebuchet, Flametower, Cauldron, Quarry, Earthworks.",
-  "source": "https://loadoutgg.com/9-kings/characters/king-of-stone/"
+  "desc": "Строит башни и стены, пока войска задерживают противника.\nУсловие открытия — Возвести 99 построек.\nСтартовая колода — Крепость, Баллиста, Ловчий, Строитель стен, Требушет, Огненная башня, Котёл, Каменоломня, Земляные работы.",
+  "source": "https://loadoutgg.com/9-kings/characters/king-of-stone/",
+  "enDesc": "Towers and walls are his focus, with troops that stall the enemies.\nUnlock — Build 99 buildings\nStarting deck — Stronghold, Ballista, Trapper, Wallmaker, Trebuchet, Flametower, Cauldron, Quarry, Earthworks."
  },
  "Time": {
   "name": "King of Time",
   "ru": "Время",
   "wiki": "https://9kingswiki.org/kings/king-of-time/",
-  "desc": "\nУсловие открытия — Play for 999 years\nСтартовая колода — Bastion, Warper, Orbiter, Portal, Hourglass, Amplifier, Rewind, Regression, Adrenaline.",
-  "source": "https://loadoutgg.com/9-kings/characters/king-of-time/"
+  "desc": "Условие открытия — Сыграть 999 лет.\nСтартовая колода — Бастион, Искривитель, Орбитер, Портал, Песочные часы, Усилитель, Перемотка, Регрессия, Адреналин.",
+  "source": "https://loadoutgg.com/9-kings/characters/king-of-time/",
+  "enDesc": "Unlock — Play for 999 years\nStarting deck — Bastion, Warper, Orbiter, Portal, Hourglass, Amplifier, Rewind, Regression, Adrenaline."
  },
  "Nomads": {
   "name": "King of Nomads",
   "ru": "Кочевники",
   "wiki": "https://9kingswiki.org/kings/king-of-nomads/",
-  "desc": "A king without a castle. Its deck relies heavily on unusual troops.\nУсловие открытия — Use 99 troop cards\nСтартовая колода — Warlord, Mob, Raptor, Dragon Den, Camp, Migration, Swords, Shields, Frost.",
-  "source": "https://loadoutgg.com/9-kings/characters/king-of-nomads/"
+  "desc": "У короля нет замка. Колода строится вокруг необычных отрядов.\nУсловие открытия — Использовать 99 карт отрядов.\nСтартовая колода — Военачальник, Толпа, Раптор, Логово дракона, Лагерь, Миграция, Мечи, Щиты, Мороз.",
+  "source": "https://loadoutgg.com/9-kings/characters/king-of-nomads/",
+  "enDesc": "A king without a castle. Its deck relies heavily on unusual troops.\nUnlock — Use 99 troop cards\nStarting deck — Warlord, Mob, Raptor, Dragon Den, Camp, Migration, Swords, Shields, Frost."
  },
  "Joker": {
   "name": "Joker",
   "ru": "Джокер",
   "wiki": "https://9kingswiki.org/kings/#:~:text=Joker",
-  "desc": "Условие открытия — Unlock all other kings\nИгрок сам составляет колоду из девяти карт.",
-  "source": "https://loadoutgg.com/9-kings/characters/joker/"
+  "desc": "Игрок сам составляет колоду из девяти карт.\nУсловие открытия — Открыть всех остальных королей.",
+  "source": "https://loadoutgg.com/9-kings/characters/joker/",
+  "enDesc": "Unlock — Unlock all other kings\nBuild your own nine-card deck."
  },
  "ach:1": {
   "name": "His Winningness",
   "ru": "Выиграть партию",
-  "desc": "Win one game.",
+  "desc": "Выиграть партию.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=His%20Winningness",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Win one game."
  },
  "ach:2": {
   "name": "True Royalty",
   "ru": "Победить на сложности «Король»",
-  "desc": "Beat the game on King difficulty.",
+  "desc": "Победить на сложности «Король».",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=True%20Royalty",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Beat the game on King difficulty."
  },
  "ach:3": {
   "name": "Cheapskate",
   "ru": "Накопить 999 золота за партию",
-  "desc": "Save 999+ gold in a single run.",
+  "desc": "Накопить 999 золота за партию.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Cheapskate",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Save 999+ gold in a single run."
  },
  "ach:4": {
   "name": "King of the Hill",
   "ru": "Прокачать базу до 9-го уровня",
-  "desc": "Get your base to level 9.",
+  "desc": "Прокачать базу до 9-го уровня.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=King%20of%20the%20Hill",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Get your base to level 9."
  },
  "ach:5": {
   "name": "Tower Defense",
   "ru": "Победить без отрядов",
-  "desc": "Win a run without using troops.",
+  "desc": "Победить без отрядов.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Tower%20Defense",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Win a run without using troops."
  },
  "ach:6": {
   "name": "Like Sardines",
   "ru": "Собрать 99 бойцов на одном участке",
-  "desc": "Get 99 units in a plot.",
+  "desc": "Собрать 99 бойцов на одном участке.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Like%20Sardines",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Get 99 units in a plot."
  },
  "ach:7": {
   "name": "Sir Spends-a-Lot",
   "ru": "Купить 9 карт за партию",
-  "desc": "Buy 9 cards in a single run.",
+  "desc": "Купить 9 карт за партию.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Sir%20Spends-a-Lot",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Buy 9 cards in a single run."
  },
  "ach:8": {
   "name": "So You Think You Can Speedrun",
   "ru": "Победить быстрее чем за 9 минут",
-  "desc": "Beat the game in under 9 minutes.",
+  "desc": "Победить быстрее чем за 9 минут.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=So%20You%20Think%20You%20Can%20Speedrun",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Beat the game in under 9 minutes."
  },
  "ach:9": {
   "name": "Beefed Up",
   "ru": "Нанести с одного участка от 999 999 урона",
-  "desc": "Have one plot deal 999999+ damage.",
+  "desc": "Нанести с одного участка от 999 999 урона.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Beefed%20Up",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have one plot deal 999999+ damage."
  },
  "ach:10": {
   "name": "Crossboar",
   "ru": "Посадить баллисту верхом на кабана",
-  "desc": "Have a Ballista mount a Boar.",
+  "desc": "Посадить баллисту верхом на кабана.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Crossboar",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have a Ballista mount a Boar."
  },
  "ach:11": {
   "name": "Alibaba",
   "ru": "Собрать 40 воров на участке",
-  "desc": "Get 40 Thieves in a single plot.",
+  "desc": "Собрать 40 воров на участке.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Alibaba",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Get 40 Thieves in a single plot."
  },
  "ach:12": {
   "name": "Die Hard",
   "ru": "Дожить до 99-го года",
-  "desc": "Survive until year 99.",
+  "desc": "Дожить до 99-го года.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Die%20Hard",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Survive until year 99."
  },
  "ach:13": {
   "name": "Ratticus the First",
   "ru": "Прокачать Lab Rat до 99-го уровня",
-  "desc": "Get a Lab Rat to level 99.",
+  "desc": "Прокачать Lab Rat до 99-го уровня.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Ratticus%20the%20First",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Get a Lab Rat to level 99."
  },
  "ach:14": {
   "name": "Decked up",
   "ru": "Собрать 9 карт в руке",
-  "desc": "Have 9 cards in your hand.",
+  "desc": "Собрать 9 карт в руке.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Decked%20up",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have 9 cards in your hand."
  },
  "ach:15": {
   "name": "King of Recycling",
   "ru": "Сбросить 9 карт в яму за партию",
-  "desc": "Throw 9 cards into the pit in a single run.",
+  "desc": "Сбросить 9 карт в яму за партию.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=King%20of%20Recycling",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Throw 9 cards into the pit in a single run."
  },
  "ach:16": {
   "name": "Esoteric",
   "ru": "Наложить 9 зачарований на один отряд",
-  "desc": "Have one troop with 9 enchantments.",
+  "desc": "Наложить 9 зачарований на один отряд.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Esoteric",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have one troop with 9 enchantments."
  },
  "ach:17": {
   "name": "Wonderwall",
   "ru": "Поставить 9 Wallmaker",
-  "desc": "Have 9 Wallmakers in your kingdom.",
+  "desc": "Поставить 9 Wallmaker.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Wonderwall",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have 9 Wallmakers in your kingdom."
  },
  "ach:18": {
   "name": "Just One More",
   "ru": "Обновить выбор 9 раз на одном экране",
-  "desc": "Re-roll 9 times in a single screen.",
+  "desc": "Обновить выбор 9 раз на одном экране.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Just%20One%20More",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Re-roll 9 times in a single screen."
  },
  "ach:19": {
   "name": "Kings Without Borders",
   "ru": "Открыть все участки за партию",
-  "desc": "Unlock every plot in a run.",
+  "desc": "Открыть все участки за партию.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Kings%20Without%20Borders",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Unlock every plot in a run."
  },
  "ach:20": {
   "name": "Edgelord",
   "ru": "Вынести базу на самую передовую",
-  "desc": "Put your base in the front FRONT line.",
+  "desc": "Вынести базу на самую передовую.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Edgelord",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Put your base in the front FRONT line."
  },
  "ach:21": {
   "name": "One Dollar Short",
   "ru": "Встретить торговца с 29 золотыми",
-  "desc": "Get to a Merchant encounter with 29 gold.",
+  "desc": "Встретить торговца с 29 золотыми.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=One%20Dollar%20Short",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Get to a Merchant encounter with 29 gold."
  },
  "ach:22": {
   "name": "Meatgrinder",
   "ru": "Полностью уничтожить участок войск с помощью Mangler",
-  "desc": "Have a Mangler destroy a troop plot entirely.",
+  "desc": "Полностью уничтожить участок войск с помощью Mangler.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Meatgrinder",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have a Mangler destroy a troop plot entirely."
  },
  "ach:23": {
   "name": "Piece of Cake",
   "ru": "Выиграть финальную битву быстрее чем за 5 секунд",
-  "desc": "Win the final battle in less than 5 seconds.",
+  "desc": "Выиграть финальную битву быстрее чем за 5 секунд.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Piece%20of%20Cake",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Win the final battle in less than 5 seconds."
  },
  "ach:24": {
   "name": "Suicide Squad",
   "ru": "Собрать 99 подрывников на участке",
-  "desc": "Have 99 Bombers in a single plot.",
+  "desc": "Собрать 99 подрывников на участке.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Suicide%20Squad",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have 99 Bombers in a single plot."
  },
  "ach:25": {
   "name": "King of Nothing Left to Do",
   "ru": "Достичь максимального уровня на всех участках",
-  "desc": "Max level all plots in a run.",
+  "desc": "Достичь максимального уровня на всех участках.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=King%20of%20Nothing%20Left%20to%20Do",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Max level all plots in a run."
  },
  "ach:26": {
   "name": "Toxic Relationship",
   "ru": "Объявить войну и заключить мир с одним королём за партию",
-  "desc": "Declare war and peace with the same king in a run.",
+  "desc": "Объявить войну и заключить мир с одним королём за партию.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Toxic%20Relationship",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Declare war and peace with the same king in a run."
  },
  "ach:27": {
   "name": "Crownmaxxing",
   "ru": "Довести короля до 9-го уровня",
-  "desc": "Get a king to level 9.",
+  "desc": "Довести короля до 9-го уровня.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Crownmaxxing",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Get a king to level 9."
  },
  "ach:28": {
   "name": "Flush... Kinda",
   "ru": "Держать в руке 5 карт одного короля",
-  "desc": "Have 5 cards of the same king in your hand.",
+  "desc": "Держать в руке 5 карт одного короля.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Flush...%20Kinda",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have 5 cards of the same king in your hand."
  },
  "ach:29": {
   "name": "Double Double Double Dragon",
   "ru": "Построить 9 Dragon Den",
-  "desc": "Have 9 Dragon's Dens in your kingdom.",
+  "desc": "Построить 9 Dragon Den.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Double%20Double%20Double%20Dragon",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have 9 Dragon's Dens in your kingdom."
  },
  "ach:30": {
   "name": "Mass Migration",
   "ru": "Применить Migration 9 раз за партию",
-  "desc": "Use Migration 9 times in a run.",
+  "desc": "Применить Migration 9 раз за партию.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Mass%20Migration",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Use Migration 9 times in a run."
  },
  "ach:31": {
   "name": "Mountception",
   "ru": "Посадить кабана на раптора",
-  "desc": "Have a Boar ride a Raptor.",
+  "desc": "Посадить кабана на раптора.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Mountception",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have a Boar ride a Raptor."
  },
  "ach:32": {
   "name": "Timerelapse",
   "ru": "Трижды вернуться в прошлое за партию",
-  "desc": "Travel back in time 3 times in a run.",
+  "desc": "Трижды вернуться в прошлое за партию.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Timerelapse",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Travel back in time 3 times in a run."
  },
  "ach:33": {
   "name": "Nobel Prize",
   "ru": "Быть в мире со всеми королями одновременно",
-  "desc": "Be at peace with all enemy kings simutaneously.",
+  "desc": "Быть в мире со всеми королями одновременно.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Nobel%20Prize",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Be at peace with all enemy kings simutaneously."
  },
  "ach:34": {
   "name": "The Enemy Of My Enemy Is My Enemy",
   "ru": "Воевать со всеми королями одновременно",
-  "desc": "Be at war against all kings simultaneously.",
+  "desc": "Воевать со всеми королями одновременно.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=The%20Enemy%20Of%20My%20Enemy%20Is%20My%20Enemy",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Be at war against all kings simultaneously."
  },
  "ach:35": {
   "name": "King of Kings",
   "ru": "Пройти сложность «Король» за каждого короля",
-  "desc": "Beat king difficulty with all kings.",
+  "desc": "Пройти сложность «Король» за каждого короля.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=King%20of%20Kings",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Beat king difficulty with all kings."
  },
  "ach:36": {
   "name": "Your Grindness",
   "ru": "Прокачать всех 9 королей до 9-го уровня",
-  "desc": "Get all the 9 kings to level 9.",
+  "desc": "Прокачать всех 9 королей до 9-го уровня.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Your%20Grindness",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Get all the 9 kings to level 9."
  },
  "ach:37": {
   "name": "Agnostic",
   "ru": "Дать одному бойцу 9 разных зачарований",
-  "desc": "Have one unit with 9 different Enchantments.",
+  "desc": "Дать одному бойцу 9 разных зачарований.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Agnostic",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have one unit with 9 different Enchantments."
  },
  "ach:38": {
   "name": "Wall Street",
   "ru": "Занять все открытые участки кроме базы хранилищами Vault",
-  "desc": "Have Vaults on all your unlocked plots except for your base.",
+  "desc": "Занять все открытые участки кроме базы хранилищами Vault.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Wall%20Street",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have Vaults on all your unlocked plots except for your base."
  },
  "ach:39": {
   "name": "Suburban King",
   "ru": "Разместить 9 копий одной карты на 9 участках",
-  "desc": "Place 9 copies of the exact same card on 9 different plots.",
+  "desc": "Разместить 9 копий одной карты на 9 участках.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Suburban%20King",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Place 9 copies of the exact same card on 9 different plots."
  },
  "ach:40": {
   "name": "For Scraps",
   "ru": "Применить Earthworks к Broken Cabulator",
-  "desc": "Earthwork a Broken Cabulator.",
+  "desc": "Применить Earthworks к Broken Cabulator.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=For%20Scraps",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Earthwork a Broken Cabulator."
  },
  "ach:41": {
   "name": "Meh, Whatever",
   "ru": "На 33-м году выбросить все карты в яму",
-  "desc": "Throw all your cards into the pit in year 33.",
+  "desc": "На 33-м году выбросить все карты в яму.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Meh%2C%20Whatever",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Throw all your cards into the pit in year 33."
  },
  "ach:42": {
   "name": "Babel",
   "ru": "Собрать на поле по карте от каждого короля",
-  "desc": "Have one card of each king on your kingdom.",
+  "desc": "Собрать на поле по карте от каждого короля.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Babel",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have one card of each king on your kingdom."
  },
  "ach:43": {
   "name": "Boared to Death",
   "ru": "Довести здоровье кабана выше 99 999",
-  "desc": "Have a Boar with over 99999 HP.",
+  "desc": "Довести здоровье кабана выше 99 999.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Boared%20to%20Death",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have a Boar with over 99999 HP."
  },
  "ach:44": {
   "name": "Self-Sufficient",
   "ru": "Победить на сложности «Король» без перков",
-  "desc": "Win a run on King difficulty with no perks.",
+  "desc": "Победить на сложности «Король» без перков.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Self-Sufficient",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Win a run on King difficulty with no perks."
  },
  "ach:45": {
   "name": "Spoiled:",
   "ru": "Заплатить от 999 золота за одно обновление выбора",
-  "desc": "Pay 999+ gold for one re-roll.",
+  "desc": "Заплатить от 999 золота за одно обновление выбора.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Spoiled%20Brat",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Pay 999+ gold for one re-roll."
  },
  "ach:46": {
   "name": "The Spire Slays",
   "ru": "Построить 9 Spire",
-  "desc": "Have 9 Spires in your kingdom",
+  "desc": "Построить 9 Spire.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=The%20Spire%20Slays",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have 9 Spires in your kingdom"
  },
  "ach:47": {
   "name": "Stardew Kingdom",
   "ru": "Окружить отряд четырьмя фермами",
-  "desc": "Have 4 farms around one troop.",
+  "desc": "Окружить отряд четырьмя фермами.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Stardew%20Kingdom",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have 4 farms around one troop."
  },
  "ach:48": {
   "name": "Global Warmer",
   "ru": "Уничтожить 9 лесов за партию",
-  "desc": "Destroy 9 Forests in a single run. *Protect your local forest in real life.",
+  "desc": "Уничтожить 9 лесов за партию.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Global%20Warmer",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Destroy 9 Forests in a single run. *Protect your local forest in real life."
  },
  "ach:49": {
   "name": "Cold, Cold Heart",
   "ru": "Наложить на бойца 9 зарядов Frost",
-  "desc": "Have a unit with 9 stacks of Frost.",
+  "desc": "Наложить на бойца 9 зарядов Frost.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Cold%2C%20Cold%20Heart",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have a unit with 9 stacks of Frost."
  },
  "ach:50": {
   "name": "Flash Mob",
   "ru": "Собрать 999 бойцов Mob на участке",
-  "desc": "Have 999 mob troops on a single plot.",
+  "desc": "Собрать 999 бойцов Mob на участке.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Flash%20Mob",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have 999 mob troops on a single plot."
  },
  "ach:51": {
   "name": "Adventurer",
   "ru": "Пройти одно задание в Quest Mode",
-  "desc": "Complete a quest on Quest Mode.",
+  "desc": "Пройти одно задание в Quest Mode.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Adventurer",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Complete a quest on Quest Mode."
  },
  "ach:52": {
   "name": "Bounty Hunter",
   "ru": "Пройти 9 заданий в Quest Mode",
-  "desc": "Complete 9 quests on Quest Mode.",
+  "desc": "Пройти 9 заданий в Quest Mode.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Bounty%20Hunter",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Complete 9 quests on Quest Mode."
  },
  "ach:53": {
   "name": "Voyager",
   "ru": "Открыть все 9 регионов в Quest Mode",
-  "desc": "Discover all 9 regions on Quest Mode.",
+  "desc": "Открыть все 9 регионов в Quest Mode.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Voyager",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Discover all 9 regions on Quest Mode."
  },
  "ach:54": {
   "name": "Time Bender",
   "ru": "Переместиться в отрицательный год",
-  "desc": "Travel to a negative year.",
+  "desc": "Переместиться в отрицательный год.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Time%20Bender",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Travel to a negative year."
  },
  "ach:55": {
   "name": "Collector",
   "ru": "Заполнить руку до предела",
-  "desc": "Have the maximum number of cards in your hand.",
+  "desc": "Заполнить руку до предела.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Collector",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have the maximum number of cards in your hand."
  },
  "ach:56": {
   "name": "Now What",
   "ru": "Свести бой к патовой ситуации",
-  "desc": "Get to a stalemate.",
+  "desc": "Свести бой к патовой ситуации.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Now%20What",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Get to a stalemate."
  },
  "ach:57": {
   "name": "The Conqueror",
   "ru": "Пройти все 81 задание на любой сложности",
-  "desc": "Beat all 81 quests in Quest Mode in any difficulty.",
+  "desc": "Пройти все 81 задание на любой сложности.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=The%20Conqueror",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Beat all 81 quests in Quest Mode in any difficulty."
  },
  "ach:58": {
   "name": "United We Lag",
   "ru": "Собрать армию от 9 999 бойцов",
-  "desc": "Have an army of 9999+ units.",
+  "desc": "Собрать армию от 9 999 бойцов.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=United%20We%20Lag",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have an army of 9999+ units."
  },
  "ach:59": {
   "name": "By a Whisker",
   "ru": "Выиграть бой после прорыва врага на свои участки",
-  "desc": "Win a battle when the enemy has already entered your plots.",
+  "desc": "Выиграть бой после прорыва врага на свои участки.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=By%20a%20Whisker",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Win a battle when the enemy has already entered your plots."
  },
  "ach:60": {
   "name": "Master of Nine",
   "ru": "Победить каждым из 9 королей",
-  "desc": "Win a run with each of the 9 Kings.",
+  "desc": "Победить каждым из 9 королей.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Master%20of%20Nine",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Win a run with each of the 9 Kings."
  },
  "ach:61": {
   "name": "It's a Trap",
   "ru": "Разместить 99 ловушек на поле",
-  "desc": "Have 99 traps on the field.",
+  "desc": "Разместить 99 ловушек на поле.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=It's%20a%20Trap",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have 99 traps on the field."
  },
  "ach:62": {
   "name": "Smurf",
   "ru": "Сыграть на сложности «Крестьянин» королём 9-го уровня или выше",
-  "desc": "Play on Peasant difficulty with a king on level 9+.",
+  "desc": "Сыграть на сложности «Крестьянин» королём 9-го уровня или выше.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Smurf",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Play on Peasant difficulty with a king on level 9+."
  },
  "ach:63": {
   "name": "This Game Sucks",
   "ru": "Потерять три жизни подряд",
-  "desc": "Lose three lives in a row.",
+  "desc": "Потерять три жизни подряд.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=This%20Game%20Sucks",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Lose three lives in a row."
  },
  "ach:64": {
   "name": "Ragequitter",
   "ru": "Сдаться в одном бою",
-  "desc": "Forfeit one battle.",
+  "desc": "Сдаться в одном бою.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Ragequitter",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Forfeit one battle."
  },
  "ach:65": {
   "name": "The Fellowship",
   "ru": "Собрать вместе волшебника, эльфа, гнома и солдата",
-  "desc": "Have a Wizard, an Elf, a Dwarf, and a Soldier in your kingdom.",
+  "desc": "Собрать вместе волшебника, эльфа, гнома и солдата.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=The%20Fellowship",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have a Wizard, an Elf, a Dwarf, and a Soldier in your kingdom."
  },
  "ach:66": {
   "name": "Chaotic Good",
   "ru": "Победить Джека Хаоса",
-  "desc": "Beat the Jack of Chaos.",
+  "desc": "Победить Джека Хаоса.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Chaotic%20Good",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Beat the Jack of Chaos."
  },
  "ach:67": {
   "name": "You're So Crazy",
   "ru": "Разыграть 9 карт Хаоса",
-  "desc": "Use 9 Chaos cards.",
+  "desc": "Разыграть 9 карт Хаоса.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=You're%20So%20Crazy",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Use 9 Chaos cards."
  },
  "ach:68": {
   "name": "Balance My A**",
   "ru": "Применить Balance к паладину",
-  "desc": "Use Balance on a Paladin.",
+  "desc": "Применить Balance к паладину.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Balance%20My%20A**",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Use Balance on a Paladin."
  },
  "ach:69": {
   "name": "Gambling Problem",
   "ru": "Активировать 9 Gacha за партию",
-  "desc": "Activate 9 Gachas in a single run.",
+  "desc": "Активировать 9 Gacha за партию.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Gambling%20Problem",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Activate 9 Gachas in a single run."
  },
  "ach:70": {
   "name": "Smells Like Meta",
   "ru": "Применить фолиант к голему",
-  "desc": "Use a Tome on a Golem.",
+  "desc": "Применить фолиант к голему.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Smells%20Like%20Meta",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Use a Tome on a Golem."
  },
  "ach:71": {
   "name": "Sacrilege",
   "ru": "Довести все участки до максимума, чтобы Shrine не сработала",
-  "desc": "Have a Shrine fail because all your plots are maxed out.",
+  "desc": "Довести все участки до максимума, чтобы Shrine не сработала.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Sacrilege",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have a Shrine fail because all your plots are maxed out."
  },
  "ach:72": {
   "name": "Big Guy",
   "ru": "Трижды применить Gigantify к одному отряду за партию",
-  "desc": "Gigantify a single troop 3 times in a run.",
+  "desc": "Трижды применить Gigantify к одному отряду за партию.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Big%20Guy",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Gigantify a single troop 3 times in a run."
  },
  "ach:73": {
   "name": "Bad Move",
   "ru": "Применить Echoform к отряду с наименьшим уроном",
-  "desc": "Echoform the troop with the lowest damage in your kingdom.",
+  "desc": "Применить Echoform к отряду с наименьшим уроном.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Bad%20Move",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Echoform the troop with the lowest damage in your kingdom."
  },
  "ach:74": {
   "name": "The Great Unifier",
   "ru": "Объединить минимум 999 бойцов с помощью Unify",
-  "desc": "Unify 999+ troops.",
+  "desc": "Объединить минимум 999 бойцов с помощью Unify.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=The%20Great%20Unifier",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Unify 999+ troops."
  },
  "ach:75": {
   "name": "Goat Farmer",
   "ru": "Собрать на участке 99 коз",
-  "desc": "Have 99 Goats in a plot.",
+  "desc": "Собрать на участке 99 коз.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Goat%20Farmer",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have 99 Goats in a plot."
  },
  "ach:76": {
   "name": "Death Cheater",
   "ru": "Довести урон обелиска до 9 999 или выше",
-  "desc": "Get an Obelisk to 9999+ damage.",
+  "desc": "Довести урон обелиска до 9 999 или выше.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Death%20Cheater",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Get an Obelisk to 9999+ damage."
  },
  "ach:77": {
   "name": "It's Super Effective",
   "ru": "Повысить уровень 5 участков одним X-Ray",
-  "desc": "Get a single X-Ray to level up 5 plots.",
+  "desc": "Повысить уровень 5 участков одним X-Ray.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=It's%20Super%20Effective",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Get a single X-Ray to level up 5 plots."
  },
  "ach:78": {
   "name": "Infestation",
   "ru": "Занять слизнями минимум 9 участков",
-  "desc": "Get 9+ Slime plots in your kingdom.",
+  "desc": "Занять слизнями минимум 9 участков.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Infestation",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Get 9+ Slime plots in your kingdom."
  },
  "ach:79": {
   "name": "Barren Land",
   "ru": "Снести 3 своих участка",
-  "desc": "Raze 3 plots in your kingdom.",
+  "desc": "Снести 3 своих участка.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Barren%20Land",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Raze 3 plots in your kingdom."
  },
  "ach:80": {
   "name": "Roadrunner",
   "ru": "Повысить скорость отряда до 9,0",
-  "desc": "Get a troop to 9.0 movement speed.",
+  "desc": "Повысить скорость отряда до 9,0.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Roadrunner",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Get a troop to 9.0 movement speed."
  },
  "ach:81": {
   "name": "Welcome to my Crib",
   "ru": "Превысить предел уровня базы на 3",
-  "desc": "Get a base plot +3 levels above its cap.",
+  "desc": "Превысить предел уровня базы на 3.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Welcome%20to%20my%20Crib",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Get a base plot +3 levels above its cap."
  },
  "ach:82": {
   "name": "Shrekmate",
   "ru": "Победить в бою армией из одних огров",
-  "desc": "Win a battle with an army that only has Ogres.",
+  "desc": "Победить в бою армией из одних огров.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Shrekmate",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Win a battle with an army that only has Ogres."
  },
  "ach:83": {
   "name": "All-in",
   "ru": "Применить Randomfy к карте базы",
-  "desc": "Randomfy your base card.",
+  "desc": "Применить Randomfy к карте базы.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=All-in",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Randomfy your base card."
  },
  "ach:84": {
   "name": "Everyone's a Critic",
   "ru": "Довести шанс критического удара на участке до 100%",
-  "desc": "Get a plot to 100% crit chance.",
+  "desc": "Довести шанс критического удара на участке до 100%.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Everyone's%20a%20Critic",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Get a plot to 100% crit chance."
  },
  "ach:85": {
   "name": "Cross-eyed",
   "ru": "Промахнуться 99 раз при стрельбе с базы",
-  "desc": "Miss 99 shots with your base attack.",
+  "desc": "Промахнуться 99 раз при стрельбе с базы.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Cross-eyed",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Miss 99 shots with your base attack."
  },
  "ach:86": {
   "name": "Taylorism",
   "ru": "Запустить эффект одной постройки 9 раз за ход",
-  "desc": "Have a building apply its effect 9 times in a single turn.",
+  "desc": "Запустить эффект одной постройки 9 раз за ход.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Taylorism",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have a building apply its effect 9 times in a single turn."
  },
  "ach:87": {
   "name": "Great Leap",
   "ru": "Повысить уровни участков 9 раз за ход",
-  "desc": "Level up plots 9 times in a single turn.",
+  "desc": "Повысить уровни участков 9 раз за ход.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Great%20Leap",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Level up plots 9 times in a single turn."
  },
  "ach:88": {
   "name": "Brrrrrrrt",
   "ru": "Достичь максимальной скорости атаки башни",
-  "desc": "Have a tower with maxed attack speed.",
+  "desc": "Достичь максимальной скорости атаки башни.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Brrrrrrrt",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have a tower with maxed attack speed."
  },
  "ach:89": {
   "name": "Overkill",
   "ru": "Нанести одним ударом бойца от 99 999 урона",
-  "desc": "Have a unit deal 99999+ damage in a single hit.",
+  "desc": "Нанести одним ударом бойца от 99 999 урона.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Overkill",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have a unit deal 99999+ damage in a single hit."
  },
  "ach:90": {
   "name": "The Devs Rigged My RNG",
   "ru": "Трижды подряд не получить эффект библиотеки",
-  "desc": "Fail a library effect 3 times in a row.",
+  "desc": "Трижды подряд не получить эффект библиотеки.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=The%20Devs%20Rigged%20My%20RNG",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Fail a library effect 3 times in a row."
  },
  "ach:91": {
   "name": "Desperate Measures",
   "ru": "Разыграть 9 фолиантов за ход",
-  "desc": "Play 9 tomes in a single turn.",
+  "desc": "Разыграть 9 фолиантов за ход.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Desperate%20Measures",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Play 9 tomes in a single turn."
  },
  "ach:92": {
   "name": "Plan A, B, and C",
   "ru": "Одновременно отравить, заморозить и оглушить врага",
-  "desc": "Get an enemy unit poisoned, frozen, and stunned at the same time.",
+  "desc": "Одновременно отравить, заморозить и оглушить врага.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Plan%20A%2C%20B%2C%20and%20C",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Get an enemy unit poisoned, frozen, and stunned at the same time."
  },
  "ach:93": {
   "name": "Rake It In",
   "ru": "Получить 999 золота за ход",
-  "desc": "Get 999 gold in a single turn.",
+  "desc": "Получить 999 золота за ход.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Rake%20It%20In",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Get 999 gold in a single turn."
  },
  "ach:94": {
   "name": "Cursed",
   "ru": "Полностью упустить благословение",
-  "desc": "Completely miss a blessing.",
+  "desc": "Полностью упустить благословение.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Cursed",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Completely miss a blessing."
  },
  "ach:95": {
   "name": "Full-service",
   "ru": "Усилить отряд кузницей, библиотекой, маяком и лесом",
-  "desc": "Have a Blacksmith, a Library, a Beacon, and a Forest buffing the same troop plot.",
+  "desc": "Усилить отряд кузницей, библиотекой, маяком и лесом.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Full-service",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have a Blacksmith, a Library, a Beacon, and a Forest buffing the same troop plot."
  },
  "ach:96": {
   "name": "The Last of Us",
   "ru": "Убить босса споровиком из Mycelium",
-  "desc": "Have Mycelium's Sporeling kill a boss.",
+  "desc": "Убить босса споровиком из Mycelium.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=The%20Last%20of%20Us",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have Mycelium's Sporeling kill a boss."
  },
  "ach:97": {
   "name": "Don't You Know That You're Toxic",
   "ru": "Накопить 999 зарядов яда на одном противнике",
-  "desc": "Get 999 stacks of poison on a single enemy.",
+  "desc": "Накопить 999 зарядов яда на одном противнике.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Don't%20You%20Know%20That%20You're%20Toxic",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Get 999 stacks of poison on a single enemy."
  },
  "ach:98": {
   "name": "Chain Chain Chain Reaction",
   "ru": "Запустить цепочку из трёх Concabulator",
-  "desc": "Have a Concabulator trigger another Concabulator and then a third Concabulator.",
+  "desc": "Запустить цепочку из трёх Concabulator.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=Chain%20Chain%20Chain%20Reaction",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Have a Concabulator trigger another Concabulator and then a third Concabulator."
  },
  "ach:99": {
   "name": "One-trick Pony",
   "ru": "Дважды разыграть Rewind за ход",
-  "desc": "Play rewind two times in the same turn.",
+  "desc": "Дважды разыграть Rewind за ход.",
   "wiki": "https://loadoutgg.com/9-kings/guides/achievements/#:~:text=One-trick%20Pony",
   "source": "https://steamcommunity.com/stats/2784470/achievements/",
   "wikiLabel": "Справочник достижений",
-  "sourceLabel": "Steam · весь список"
+  "sourceLabel": "Steam · весь список",
+  "enDesc": "Play rewind two times in the same turn."
  },
  "old:Hunter": {
   "name": "Hunter",
@@ -1955,7 +2204,8 @@ const BOOK = {
   "wiki": "https://9kingswiki.org/perks/#:~:text=Hunter",
   "source": "https://steamcommunity.com/games/2784470/announcements/detail/544487282992742751",
   "warn": "Патч №12 · 4 июля 2025",
-  "sourceLabel": "Правки разработчиков"
+  "sourceLabel": "Правки разработчиков",
+  "enDesc": "Trapper damage increased from 10% to 20%."
  },
  "old:Bellicist": {
   "name": "Bellicist",
@@ -1963,7 +2213,8 @@ const BOOK = {
   "wiki": "https://www.9kings.wiki/guide/9-kings-perks#:~:text=Bellicist",
   "source": "https://steamcommunity.com/games/2784470/announcements/detail/544487282992742751",
   "warn": "Патч №12 · 4 июля 2025",
-  "sourceLabel": "Правки разработчиков"
+  "sourceLabel": "Правки разработчиков",
+  "enDesc": "Troop critical hit chance increased from 5% to 10%."
  },
  "old:Berserk": {
   "name": "Berserk",
@@ -1971,7 +2222,8 @@ const BOOK = {
   "wiki": "https://www.9kings.wiki/guide/9-kings-perks#:~:text=Berserk",
   "source": "https://steamcommunity.com/games/2784470/announcements/detail/544487282992742751",
   "warn": "Патч №12 · 4 июля 2025",
-  "sourceLabel": "Правки разработчиков"
+  "sourceLabel": "Правки разработчиков",
+  "enDesc": "Attack speed of the King of Nothing’s troops increased from 5% to 10%."
  },
  "old:Recruit": {
   "name": "Recruit",
@@ -1979,7 +2231,8 @@ const BOOK = {
   "wiki": "https://9kingswiki.org/perks/#:~:text=Recruit",
   "source": "https://steamcommunity.com/games/2784470/announcements/detail/544487282992742751",
   "warn": "Патч №12 · 4 июля 2025",
-  "sourceLabel": "Правки разработчиков"
+  "sourceLabel": "Правки разработчиков",
+  "enDesc": "All Soldier stats increased from 5% to 10%."
  },
  "old:Sorcerous": {
   "name": "Sorcerous",
@@ -1987,7 +2240,8 @@ const BOOK = {
   "wiki": "https://9kingswiki.org/perks/#:~:text=Sorcerous",
   "source": "https://steamcommunity.com/games/2784470/announcements/detail/544487282992742751",
   "warn": "Патч №12 · 4 июля 2025",
-  "sourceLabel": "Правки разработчиков"
+  "sourceLabel": "Правки разработчиков",
+  "enDesc": "Warlock area of effect increased from 10% to 20%."
  },
  "old:Butcher": {
   "name": "Butcher",
@@ -1995,7 +2249,8 @@ const BOOK = {
   "wiki": "https://9kingswiki.org/perks/#:~:text=Butcher",
   "source": "https://steamcommunity.com/games/2784470/announcements/detail/544487282992742751",
   "warn": "Патч №12 · 4 июля 2025",
-  "sourceLabel": "Правки разработчиков"
+  "sourceLabel": "Правки разработчиков",
+  "enDesc": "Mangler area of effect increased from 10% to 20%."
  },
  "old:Explosive": {
   "name": "Explosive",
@@ -2003,7 +2258,8 @@ const BOOK = {
   "wiki": "https://9kingswiki.org/perks/#:~:text=Explosive",
   "source": "https://steamcommunity.com/games/2784470/announcements/detail/544487282992742751",
   "warn": "Патч №12 · 4 июля 2025",
-  "sourceLabel": "Правки разработчиков"
+  "sourceLabel": "Правки разработчиков",
+  "enDesc": "Bomber area of effect increased from 10% to 20%."
  },
  "old:Goon": {
   "name": "Goon",
@@ -2011,6 +2267,7 @@ const BOOK = {
   "wiki": "https://9kingswiki.org/perks/#:~:text=Goon",
   "source": "https://steamcommunity.com/games/2784470/announcements/detail/544487282992742751",
   "warn": "Патч №12 · 4 июля 2025",
-  "sourceLabel": "Правки разработчиков"
+  "sourceLabel": "Правки разработчиков",
+  "enDesc": "Thief critical damage increased from 10% to 20%."
  }
 };

@@ -4,1639 +4,1912 @@ const BOOK = {
   "name": "Hammer",
   "ru": "Молот",
   "desc": "Сила атаки +25",
-  "wiki": "https://guild-run.wiki/ru/items/hammer/"
+  "wiki": "https://guild-run.wiki/ru/items/hammer/",
+  "enDesc": "Attack +25"
  },
  "item:102": {
   "name": "Gauntlet",
   "ru": "Рукавица",
   "desc": "Скорость атаки +10 · Сила атаки +12",
-  "wiki": "https://guild-run.wiki/ru/items/gauntlet/"
+  "wiki": "https://guild-run.wiki/ru/items/gauntlet/",
+  "enDesc": "Attack Speed +10 · Attack +12"
  },
  "item:103": {
   "name": "Bloodfang",
   "ru": "Кровавый клык",
   "desc": "Сила атаки +12 · Вампиризм +7",
-  "wiki": "https://guild-run.wiki/ru/items/bloodfang/"
+  "wiki": "https://guild-run.wiki/ru/items/bloodfang/",
+  "enDesc": "Attack +12 · Omnivamp +7"
  },
  "item:104": {
   "name": "Tome",
   "ru": "Фолиант",
   "desc": "Магия +25",
-  "wiki": "https://guild-run.wiki/ru/items/tome/"
+  "wiki": "https://guild-run.wiki/ru/items/tome/",
+  "enDesc": "Magic +25"
  },
  "item:105": {
   "name": "Charm",
   "ru": "Талисман",
   "desc": "Восполнение маны +2 · Магия +12",
-  "wiki": "https://guild-run.wiki/ru/items/charm/"
+  "wiki": "https://guild-run.wiki/ru/items/charm/",
+  "enDesc": "Mana Regen +2 · Magic +12"
  },
  "item:106": {
   "name": "Runestone",
   "ru": "Рунный камень",
   "desc": "Стартовая мана +12 · Магия +12",
-  "wiki": "https://guild-run.wiki/ru/items/runestone/"
+  "wiki": "https://guild-run.wiki/ru/items/runestone/",
+  "enDesc": "Starting Mana +12 · Magic +12"
  },
  "item:107": {
   "name": "Flask",
   "ru": "Колба",
   "desc": "Восполнение маны +4",
-  "wiki": "https://guild-run.wiki/ru/items/flask/"
+  "wiki": "https://guild-run.wiki/ru/items/flask/",
+  "enDesc": "Mana Regen +4"
  },
  "item:108": {
   "name": "Orb",
   "ru": "Сфера",
   "desc": "Стартовая мана +12 · Восполнение маны +2",
-  "wiki": "https://guild-run.wiki/ru/items/orb/"
+  "wiki": "https://guild-run.wiki/ru/items/orb/",
+  "enDesc": "Starting Mana +12 · Mana Regen +2"
  },
  "item:109": {
   "name": "Amulet",
   "ru": "Амулет",
   "desc": "Восполнение маны +2 · Скорость атаки +10",
-  "wiki": "https://guild-run.wiki/ru/items/amulet/"
+  "wiki": "https://guild-run.wiki/ru/items/amulet/",
+  "enDesc": "Mana Regen +2 · Attack Speed +10"
  },
  "item:110": {
   "name": "Bulwark",
   "ru": "Оплот",
   "desc": "Защита +30",
-  "wiki": "https://guild-run.wiki/ru/items/bulwark/"
+  "wiki": "https://guild-run.wiki/ru/items/bulwark/",
+  "enDesc": "Defense +30"
  },
  "item:111": {
   "name": "Chain Mail",
   "ru": "Кольчуга",
   "desc": "Макс. ОЗ +100 · Защита +15",
-  "wiki": "https://guild-run.wiki/ru/items/chain-mail/"
+  "wiki": "https://guild-run.wiki/ru/items/chain-mail/",
+  "enDesc": "Max HP +100 · Defense +15"
  },
  "item:112": {
   "name": "Aegis",
   "ru": "Эгида",
   "desc": "Защита +15 · ОЗ/сек. +5",
-  "wiki": "https://guild-run.wiki/ru/items/aegis/"
+  "wiki": "https://guild-run.wiki/ru/items/aegis/",
+  "enDesc": "Defense +15 · HP Per Second +5"
  },
  "item:113": {
   "name": "Belt",
   "ru": "Пояс",
   "desc": "Макс. ОЗ +200",
-  "wiki": "https://guild-run.wiki/ru/items/belt/"
+  "wiki": "https://guild-run.wiki/ru/items/belt/",
+  "enDesc": "Max HP +200"
  },
  "item:114": {
   "name": "Robes",
   "ru": "Мантия",
   "desc": "Макс. ОЗ +100 · Магия +12",
-  "wiki": "https://guild-run.wiki/ru/items/robes/"
+  "wiki": "https://guild-run.wiki/ru/items/robes/",
+  "enDesc": "Max HP +100 · Magic +12"
  },
  "item:115": {
   "name": "Leather Vest",
   "ru": "Кожаный жилет",
   "desc": "Макс. ОЗ +100 · ОЗ/сек. +5",
-  "wiki": "https://guild-run.wiki/ru/items/leather-vest/"
+  "wiki": "https://guild-run.wiki/ru/items/leather-vest/",
+  "enDesc": "Max HP +100 · HP Per Second +5"
  },
  "item:116": {
   "name": "Dagger",
   "ru": "Кинжал",
   "desc": "Скорость атаки +20",
-  "wiki": "https://guild-run.wiki/ru/items/dagger/"
+  "wiki": "https://guild-run.wiki/ru/items/dagger/",
+  "enDesc": "Attack Speed +20"
  },
  "item:117": {
   "name": "Quiver",
   "ru": "Колчан",
   "desc": "Скорость атаки +10 · Шанс крит. удара +7",
-  "wiki": "https://guild-run.wiki/ru/items/quiver/"
+  "wiki": "https://guild-run.wiki/ru/items/quiver/",
+  "enDesc": "Attack Speed +10 · Crit +7"
  },
  "item:118": {
   "name": "Boots",
   "ru": "Сапоги",
   "desc": "Макс. ОЗ +100 · Скорость атаки +10",
-  "wiki": "https://guild-run.wiki/ru/items/boots/"
+  "wiki": "https://guild-run.wiki/ru/items/boots/",
+  "enDesc": "Max HP +100 · Attack Speed +10"
  },
  "item:119": {
   "name": "Gem",
   "ru": "Самоцвет",
   "desc": "Шанс крит. удара +15",
-  "wiki": "https://guild-run.wiki/ru/items/gem/"
+  "wiki": "https://guild-run.wiki/ru/items/gem/",
+  "enDesc": "Crit +15"
  },
  "item:120": {
   "name": "Fang",
   "ru": "Клык",
   "desc": "Шанс крит. удара +7 · Вампиризм +7",
-  "wiki": "https://guild-run.wiki/ru/items/fang/"
+  "wiki": "https://guild-run.wiki/ru/items/fang/",
+  "enDesc": "Crit +7 · Omnivamp +7"
  },
  "item:121": {
   "name": "Blade",
   "ru": "Клинок",
   "desc": "Шанс крит. удара +7 · Сила атаки +12",
-  "wiki": "https://guild-run.wiki/ru/items/blade/"
+  "wiki": "https://guild-run.wiki/ru/items/blade/",
+  "enDesc": "Crit +7 · Attack +12"
  },
  "item:122": {
   "name": "Crystal",
   "ru": "Хрусталь",
   "desc": "Стартовая мана +25",
-  "wiki": "https://guild-run.wiki/ru/items/crystal/"
+  "wiki": "https://guild-run.wiki/ru/items/crystal/",
+  "enDesc": "Starting Mana +25"
  },
  "item:123": {
   "name": "Chalice",
   "ru": "Кубок",
   "desc": "Вампиризм +15",
-  "wiki": "https://guild-run.wiki/ru/items/chalice/"
+  "wiki": "https://guild-run.wiki/ru/items/chalice/",
+  "enDesc": "Omnivamp +15"
  },
  "item:124": {
   "name": "Salve",
   "ru": "Бальзам",
   "desc": "ОЗ/сек. +10",
-  "wiki": "https://guild-run.wiki/ru/items/salve/"
+  "wiki": "https://guild-run.wiki/ru/items/salve/",
+  "enDesc": "HP Per Second +10"
  },
  "item:125": {
   "name": "Sigil",
   "ru": "Печать",
   "desc": "Скорость атаки +10 · Вампиризм +7",
-  "wiki": "https://guild-run.wiki/ru/items/sigil/"
+  "wiki": "https://guild-run.wiki/ru/items/sigil/",
+  "enDesc": "Attack Speed +10 · Omnivamp +7"
  },
  "item:301": {
   "name": "Big Blade",
   "ru": "Большой клинок",
   "desc": "Сила атаки +50",
-  "wiki": "https://guild-run.wiki/ru/items/big-blade/"
+  "wiki": "https://guild-run.wiki/ru/items/big-blade/",
+  "enDesc": "Attack +50"
  },
  "item:302": {
   "name": "Big Scepter",
   "ru": "Большой скипетр",
   "desc": "Магия +50",
-  "wiki": "https://guild-run.wiki/ru/items/big-scepter/"
+  "wiki": "https://guild-run.wiki/ru/items/big-scepter/",
+  "enDesc": "Magic +50"
  },
  "item:303": {
   "name": "Big Amulet",
   "ru": "Большой амулет",
   "desc": "Восполнение маны +8",
-  "wiki": "https://guild-run.wiki/ru/items/big-amulet/"
+  "wiki": "https://guild-run.wiki/ru/items/big-amulet/",
+  "enDesc": "Mana Regen +8"
  },
  "item:304": {
   "name": "Big Shield",
   "ru": "Большой щит",
   "desc": "Защита +60",
-  "wiki": "https://guild-run.wiki/ru/items/big-shield/"
+  "wiki": "https://guild-run.wiki/ru/items/big-shield/",
+  "enDesc": "Defense +60"
  },
  "item:305": {
   "name": "Big Vest",
   "ru": "Большой жилет",
   "desc": "Макс. ОЗ +400",
-  "wiki": "https://guild-run.wiki/ru/items/big-vest/"
+  "wiki": "https://guild-run.wiki/ru/items/big-vest/",
+  "enDesc": "Max HP +400"
  },
  "item:306": {
   "name": "Big Bow",
   "ru": "Большой лук",
   "desc": "Скорость атаки +40",
-  "wiki": "https://guild-run.wiki/ru/items/big-bow/"
+  "wiki": "https://guild-run.wiki/ru/items/big-bow/",
+  "enDesc": "Attack Speed +40"
  },
  "item:307": {
   "name": "Big Shiv",
   "ru": "Большой нож",
   "desc": "Шанс крит. удара +30",
-  "wiki": "https://guild-run.wiki/ru/items/big-shiv/"
+  "wiki": "https://guild-run.wiki/ru/items/big-shiv/",
+  "enDesc": "Crit +30"
  },
  "item:308": {
   "name": "Warrior's Sword",
   "ru": "Меч воина",
   "desc": "Шанс крит. удара +15 · Сила атаки +25\nВ руках воина характеристики предмета удваиваются.",
-  "wiki": "https://guild-run.wiki/ru/items/warriors-sword/"
+  "wiki": "https://guild-run.wiki/ru/items/warriors-sword/",
+  "enDesc": "Crit +15 · Attack +25\nIf this item is held by a Warrior, double its stats."
  },
  "item:309": {
   "name": "Warrior's Bow",
   "ru": "Лук воина",
   "desc": "Скорость атаки +20 · Сила атаки +25\nВ руках воина характеристики предмета удваиваются.",
-  "wiki": "https://guild-run.wiki/ru/items/warriors-bow/"
+  "wiki": "https://guild-run.wiki/ru/items/warriors-bow/",
+  "enDesc": "Attack Speed +20 · Attack +25\nIf this item is held by a Warrior, double its stats."
  },
  "item:310": {
   "name": "Tank's Buckler",
   "ru": "Баклер танка",
   "desc": "Макс. ОЗ +200 · Защита +30\nВ руках танка характеристики предмета удваиваются.",
-  "wiki": "https://guild-run.wiki/ru/items/tanks-buckler/"
+  "wiki": "https://guild-run.wiki/ru/items/tanks-buckler/",
+  "enDesc": "Max HP +200 · Defense +30\nIf this item is held by a Tank, double its stats."
  },
  "item:311": {
   "name": "Tank's Cape",
   "ru": "Накидка танка",
   "desc": "Восполнение маны +4 · Защита +30\nНа танке характеристики предмета удваиваются.",
-  "wiki": "https://guild-run.wiki/ru/items/tanks-cape/"
+  "wiki": "https://guild-run.wiki/ru/items/tanks-cape/",
+  "enDesc": "Mana Regen +4 · Defense +30\nIf this item is held by a Tank, double its stats."
  },
  "item:312": {
   "name": "Vanguard's Buckler",
   "ru": "Баклер авангарда",
   "desc": "Макс. ОЗ +200 · Защита +30\nВ руках авангарда характеристики предмета удваиваются.",
-  "wiki": "https://guild-run.wiki/ru/items/vanguards-buckler/"
+  "wiki": "https://guild-run.wiki/ru/items/vanguards-buckler/",
+  "enDesc": "Max HP +200 · Defense +30\nIf this item is held by a Vanguard, double its stats."
  },
  "item:313": {
   "name": "Vanguard's Sword",
   "ru": "Меч авангарда",
   "desc": "Макс. ОЗ +200 · Сила атаки +25\nВ руках авангарда характеристики предмета удваиваются.",
-  "wiki": "https://guild-run.wiki/ru/items/vanguards-sword/"
+  "wiki": "https://guild-run.wiki/ru/items/vanguards-sword/",
+  "enDesc": "Max HP +200 · Attack +25\nIf this item is held by a Vanguard, double its stats."
  },
  "item:314": {
   "name": "Assassin's Blade",
   "ru": "Клинок ассасина",
   "desc": "Шанс крит. удара +15 · Сила атаки +25\nВ руках ассасина характеристики предмета удваиваются.",
-  "wiki": "https://guild-run.wiki/ru/items/assassins-blade/"
+  "wiki": "https://guild-run.wiki/ru/items/assassins-blade/",
+  "enDesc": "Crit +15 · Attack +25\nIf this item is held by an Assassin, double its stats."
  },
  "item:315": {
   "name": "Assassin's Tome",
   "ru": "Фолиант ассасина",
   "desc": "Шанс крит. удара +15 · Магия +25\nВ руках ассасина характеристики предмета удваиваются.",
-  "wiki": "https://guild-run.wiki/ru/items/assassins-tome/"
+  "wiki": "https://guild-run.wiki/ru/items/assassins-tome/",
+  "enDesc": "Crit +15 · Magic +25\nIf this item is held by an Assassin, double its stats."
  },
  "item:316": {
   "name": "Duelist's Bow",
   "ru": "Лук дуэлянта",
   "desc": "Скорость атаки +20 · Сила атаки +25\nВ руках дуэлянта характеристики предмета удваиваются.",
-  "wiki": "https://guild-run.wiki/ru/items/duelists-bow/"
+  "wiki": "https://guild-run.wiki/ru/items/duelists-bow/",
+  "enDesc": "Attack Speed +20 · Attack +25\nIf this item is held by a Duelist, double its stats."
  },
  "item:317": {
   "name": "Duelist's Vest",
   "ru": "Жилет дуэлянта",
   "desc": "Макс. ОЗ +200 · Скорость атаки +20\nНа дуэлянте характеристики предмета удваиваются.",
-  "wiki": "https://guild-run.wiki/ru/items/duelists-vest/"
+  "wiki": "https://guild-run.wiki/ru/items/duelists-vest/",
+  "enDesc": "Max HP +200 · Attack Speed +20\nIf this item is held by a Duelist, double its stats."
  },
  "item:318": {
   "name": "Mystic's Staff",
   "ru": "Посох мистика",
   "desc": "Восполнение маны +4 · Скорость атаки +20\nВ руках мистика характеристики предмета удваиваются.",
-  "wiki": "https://guild-run.wiki/ru/items/mystics-staff/"
+  "wiki": "https://guild-run.wiki/ru/items/mystics-staff/",
+  "enDesc": "Mana Regen +4 · Attack Speed +20\nIf this item is held by a Mystic, double its stats."
  },
  "item:319": {
   "name": "Mystic's Tome",
   "ru": "Фолиант мистика",
   "desc": "Восполнение маны +4 · Магия +25\nВ руках мистика характеристики предмета удваиваются.",
-  "wiki": "https://guild-run.wiki/ru/items/mystics-tome/"
+  "wiki": "https://guild-run.wiki/ru/items/mystics-tome/",
+  "enDesc": "Mana Regen +4 · Magic +25\nIf this item is held by a Mystic, double its stats."
  },
  "item:320": {
   "name": "Mage's Staff",
   "ru": "Посох мага",
   "desc": "Шанс крит. удара +15 · Магия +25\nВ руках мага характеристики предмета удваиваются.",
-  "wiki": "https://guild-run.wiki/ru/items/mages-staff/"
+  "wiki": "https://guild-run.wiki/ru/items/mages-staff/",
+  "enDesc": "Crit +15 · Magic +25\nIf this item is held by a Mage, double its stats."
  },
  "item:321": {
   "name": "Mage's Tome",
   "ru": "Фолиант мага",
   "desc": "Восполнение маны +4 · Магия +25\nВ руках мага характеристики предмета удваиваются.",
-  "wiki": "https://guild-run.wiki/ru/items/mages-tome/"
+  "wiki": "https://guild-run.wiki/ru/items/mages-tome/",
+  "enDesc": "Mana Regen +4 · Magic +25\nIf this item is held by a Mage, double its stats."
  },
  "item:400": {
   "name": "Toxic Shiv",
   "ru": "Ядовитый нож",
   "desc": "Шанс крит. удара +15\nКритический удар накладывает 3 яда.",
-  "wiki": "https://guild-run.wiki/ru/items/toxic-shiv/"
+  "wiki": "https://guild-run.wiki/ru/items/toxic-shiv/",
+  "enDesc": "Crit +15\nOn Crit, inflict 3 Poison."
  },
  "item:401": {
   "name": "Toxic Gauntlet",
   "ru": "Ядовитая рукавица",
   "desc": "Защита +30\nКаждая 3-я автоатака, которой подвергается владелец, накладывает 3 яда на атакующего.",
-  "wiki": "https://guild-run.wiki/ru/items/toxic-gauntlet/"
+  "wiki": "https://guild-run.wiki/ru/items/toxic-gauntlet/",
+  "enDesc": "Defense +30\nEvery 3 times the holder is auto attacked, inflict 3 Poison on the attacker."
  },
  "item:402": {
   "name": "Toxic Ring",
   "ru": "Ядовитое кольцо",
   "desc": "Защита +15 · Шанс крит. удара +15\nЗадание — Наложить 25 яда.\nНаграда — Получите 10 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/items/toxic-ring/"
+  "wiki": "https://guild-run.wiki/ru/items/toxic-ring/",
+  "enDesc": "Defense +15 · Crit +15\nQuest — Inflict 25 Poison.\nReward — Gain 10 Shards."
  },
  "item:403": {
   "name": "Freezing Tome",
   "ru": "Морозный фолиант",
   "desc": "Магия +25\nПрименение способности накладывает 10 мороза на ближайшего врага.",
-  "wiki": "https://guild-run.wiki/ru/items/freezing-tome/"
+  "wiki": "https://guild-run.wiki/ru/items/freezing-tome/",
+  "enDesc": "Magic +25\nOn cast, inflict 10 Frost on the nearest enemy."
  },
  "item:404": {
   "name": "Freezing Gauntlet",
   "ru": "Морозная рукавица",
   "desc": "Защита +30\nКаждая 2-я автоатака, которой подвергается владелец, накладывает 1 мороза на атакующего.",
-  "wiki": "https://guild-run.wiki/ru/items/freezing-gauntlet/"
+  "wiki": "https://guild-run.wiki/ru/items/freezing-gauntlet/",
+  "enDesc": "Defense +30\nEvery 2 times the holder is auto attacked, inflict 1 Frost on the attacker."
  },
  "item:405": {
   "name": "Freezing Ring",
   "ru": "Морозное кольцо",
   "desc": "Защита +15 · Магия +25\nЗадание — Наложить 50 мороза.\nНаграда — Получите 10 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/items/freezing-ring/"
+  "wiki": "https://guild-run.wiki/ru/items/freezing-ring/",
+  "enDesc": "Defense +15 · Magic +25\nQuest — Inflict 50 Frost.\nReward — Gain 10 Shards."
  },
  "item:406": {
   "name": "Searing Tome",
   "ru": "Обжигающий фолиант",
   "desc": "Магия +25\nПрименение способности накладывает 20 ожога на ближайшего врага.",
-  "wiki": "https://guild-run.wiki/ru/items/searing-tome/"
+  "wiki": "https://guild-run.wiki/ru/items/searing-tome/",
+  "enDesc": "Magic +25\nOn cast, inflict 20 Burn on the nearest enemy."
  },
  "item:407": {
   "name": "Searing Vest",
   "ru": "Обжигающий жилет",
   "desc": "Макс. ОЗ +200\nКаждая автоатака, которой подвергается владелец, накладывает 2 ожога на атакующего.",
-  "wiki": "https://guild-run.wiki/ru/items/searing-vest/"
+  "wiki": "https://guild-run.wiki/ru/items/searing-vest/",
+  "enDesc": "Max HP +200\nWhenever the holder is auto attacked, inflict 2 Burn on the attacker."
  },
  "item:408": {
   "name": "Searing Ring",
   "ru": "Обжигающее кольцо",
   "desc": "Макс. ОЗ +100 · Магия +25\nЗадание — Наложить 75 ожога.\nНаграда — Получите 10 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/items/searing-ring/"
+  "wiki": "https://guild-run.wiki/ru/items/searing-ring/",
+  "enDesc": "Max HP +100 · Magic +25\nQuest — Inflict 75 Burn.\nReward — Gain 10 Shards."
  },
  "item:409": {
   "name": "Infectious Bow",
   "ru": "Заразный лук",
   "desc": "Скорость атаки +20\nДобавляет 1 шт. зарядов к ослаблению, которое накладывает владелец.",
-  "wiki": "https://guild-run.wiki/ru/items/infectious-bow/"
+  "wiki": "https://guild-run.wiki/ru/items/infectious-bow/",
+  "enDesc": "Attack Speed +20\nWhenever the holder inflicts a Debuff, inflict 1 more."
  },
  "item:410": {
   "name": "Infectious Gauntlet",
   "ru": "Заразная рукавица",
   "desc": "Защита +30\nДобавляет 1 шт. зарядов к ослаблению, которое накладывает владелец.",
-  "wiki": "https://guild-run.wiki/ru/items/infectious-gauntlet/"
+  "wiki": "https://guild-run.wiki/ru/items/infectious-gauntlet/",
+  "enDesc": "Defense +30\nWhenever the holder inflicts a Debuff, inflict 1 more."
  },
  "item:411": {
   "name": "Infectious Ring",
   "ru": "Заразное кольцо",
   "desc": "Защита +15 · Скорость атаки +20\nЗадание — Наложить ослабления: 125.\nНаграда — Получите 10 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/items/infectious-ring/"
+  "wiki": "https://guild-run.wiki/ru/items/infectious-ring/",
+  "enDesc": "Defense +15 · Attack Speed +20\nQuest — Inflict 125 Debuffs.\nReward — Gain 10 Shards."
  },
  "item:412": {
   "name": "Shielding Flask",
   "ru": "Колба укрытия",
   "desc": "Восполнение маны +4\nПод щитом дает 30 к шансу критического удара и 6 к восполнению маны.",
-  "wiki": "https://guild-run.wiki/ru/items/shielding-flask/"
+  "wiki": "https://guild-run.wiki/ru/items/shielding-flask/",
+  "enDesc": "Mana Regen +4\nGain 30 Crit and 6 Mana Regen while Shielded."
  },
  "item:413": {
   "name": "Shielding Vest",
   "ru": "Жилет укрытия",
   "desc": "Макс. ОЗ +200\nВ начале боя дает 500 щита.",
-  "wiki": "https://guild-run.wiki/ru/items/shielding-vest/"
+  "wiki": "https://guild-run.wiki/ru/items/shielding-vest/",
+  "enDesc": "Max HP +200\nAt start of combat, gain 500 Shields."
  },
  "item:414": {
   "name": "Shielding Ring",
   "ru": "Кольцо укрытия",
   "desc": "Макс. ОЗ +200 · Восполнение маны +2\nЗадание — Наложить 750 щита.\nНаграда — Получите 10 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/items/shielding-ring/"
+  "wiki": "https://guild-run.wiki/ru/items/shielding-ring/",
+  "enDesc": "Max HP +200 · Mana Regen +2\nQuest — Apply 750 Shields.\nReward — Gain 10 Shards."
  },
  "item:415": {
   "name": "Hasty Sword",
   "ru": "Меч поспешности",
   "desc": "Сила атаки +25\nСрабатывание натиска дает 15 к скорости атаки и 15 к силе атаки.",
-  "wiki": "https://guild-run.wiki/ru/items/hasty-sword/"
+  "wiki": "https://guild-run.wiki/ru/items/hasty-sword/",
+  "enDesc": "Attack +25\nOn Rush trigger, gain 15 Attack Speed and 15 Attack."
  },
  "item:416": {
   "name": "Hasty Vest",
   "ru": "Жилет поспешности",
   "desc": "Макс. ОЗ +200\nСрабатывание натиска дает 300 щита.",
-  "wiki": "https://guild-run.wiki/ru/items/hasty-vest/"
+  "wiki": "https://guild-run.wiki/ru/items/hasty-vest/",
+  "enDesc": "Max HP +200\nOn Rush trigger, gain 300 Shields."
  },
  "item:417": {
   "name": "Hasty Ring",
   "ru": "Кольцо поспешности",
   "desc": "Макс. ОЗ +100 · Сила атаки +25\nЗадание — Вызвать срабатывание натиска любым способом 3 раз(а).\nНаграда — Способности владельца, сопряженные с натиском, длятся на 2 сек. дольше",
-  "wiki": "https://guild-run.wiki/ru/items/hasty-ring/"
+  "wiki": "https://guild-run.wiki/ru/items/hasty-ring/",
+  "enDesc": "Max HP +100 · Attack +25\nQuest — Trigger Rush 3 times from any source.\nReward — The holder's Rush abilities last 2 seconds longer."
  },
  "item:418": {
   "name": "Patient Flask",
   "ru": "Колба терпения",
   "desc": "Восполнение маны +4\nСрабатывание выжидания дает 15 к скорости атаки и 15 к магии.",
-  "wiki": "https://guild-run.wiki/ru/items/patient-flask/"
+  "wiki": "https://guild-run.wiki/ru/items/patient-flask/",
+  "enDesc": "Mana Regen +4\nOn Stall trigger, gain 15 Attack Speed and 15 Magic."
  },
  "item:419": {
   "name": "Patient Gauntlet",
   "ru": "Рукавица терпения",
   "desc": "Защита +30\nСрабатывание выжидания восстанавливает 500 ОЗ.",
-  "wiki": "https://guild-run.wiki/ru/items/patient-gauntlet/"
+  "wiki": "https://guild-run.wiki/ru/items/patient-gauntlet/",
+  "enDesc": "Defense +30\nOn Stall trigger, heal 500."
  },
  "item:420": {
   "name": "Patient Ring",
   "ru": "Кольцо терпения",
   "desc": "Восполнение маны +2 · Защита +30\nЗадание — Вызвать срабатывание выжидания любым способом 3 раз(а).\nНаграда — Способности владельца, сопряженные с выжиданием, срабатывают на 4 сек. быстрее.",
-  "wiki": "https://guild-run.wiki/ru/items/patient-ring/"
+  "wiki": "https://guild-run.wiki/ru/items/patient-ring/",
+  "enDesc": "Mana Regen +2 · Defense +30\nQuest — Trigger Stall 3 times from any source.\nReward — The holder's Stall abilities trigger 4 seconds faster."
  },
  "item:421": {
   "name": "Greedy Shiv",
   "ru": "Нож жадности",
   "desc": "Шанс крит. удара +15\nПри генерации кристаллов наносит 450 урона всем врагам.",
-  "wiki": "https://guild-run.wiki/ru/items/greedy-shiv/"
+  "wiki": "https://guild-run.wiki/ru/items/greedy-shiv/",
+  "enDesc": "Crit +15\nOn Shards generated, deal 450 damage to all enemies."
  },
  "item:422": {
   "name": "Greedy Gauntlet",
   "ru": "Рукавица жадности",
   "desc": "Макс. ОЗ +200\nПри генерации кристаллов дает всем героям 750 щита.",
-  "wiki": "https://guild-run.wiki/ru/items/greedy-gauntlet/"
+  "wiki": "https://guild-run.wiki/ru/items/greedy-gauntlet/",
+  "enDesc": "Max HP +200\nOn Shards generated, give all Heroes 750 Shields."
  },
  "item:423": {
   "name": "Greedy Ring",
   "ru": "Кольцо жадности",
   "desc": "Макс. ОЗ +100 · Шанс крит. удара +7\nЗадание — Сгенерировать кристаллы любым способом: 10.\nНаграда — В начале боя вы получите 1 кристалл.",
-  "wiki": "https://guild-run.wiki/ru/items/greedy-ring/"
+  "wiki": "https://guild-run.wiki/ru/items/greedy-ring/",
+  "enDesc": "Max HP +100 · Crit +7\nQuest — Generate 10 Shards from any source.\nReward — At start of combat, gain 1 Shard."
  },
  "item:500": {
   "name": "Zeus's Thunder",
   "ru": "Гром Зевса",
   "desc": "Скорость атаки +35 · Шанс крит. удара +25\nЗадание — Атаковать 250 раз(а). Владельцем должна быть Ирини.\nНаграда — Автоатаки наносят всем врагам дополнительный урон, равный 66% скорости атаки владельца.",
-  "wiki": "https://guild-run.wiki/ru/items/zeuss-thunder/"
+  "wiki": "https://guild-run.wiki/ru/items/zeuss-thunder/",
+  "enDesc": "Attack Speed +35 · Crit +25\nQuest — Attack 250 times. The holder must be Irini.\nReward — On auto attack, deal bonus damage to all enemies equal to 66% of the holder's Attack Speed."
  },
  "item:502": {
   "name": "Power Crystal",
   "ru": "Хрусталь силы",
   "desc": "Разрушаясь, навсегда дает владельцу значительную прибавку к основным характеристикам за каждый его класс.\n\nПредмет разрушается, когда его владелец выживает в бою.",
-  "wiki": "https://guild-run.wiki/ru/items/power-crystal/"
+  "wiki": "https://guild-run.wiki/ru/items/power-crystal/",
+  "enDesc": "When this item is destroyed, permanently give the holder a large amount of primary stats for each of their classes.\n\nWhen the holder survives combat, destroy this item."
  },
  "item:503": {
   "name": "Large Power Crystal",
   "ru": "Большой хрусталь силы",
   "desc": "Разрушаясь, навсегда дает владельцу внушительную прибавку к основным характеристикам за каждый его класс.\n\nПредмет разрушается после 2 боев, в которых его владелец выживает.",
-  "wiki": "https://guild-run.wiki/ru/items/large-power-crystal/"
+  "wiki": "https://guild-run.wiki/ru/items/large-power-crystal/",
+  "enDesc": "When this item is destroyed, permanently give the holder a very large amount of primary stats for each of their classes.\n\nWhen the holder survives combat, destroy this item if it has survived 2 combats."
  },
  "item:504": {
   "name": "Protection Crystal",
   "ru": "Хрусталь защиты",
   "desc": "В начале боя дает владельцу и соседним героям 100 защиты и 1000 к макс. ОЗ.\n\nВ конце боя предмет разрушается, если он был использован 2 раз(а).",
-  "wiki": "https://guild-run.wiki/ru/items/protection-crystal/"
+  "wiki": "https://guild-run.wiki/ru/items/protection-crystal/",
+  "enDesc": "At start of combat, give the holder and adjacent Heroes 100 Defense and 1000 Max HP.\n\nAt end of combat, destroy this item if it has been used 2 times."
  },
  "item:505": {
   "name": "Force Crystal",
   "ru": "Хрусталь мощи",
   "desc": "В начале боя дает владельцу и соседним героям 100 к скорости атаки и 50 к шансу критического удара.\n\nВ конце боя предмет разрушается, если он был использован 2 раз(а).",
-  "wiki": "https://guild-run.wiki/ru/items/force-crystal/"
+  "wiki": "https://guild-run.wiki/ru/items/force-crystal/",
+  "enDesc": "At start of combat, give the holder and adjacent Heroes 100 Attack Speed and 50 Crit.\n\nAt end of combat, destroy this item if it has been used 2 times."
  },
  "item:601": {
   "name": "Warrior's Greataxe",
   "ru": "Большой топор воина",
   "desc": "Шанс крит. удара +15 · Сила атаки +25\nВ руках воина предмет получает 12 к силе атаки, когда тот выживает в бою.",
-  "wiki": "https://guild-run.wiki/ru/items/warriors-greataxe/"
+  "wiki": "https://guild-run.wiki/ru/items/warriors-greataxe/",
+  "enDesc": "Crit +15 · Attack +25\nOn combat survival, if held by a Warrior this item gains 12 Attack."
  },
  "item:602": {
   "name": "Tank's Tower Shield",
   "ru": "Башенный щит танка",
   "desc": "Защита +30 · ОЗ/сек. +10\nВ руках танка предмет получает 2 к защите за каждое срабатывание выжидания.",
-  "wiki": "https://guild-run.wiki/ru/items/tanks-tower-shield/"
+  "wiki": "https://guild-run.wiki/ru/items/tanks-tower-shield/",
+  "enDesc": "Defense +30 · HP Per Second +10\nOn Stall trigger, if held by a Tank this item gains 2 Defense."
  },
  "item:603": {
   "name": "Vanguard's Bracelet",
   "ru": "Браслет авангарда",
   "desc": "Макс. ОЗ +200 · ОЗ/сек. +10\nУ авангарда предмет получает 20 к макс. ОЗ за каждое срабатывание натиска.",
-  "wiki": "https://guild-run.wiki/ru/items/vanguards-bracelet/"
+  "wiki": "https://guild-run.wiki/ru/items/vanguards-bracelet/",
+  "enDesc": "Max HP +200 · HP Per Second +10\nOn Rush trigger, if held by a Vanguard this item gains 20 Max HP."
  },
  "item:604": {
   "name": "Assassin's Hood",
   "ru": "Капюшон ассасина",
   "desc": "Шанс крит. удара +15 · Вампиризм +15\nНа ассасине предмет получает 4 к шансу критического удара за каждое убийство.",
-  "wiki": "https://guild-run.wiki/ru/items/assassins-hood/"
+  "wiki": "https://guild-run.wiki/ru/items/assassins-hood/",
+  "enDesc": "Crit +15 · Omnivamp +15\nOn kill, if held by an Assassin this item gains 4 Crit."
  },
  "item:605": {
   "name": "Duelist's Foil",
   "ru": "Рапира дуэлянта",
   "desc": "Скорость атаки +20 · Вампиризм +15\nВ руках дуэлянта, предмет получает 1 к скорости атаки за каждую 15-ю автоатаку.",
-  "wiki": "https://guild-run.wiki/ru/items/duelists-foil/"
+  "wiki": "https://guild-run.wiki/ru/items/duelists-foil/",
+  "enDesc": "Attack Speed +20 · Omnivamp +15\nEvery 15 auto attacks, if held by a Duelist this item gains 1 Attack Speed."
  },
  "item:606": {
   "name": "Mage's Wand",
   "ru": "Волшебная палочка мага",
   "desc": "Стартовая мана +25 · Магия +25\nВ руках мага предмет получает 10 к магии за каждое убийство активной способностью.",
-  "wiki": "https://guild-run.wiki/ru/items/mages-wand/"
+  "wiki": "https://guild-run.wiki/ru/items/mages-wand/",
+  "enDesc": "Starting Mana +25 · Magic +25\nOn active ability kill, if held by a Mage this item gains 10 Magic."
  },
  "item:607": {
   "name": "Mystic's Orb",
   "ru": "Сфера мистика",
   "desc": "Стартовая мана +25 · Восполнение маны +4\nВ руках мистика предмет получает 1 к восполнению маны за каждое 4-е применение способности.",
-  "wiki": "https://guild-run.wiki/ru/items/mystics-orb/"
+  "wiki": "https://guild-run.wiki/ru/items/mystics-orb/",
+  "enDesc": "Starting Mana +25 · Mana Regen +4\nEvery 4 casts, if held by a Mystic this item gains 1 Mana Regen."
  },
  "item:608": {
   "name": "Thief's Dagger",
   "ru": "Кинжал вора",
   "desc": "Скорость атаки +10 · Шанс крит. удара +22\nЗа каждое убийство дает 3 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/items/thiefs-dagger/"
+  "wiki": "https://guild-run.wiki/ru/items/thiefs-dagger/",
+  "enDesc": "Attack Speed +10 · Crit +22\nOn kill, gain 3 Shards."
  },
  "item:609": {
   "name": "Golden Helmet",
   "ru": "Золотой шлем",
   "desc": "Макс. ОЗ +100 · Защита +45\nПосле выжидания (30) вы получаете 3 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/items/golden-helmet/"
+  "wiki": "https://guild-run.wiki/ru/items/golden-helmet/",
+  "enDesc": "Max HP +100 · Defense +45\nAfter Stall (30), gain 3 Shards."
  },
  "item:610": {
   "name": "Merchant's Scroll",
   "ru": "Свиток торговца",
   "desc": "Шанс крит. удара +15 · Магия +25\nЗадание — Победить в бою, имея на счету 25 или больше кристаллов.\nНаграда — Активные способности владельца получают 150 к шансу критического удара.",
-  "wiki": "https://guild-run.wiki/ru/items/merchants-scroll/"
+  "wiki": "https://guild-run.wiki/ru/items/merchants-scroll/",
+  "enDesc": "Crit +15 · Magic +25\nQuest — Win a combat with 25 or more Shards or more in the bank.\nReward — The holder's active abilities gain 150 Crit."
  },
  "item:611": {
   "name": "Cleric's Scroll",
   "ru": "Свиток клирика",
   "desc": "Восполнение маны +8\nЗадание — Наложить 2500 щита.\nНаграда — После выжидания (20) снимает 50% ослаблений со всех героев.",
-  "wiki": "https://guild-run.wiki/ru/items/clerics-scroll/"
+  "wiki": "https://guild-run.wiki/ru/items/clerics-scroll/",
+  "enDesc": "Mana Regen +8\nQuest — Apply 2500 Shields.\nReward — After Stall (20), remove 50% of all Debuffs from all Heroes."
  },
  "item:612": {
   "name": "Brawler's Ledger",
   "ru": "Гроссбух задиры",
   "desc": "Скорость атаки +20 · Вампиризм +15\nДает 1 к силе атаки за каждый 8-й кристалл, сгенерированный в этом забеге.",
-  "wiki": "https://guild-run.wiki/ru/items/brawlers-ledger/"
+  "wiki": "https://guild-run.wiki/ru/items/brawlers-ledger/",
+  "enDesc": "Attack Speed +20 · Omnivamp +15\nGain 1 Attack per 8 Shards generated this game."
  },
  "item:613": {
   "name": "Magician's Ledger",
   "ru": "Гроссбух колдуна",
   "desc": "Восполнение маны +4 · Шанс крит. удара +15\nДает 1 к магии за каждый 8-й кристалл, сгенерированный в этом забеге.",
-  "wiki": "https://guild-run.wiki/ru/items/magicians-ledger/"
+  "wiki": "https://guild-run.wiki/ru/items/magicians-ledger/",
+  "enDesc": "Mana Regen +4 · Crit +15\nGain 1 Magic per 8 Shards generated this game."
  },
  "item:614": {
   "name": "Searing Lance",
   "ru": "Обжигающее копье",
   "desc": "Скорость атаки +20 · Сила атаки +25\nАвтоатака накладывает 1 ожога.",
-  "wiki": "https://guild-run.wiki/ru/items/searing-lance/"
+  "wiki": "https://guild-run.wiki/ru/items/searing-lance/",
+  "enDesc": "Attack Speed +20 · Attack +25\nOn auto attack, inflict 1 Burn."
  },
  "item:615": {
   "name": "Searing Contract",
   "ru": "Обжигающий контракт",
   "desc": "Макс. ОЗ +300 · Магия +25\nЗадание — Наложить 300 ожога.\nНаграда — Добавляет 50% к ожогу, накладываемому владельцем.",
-  "wiki": "https://guild-run.wiki/ru/items/searing-contract/"
+  "wiki": "https://guild-run.wiki/ru/items/searing-contract/",
+  "enDesc": "Max HP +300 · Magic +25\nQuest — Inflict 300 Burn.\nReward — Whenever the holder inflicts Burn, inflict 50% more."
  },
  "item:616": {
   "name": "Freezing Wand",
   "ru": "Морозная палочка волшебника",
   "desc": "Восполнение маны +4 · Магия +25\nПрименение способности накладывает 12 мороза на ближайшего врага.",
-  "wiki": "https://guild-run.wiki/ru/items/freezing-wand/"
+  "wiki": "https://guild-run.wiki/ru/items/freezing-wand/",
+  "enDesc": "Mana Regen +4 · Magic +25\nOn cast, inflict 12 Frost on the nearest enemy."
  },
  "item:617": {
   "name": "Freezing Contract",
   "ru": "Морозный контракт",
   "desc": "Защита +30 · Магия +25\nЗадание — Наложить 200 мороза.\nНаграда — Добавляет 20% к морозу, накладываемому владельцем.",
-  "wiki": "https://guild-run.wiki/ru/items/freezing-contract/"
+  "wiki": "https://guild-run.wiki/ru/items/freezing-contract/",
+  "enDesc": "Defense +30 · Magic +25\nQuest — Inflict 200 Frost.\nReward — Whenever the holder inflicts Frost, inflict 20% more."
  },
  "item:618": {
   "name": "Toxic Dart",
   "ru": "Ядовитый дротик",
   "desc": "Скорость атаки +20 · Шанс крит. удара +15\nКритический удар накладывает 3 яда.",
-  "wiki": "https://guild-run.wiki/ru/items/toxic-dart/"
+  "wiki": "https://guild-run.wiki/ru/items/toxic-dart/",
+  "enDesc": "Attack Speed +20 · Crit +15\nOn Crit, inflict 3 Poison."
  },
  "item:619": {
   "name": "Toxic Contract",
   "ru": "Ядовитый контракт",
   "desc": "Восполнение маны +6 · Шанс крит. удара +15\nЗадание — Наложить 100 яда.\nНаграда — Добавляет 50% к яду, накладываемому владельцем.",
-  "wiki": "https://guild-run.wiki/ru/items/toxic-contract/"
+  "wiki": "https://guild-run.wiki/ru/items/toxic-contract/",
+  "enDesc": "Mana Regen +6 · Crit +15\nQuest — Inflict 100 Poison.\nReward — Whenever the holder inflicts Poison, inflict 50% more."
  },
  "item:620": {
   "name": "Runic Buckler",
   "ru": "Рунический баклер",
   "desc": "Защита +60\nВ начале боя владелец получает щит прочностью 250% его защиты.",
-  "wiki": "https://guild-run.wiki/ru/items/runic-buckler/"
+  "wiki": "https://guild-run.wiki/ru/items/runic-buckler/",
+  "enDesc": "Defense +60\nAt start of combat, the holder gains a Shield equal to 250% of their Defense."
  },
  "item:621": {
   "name": "Spiked Plate",
   "ru": "Шипастая броня",
   "desc": "Макс. ОЗ +400\nЗадание — Получить 2500 урона, нанесенного щиту.\nНаграда — Возвращает атакующему 66% урона, нанесенного щиту.",
-  "wiki": "https://guild-run.wiki/ru/items/spiked-plate/"
+  "wiki": "https://guild-run.wiki/ru/items/spiked-plate/",
+  "enDesc": "Max HP +400\nQuest — Take 2500 Shield damage.\nReward — Reflect 66% of Shield damage taken back to the source."
  },
  "item:622": {
   "name": "Onyx Gem",
   "ru": "Оникс",
   "desc": "Шанс крит. удара +30\nПосле выжидания (20) дает скрытность на 4 сек.",
-  "wiki": "https://guild-run.wiki/ru/items/onyx-gem/"
+  "wiki": "https://guild-run.wiki/ru/items/onyx-gem/",
+  "enDesc": "Crit +30\nAfter Stall (20), gain Stealth for 4 seconds."
  },
  "item:623": {
   "name": "Accuracy Contract",
   "ru": "Контракт меткости",
   "desc": "Шанс крит. удара +15 · Сила атаки +25 · Магия +25\nЗадание — Нанести критический удар 10 раз(а).\nНаграда — Получите 15 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/items/accuracy-contract/"
+  "wiki": "https://guild-run.wiki/ru/items/accuracy-contract/",
+  "enDesc": "Crit +15 · Attack +25 · Magic +25\nQuest — Crit 10 times.\nReward — Gain 15 Shards."
  },
  "item:624": {
   "name": "Enlarging Vest",
   "ru": "Увеличивающий жилет",
   "desc": "Макс. ОЗ +200 · ОЗ/сек. +10\nПосле выжидания (20) дает +20% макс. ОЗ и увеличивает размер.",
-  "wiki": "https://guild-run.wiki/ru/items/enlarging-vest/"
+  "wiki": "https://guild-run.wiki/ru/items/enlarging-vest/",
+  "enDesc": "Max HP +200 · HP Per Second +10\nAfter Stall (20), gain +20% Max HP and grow in size."
  },
  "item:625": {
   "name": "Eye of Patience",
   "ru": "Око терпения",
   "desc": "Восполнение маны +4 · Защита +30\nСпособности владельца, сопряженные с выжиданием, срабатывают на 6 сек. быстрее.",
-  "wiki": "https://guild-run.wiki/ru/items/eye-of-patience/"
+  "wiki": "https://guild-run.wiki/ru/items/eye-of-patience/",
+  "enDesc": "Mana Regen +4 · Defense +30\nThe holder's Stall abilities trigger 6 seconds sooner."
  },
  "item:626": {
   "name": "Hourglass",
   "ru": "Песочные часы",
   "desc": "Стартовая мана +25 · Восполнение маны +4\nЗадание — Вызвать срабатывание выжидания любым способом 5 раз(а).\nНаграда — После выжидания (30) восстанавливает владельцу 100% макс. ОЗ и дает 100 маны.",
-  "wiki": "https://guild-run.wiki/ru/items/hourglass/"
+  "wiki": "https://guild-run.wiki/ru/items/hourglass/",
+  "enDesc": "Starting Mana +25 · Mana Regen +4\nQuest — Trigger Stall 5 times from any source.\nReward — After Stall (30), restore the holder to 100% Max HP and give them 100 Mana."
  },
  "item:627": {
   "name": "Nimble Boots",
   "ru": "Проворные сапоги",
   "desc": "Скорость атаки +40\nВо время натиска (8) дают 25 к скорости атаки.\n\nУдваивают скорость передвижения владельца.",
-  "wiki": "https://guild-run.wiki/ru/items/nimble-boots/"
+  "wiki": "https://guild-run.wiki/ru/items/nimble-boots/",
+  "enDesc": "Attack Speed +40\nFor Rush (8), gain 25 Attack Speed.\n\nDouble the holder's move speed."
  },
  "item:628": {
   "name": "Eye of Haste",
   "ru": "Око стремительности",
   "desc": "Макс. ОЗ +200 · Сила атаки +25\nСпособности владельца, сопряженные с натиском, длятся на 3 сек. дольше",
-  "wiki": "https://guild-run.wiki/ru/items/eye-of-haste/"
+  "wiki": "https://guild-run.wiki/ru/items/eye-of-haste/",
+  "enDesc": "Max HP +200 · Attack +25\nThe holder's Rush abilities last 3 seconds longer."
  },
  "item:629": {
   "name": "Viscera Collector",
   "ru": "Собиратель органов",
   "desc": "Сила атаки +25 · Вампиризм +15\nЗадание — Вызвать срабатывание натиска любым способом 5 раз(а).\nНаграда — Во время натиска (7) автоатаки владельца получают 150 к шансу критического удара.",
-  "wiki": "https://guild-run.wiki/ru/items/viscera-collector/"
+  "wiki": "https://guild-run.wiki/ru/items/viscera-collector/",
+  "enDesc": "Attack +25 · Omnivamp +15\nQuest — Trigger Rush 5 times from any source.\nReward — For Rush (7), the holder's auto attacks gain 150 Crit."
  },
  "item:630": {
   "name": "Sentinel's Plate",
   "ru": "Броня часового",
   "desc": "Макс. ОЗ +200 · Защита +20\nВ начале боя, если владелец один в переднем ряду, характеристики предмета увеличиваются втрое.",
-  "wiki": "https://guild-run.wiki/ru/items/sentinels-plate/"
+  "wiki": "https://guild-run.wiki/ru/items/sentinels-plate/",
+  "enDesc": "Max HP +200 · Defense +20\nAt start of combat, if the holder is alone in the front row triple this item's stats."
  },
  "item:631": {
   "name": "Deadeye Hood",
   "ru": "Капюшон меткого стрелка",
   "desc": "Скорость атаки +20 · Шанс крит. удара +15\nВ начале боя, если владелец один в заднем ряду, характеристики предмета увеличиваются втрое.",
-  "wiki": "https://guild-run.wiki/ru/items/deadeye-hood/"
+  "wiki": "https://guild-run.wiki/ru/items/deadeye-hood/",
+  "enDesc": "Attack Speed +20 · Crit +15\nAt start of combat, if the holder is alone in the back row triple this item's stats."
  },
  "item:632": {
   "name": "Guardian's Lantern",
   "ru": "Фонарь хранителя",
   "desc": "Макс. ОЗ +400\nВ начале боя владелец и соседние герои получают щит прочностью 15% от макс. ОЗ владельца.",
-  "wiki": "https://guild-run.wiki/ru/items/guardians-lantern/"
+  "wiki": "https://guild-run.wiki/ru/items/guardians-lantern/",
+  "enDesc": "Max HP +400\nAt start of combat, the holder and adjacent Heroes gain a Shield equal to 15% of the holder's Max HP."
  },
  "item:633": {
   "name": "Squire's Helm",
   "ru": "Шлем оруженосца",
   "desc": "Макс. ОЗ +200 · Защита +30\nВ начале боя, если перед владельцем ровно один герой, оба навсегда получают 50 к макс. ОЗ.",
-  "wiki": "https://guild-run.wiki/ru/items/squires-helm/"
+  "wiki": "https://guild-run.wiki/ru/items/squires-helm/",
+  "enDesc": "Max HP +200 · Defense +30\nAt start of combat, if there is exactly one Hero in front of the holder they both permanently gain 50 Max HP."
  },
  "item:634": {
   "name": "Squire's Sword",
   "ru": "Меч оруженосца",
   "desc": "Скорость атаки +20 · Сила атаки +25\nВ начале боя, если перед владельцем ровно один герой, оба навсегда получают 10 к силе атаки.",
-  "wiki": "https://guild-run.wiki/ru/items/squires-sword/"
+  "wiki": "https://guild-run.wiki/ru/items/squires-sword/",
+  "enDesc": "Attack Speed +20 · Attack +25\nAt start of combat, if there is exactly one Hero in front of the holder they both permanently gain 10 Attack."
  },
  "item:635": {
   "name": "Spellblade",
   "ru": "Клинок чар",
   "desc": "Шанс крит. удара +15 · Сила атаки +12 · Магия +12\nПрименяя способность, владелец получает 30 к силе атаки.\nАвтоатака дает ему 2 к магии.",
-  "wiki": "https://guild-run.wiki/ru/items/spellblade/"
+  "wiki": "https://guild-run.wiki/ru/items/spellblade/",
+  "enDesc": "Crit +15 · Attack +12 · Magic +12\nOn cast, gain 30 Attack.\nOn auto attack, gain 2 Magic."
  },
  "item:636": {
   "name": "Battlemage Robes",
   "ru": "Мантия боевого мага",
   "desc": "Макс. ОЗ +200 · Магия +25\nСовершая убийство, владелец получает 25 маны.\nПрименяя способность, он восстанавливает 25% макс. ОЗ.",
-  "wiki": "https://guild-run.wiki/ru/items/battlemage-robes/"
+  "wiki": "https://guild-run.wiki/ru/items/battlemage-robes/",
+  "enDesc": "Max HP +200 · Magic +25\nOn kill, gain 25 Mana.\nOn cast, heal 25% Max HP."
  },
  "item:637": {
   "name": "Bruiser's Mitts",
   "ru": "Бойцовские перчатки",
   "desc": "Макс. ОЗ +200 · Сила атаки +25\nВыполняя автоатаку, владелец получает 15 к макс. ОЗ.\nКогда он подвергается автоатаке, то получает 1 к силе атаки.",
-  "wiki": "https://guild-run.wiki/ru/items/bruisers-mitts/"
+  "wiki": "https://guild-run.wiki/ru/items/bruisers-mitts/",
+  "enDesc": "Max HP +200 · Attack +25\nOn auto attack, gain 15 Max HP.\nWhen auto attacked, gain 1 Attack."
  },
  "item:638": {
   "name": "Executioner's Axe",
   "ru": "Топор палача",
   "desc": "Вампиризм +30\nДает 1 к шансу критического удара за каждые 1% недостающего здоровья цели владельца.",
-  "wiki": "https://guild-run.wiki/ru/items/executioners-axe/"
+  "wiki": "https://guild-run.wiki/ru/items/executioners-axe/",
+  "enDesc": "Omnivamp +30\nGain 1 Crit per 1% missing health on the holder's target."
  },
  "item:639": {
   "name": "Plague Amulet",
   "ru": "Чумной амулет",
   "desc": "Восполнение маны +4 · ОЗ/сек. +10\nПрименяя способность, владелец получает 4 к магии за каждый тип ослабления на всех врагах.",
-  "wiki": "https://guild-run.wiki/ru/items/plague-amulet/"
+  "wiki": "https://guild-run.wiki/ru/items/plague-amulet/",
+  "enDesc": "Mana Regen +4 · HP Per Second +10\nOn cast, gain 4 Magic per type of Debuff on all enemies."
  },
  "item:640": {
   "name": "Emerald Charm",
   "ru": "Изумрудный талисман",
   "desc": "Стартовая мана +25 · Скорость атаки +20\nПрименяя способность, владелец получает 2 к восполнению маны и 5 к магии.",
-  "wiki": "https://guild-run.wiki/ru/items/emerald-charm/"
+  "wiki": "https://guild-run.wiki/ru/items/emerald-charm/",
+  "enDesc": "Starting Mana +25 · Attack Speed +20\nOn cast, gain 2 Mana Regen and 5 HP/S."
  },
  "item:701": {
   "name": "Warrior's Glyph",
   "ru": "Знак воина",
   "desc": "Сила атаки +75\nВладелец считается воином в бою. Если он уже воин, то получает +25% к силе атаки.",
-  "wiki": "https://guild-run.wiki/ru/items/warriors-glyph/"
+  "wiki": "https://guild-run.wiki/ru/items/warriors-glyph/",
+  "enDesc": "Attack +75\nThe holder counts as a Warrior during combat. If they were already a Warrior, they gain +25% Attack."
  },
  "item:702": {
   "name": "Tank's Glyph",
   "ru": "Знак танка",
   "desc": "Защита +90\nВладелец считается танком в бою. Если он уже танк, то получает +15% к защите.",
-  "wiki": "https://guild-run.wiki/ru/items/tanks-glyph/"
+  "wiki": "https://guild-run.wiki/ru/items/tanks-glyph/",
+  "enDesc": "Defense +90\nThe holder counts as a Tank during combat. If they were already a Tank, they gain +15% Defense."
  },
  "item:703": {
   "name": "Vanguard's Glyph",
   "ru": "Знак авангарда",
   "desc": "Макс. ОЗ +600\nВладелец считается авангардом в бою. Если он уже авангард, то получает +25% к макс. ОЗ.",
-  "wiki": "https://guild-run.wiki/ru/items/vanguards-glyph/"
+  "wiki": "https://guild-run.wiki/ru/items/vanguards-glyph/",
+  "enDesc": "Max HP +600\nThe holder counts as a Vanguard during combat. If they were already a Vanguard, they gain +25% Max HP."
  },
  "item:704": {
   "name": "Assassin's Glyph",
   "ru": "Знак ассасина",
   "desc": "Шанс крит. удара +45\nВладелец считается ассасином в бою. Если он уже ассасин, то получает +30% к шансу критического удара.",
-  "wiki": "https://guild-run.wiki/ru/items/assassins-glyph/"
+  "wiki": "https://guild-run.wiki/ru/items/assassins-glyph/",
+  "enDesc": "Crit +45\nThe holder counts as an Assassin during combat. If they were already an Assassin, they gain +30% Crit."
  },
  "item:705": {
   "name": "Duelist's Glyph",
   "ru": "Знак дуэлянта",
   "desc": "Скорость атаки +60\nВладелец считается дуэлянтом в бою. Если он уже дуэлянт, то получает +20% к скорости атаки.",
-  "wiki": "https://guild-run.wiki/ru/items/duelists-glyph/"
+  "wiki": "https://guild-run.wiki/ru/items/duelists-glyph/",
+  "enDesc": "Attack Speed +60\nThe holder counts as a Duelist during combat. If they were already a Duelist, they gain +20% Attack Speed."
  },
  "item:706": {
   "name": "Mage's Glyph",
   "ru": "Знак мага",
   "desc": "Магия +75\nВладелец считается магом в бою. Если он уже маг, то получает +25% к магии.",
-  "wiki": "https://guild-run.wiki/ru/items/mages-glyph/"
+  "wiki": "https://guild-run.wiki/ru/items/mages-glyph/",
+  "enDesc": "Magic +75\nThe holder counts as a Mage during combat. If they were already a Mage, they gain +25% Magic."
  },
  "item:707": {
   "name": "Mystic's Glyph",
   "ru": "Знак мистика",
   "desc": "Восполнение маны +12\nВладелец считается мистиком в бою. Если он уже мистик, то получает +25% к восполнению маны.",
-  "wiki": "https://guild-run.wiki/ru/items/mystics-glyph/"
+  "wiki": "https://guild-run.wiki/ru/items/mystics-glyph/",
+  "enDesc": "Mana Regen +12\nThe holder counts as a Mystic during combat. If they were already a Mystic, they gain +25% Mana Regen."
  },
  "item:708": {
   "name": "The Golden Standard",
   "ru": "Золотой штандарт",
   "desc": "Макс. ОЗ +200 · Восполнение маны +4\nДает 1 к силе атаки, 1 к магии, 1 к скорости атаки и 1 к защите за каждый 12-й кристалл, сгенерированный в этом забеге.",
-  "wiki": "https://guild-run.wiki/ru/items/the-golden-standard/"
+  "wiki": "https://guild-run.wiki/ru/items/the-golden-standard/",
+  "enDesc": "Max HP +200 · Mana Regen +4\nGain 1 Attack, 1 Magic, 1 Attack Speed, and 1 Defense per 12 Shards generated this game."
  },
  "item:709": {
   "name": "Sacrificial Scythe",
   "ru": "Жертвенная коса",
   "desc": "Шанс крит. удара +15 · Вампиризм +30\nВ начале боя макс. ОЗ уменьшаются на 25%.\n\nКогда владелец впервые за бой достигает 100% макс. ОЗ, вы получаете 5 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/items/sacrificial-scythe/"
+  "wiki": "https://guild-run.wiki/ru/items/sacrificial-scythe/",
+  "enDesc": "Crit +15 · Omnivamp +30\nAt start of combat, lose 25% Max HP.\n\nThe first time each combat the holder reaches 100% Max HP, gain 5 Shards."
  },
  "item:710": {
   "name": "Rogue's Cowl",
   "ru": "Капюшон разбойника",
   "desc": "Скорость атаки +20 · Шанс крит. удара +30 · Сила атаки +25\nВ начале боя и каждые 20 сек. получает скрытность на 3 секунд.",
-  "wiki": "https://guild-run.wiki/ru/items/rogues-cowl/"
+  "wiki": "https://guild-run.wiki/ru/items/rogues-cowl/",
+  "enDesc": "Attack Speed +20 · Crit +30 · Attack +25\nAt start of combat and every 20 seconds, gain Stealth for 3 seconds."
  },
  "item:711": {
   "name": "Scroll of Violence",
   "ru": "Свиток жестокости",
   "desc": "Скорость атаки +30 · Сила атаки +40\nЗадание — Выполнить автоатаки 100 раз(а).\nНаграда — +25% к силе атаки и +25% к скорости атаки.",
-  "wiki": "https://guild-run.wiki/ru/items/scroll-of-violence/"
+  "wiki": "https://guild-run.wiki/ru/items/scroll-of-violence/",
+  "enDesc": "Attack Speed +30 · Attack +40\nQuest — Auto attack 100 times.\nReward — Gain +25% Attack and +25% Attack Speed."
  },
  "item:712": {
   "name": "Scroll of Enlightenment",
   "ru": "Свиток просветления",
   "desc": "Стартовая мана +25 · Восполнение маны +4 · Магия +25\nЗадание — Применить способность 15 раз(а).\nНаграда — +25% к магии и +25% к восполнению маны.",
-  "wiki": "https://guild-run.wiki/ru/items/scroll-of-enlightenment/"
+  "wiki": "https://guild-run.wiki/ru/items/scroll-of-enlightenment/",
+  "enDesc": "Starting Mana +25 · Mana Regen +4 · Magic +25\nQuest — Cast 15 times.\nReward — Gain +25% Magic and +25% Mana Regen."
  },
  "item:713": {
   "name": "Scroll of Perseverance",
   "ru": "Свиток стойкости",
   "desc": "Макс. ОЗ +300 · Защита +45\nЗадание — Получить 7500 урона.\nНаграда — +25% к макс. ОЗ и +25% к защите.",
-  "wiki": "https://guild-run.wiki/ru/items/scroll-of-perseverance/"
+  "wiki": "https://guild-run.wiki/ru/items/scroll-of-perseverance/",
+  "enDesc": "Max HP +300 · Defense +45\nQuest — Take 7500 Damage.\nReward — Gain +25% Max HP and +25% Defense."
  },
  "item:714": {
   "name": "Cleansing Charm",
   "ru": "Очищающий талисман",
   "desc": "Восполнение маны +6 · ОЗ/сек. +15\nКаждые 5 сек. снимает 33% всех ослаблений с владельца.",
-  "wiki": "https://guild-run.wiki/ru/items/cleansing-charm/"
+  "wiki": "https://guild-run.wiki/ru/items/cleansing-charm/",
+  "enDesc": "Mana Regen +6 · HP Per Second +15\nEvery 5 seconds, remove 33% of all Debuffs from the holder."
  },
  "item:715": {
   "name": "Sword of Combustion",
   "ru": "Меч возгорания",
   "desc": "Скорость атаки +30 · Сила атаки +40\nАвтоатака владельца наносит дополнительный урон, равный ожогу цели.",
-  "wiki": "https://guild-run.wiki/ru/items/sword-of-combustion/"
+  "wiki": "https://guild-run.wiki/ru/items/sword-of-combustion/",
+  "enDesc": "Attack Speed +30 · Attack +40\nOn auto attack, deal bonus damage equal to the Burn on the target."
  },
  "item:716": {
   "name": "Sword of the Spark",
   "ru": "Меч искры",
   "desc": "Макс. ОЗ +300 · Скорость атаки +30\nЗадание — Наложить 600 ожога.\nНаграда — Добавляет 66% к ожогу, накладываемому владельцем.",
-  "wiki": "https://guild-run.wiki/ru/items/sword-of-the-spark/"
+  "wiki": "https://guild-run.wiki/ru/items/sword-of-the-spark/",
+  "enDesc": "Max HP +300 · Attack Speed +30\nQuest — Inflict 600 Burn.\nReward — Whenever the holder inflicts Burn, inflict 66% more."
  },
  "item:717": {
   "name": "Amulet of Storms",
   "ru": "Амулет бурь",
   "desc": "Стартовая мана +25 · Восполнение маны +4 · Магия +25\nПри применении способности снимает 30 мороза с каждого врага с 30 и более зарядами мороза и накладывает оглушение на этих врагов на 2.5 сек.",
-  "wiki": "https://guild-run.wiki/ru/items/amulet-of-storms/"
+  "wiki": "https://guild-run.wiki/ru/items/amulet-of-storms/",
+  "enDesc": "Starting Mana +25 · Mana Regen +4 · Magic +25\nOn cast, remove 30 Frost from each enemy with 30 or more Frost to Stun those enemies for 2.5 seconds."
  },
  "item:718": {
   "name": "Amulet of Winter",
   "ru": "Амулет зимы",
   "desc": "Защита +45 · Магия +40\nЗадание — Наложить 400 мороза\nНаграда — Добавляет 33% к морозу, накладываемому владельцем.",
-  "wiki": "https://guild-run.wiki/ru/items/amulet-of-winter/"
+  "wiki": "https://guild-run.wiki/ru/items/amulet-of-winter/",
+  "enDesc": "Defense +45 · Magic +40\nQuest — Inflict 400 Frost\nReward — Whenever the holder inflicts Frost, inflict 33% more."
  },
  "item:719": {
   "name": "Ring of the Leech",
   "ru": "Кольцо пиявки",
   "desc": "Шанс крит. удара +22 · ОЗ/сек. +10\nКогда враг получает урон от яда, шанс критического удара растет на 1, а здоровье — на ОЗ/сек1.",
-  "wiki": "https://guild-run.wiki/ru/items/ring-of-the-leech/"
+  "wiki": "https://guild-run.wiki/ru/items/ring-of-the-leech/",
+  "enDesc": "Crit +22 · HP Per Second +10\nWhenever an enemy takes Poison damage, gain 1 Crit and 1 HP/S."
  },
  "item:720": {
   "name": "Ring of Virality",
   "ru": "Кольцо заражения",
   "desc": "Макс. ОЗ +200 · Восполнение маны +8 · ОЗ/сек. +10\nЗадание — Наложить 175 яда\nНаграда — Добавляет 100% к яду, накладываемому владельцем.",
-  "wiki": "https://guild-run.wiki/ru/items/ring-of-virality/"
+  "wiki": "https://guild-run.wiki/ru/items/ring-of-virality/",
+  "enDesc": "Max HP +200 · Mana Regen +8 · HP Per Second +10\nQuest — Inflict 175 Poison\nReward — Whenever the holder inflicts Poison, inflict 100% more."
  },
  "item:721": {
   "name": "Amulet of Shields",
   "ru": "Амулет щитов",
   "desc": "Макс. ОЗ +200 · Восполнение маны +8\nЩит, накладываемый владельцем, становится на 25% прочнее.",
-  "wiki": "https://guild-run.wiki/ru/items/amulet-of-shields/"
+  "wiki": "https://guild-run.wiki/ru/items/amulet-of-shields/",
+  "enDesc": "Max HP +200 · Mana Regen +8\nWhenever the holder applies Shields, apply 25% more."
  },
  "item:722": {
   "name": "Cleric's Circlet",
   "ru": "Венец клирика",
   "desc": "Макс. ОЗ +200 · Магия +50\nЗадание — Наложить 7500 щита\nНаграда — Когда владелец накладывает щит, он также восстанавливает здоровье на 50% от наложенного им щита.",
-  "wiki": "https://guild-run.wiki/ru/items/clerics-circlet/"
+  "wiki": "https://guild-run.wiki/ru/items/clerics-circlet/",
+  "enDesc": "Max HP +200 · Magic +50\nQuest — Apply 7500 Shields\nReward — Whenever the holder applies Shields, also heal for 50% of the Shields applied."
  },
  "item:723": {
   "name": "Serrated Dagger",
   "ru": "Зазубренный кинжал",
   "desc": "Скорость атаки +20 · Шанс крит. удара +30\nКритический удар снижает защиту цели на 2.",
-  "wiki": "https://guild-run.wiki/ru/items/serrated-dagger/"
+  "wiki": "https://guild-run.wiki/ru/items/serrated-dagger/",
+  "enDesc": "Attack Speed +20 · Crit +30\nOn Crit, reduce the target's Defense by 2."
  },
  "item:724": {
   "name": "Executioner's Blade",
   "ru": "Клинок палача",
   "desc": "Шанс крит. удара +50\nЗадание — Нанести критический удар 25 раз(а).\nНаграда — Любой урон владельца мгновенно убивает врагов с макс. ОЗ ниже 15%.",
-  "wiki": "https://guild-run.wiki/ru/items/executioners-blade/"
+  "wiki": "https://guild-run.wiki/ru/items/executioners-blade/",
+  "enDesc": "Crit +50\nQuest — Crit 25 times.\nReward — Damage from the holder executes enemies below 15% Max HP."
  },
  "item:725": {
   "name": "Tranquil Eye",
   "ru": "Безмятежное око",
   "desc": "Защита +30 · Магия +25\nПосле выжидания (40) дает +33% к базовым характеристикам.",
-  "wiki": "https://guild-run.wiki/ru/items/tranquil-eye/"
+  "wiki": "https://guild-run.wiki/ru/items/tranquil-eye/",
+  "enDesc": "Defense +30 · Magic +25\nAfter Stall (40), gain +33% basic stats."
  },
  "item:726": {
   "name": "Catalyst of Patience",
   "ru": "Катализатор терпения",
   "desc": "Защита +45 · Магия +40\nВладелец получает 1 к защите и 1 к магии за каждое срабатывание выжидания в этом забеге.",
-  "wiki": "https://guild-run.wiki/ru/items/catalyst-of-patience/"
+  "wiki": "https://guild-run.wiki/ru/items/catalyst-of-patience/",
+  "enDesc": "Defense +45 · Magic +40\nThe holder gains 1 Defense and 1 Magic per Stall trigger this game."
  },
  "item:727": {
   "name": "Crown of Patience",
   "ru": "Корона терпения",
   "desc": "Защита +45 · Магия +40\nСпособности владельца, сопряженные с выжиданием, срабатывают на 12 сек. быстрее.",
-  "wiki": "https://guild-run.wiki/ru/items/crown-of-patience/"
+  "wiki": "https://guild-run.wiki/ru/items/crown-of-patience/",
+  "enDesc": "Defense +45 · Magic +40\nThe holder's Stall abilities trigger 12 seconds sooner."
  },
  "item:728": {
   "name": "Adrenal Eye",
   "ru": "Адреналиновое око",
   "desc": "Макс. ОЗ +200 · Сила атаки +25\nВо время натиска (7) дает +33% к базовым характеристикам.",
-  "wiki": "https://guild-run.wiki/ru/items/adrenal-eye/"
+  "wiki": "https://guild-run.wiki/ru/items/adrenal-eye/",
+  "enDesc": "Max HP +200 · Attack +25\nFor Rush (7), gain +33% basic stats."
  },
  "item:729": {
   "name": "Crown of Haste",
   "ru": "Корона стремительности",
   "desc": "Макс. ОЗ +300 · Сила атаки +40\nВладелец получает 1 к силе атаки и 8 к макс. ОЗ за каждое срабатывание натиска в этом забеге.",
-  "wiki": "https://guild-run.wiki/ru/items/crown-of-haste/"
+  "wiki": "https://guild-run.wiki/ru/items/crown-of-haste/",
+  "enDesc": "Max HP +300 · Attack +40\nThe holder gains 1 Attack and 8 Max HP per Rush trigger this game."
  },
  "item:730": {
   "name": "Temporal Accelerator",
   "ru": "Временной ускоритель",
   "desc": "Макс. ОЗ +200 · Скорость атаки +20 · Вампиризм +15\nСпособности владельца, сопряженные с натиском, длятся на 5 сек. дольше",
-  "wiki": "https://guild-run.wiki/ru/items/temporal-accelerator/"
+  "wiki": "https://guild-run.wiki/ru/items/temporal-accelerator/",
+  "enDesc": "Max HP +200 · Attack Speed +20 · Omnivamp +15\nThe holder's Rush abilities last 5 seconds longer."
  },
  "item:731": {
   "name": "Lone Wolf's Bow",
   "ru": "Лук волка-одиночки",
   "desc": "Сила атаки +75\nВ начале боя, если в 2 шт. клеток вокруг владельца нет героев, его атаки поражают ближайшего к цели врага, нанося 66% урона.",
-  "wiki": "https://guild-run.wiki/ru/items/lone-wolfs-bow/"
+  "wiki": "https://guild-run.wiki/ru/items/lone-wolfs-bow/",
+  "enDesc": "Attack +75\nAt start of combat, if there are no Heroes within 2 hexes of the holder the holder's attacks hit the nearest enemy to their target for 66% damage."
  },
  "item:732": {
   "name": "Wizard's Focus",
   "ru": "Концентрация волшебника",
   "desc": "Магия +75\nВ начале боя, если владелец — единственный герой в 2-х задних рядах, он получает 50 к стартовой мане и 50 к шансу критического удара.",
-  "wiki": "https://guild-run.wiki/ru/items/wizards-focus/"
+  "wiki": "https://guild-run.wiki/ru/items/wizards-focus/",
+  "enDesc": "Magic +75\nAt start of combat, if the holder is the only Hero in the back 2 rows they gain 50 Starting Mana and 50 Crit."
  },
  "item:733": {
   "name": "Shattering Charm",
   "ru": "Раскалывающий талисман",
   "desc": "Стартовая мана +25 · Восполнение маны +4 · Магия +25\nНакладывая щит на другого героя, владелец наносит всем врагам урон в размере 50% от прочности наложенного щита.",
-  "wiki": "https://guild-run.wiki/ru/items/shattering-charm/"
+  "wiki": "https://guild-run.wiki/ru/items/shattering-charm/",
+  "enDesc": "Starting Mana +25 · Mana Regen +4 · Magic +25\nWhenever the holder Shields another Hero, damage all enemies equal to 50% of the Shield applied."
  },
  "item:734": {
   "name": "Adaptive Sword",
   "ru": "Адаптивный меч",
   "desc": "Скорость атаки +30 · Шанс крит. удара +15 · Вампиризм +15\nВ начале боя повышает меньшую из характеристик владельца (силу атаки или магию) до большей.",
-  "wiki": "https://guild-run.wiki/ru/items/adaptive-sword/"
+  "wiki": "https://guild-run.wiki/ru/items/adaptive-sword/",
+  "enDesc": "Attack Speed +30 · Crit +15 · Omnivamp +15\nAt start of combat, set the holder's Attack and Magic to the higher of the two."
  },
  "item:735": {
   "name": "Venomous Gauntlets",
   "ru": "Ядовитые рукавицы",
   "desc": "Макс. ОЗ +200 · Защита +30 · Скорость атаки +20\nВыполняя автоатаку, владелец накладывает на цель 1 яда.\nКогда он сам подвергается автоатаке, то накладывает 1 яда на атакующего.",
-  "wiki": "https://guild-run.wiki/ru/items/venomous-gauntlets/"
+  "wiki": "https://guild-run.wiki/ru/items/venomous-gauntlets/",
+  "enDesc": "Max HP +200 · Defense +30 · Attack Speed +20\nOn auto attack, inflict 1 Poison on the target.\nWhen auto attacked, inflict 1 Poison on the attacker."
  },
  "item:736": {
   "name": "Frosted Gauntlets",
   "ru": "Морозные рукавицы",
   "desc": "Макс. ОЗ +200 · Защита +30 · Скорость атаки +20\nВыполняя автоатаку, владелец накладывает на цель 2 мороза.\nКогда он сам подвергается автоатаке, то накладывает 2 мороза на атакующего.",
-  "wiki": "https://guild-run.wiki/ru/items/frosted-gauntlets/"
+  "wiki": "https://guild-run.wiki/ru/items/frosted-gauntlets/",
+  "enDesc": "Max HP +200 · Defense +30 · Attack Speed +20\nOn auto attack, inflict 2 Frost on the target.\nWhen auto attacked, inflict 2 Frost on the attacker."
  },
  "item:737": {
   "name": "Flaming Gauntlets",
   "ru": "Пылающие рукавицы",
   "desc": "Макс. ОЗ +200 · Защита +30 · Скорость атаки +20\nВыполняя автоатаку, владелец накладывает на цель 4 ожога.\nКогда он сам подвергается автоатаке, то накладывает 4 ожога на атакующего.",
-  "wiki": "https://guild-run.wiki/ru/items/flaming-gauntlets/"
+  "wiki": "https://guild-run.wiki/ru/items/flaming-gauntlets/",
+  "enDesc": "Max HP +200 · Defense +30 · Attack Speed +20\nOn auto attack, inflict 4 Burn on the target.\nWhen auto attacked, inflict 4 Burn on the attacker."
  },
  "item:738": {
   "name": "Siphoning Dagger",
   "ru": "Тянущий кинжал",
   "desc": "Скорость атаки +20 · Шанс крит. удара +15 · Сила атаки +25\nВыполняя автоатаку, владелец крадет 1 маны у цели.",
-  "wiki": "https://guild-run.wiki/ru/items/siphoning-dagger/"
+  "wiki": "https://guild-run.wiki/ru/items/siphoning-dagger/",
+  "enDesc": "Attack Speed +20 · Crit +15 · Attack +25\nOn auto attack, steal 1 Mana from the target."
  },
  "item:739": {
   "name": "Polymath's Prism",
   "ru": "Призма эрудита",
   "desc": "Стартовая мана +25 · ОЗ/сек. +10\nДает +20% к основным характеристикам каждого класса владельца.",
-  "wiki": "https://guild-run.wiki/ru/items/polymaths-prism/"
+  "wiki": "https://guild-run.wiki/ru/items/polymaths-prism/",
+  "enDesc": "Starting Mana +25 · HP Per Second +10\nGain +20% to the primary stats of each of the holder's classes."
  },
  "item:740": {
   "name": "Sniper's Jewel",
   "ru": "Самоцвет снайпера",
   "desc": "Радиус атаки +1 · Шанс крит. удара +22 · Вампиризм +22",
-  "wiki": "https://guild-run.wiki/ru/items/snipers-jewel/"
+  "wiki": "https://guild-run.wiki/ru/items/snipers-jewel/",
+  "enDesc": "Attack Range +1 · Crit +22 · Omnivamp +22"
  },
  "item:801": {
   "name": "Warrior's Crest",
   "ru": "Герб воина",
   "desc": "Сила атаки +50\nВ бою владелец считается воином.",
-  "wiki": "https://guild-run.wiki/ru/items/warriors-crest/"
+  "wiki": "https://guild-run.wiki/ru/items/warriors-crest/",
+  "enDesc": "Attack +50\nThe holder counts as a Warrior during combat."
  },
  "item:802": {
   "name": "Tank's Crest",
   "ru": "Герб танка",
   "desc": "Защита +60\nВ бою владелец считается танком.",
-  "wiki": "https://guild-run.wiki/ru/items/tanks-crest/"
+  "wiki": "https://guild-run.wiki/ru/items/tanks-crest/",
+  "enDesc": "Defense +60\nThe holder counts as a Tank during combat."
  },
  "item:803": {
   "name": "Vanguard's Crest",
   "ru": "Герб авангарда",
   "desc": "Макс. ОЗ +400\nВ бою владелец считается авангардом.",
-  "wiki": "https://guild-run.wiki/ru/items/vanguards-crest/"
+  "wiki": "https://guild-run.wiki/ru/items/vanguards-crest/",
+  "enDesc": "Max HP +400\nThe holder counts as a Vanguard during combat."
  },
  "item:804": {
   "name": "Assassin's Crest",
   "ru": "Герб ассасина",
   "desc": "Шанс крит. удара +30\nВ бою владелец считается ассасином.",
-  "wiki": "https://guild-run.wiki/ru/items/assassins-crest/"
+  "wiki": "https://guild-run.wiki/ru/items/assassins-crest/",
+  "enDesc": "Crit +30\nThe holder counts as an Assassin during combat."
  },
  "item:805": {
   "name": "Duelist's Crest",
   "ru": "Герб дуэлянта",
   "desc": "Скорость атаки +40\nВ бою владелец считается дуэлянтом.",
-  "wiki": "https://guild-run.wiki/ru/items/duelists-crest/"
+  "wiki": "https://guild-run.wiki/ru/items/duelists-crest/",
+  "enDesc": "Attack Speed +40\nThe holder counts as a Duelist during combat."
  },
  "item:806": {
   "name": "Mystic's Crest",
   "ru": "Герб мистика",
   "desc": "Восполнение маны +8\nВ бою владелец считается мистиком.",
-  "wiki": "https://guild-run.wiki/ru/items/mystics-crest/"
+  "wiki": "https://guild-run.wiki/ru/items/mystics-crest/",
+  "enDesc": "Mana Regen +8\nThe holder counts as a Mystic during combat."
  },
  "item:807": {
   "name": "Mage's Crest",
   "ru": "Герб мага",
   "desc": "Магия +50\nВ бою владелец считается магом.",
-  "wiki": "https://guild-run.wiki/ru/items/mages-crest/"
+  "wiki": "https://guild-run.wiki/ru/items/mages-crest/",
+  "enDesc": "Magic +50\nThe holder counts as a Mage during combat."
  },
  "relic:504": {
   "name": "Warrior's Endurance Banner",
   "ru": "Знамя воина: стойкость",
   "desc": "Способности воинов, сопряженные с натиском, длятся на 3 сек. дольше",
-  "wiki": "https://guild-run.wiki/ru/relics/warriors-endurance-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/warriors-endurance-banner/",
+  "enDesc": "Warrior's Rush abilities last 3 seconds longer."
  },
  "relic:509": {
   "name": "Warrior's Mending Banner",
   "ru": "Знамя воина: исцеление",
   "desc": "Каждый раз, когда воин наносит критический удар, он восстанавливает ОЗ в размере 50% его силы атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/warriors-mending-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/warriors-mending-banner/",
+  "enDesc": "Whenever a Warrior Crits, they heal equal to 50% of their Attack."
  },
  "relic:510": {
   "name": "Warrior's Bravery Banner",
   "ru": "Знамя воина: храбрость",
   "desc": "Каждый раз, когда воин выполняет критический удар, он наносит дополнительный урон в размере 100% его силы атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/warriors-bravery-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/warriors-bravery-banner/",
+  "enDesc": "Whenever a Warrior Crits, they deal bonus damage equal to 100% of their Attack."
  },
  "relic:511": {
   "name": "Warrior's Rally Banner",
   "ru": "Знамя воина: созыв",
-  "desc": "Rush (10): Warriors gain +50% Attack.",
-  "wiki": "https://guild-run.wiki/ru/relics/warriors-rally-banner/"
+  "desc": "Натиск (10) даёт воинам +50% к силе атаки.",
+  "wiki": "https://guild-run.wiki/ru/relics/warriors-rally-banner/",
+  "enDesc": "Rush (10): Warriors gain +50% Attack."
  },
  "relic:513": {
   "name": "Warrior's Aegis Banner",
   "ru": "Знамя воина: эгида",
   "desc": "В начале боя воины получают постоянный щит прочностью 500% от их силы атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/warriors-aegis-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/warriors-aegis-banner/",
+  "enDesc": "At start of combat, Warriors gain a lasting Shield equal to 500% of their Attack."
  },
  "relic:519": {
   "name": "Tank's Readiness Banner",
   "ru": "Знамя танка: готовность",
   "desc": "Способности танков, сопряженные с выжиданием, срабатывают на 8 сек. быстрее.",
-  "wiki": "https://guild-run.wiki/ru/relics/tanks-readiness-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/tanks-readiness-banner/",
+  "enDesc": "Tank's Stall abilities trigger 8 seconds faster."
  },
  "relic:521": {
   "name": "Tank's Patience Banner",
   "ru": "Знамя танка: терпение",
   "desc": "После выжидания (15) танки получают постоянный бонус: 8 к защите.",
-  "wiki": "https://guild-run.wiki/ru/relics/tanks-patience-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/tanks-patience-banner/",
+  "enDesc": "After Stall (15), Tanks permanently gain 8 Defense."
  },
  "relic:526": {
   "name": "Tank's Poisonplate Banner",
   "ru": "Знамя танка: ядовитые пластины",
   "desc": "Каждый раз, когда танк подвергается автоатаке, он накладывает 2 яда на атакующего.",
-  "wiki": "https://guild-run.wiki/ru/relics/tanks-poisonplate-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/tanks-poisonplate-banner/",
+  "enDesc": "Whenever a Tank is auto attacked, they apply 2 Poison to the attacker."
  },
  "relic:527": {
   "name": "Tank's Frostplate Banner",
   "ru": "Знамя танка: морозные пластины",
   "desc": "Каждый раз, когда танк подвергается автоатаке, он накладывает 2 мороза на атакующего.",
-  "wiki": "https://guild-run.wiki/ru/relics/tanks-frostplate-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/tanks-frostplate-banner/",
+  "enDesc": "Whenever a Tank is auto attacked, they apply 2 Frost to the attacker."
  },
  "relic:530": {
   "name": "Tank's Resilience Banner",
   "ru": "Знамя танка: стойкость",
   "desc": "Каждый раз, когда танк подвергается автоатаке, он получает 2 к защите.",
-  "wiki": "https://guild-run.wiki/ru/relics/tanks-resilience-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/tanks-resilience-banner/",
+  "enDesc": "Whenever a Tank is auto attacked, they gain 2 Defense."
  },
  "relic:534": {
   "name": "Vanguard's Endurance Banner",
   "ru": "Знамя авангарда: стойкость",
   "desc": "Способности авангарда, сопряженные с натиском, длятся на 3 сек. дольше.",
-  "wiki": "https://guild-run.wiki/ru/relics/vanguards-endurance-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/vanguards-endurance-banner/",
+  "enDesc": "Vanguard's Rush abilities last 3 seconds longer."
  },
  "relic:537": {
   "name": "Vanguard's Aegis Banner",
   "ru": "Знамя авангарда: эгида",
   "desc": "В начале боя авангард получает щит прочностью 25% от его макс. ОЗ.",
-  "wiki": "https://guild-run.wiki/ru/relics/vanguards-aegis-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/vanguards-aegis-banner/",
+  "enDesc": "At start of combat, Vanguards gain Shields equal to 25% of their Max HP."
  },
  "relic:538": {
   "name": "Vanguard's Rally Banner",
   "ru": "Знамя авангарда: созыв",
   "desc": "Во время натиска (10) авангард получает 1 к силе атаки и 1 к защите за каждые 25 макс. ОЗ.",
-  "wiki": "https://guild-run.wiki/ru/relics/vanguards-rally-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/vanguards-rally-banner/",
+  "enDesc": "For Rush (10), Vanguards gain 1 Attack and 1 Defense per 25 Max HP."
  },
  "relic:541": {
   "name": "Vanguard's Flameplate Banner",
   "ru": "Знамя авангарда: огненные пластины",
   "desc": "Каждый раз, когда авангард подвергается автоатаке, он накладывает 4 ожога на атакующего.",
-  "wiki": "https://guild-run.wiki/ru/relics/vanguards-flameplate-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/vanguards-flameplate-banner/",
+  "enDesc": "Whenever a Vanguard is auto attacked, they inflict 4 Burn on the attacker."
  },
  "relic:542": {
   "name": "Vanguard's Flamefists Banner",
   "ru": "Знамя авангарда: огненные кулаки",
   "desc": "Каждый раз, когда авангард выполняет автоатаку, он накладывает на цель 4 ожога.",
-  "wiki": "https://guild-run.wiki/ru/relics/vanguards-flamefists-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/vanguards-flamefists-banner/",
+  "enDesc": "Whenever a Vanguard auto attacks, they inflict 4 Burn on their target."
  },
  "relic:548": {
   "name": "Assassin's Smokescreen Banner",
   "ru": "Знамя ассасина: дымовая завеса",
   "desc": "Ассасины получают скрытность на 3 сек., когда их здоровье впервые за бой падает ниже 33% макс. ОЗ.",
-  "wiki": "https://guild-run.wiki/ru/relics/assassins-smokescreen-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/assassins-smokescreen-banner/",
+  "enDesc": "Assassins gain Stealth for 3 seconds the first time they go below 33% Max HP each combat."
  },
  "relic:549": {
   "name": "Assassin's Endurance Banner",
   "ru": "Знамя ассасина: стойкость",
   "desc": "Способности ассасина, сопряженные с натиском, длятся на 3 сек. дольше.",
-  "wiki": "https://guild-run.wiki/ru/relics/assassins-endurance-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/assassins-endurance-banner/",
+  "enDesc": "Assassin's Rush abilities last 3 seconds longer."
  },
  "relic:550": {
   "name": "Assassin's Greed Banner",
   "ru": "Знамя ассасина: алчность",
   "desc": "Ассасины получают 1 к силе атаки и 1 к магии за каждый 5-й кристалл, сгенерированный в этом забеге.",
-  "wiki": "https://guild-run.wiki/ru/relics/assassins-greed-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/assassins-greed-banner/",
+  "enDesc": "Assassins gain 1 Attack and 1 Magic per 5 Shards you've generated this game."
  },
  "relic:551": {
   "name": "Assassin's Patience Banner",
   "ru": "Знамя ассасина: терпение",
   "desc": "Каждый раз, когда ассасин выполняет критический удар, он получает постоянные бонусы: 1 к силе атаки и 1 к магии.",
-  "wiki": "https://guild-run.wiki/ru/relics/assassins-patience-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/assassins-patience-banner/",
+  "enDesc": "Whenever an Assassin Crits, they permanently gain 1 Attack and 1 Magic."
  },
  "relic:556": {
   "name": "Assassin's Payday Banner",
   "ru": "Знамя ассасина: вознаграждение",
   "desc": "Каждый раз, когда ассасин убивает врага, вы получаете 4 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/relics/assassins-payday-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/assassins-payday-banner/",
+  "enDesc": "Whenever an Assassin kills an enemy, gain 4 Shards."
  },
  "relic:564": {
   "name": "Duelist's Precision Banner",
   "ru": "Знамя дуэлянта: точность",
   "desc": "Дуэлянты получают 1 к шансу критического удара за каждый 5-й кристалл, сгенерированный в этом забеге.",
-  "wiki": "https://guild-run.wiki/ru/relics/duelists-precision-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/duelists-precision-banner/",
+  "enDesc": "Duelists gain 1 Crit per 5 Shards you've generated this game."
  },
  "relic:566": {
   "name": "Duelist's Toxin Banner",
   "ru": "Знамя дуэлянта: яд",
   "desc": "Каждый раз, когда дуэлянт выполняет автоатаку, он накладывает на цель 2 яда.",
-  "wiki": "https://guild-run.wiki/ru/relics/duelists-toxin-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/duelists-toxin-banner/",
+  "enDesc": "Whenever a Duelist auto attacks, they inflict 2 Poison on their target."
  },
  "relic:567": {
   "name": "Duelist's Chill Banner",
   "ru": "Знамя дуэлянта: холод",
   "desc": "Каждый раз, когда дуэлянт выполняет автоатаку, он накладывает на цель 2 мороза.",
-  "wiki": "https://guild-run.wiki/ru/relics/duelists-chill-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/duelists-chill-banner/",
+  "enDesc": "Whenever a Duelist auto attacks, they inflict 2 Frost on their target."
  },
  "relic:568": {
   "name": "Duelist's Flame Banner",
   "ru": "Знамя дуэлянта: пламя",
   "desc": "Каждый раз, когда дуэлянт выполняет автоатаку, он накладывает на цель3 ожога.",
-  "wiki": "https://guild-run.wiki/ru/relics/duelists-flame-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/duelists-flame-banner/",
+  "enDesc": "Whenever a Duelist auto attacks, they inflict 3 Burn on their target."
  },
  "relic:571": {
   "name": "Duelist's Outbreak Banner",
   "ru": "Знамя дуэлянта: эпидемия",
   "desc": "Каждый раз, когда дуэлянт выполняет автоатаку, он наносит 20 дополнительного урона за каждый тип ослабления на цели.",
-  "wiki": "https://guild-run.wiki/ru/relics/duelists-outbreak-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/duelists-outbreak-banner/",
+  "enDesc": "Whenever a Duelist auto attacks, they deal 20 bonus damage per type of Debuff on their target."
  },
  "relic:581": {
   "name": "Mystic's Payday Banner",
   "ru": "Знамя мистика: вознаграждение",
   "desc": "Каждый 5-й раз, когда мистик применяет способность, вы получаете 1 кристалл.",
-  "wiki": "https://guild-run.wiki/ru/relics/mystics-payday-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/mystics-payday-banner/",
+  "enDesc": "Every 5 times a Mystic casts, gain 1 Shard."
  },
  "relic:582": {
   "name": "Mystic's Prosperity Banner",
   "ru": "Знамя мистика: процветание",
   "desc": "Каждый раз, когда мистик применяет способность, он получает магию в размере 50% от его восполнения маны.",
-  "wiki": "https://guild-run.wiki/ru/relics/mystics-prosperity-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/mystics-prosperity-banner/",
+  "enDesc": "Whenever a Mystic casts, they gain Magic equal to 50% of their Mana Regen."
  },
  "relic:585": {
   "name": "Mystic's Barrier Banner",
   "ru": "Знамя мистика: барьер",
   "desc": "Каждый раз, когда мистик применяет способность, он накладывает щит на героя с наименьшим уровнем здоровья прочностью 500% от его восполнения маны.",
-  "wiki": "https://guild-run.wiki/ru/relics/mystics-barrier-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/mystics-barrier-banner/",
+  "enDesc": "Whenever a Mystic casts, they Shield the lowest-health Hero equal to 500% of their Mana Regen."
  },
  "relic:586": {
   "name": "Mystic's Outbreak Banner",
   "ru": "Знамя мистика: эпидемия",
   "desc": "Каждый раз, когда мистик применяет способность, он получает 2 к магии за каждый тип ослабления на всех врагах.",
-  "wiki": "https://guild-run.wiki/ru/relics/mystics-outbreak-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/mystics-outbreak-banner/",
+  "enDesc": "Whenever a Mystic casts, they gain 2 Magic per type of Debuff on all enemies."
  },
  "relic:589": {
   "name": "Mystic's Protection Banner",
   "ru": "Знамя мистика: защита",
   "desc": "Каждый раз, когда мистик применяет способность, он накладывает на ближайшего героя щит, равный сумме зарядов ослабления на всех врагах.",
-  "wiki": "https://guild-run.wiki/ru/relics/mystics-protection-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/mystics-protection-banner/",
+  "enDesc": "Whenever a Mystic casts, they Shield the nearest Hero equal to the total number of Debuff stacks on all enemies."
  },
  "relic:595": {
   "name": "Mage's Elemental Banner",
   "ru": "Знамя мага: стихии",
   "desc": "Каждый раз, когда маг применяет способность, все враги в радиусе его атаки получают 6 урона за каждый заряд мороза и 3 урона за каждый заряд ожога на них.",
-  "wiki": "https://guild-run.wiki/ru/relics/mages-elemental-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/mages-elemental-banner/",
+  "enDesc": "Whenever a Mage casts, all enemies in their range take 6 damage per Frost and 3 damage per Burn they have."
  },
  "relic:596": {
   "name": "Mage's Inferno Banner",
   "ru": "Знамя мага: адское пламя",
   "desc": "Каждый раз, когда маг применяет способность, он накладывает на цель ожог, равный 150% от потраченной маны.",
-  "wiki": "https://guild-run.wiki/ru/relics/mages-inferno-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/mages-inferno-banner/",
+  "enDesc": "Whenever a Mage casts, they inflict Burn on their target equal to 150% of the Mana spent."
  },
  "relic:597": {
   "name": "Mage's Frostbite Banner",
   "ru": "Знамя мага: стужа",
   "desc": "Каждый раз, когда маг применяет способность, он накладывает на цель мороз, равный 66% от потраченной маны.",
-  "wiki": "https://guild-run.wiki/ru/relics/mages-frostbite-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/mages-frostbite-banner/",
+  "enDesc": "Whenever a Mage casts, they inflict Frost on their target equal to 66% of the Mana spent."
  },
  "relic:601": {
   "name": "Mage's Enlightenment Banner",
   "ru": "Знамя мага: просветление",
   "desc": "После выжидания (15) маги получают постоянный бонус: 10 к магии.",
-  "wiki": "https://guild-run.wiki/ru/relics/mages-enlightenment-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/mages-enlightenment-banner/",
+  "enDesc": "After Stall (15), Mages permanently gain 10 Magic."
  },
  "relic:604": {
   "name": "Mage's Serenity Banner",
   "ru": "Знамя мага: безмятежность",
   "desc": "После выжидания (15 и 30) маги получают 100 к мане.",
-  "wiki": "https://guild-run.wiki/ru/relics/mages-serenity-banner/"
+  "wiki": "https://guild-run.wiki/ru/relics/mages-serenity-banner/",
+  "enDesc": "After Stall (15 and 30), Mages gain 100 Mana."
  },
  "relic:621": {
   "name": "Warrior's Precise Reflection",
   "ru": "Точное отражение воина",
   "desc": "Воины получают 25 к силе атаки и 15 к шансу критического удара.",
-  "wiki": "https://guild-run.wiki/ru/relics/warriors-precise-reflection/"
+  "wiki": "https://guild-run.wiki/ru/relics/warriors-precise-reflection/",
+  "enDesc": "Warriors gain 25 Attack and 15 Crit."
  },
  "relic:622": {
   "name": "Warrior's Swift Reflection",
   "ru": "Стремительное отражение воина",
   "desc": "Воины получают 25 к силе атаки и 20 к скорости атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/warriors-swift-reflection/"
+  "wiki": "https://guild-run.wiki/ru/relics/warriors-swift-reflection/",
+  "enDesc": "Warriors gain 25 Attack and 20 Attack Speed."
  },
  "relic:623": {
   "name": "Tank's Enchanted Reflection",
   "ru": "Зачарованное отражение танка",
   "desc": "Танки получают 30 к защите и 25 к магии.",
-  "wiki": "https://guild-run.wiki/ru/relics/tanks-enchanted-reflection/"
+  "wiki": "https://guild-run.wiki/ru/relics/tanks-enchanted-reflection/",
+  "enDesc": "Tanks gain 30 Defense and 25 Magic."
  },
  "relic:624": {
   "name": "Tank's Vital Reflection",
   "ru": "Живое отражение танка",
   "desc": "Танки получают 30 к защите и 200 к макс. ОЗ.",
-  "wiki": "https://guild-run.wiki/ru/relics/tanks-vital-reflection/"
+  "wiki": "https://guild-run.wiki/ru/relics/tanks-vital-reflection/",
+  "enDesc": "Tanks gain 30 Defense and 200 Max HP."
  },
  "relic:625": {
   "name": "Vanguard's Combative Reflection",
   "ru": "Боевое отражение авангарда",
   "desc": "Авангард получает 200 к макс. ОЗ и 25 к силе атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/vanguards-combative-reflection/"
+  "wiki": "https://guild-run.wiki/ru/relics/vanguards-combative-reflection/",
+  "enDesc": "Vanguards gain 200 Max HP and 25 Attack."
  },
  "relic:626": {
   "name": "Vanguard's Plated Reflection",
   "ru": "Латное отражение авангарда",
   "desc": "Авангард получает 200 к макс. ОЗ и 30 к защите.",
-  "wiki": "https://guild-run.wiki/ru/relics/vanguards-plated-reflection/"
+  "wiki": "https://guild-run.wiki/ru/relics/vanguards-plated-reflection/",
+  "enDesc": "Vanguards gain 200 Max HP and 30 Defense."
  },
  "relic:627": {
   "name": "Assassin's Combative Reflection",
   "ru": "Боевое отражение ассасина",
   "desc": "Ассасины получают 15 к шансу критического удара и 25 к силе атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/assassins-combative-reflection/"
+  "wiki": "https://guild-run.wiki/ru/relics/assassins-combative-reflection/",
+  "enDesc": "Assassins gain 15 Crit and 25 Attack."
  },
  "relic:628": {
   "name": "Assassin's Enchanted Reflection",
   "ru": "Зачарованное отражение ассасина",
   "desc": "Ассасины получают 15 к шансу критического удара и 25 к магии.",
-  "wiki": "https://guild-run.wiki/ru/relics/assassins-enchanted-reflection/"
+  "wiki": "https://guild-run.wiki/ru/relics/assassins-enchanted-reflection/",
+  "enDesc": "Assassins gain 15 Crit and 25 Magic."
  },
  "relic:629": {
   "name": "Duelist's Precise Reflection",
   "ru": "Точное отражение дуэлянта",
   "desc": "Дуэлянты получают 20 к скорости атаки и 15 к шансу критического удара.",
-  "wiki": "https://guild-run.wiki/ru/relics/duelists-precise-reflection/"
+  "wiki": "https://guild-run.wiki/ru/relics/duelists-precise-reflection/",
+  "enDesc": "Duelists gain 20 Attack Speed and 15 Crit."
  },
  "relic:630": {
   "name": "Duelist's Combative Reflection",
   "ru": "Боевое отражение дуэлянта",
   "desc": "Дуэлянты получают 20 к скорости атаки и 25 к силе атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/duelists-combative-reflection/"
+  "wiki": "https://guild-run.wiki/ru/relics/duelists-combative-reflection/",
+  "enDesc": "Duelists gain 20 Attack Speed and 25 Attack."
  },
  "relic:631": {
   "name": "Mystic's Enchanted Reflection",
   "ru": "Зачарованное отражение мистика",
   "desc": "Мистики получают 4 к восполнению маны и 25 к магии.",
-  "wiki": "https://guild-run.wiki/ru/relics/mystics-enchanted-reflection/"
+  "wiki": "https://guild-run.wiki/ru/relics/mystics-enchanted-reflection/",
+  "enDesc": "Mystics gain 4 Mana Regen and 25 Magic."
  },
  "relic:632": {
   "name": "Mystic's Vital Reflection",
   "ru": "Живое отражение мистика",
   "desc": "Мистики получают 4 к восполнению маны и 200 к макс. ОЗ.",
-  "wiki": "https://guild-run.wiki/ru/relics/mystics-vital-reflection/"
+  "wiki": "https://guild-run.wiki/ru/relics/mystics-vital-reflection/",
+  "enDesc": "Mystics gain 4 Mana Regen and 200 Max HP."
  },
  "relic:633": {
   "name": "Mage's Precise Reflection",
   "ru": "Точное отражение мага",
   "desc": "Маги получают 25 к магии и 15 к шансу критического удара.",
-  "wiki": "https://guild-run.wiki/ru/relics/mages-precise-reflection/"
+  "wiki": "https://guild-run.wiki/ru/relics/mages-precise-reflection/",
+  "enDesc": "Mages gain 25 Magic and 15 Crit."
  },
  "relic:634": {
   "name": "Mage's Flowing Reflection",
   "ru": "Струящееся отражение мага",
   "desc": "Маги получают 25 к магии и 4 к восполнению маны.",
-  "wiki": "https://guild-run.wiki/ru/relics/mages-flowing-reflection/"
+  "wiki": "https://guild-run.wiki/ru/relics/mages-flowing-reflection/",
+  "enDesc": "Mages gain 25 Magic and 4 Mana Regen."
  },
  "relic:700": {
   "name": "Poison Bauble",
   "ru": "Ядовитый шарик",
   "desc": "В начале боя накладывает 10 яда на всех врагов.",
-  "wiki": "https://guild-run.wiki/ru/relics/poison-bauble/"
+  "wiki": "https://guild-run.wiki/ru/relics/poison-bauble/",
+  "enDesc": "At start of combat, inflict 10 Poison on all enemies."
  },
  "relic:701": {
   "name": "Poison Accumulator",
   "ru": "Ядовитый накопитель",
   "desc": "Задание — Наложить 50 яда.\nНаграда — Получите 15 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/relics/poison-accumulator/"
+  "wiki": "https://guild-run.wiki/ru/relics/poison-accumulator/",
+  "enDesc": "Quest — Inflict 50 Poison.\nReward — Gain 15 Shards."
  },
  "relic:702": {
   "name": "Frost Bauble",
   "ru": "Морозный шарик",
   "desc": "В начале боя накладывает 10 мороза на всех врагов.",
-  "wiki": "https://guild-run.wiki/ru/relics/frost-bauble/"
+  "wiki": "https://guild-run.wiki/ru/relics/frost-bauble/",
+  "enDesc": "At start of combat, inflict 10 Frost on all enemies."
  },
  "relic:703": {
   "name": "Frost Accumulator",
   "ru": "Морозный накопитель",
   "desc": "Задание — Наложить 100 мороза.\nНаграда — Получите 15 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/relics/frost-accumulator/"
+  "wiki": "https://guild-run.wiki/ru/relics/frost-accumulator/",
+  "enDesc": "Quest — Inflict 100 Frost.\nReward — Gain 15 Shards."
  },
  "relic:704": {
   "name": "Burn Bauble",
   "ru": "Обжигающий шарик",
   "desc": "В начале боя накладывает 20 ожога на всех врагов.",
-  "wiki": "https://guild-run.wiki/ru/relics/burn-bauble/"
+  "wiki": "https://guild-run.wiki/ru/relics/burn-bauble/",
+  "enDesc": "At start of combat, inflict 20 Burn on all enemies."
  },
  "relic:705": {
   "name": "Burn Accumulator",
   "ru": "Огненный накопитель",
   "desc": "Задание — Наложить 150 ожога.\nНаграда — Получите 15 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/relics/burn-accumulator/"
+  "wiki": "https://guild-run.wiki/ru/relics/burn-accumulator/",
+  "enDesc": "Quest — Inflict 150 Burn.\nReward — Gain 15 Shards."
  },
  "relic:706": {
   "name": "Plague Bauble",
   "ru": "Чумной шарик",
   "desc": "В начале боя накладывает 3 яда, 6 мороза и 9 ожога на всех врагов.",
-  "wiki": "https://guild-run.wiki/ru/relics/plague-bauble/"
+  "wiki": "https://guild-run.wiki/ru/relics/plague-bauble/",
+  "enDesc": "At start of combat, inflict 3 Poison, 6 Frost, and 9 Burn on all enemies."
  },
  "relic:707": {
   "name": "Plague Collector",
   "ru": "Концентратор чумы",
   "desc": "Задание — Наложить ослабления: 250.\nНаграда — Получите 15 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/relics/plague-collector/"
+  "wiki": "https://guild-run.wiki/ru/relics/plague-collector/",
+  "enDesc": "Quest — Inflict 250 Debuffs.\nReward — Gain 15 Shards."
  },
  "relic:708": {
   "name": "Shield Fluctuator",
   "ru": "Флуктуатор щита",
   "desc": "Герои получают 20 к шансу критического удара и 5 к восполнению маны, пока имеют щит.",
-  "wiki": "https://guild-run.wiki/ru/relics/shield-fluctuator/"
+  "wiki": "https://guild-run.wiki/ru/relics/shield-fluctuator/",
+  "enDesc": "Heroes gain 20 Crit and 5 Mana Regen while Shielded."
  },
  "relic:709": {
   "name": "Shield Bauble",
   "ru": "Защитный шарик",
   "desc": "В начале боя герои получают 250 постоянного щита.",
-  "wiki": "https://guild-run.wiki/ru/relics/shield-bauble/"
+  "wiki": "https://guild-run.wiki/ru/relics/shield-bauble/",
+  "enDesc": "At start of combat, heroes gain 250 lasting Shields."
  },
  "relic:710": {
   "name": "Shield Accumulator",
   "ru": "Накопитель щита",
   "desc": "Задание — Наложить 1250 щита.\nНаграда — Получите 15 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/relics/shield-accumulator/"
+  "wiki": "https://guild-run.wiki/ru/relics/shield-accumulator/",
+  "enDesc": "Quest — Apply 1250 Shields.\nReward — Gain 15 Shards."
  },
  "relic:711": {
   "name": "Acceleration Fluctuator",
   "ru": "Флуктуатор быстроты",
   "desc": "При срабатывании натиска герои получают 10к скорости атаки и 10к силе атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/acceleration-fluctuator/"
+  "wiki": "https://guild-run.wiki/ru/relics/acceleration-fluctuator/",
+  "enDesc": "On Rush trigger, give Heroes 10 Attack Speed and 10 Attack."
  },
  "relic:712": {
   "name": "Acceleration Resonator",
   "ru": "Резонатор быстроты",
   "desc": "При срабатывании натиска герои получают 200 щита.",
-  "wiki": "https://guild-run.wiki/ru/relics/acceleration-resonator/"
+  "wiki": "https://guild-run.wiki/ru/relics/acceleration-resonator/",
+  "enDesc": "On Rush trigger, Heroes gain 200 Shields."
  },
  "relic:713": {
   "name": "Acceleration Accumulator",
   "ru": "Накопитель быстроты",
   "desc": "Задание — Натиск должен сработать 2 раз(а).\nНаграда — Способности, сопряженные с натиском, длятся на 1 сек. дольше.",
-  "wiki": "https://guild-run.wiki/ru/relics/acceleration-accumulator/"
+  "wiki": "https://guild-run.wiki/ru/relics/acceleration-accumulator/",
+  "enDesc": "Quest — Trigger Rush 2 times.\nReward — Rush abilities last 1 second longer."
  },
  "relic:714": {
   "name": "Deceleration Fluctuator",
   "ru": "Флуктуатор медлительности",
   "desc": "При срабатывании выжидания герои получают 10 к скорости атаки и 10 к магии.",
-  "wiki": "https://guild-run.wiki/ru/relics/deceleration-fluctuator/"
+  "wiki": "https://guild-run.wiki/ru/relics/deceleration-fluctuator/",
+  "enDesc": "On Stall Trigger: Heroes gain 10 Attack Speed and 10 Magic."
  },
  "relic:715": {
   "name": "Deceleration Resonator",
   "ru": "Резонатор медлительности",
   "desc": "При срабатывании выжидания герои восстанавливают 250.",
-  "wiki": "https://guild-run.wiki/ru/relics/deceleration-resonator/"
+  "wiki": "https://guild-run.wiki/ru/relics/deceleration-resonator/",
+  "enDesc": "On Stall trigger, Heroes heal 250."
  },
  "relic:716": {
   "name": "Deceleration Accumulator",
   "ru": "Накопитель медлительности",
   "desc": "Задание — Выжидание должно сработать 2 раз(а).\nНаграда — Способности, сопряженные с выжиданием, срабатывают на 2 сек. быстрее.",
-  "wiki": "https://guild-run.wiki/ru/relics/deceleration-accumulator/"
+  "wiki": "https://guild-run.wiki/ru/relics/deceleration-accumulator/",
+  "enDesc": "Quest — Trigger Stall 2 times.\nReward — Stall abilities trigger 2 seconds faster."
  },
  "relic:717": {
   "name": "Shard Fluctuator",
   "ru": "Флуктуатор кристаллов",
   "desc": "При генерации кристаллов наносит 500 урона всем врагам.",
-  "wiki": "https://guild-run.wiki/ru/relics/shard-fluctuator/"
+  "wiki": "https://guild-run.wiki/ru/relics/shard-fluctuator/",
+  "enDesc": "On Shards generated, deal 500 damage to all enemies."
  },
  "relic:718": {
   "name": "Shard Resonator",
   "ru": "Резонатор кристаллов",
   "desc": "При генерации кристаллов герои получают 400 щита.",
-  "wiki": "https://guild-run.wiki/ru/relics/shard-resonator/"
+  "wiki": "https://guild-run.wiki/ru/relics/shard-resonator/",
+  "enDesc": "On Shards generated, Heroes gain 400 Shields."
  },
  "relic:719": {
   "name": "Shard Accumulator",
   "ru": "Накопитель кристаллов",
   "desc": "Задание — Сгенерировать 20 шт. кристаллов.\nНаграда — В начале боя вы получите 2 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/relics/shard-accumulator/"
+  "wiki": "https://guild-run.wiki/ru/relics/shard-accumulator/",
+  "enDesc": "Quest — Generate 20 Shards.\nReward — At start of combat, gain 2 Shards."
  },
  "relic:720": {
   "name": "Starter Kit: Instant Shards",
   "ru": "Стартовый набор: мгновенные кристаллы",
   "desc": "Получите 7 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-instant-shards/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-instant-shards/",
+  "enDesc": "Gain 7 Shards."
  },
  "relic:723": {
   "name": "Starter Kit: Temporary Shard Boost",
   "ru": "Стартовый набор: временный прирост кристаллов",
   "desc": "В течение боя №2 и боя №3 вы получаете 2 шт. дополнительных кристаллов  за каждого выжившего героя в конце боя.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-temporary-shard-boost/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-temporary-shard-boost/",
+  "enDesc": "For Combat #2 and Combat #3, earn 2 extra Shards per surviving Hero at end of combat."
  },
  "relic:724": {
   "name": "Starter Kit: Sustained Shard Boost",
   "ru": "Стартовый набор: стабильный прирост кристаллов",
   "desc": "До босса акта вы получаете дополнительно 1 шт. кристаллов за каждого выжившего героя в конце боя.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-sustained-shard-boost/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-sustained-shard-boost/",
+  "enDesc": "Until the Act Boss, earn 1 extra Shard per surviving Hero at end of combat."
  },
  "relic:725": {
   "name": "Starter Kit: Instant Rare Attack Item",
   "ru": "Стартовый набор: редкий предмет силы атаки",
   "desc": "Вы получаете редкий предмет, который дает владельцу бонус к силе атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-instant-rare-attack-item/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-instant-rare-attack-item/",
+  "enDesc": "Get a rare item which gives Attack to the holder."
  },
  "relic:726": {
   "name": "Starter Kit: Instant Rare Max HP Item",
   "ru": "Стартовый набор: редкий предмет макс. ОЗ",
   "desc": "Вы получаете редкий предмет, который дает владельцу бонус к макс. ОЗ.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-instant-rare-max-hp-item/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-instant-rare-max-hp-item/",
+  "enDesc": "Get a rare item which gives Max HP to the holder."
  },
  "relic:727": {
   "name": "Starter Kit: Instant Rare Defense Item",
   "ru": "Стартовый набор: редкий предмет защиты",
   "desc": "Вы получаете редкий предмет, который дает владельцу бонус к защите.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-instant-rare-defense-item/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-instant-rare-defense-item/",
+  "enDesc": "Get a rare item which gives Defense to the holder."
  },
  "relic:728": {
   "name": "Starter Kit: Instant Rare Crit Item",
   "ru": "Стартовый набор: редкий предмет шанса критического удара",
   "desc": "Вы получаете редкий предмет, который дает владельцу бонус к шансу критического удара.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-instant-rare-crit-item/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-instant-rare-crit-item/",
+  "enDesc": "Get a rare item which gives Crit to the holder."
  },
  "relic:729": {
   "name": "Starter Kit: Instant Rare Attack Speed Item",
   "ru": "Стартовый набор: редкий предмет скорости атаки",
   "desc": "Вы получаете редкий предмет, который дает владельцу бонус к скорости атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-instant-rare-attack-speed-item/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-instant-rare-attack-speed-item/",
+  "enDesc": "Get a rare item which gives Attack Speed to the holder."
  },
  "relic:730": {
   "name": "Starter Kit: Instant Rare Mana Regen Item",
   "ru": "Стартовый набор: редкий предмет восполнения маны",
   "desc": "Вы получаете редкий предмет, который дает владельцу бонус к восполнению маны.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-instant-rare-mana-regen-item/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-instant-rare-mana-regen-item/",
+  "enDesc": "Get a rare item which gives Mana Regen to the holder."
  },
  "relic:731": {
   "name": "Starter Kit: Instant Rare Magic Item",
   "ru": "Стартовый набор: редкий предмет магии",
   "desc": "Вы получаете редкий предмет, который дает владельцу бонус к магии.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-instant-rare-magic-item/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-instant-rare-magic-item/",
+  "enDesc": "Get a rare item which gives Magic to the holder."
  },
  "relic:734": {
   "name": "Starter Kit: Temporary Item Discount",
   "ru": "Стартовый набор: временная скидка на предметы",
   "desc": "До боя №4 предметы стоят дешевле на 2.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-temporary-item-discount/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-temporary-item-discount/",
+  "enDesc": "Until Combat #4, items cost 2 less."
  },
  "relic:757": {
   "name": "Starter Kit: Temporary Attack Growth",
   "ru": "Стартовый набор: временное увеличение силы атаки",
   "desc": "В начале боя №2 и боя №3 герои получают постоянный бонус: 12 к силе атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-temporary-attack-growth/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-temporary-attack-growth/",
+  "enDesc": "At the start of Combat #2 and Combat #3, Heroes permanently gain 12 Attack."
  },
  "relic:758": {
   "name": "Starter Kit: Temporary Max HP Growth",
   "ru": "Стартовый набор: временное увеличение макс. ОЗ",
   "desc": "В начале боя №2 и боя №3 герои получают постоянный бонус: 100 к макс. ОЗ.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-temporary-max-hp-growth/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-temporary-max-hp-growth/",
+  "enDesc": "At the start of Combat #2 and Combat #3, Heroes permanently gain 100 Max HP."
  },
  "relic:759": {
   "name": "Starter Kit: Temporary Defense Growth",
   "ru": "Стартовый набор: временное увеличение защиты",
   "desc": "В начале боя №2 и боя №3 герои получают постоянный бонус: 15 к защите.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-temporary-defense-growth/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-temporary-defense-growth/",
+  "enDesc": "At the start of Combat #2 and Combat #3, Heroes permanently gain 15 Defense."
  },
  "relic:760": {
   "name": "Starter Kit: Temporary Crit Growth",
   "ru": "Стартовый набор: временное увеличение шанса критического удара",
   "desc": "В начале боя №2 и боя №3 герои получают постоянный бонус: 7 к шансу критического удара.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-temporary-crit-growth/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-temporary-crit-growth/",
+  "enDesc": "At the start of Combat #2 and Combat #3, Heroes permanently gain 7 Crit."
  },
  "relic:761": {
   "name": "Starter Kit: Temporary Attack Speed Growth",
   "ru": "Стартовый набор: временное увеличение скорости атаки",
   "desc": "В начале боя №2 и боя №3 герои получают постоянный бонус: 10 к скорости атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-temporary-attack-speed-growth/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-temporary-attack-speed-growth/",
+  "enDesc": "At the start of Combat #2 and Combat #3, Heroes permanently gain 10 Attack Speed."
  },
  "relic:762": {
   "name": "Starter Kit: Temporary Mana Regen Growth",
   "ru": "Стартовый набор: временное увеличение восполнения маны",
   "desc": "В начале боя №2 и боя №3 герои получают постоянный бонус: 2 к восполнению маны.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-temporary-mana-regen-growth/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-temporary-mana-regen-growth/",
+  "enDesc": "At the start of Combat #2 and Combat #3, Heroes permanently gain 2 Mana Regen."
  },
  "relic:763": {
   "name": "Starter Kit: Temporary Magic Growth",
   "ru": "Стартовый набор: временное увеличение магии",
   "desc": "В начале боя №2 и боя №3 герои получают постоянный бонус: 12 к магии.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-temporary-magic-growth/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-temporary-magic-growth/",
+  "enDesc": "At the start of Combat #2 and Combat #3, Heroes permanently gain 12 Magic."
  },
  "relic:764": {
   "name": "Starter Kit: Sustained Attack",
   "ru": "Стартовый набор: стабильная сила атаки",
   "desc": "До боя с боссом акта герои получают бонус: 40 к силе атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-sustained-attack/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-sustained-attack/",
+  "enDesc": "Until the Act Boss, Heroes gain 40 Attack."
  },
  "relic:771": {
   "name": "Starter Kit: Sustained Item Expansion",
   "ru": "Стартовый набор: стабильное расширение снаряжения",
   "desc": "До боя с боссом акта герои могут экипировать дополнительный предмет (макс. 6).",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-sustained-item-expansion/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-sustained-item-expansion/",
+  "enDesc": "Until the Act Boss, Heroes can equip an additional item (Max: 6)."
  },
  "relic:777": {
   "name": "Starter Kit: Sustained Max HP",
   "ru": "Стартовый набор: стабильные макс. ОЗ",
   "desc": "До боя с боссом акта герои получают бонус: 300 к макс. ОЗ.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-sustained-max-hp/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-sustained-max-hp/",
+  "enDesc": "Until the Act Boss, Heroes gain 300 Max HP."
  },
  "relic:778": {
   "name": "Starter Kit: Sustained Defense",
   "ru": "Стартовый набор: стабильная защита",
   "desc": "До боя с боссом акта герои получают бонус: 45 к защите.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-sustained-defense/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-sustained-defense/",
+  "enDesc": "Until the Act Boss, Heroes gain 45 Defense."
  },
  "relic:779": {
   "name": "Starter Kit: Sustained Crit",
   "ru": "Стартовый набор: стабильный шанс критического удара",
   "desc": "До боя с боссом акта герои получают бонус: 25 к шансу критического удара.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-sustained-crit/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-sustained-crit/",
+  "enDesc": "Until the Act Boss, Heroes gain 25 Crit."
  },
  "relic:780": {
   "name": "Starter Kit: Sustained Attack Speed",
   "ru": "Стартовый набор: стабильная скорость атаки",
   "desc": "До боя с боссом акта герои получают бонус: 25 к скорости атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-sustained-attack-speed/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-sustained-attack-speed/",
+  "enDesc": "Until the Act Boss, Heroes gain 25 Attack Speed."
  },
  "relic:781": {
   "name": "Starter Kit: Sustained Mana Regen",
   "ru": "Стартовый набор: стабильное восполнение маны",
   "desc": "До боя с боссом акта герои получают бонус: 6 к восполнению маны.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-sustained-mana-regen/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-sustained-mana-regen/",
+  "enDesc": "Until the Act Boss, Heroes gain 6 Mana Regen."
  },
  "relic:782": {
   "name": "Starter Kit: Sustained Magic",
   "ru": "Стартовый набор: стабильная магия",
   "desc": "До боя с боссом акта герои получают бонус: 40 к магии.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-sustained-magic/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-kit-sustained-magic/",
+  "enDesc": "Until the Act Boss, Heroes gain 40 Magic"
  },
  "relic:783": {
   "name": "Strange Blue Fruit: Attack Drained",
   "ru": "Странный синий фрукт: снижение силы атаки",
   "desc": "Герои теряют 12 силы атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/strange-blue-fruit-attack-drained/"
+  "wiki": "https://guild-run.wiki/ru/relics/strange-blue-fruit-attack-drained/",
+  "enDesc": "Heroes lose 12 Attack."
  },
  "relic:784": {
   "name": "Strange Blue Fruit: Max HP Drained",
   "ru": "Странный синий фрукт: снижение макс. ОЗ",
   "desc": "Герои теряют 100 макс. ОЗ.",
-  "wiki": "https://guild-run.wiki/ru/relics/strange-blue-fruit-max-hp-drained/"
+  "wiki": "https://guild-run.wiki/ru/relics/strange-blue-fruit-max-hp-drained/",
+  "enDesc": "Heroes lose 100 Max HP."
  },
  "relic:785": {
   "name": "Strange Blue Fruit: Defense Drained",
   "ru": "Странный синий фрукт: снижение защиты",
   "desc": "Герои теряют 15 защиты.",
-  "wiki": "https://guild-run.wiki/ru/relics/strange-blue-fruit-defense-drained/"
+  "wiki": "https://guild-run.wiki/ru/relics/strange-blue-fruit-defense-drained/",
+  "enDesc": "Heroes lose 15 Defense."
  },
  "relic:786": {
   "name": "Strange Blue Fruit: Crit Drained",
   "ru": "Странный синий фрукт: снижение шанса критического удара",
   "desc": "Герои теряют шанс критического удара (-7).",
-  "wiki": "https://guild-run.wiki/ru/relics/strange-blue-fruit-crit-drained/"
+  "wiki": "https://guild-run.wiki/ru/relics/strange-blue-fruit-crit-drained/",
+  "enDesc": "Heroes lose 7 Crit."
  },
  "relic:787": {
   "name": "Strange Blue Fruit: Attack Speed Drained",
   "ru": "Странный синий фрукт: снижение скорости атаки",
   "desc": "Герои теряют 10 скорости атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/strange-blue-fruit-attack-speed-drained/"
+  "wiki": "https://guild-run.wiki/ru/relics/strange-blue-fruit-attack-speed-drained/",
+  "enDesc": "Heroes lose 10 Attack Speed."
  },
  "relic:788": {
   "name": "Strange Blue Fruit: Mana Regen Drained",
   "ru": "Странный синий фрукт: снижение восполнения маны",
   "desc": "Герои теряют 2 восполнения маны.",
-  "wiki": "https://guild-run.wiki/ru/relics/strange-blue-fruit-mana-regen-drained/"
+  "wiki": "https://guild-run.wiki/ru/relics/strange-blue-fruit-mana-regen-drained/",
+  "enDesc": "Heroes lose 2 Mana Regen."
  },
  "relic:789": {
   "name": "Strange Blue Fruit: Magic Drained",
   "ru": "Странный синий фрукт: снижение магии",
   "desc": "Герои теряют 12 магии.",
-  "wiki": "https://guild-run.wiki/ru/relics/strange-blue-fruit-magic-drained/"
+  "wiki": "https://guild-run.wiki/ru/relics/strange-blue-fruit-magic-drained/",
+  "enDesc": "Heroes lose 12 Magic"
  },
  "relic:790": {
   "name": "Strange Red Fruit: Attack Boost",
   "ru": "Странный красный фрукт: прирост силы атаки",
   "desc": "Герои получают 25 к силе атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/strange-red-fruit-attack-boost/"
+  "wiki": "https://guild-run.wiki/ru/relics/strange-red-fruit-attack-boost/",
+  "enDesc": "Heroes gain 25 Attack."
  },
  "relic:791": {
   "name": "Strange Red Fruit: Max HP Boost",
   "ru": "Странный красный фрукт: прирост макс. ОЗ",
   "desc": "Герои получают 200 к макс. ОЗ.",
-  "wiki": "https://guild-run.wiki/ru/relics/strange-red-fruit-max-hp-boost/"
+  "wiki": "https://guild-run.wiki/ru/relics/strange-red-fruit-max-hp-boost/",
+  "enDesc": "Heroes gain 200 Max HP."
  },
  "relic:792": {
   "name": "Strange Red Fruit: Defense Boost",
   "ru": "Странный красный фрукт: прирост защиты",
   "desc": "Герои получают 30 к защите.",
-  "wiki": "https://guild-run.wiki/ru/relics/strange-red-fruit-defense-boost/"
+  "wiki": "https://guild-run.wiki/ru/relics/strange-red-fruit-defense-boost/",
+  "enDesc": "Heroes gain 30 Defense."
  },
  "relic:793": {
   "name": "Strange Red Fruit: Crit Boost",
   "ru": "Странный красный фрукт: прирост шанса критического удара",
   "desc": "Герои получают 15 к шансу критического удара.",
-  "wiki": "https://guild-run.wiki/ru/relics/strange-red-fruit-crit-boost/"
+  "wiki": "https://guild-run.wiki/ru/relics/strange-red-fruit-crit-boost/",
+  "enDesc": "Heroes gain 15 Crit."
  },
  "relic:794": {
   "name": "Strange Red Fruit: Attack Speed Boost",
   "ru": "Странный красный фрукт: прирост скорости атаки",
   "desc": "Герои получают 20 к скорости атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/strange-red-fruit-attack-speed-boost/"
+  "wiki": "https://guild-run.wiki/ru/relics/strange-red-fruit-attack-speed-boost/",
+  "enDesc": "Heroes gain 20 Attack Speed."
  },
  "relic:795": {
   "name": "Strange Red Fruit: Mana Regen Boost",
   "ru": "Странный красный фрукт: прирост восполнения маны",
   "desc": "Герои получают 4 к восполнению маны.",
-  "wiki": "https://guild-run.wiki/ru/relics/strange-red-fruit-mana-regen-boost/"
+  "wiki": "https://guild-run.wiki/ru/relics/strange-red-fruit-mana-regen-boost/",
+  "enDesc": "Heroes gain 4 Mana Regen."
  },
  "relic:796": {
   "name": "Strange Red Fruit: Magic Boost",
   "ru": "Странный красный фрукт: прирост магии",
   "desc": "Герои получают 25 к магии.",
-  "wiki": "https://guild-run.wiki/ru/relics/strange-red-fruit-magic-boost/"
+  "wiki": "https://guild-run.wiki/ru/relics/strange-red-fruit-magic-boost/",
+  "enDesc": "Heroes gain 25 Magic."
  },
  "relic:797": {
   "name": "Power of the Well",
   "ru": "Сила колодца",
-  "desc": "Heroes gain 10% basic stats.",
-  "wiki": "https://guild-run.wiki/ru/relics/power-of-the-well/"
+  "desc": "Базовые характеристики героев повышаются на 10%.",
+  "wiki": "https://guild-run.wiki/ru/relics/power-of-the-well/",
+  "enDesc": "Heroes gain 10% basic stats."
  },
  "relic:798": {
   "name": "Debt",
   "ru": "Долг",
   "desc": "В начале боя герои получают урон, равный 10% от их макс. ОЗ.",
-  "wiki": "https://guild-run.wiki/ru/relics/debt/"
+  "wiki": "https://guild-run.wiki/ru/relics/debt/",
+  "enDesc": "At start of combat, Heroes take damage equal to 10% of their Max HP."
  },
  "relic:799": {
   "name": "Strange Yellow Fruit",
@@ -1645,895 +1918,1045 @@ const BOOK = {
   "wiki": "https://guild-run.wiki/ru/relics/strange-yellow-fruit-singlebattleboost/",
   "extra": "Одноимённый эффект после боя — Герои получают 500 к макс. ОЗ.",
   "source": "https://guild-run.wiki/ru/relics/strange-yellow-fruit-unique/",
-  "warn": "В вики две стадии эффекта"
+  "warn": "В вики две стадии эффекта",
+  "enDesc": "At start of combat, Heroes are Stunned for 6 seconds. Heroes gain 500 Max HP when this expires.",
+  "enExtra": "Post-combat effect — Heroes gain 500 Max HP."
  },
  "relic:900": {
   "name": "The Red Rift",
   "ru": "Красный разлом",
   "desc": "Враги получают 5% базовых характеристик. Босс 2 акта устойчив к Морозу, снижая его эффект на 50%.",
-  "wiki": "https://guild-run.wiki/ru/relics/the-red-rift/"
+  "wiki": "https://guild-run.wiki/ru/relics/the-red-rift/",
+  "enDesc": "Enemies gain 5% basic stats. The Act 2 Boss resists Frost, reducing its effects by 50%."
  },
  "relic:1000": {
   "name": "Warrior's Medallion",
   "ru": "Медальон воина",
   "desc": "Воины получают 25 к силе атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/warriors-medallion/"
+  "wiki": "https://guild-run.wiki/ru/relics/warriors-medallion/",
+  "enDesc": "Warriors gain 25 Attack."
  },
  "relic:1001": {
   "name": "Tank's Medallion",
   "ru": "Медальон танка",
   "desc": "Танки получают 30 к защите.",
-  "wiki": "https://guild-run.wiki/ru/relics/tanks-medallion/"
+  "wiki": "https://guild-run.wiki/ru/relics/tanks-medallion/",
+  "enDesc": "Tanks gain 30 Defense."
  },
  "relic:1002": {
   "name": "Vanguard's Medallion",
   "ru": "Медальон авангарда",
   "desc": "Авангард получает 200 к макс. ОЗ.",
-  "wiki": "https://guild-run.wiki/ru/relics/vanguards-medallion/"
+  "wiki": "https://guild-run.wiki/ru/relics/vanguards-medallion/",
+  "enDesc": "Vanguards gain 200 Max HP."
  },
  "relic:1003": {
   "name": "Assassin's Medallion",
   "ru": "Медальон ассасина",
   "desc": "Ассасины получают 15 к шансу критического удара.",
-  "wiki": "https://guild-run.wiki/ru/relics/assassins-medallion/"
+  "wiki": "https://guild-run.wiki/ru/relics/assassins-medallion/",
+  "enDesc": "Assassins gain 15 Crit."
  },
  "relic:1004": {
   "name": "Duelist's Medallion",
   "ru": "Медальон дуэлянта",
   "desc": "Дуэлянты получают 20 к скорости атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/duelists-medallion/"
+  "wiki": "https://guild-run.wiki/ru/relics/duelists-medallion/",
+  "enDesc": "Duelists gain 20 Attack Speed."
  },
  "relic:1005": {
   "name": "Mystic's Medallion",
   "ru": "Медальон мистика",
   "desc": "Мистики получают 4 к восполнению маны.",
-  "wiki": "https://guild-run.wiki/ru/relics/mystics-medallion/"
+  "wiki": "https://guild-run.wiki/ru/relics/mystics-medallion/",
+  "enDesc": "Mystics gain 4 Mana Regen."
  },
  "relic:1006": {
   "name": "Mage's Medallion",
   "ru": "Медальон мага",
   "desc": "Маги получают 25 к магии.",
-  "wiki": "https://guild-run.wiki/ru/relics/mages-medallion/"
+  "wiki": "https://guild-run.wiki/ru/relics/mages-medallion/",
+  "enDesc": "Mages gain 25 Magic."
  },
  "relic:1007": {
   "name": "Poison Bloom",
   "ru": "Ядовитое цветение",
   "desc": "После выжидания (10 и 20) накладывает 10 яда на всех врагов.",
-  "wiki": "https://guild-run.wiki/ru/relics/poison-bloom/"
+  "wiki": "https://guild-run.wiki/ru/relics/poison-bloom/",
+  "enDesc": "After Stall (10 and 20), inflict 10 Poison on all enemies."
  },
  "relic:1008": {
   "name": "Frost Surge",
   "ru": "Морозный всплеск",
   "desc": "В начале боя накладывает 15 мороза на всех врагов.",
-  "wiki": "https://guild-run.wiki/ru/relics/frost-surge/"
+  "wiki": "https://guild-run.wiki/ru/relics/frost-surge/",
+  "enDesc": "At start of combat, inflict 15 Frost on all enemies."
  },
  "relic:1009": {
   "name": "Fire Starter",
   "ru": "Зажигалка",
   "desc": "Каждую секунду натиска (10) накладывает 3 ожога на всех врагов.",
-  "wiki": "https://guild-run.wiki/ru/relics/fire-starter/"
+  "wiki": "https://guild-run.wiki/ru/relics/fire-starter/",
+  "enDesc": "Each second for Rush (10), inflict 3 Burn on all enemies."
  },
  "relic:1010": {
   "name": "Shard Lattice",
   "ru": "Шар кристаллов",
   "desc": "При победе в бою вы получаете 3 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/relics/shard-lattice/"
+  "wiki": "https://guild-run.wiki/ru/relics/shard-lattice/",
+  "enDesc": "On combat victory, gain 3 Shards."
  },
  "relic:1011": {
   "name": "Deceleration Lattice",
   "ru": "Шар медлительности",
   "desc": "После выжидания (20) герои получают 15 ОЗ/сек.",
-  "wiki": "https://guild-run.wiki/ru/relics/deceleration-lattice/"
+  "wiki": "https://guild-run.wiki/ru/relics/deceleration-lattice/",
+  "enDesc": "After Stall (20), Heroes gain 15 HP/S."
  },
  "relic:1012": {
   "name": "Acceleration Lattice",
   "ru": "Шар быстроты",
   "desc": "Во время натиска (10) герои получают 25 ОЗ/сек.",
-  "wiki": "https://guild-run.wiki/ru/relics/acceleration-lattice/"
+  "wiki": "https://guild-run.wiki/ru/relics/acceleration-lattice/",
+  "enDesc": "For Rush (10), Heroes gain 25 HP/S."
  },
  "relic:1013": {
   "name": "Precision Lattice",
   "ru": "Шар точности",
   "desc": "Первая атака каждого героя по каждому врагу получает 250 к шансу критического удара.",
-  "wiki": "https://guild-run.wiki/ru/relics/precision-lattice/"
+  "wiki": "https://guild-run.wiki/ru/relics/precision-lattice/",
+  "enDesc": "Each Hero's first attack against each enemy gains 250 Crit."
  },
  "relic:1014": {
   "name": "Shield Generator",
   "ru": "Генератор щита",
   "desc": "В начале боя герои получают 400 постоянного щита.",
-  "wiki": "https://guild-run.wiki/ru/relics/shield-generator/"
+  "wiki": "https://guild-run.wiki/ru/relics/shield-generator/",
+  "enDesc": "At start of combat, Heroes gain 400 lasting Shields."
  },
  "relic:1015": {
   "name": "Plague Generator",
   "ru": "Генератор чумы",
   "desc": "В начале боя накладывает 5 яда, 10 мороза и 15 ожога на всех врагов.",
-  "wiki": "https://guild-run.wiki/ru/relics/plague-generator/"
+  "wiki": "https://guild-run.wiki/ru/relics/plague-generator/",
+  "enDesc": "At start of combat, inflict 5 Poison, 10 Frost, and 15 Burn on all enemies."
  },
  "relic:1016": {
   "name": "Frontline Defender",
   "ru": "Защитник передовой",
   "desc": "В начале боя герои переднего ряда получают 100 к макс. ОЗ и 15 к защите.",
-  "wiki": "https://guild-run.wiki/ru/relics/frontline-defender/"
+  "wiki": "https://guild-run.wiki/ru/relics/frontline-defender/",
+  "enDesc": "At start of combat, Heroes in the front row gain 100 Max HP and 15 Defense."
  },
  "relic:1017": {
   "name": "Backline Aggressor",
   "ru": "Агрессор тыла",
   "desc": "В начале боя герои в заднем ряду получают 10 к скорости атаки и 15 к шансу критического удара.",
-  "wiki": "https://guild-run.wiki/ru/relics/backline-aggressor/"
+  "wiki": "https://guild-run.wiki/ru/relics/backline-aggressor/",
+  "enDesc": "At start of combat, Heroes in the back row gain 10 Attack Speed and 15 Crit."
  },
  "relic:1018": {
   "name": "Poison Vessel",
   "ru": "Сосуд яда",
   "desc": "Задание — Наложить 100 яда.\nНаграда — Герои получают 20 к скорости атаки и 15 к шансу критического удара.",
-  "wiki": "https://guild-run.wiki/ru/relics/poison-vessel/"
+  "wiki": "https://guild-run.wiki/ru/relics/poison-vessel/",
+  "enDesc": "Quest — Inflict 100 Poison.\nReward — Heroes gain 20 Attack Speed and 15 Crit."
  },
  "relic:1019": {
   "name": "Basic Differentiator",
   "ru": "Базовый дифференциатор",
   "desc": "Обновление магазина дешевле на 1.",
-  "wiki": "https://guild-run.wiki/ru/relics/basic-differentiator/"
+  "wiki": "https://guild-run.wiki/ru/relics/basic-differentiator/",
+  "enDesc": "Shop rerolls cost 1 less."
  },
  "relic:1020": {
   "name": "Frost Vessel",
   "ru": "Сосуд мороза",
   "desc": "Задание — Наложить 200 мороза.\nНаграда — Герои получают 30 к защите и 3 к восполнению маны.",
-  "wiki": "https://guild-run.wiki/ru/relics/frost-vessel/"
+  "wiki": "https://guild-run.wiki/ru/relics/frost-vessel/",
+  "enDesc": "Quest — Inflict 200 Frost.\nReward — Heroes gain 30 Defense and 3 Mana Regen."
  },
  "relic:1021": {
   "name": "Burn Vessel",
   "ru": "Сосуд ожога",
   "desc": "Задание — Наложить 300 ожога.\nНаграда — Герои получают 200 к макс. ОЗ и 25 к силе атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/burn-vessel/"
+  "wiki": "https://guild-run.wiki/ru/relics/burn-vessel/",
+  "enDesc": "Quest — Inflict 300 Burn.\nReward — Heroes gain 200 Max HP and 25 Attack."
  },
  "relic:1022": {
   "name": "Shard Vessel",
   "ru": "Сосуд кристаллов",
   "desc": "Задание — Сгенерировать 15 шт. кристаллов.\nНаграда — Герои получают 20 к шансу критического удара и 5 к вампиризму.",
-  "wiki": "https://guild-run.wiki/ru/relics/shard-vessel/"
+  "wiki": "https://guild-run.wiki/ru/relics/shard-vessel/",
+  "enDesc": "Quest — Generate 15 Shards.\nReward — Heroes gain 20 Crit and 5 Omnivamp."
  },
  "relic:1023": {
   "name": "Deceleration Vessel",
   "ru": "Сосуд медлительности",
   "desc": "Задание — Выжидание должно сработать 4 раз(а).\nНаграда — Способности, сопряженные с выжиданием, срабатывают на 3 сек. быстрее.",
-  "wiki": "https://guild-run.wiki/ru/relics/deceleration-vessel/"
+  "wiki": "https://guild-run.wiki/ru/relics/deceleration-vessel/",
+  "enDesc": "Quest — Trigger Stall 4 times.\nReward — Stall abilities trigger 3 seconds faster."
  },
  "relic:1024": {
   "name": "Acceleration Vessel",
   "ru": "Сосуд быстроты",
   "desc": "Задание — Натиск должен сработать 4 раз(а).\nНаграда — Способности, сопряженные с натиском, длятся на 2 сек. дольше.",
-  "wiki": "https://guild-run.wiki/ru/relics/acceleration-vessel/"
+  "wiki": "https://guild-run.wiki/ru/relics/acceleration-vessel/",
+  "enDesc": "Quest — Trigger Rush 4 times.\nReward — Rush abilities last 2 seconds longer."
  },
  "relic:1025": {
   "name": "Critical Vessel",
   "ru": "Сосуд критического удара",
   "desc": "Задание — Нанести критический удар 20 раз(а).\nНаграда — Герои получают 25 к скорости атаки и 5 к вампиризму.",
-  "wiki": "https://guild-run.wiki/ru/relics/critical-vessel/"
+  "wiki": "https://guild-run.wiki/ru/relics/critical-vessel/",
+  "enDesc": "Quest — Crit 20 times.\nReward — Heroes gain 25 Attack Speed and 5 Omnivamp."
  },
  "relic:1026": {
   "name": "Shield Vessel",
   "ru": "Сосуд щита",
   "desc": "Задание — Наложить 2500 щита.\nНаграда — Герои получают 30 к магии и 30 к силе атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/shield-vessel/"
+  "wiki": "https://guild-run.wiki/ru/relics/shield-vessel/",
+  "enDesc": "Quest — Apply 2500 Shields.\nReward — Heroes gain 30 Magic and 30 Attack."
  },
  "relic:1027": {
   "name": "Unity Vessel",
   "ru": "Сосуд единства",
   "desc": "Задание — Победить в бою, имея минимум 3-х героев одного класса в отряде.\nНаграда — Получите 30 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/relics/unity-vessel/"
+  "wiki": "https://guild-run.wiki/ru/relics/unity-vessel/",
+  "enDesc": "Quest — Win a combat with 3 or more Heroes of the same Class in play.\nReward — Gain 30 Shards."
  },
  "relic:1028": {
   "name": "Divergence Vessel",
   "ru": "Сосуд расхождения",
   "desc": "Задание — Победить в бою, имея в отряде 3 или больше героев, где никакие два героя не имеют общего класса.\nНаграда — Получите 25 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/relics/divergence-vessel/"
+  "wiki": "https://guild-run.wiki/ru/relics/divergence-vessel/",
+  "enDesc": "Quest — Win a combat with 3 or more Heroes in play, where no Class is shared between any two Heroes.\nReward — Gain 25 Shards."
  },
  "relic:1029": {
   "name": "Victory Vessel",
   "ru": "Сосуд победы",
   "desc": "Задание — Победить в бою 3 раз(а).\nНаграда — Получите 25 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/relics/victory-vessel/"
+  "wiki": "https://guild-run.wiki/ru/relics/victory-vessel/",
+  "enDesc": "Quest — Win 3 combats.\nReward — Gain 25 Shards."
  },
  "relic:2000": {
   "name": "Warrior's Memento",
   "ru": "Памятный знак воина",
   "desc": "За каждого воина в бою способности натиска длятся на 2 сек. дольше.",
-  "wiki": "https://guild-run.wiki/ru/relics/warriors-memento/"
+  "wiki": "https://guild-run.wiki/ru/relics/warriors-memento/",
+  "enDesc": "For each Warrior in combat, Rush abilities last 2 seconds longer."
  },
  "relic:2001": {
   "name": "Warrior's Emblem",
   "ru": "Эмблема воина",
   "desc": "Если в бою есть воин, автоатаки героя получают 50 к шансу критического удара.",
-  "wiki": "https://guild-run.wiki/ru/relics/warriors-emblem/"
+  "wiki": "https://guild-run.wiki/ru/relics/warriors-emblem/",
+  "enDesc": "If there is a Warrior in combat, your Hero's auto attacks gain 50 Crit."
  },
  "relic:2002": {
   "name": "Tank's Memento",
   "ru": "Памятный знак танка",
   "desc": "В начале боя накладывает 25 яда на всех врагов за каждого танка в бою.",
-  "wiki": "https://guild-run.wiki/ru/relics/tanks-memento/"
+  "wiki": "https://guild-run.wiki/ru/relics/tanks-memento/",
+  "enDesc": "At start of combat, inflict 25 Poison on all enemies per Tank in combat."
  },
  "relic:2003": {
   "name": "Tank's Emblem",
   "ru": "Эмблема танка",
   "desc": "Каждую секунду, если в бою есть танк, герои получают 1 к защите.",
-  "wiki": "https://guild-run.wiki/ru/relics/tanks-emblem/"
+  "wiki": "https://guild-run.wiki/ru/relics/tanks-emblem/",
+  "enDesc": "Each second if there is a Tank in combat, Heroes gain 1 Defense."
  },
  "relic:2004": {
   "name": "Vanguard's Memento",
   "ru": "Памятный знак авангарда",
   "desc": "В начале боя накладывает 45 ожога на всех врагов за каждого активного героя класса авангард в бою.",
-  "wiki": "https://guild-run.wiki/ru/relics/vanguards-memento/"
+  "wiki": "https://guild-run.wiki/ru/relics/vanguards-memento/",
+  "enDesc": "At start of combat, inflict 45 Burn on all enemies per Vanguard in combat."
  },
  "relic:2005": {
   "name": "Vanguard's Emblem",
   "ru": "Эмблема авангарда",
   "desc": "Каждую 5-ю секунду, если в бою есть авангард, герои получают 150 щита.",
-  "wiki": "https://guild-run.wiki/ru/relics/vanguards-emblem/"
+  "wiki": "https://guild-run.wiki/ru/relics/vanguards-emblem/",
+  "enDesc": "Every 5 seconds if there is a Vanguard in combat, Heroes gain 150 Shields."
  },
  "relic:2006": {
   "name": "Assassin's Memento",
   "ru": "Памятный знак ассасина",
   "desc": "В начале боя вы получаете кристаллы: 5 за каждого ассасина в бою.",
-  "wiki": "https://guild-run.wiki/ru/relics/assassins-memento/"
+  "wiki": "https://guild-run.wiki/ru/relics/assassins-memento/",
+  "enDesc": "At start of combat, gain 5 Shards per Assassin in combat."
  },
  "relic:2007": {
   "name": "Assassin's Emblem",
   "ru": "Эмблема ассасина",
   "desc": "Если в бою есть ассасин, герои получают скрытность на 3 сек. при первом падении ниже 66% макс. ОЗ в каждом бою.",
-  "wiki": "https://guild-run.wiki/ru/relics/assassins-emblem/"
+  "wiki": "https://guild-run.wiki/ru/relics/assassins-emblem/",
+  "enDesc": "If there is an Assassin in combat, Heroes gain Stealth for 3 seconds the first time they go below 66% Max HP each combat."
  },
  "relic:2008": {
   "name": "Duelist's Memento",
   "ru": "Памятный знак дуэлянта",
   "desc": "За каждого дуэлянта в бою способности выжидания срабатывают на 4 сек. раньше.",
-  "wiki": "https://guild-run.wiki/ru/relics/duelists-memento/"
+  "wiki": "https://guild-run.wiki/ru/relics/duelists-memento/",
+  "enDesc": "For each Duelist in combat, Stall abilities trigger 4 seconds earlier."
  },
  "relic:2009": {
   "name": "Duelist's Emblem",
   "ru": "Эмблема дуэлянта",
   "desc": "Если в бою есть дуэлянт, герои наносят 30 дополнительного урона каждой автоатакой.",
-  "wiki": "https://guild-run.wiki/ru/relics/duelists-emblem/"
+  "wiki": "https://guild-run.wiki/ru/relics/duelists-emblem/",
+  "enDesc": "If there is a Duelist in combat, Heroes deal 30 bonus damage with each auto attack."
  },
  "relic:2010": {
   "name": "Mystic's Memento",
   "ru": "Памятный знак мистика",
   "desc": "В начале боя герои получают щит прочностью 15% от макс. ОЗ за каждого мистика в бою.",
-  "wiki": "https://guild-run.wiki/ru/relics/mystics-memento/"
+  "wiki": "https://guild-run.wiki/ru/relics/mystics-memento/",
+  "enDesc": "At start of combat, Heroes gain a 15% Max HP Shield per Mystic in combat."
  },
  "relic:2011": {
   "name": "Mystic's Emblem",
   "ru": "Эмблема мистика",
   "desc": "Если в бою есть мистик, герои получают 4 к восполнению маны и 10 ОЗ/сек.",
-  "wiki": "https://guild-run.wiki/ru/relics/mystics-emblem/"
+  "wiki": "https://guild-run.wiki/ru/relics/mystics-emblem/",
+  "enDesc": "If there is a Mystic in combat, Heroes gain 4 Mana Regen and 10 HP/S."
  },
  "relic:2012": {
   "name": "Mage's Memento",
   "ru": "Памятный знак мага",
   "desc": "В начале боя накладывает 12 мороза на всех врагов за каждого мага в бою.",
-  "wiki": "https://guild-run.wiki/ru/relics/mages-memento/"
+  "wiki": "https://guild-run.wiki/ru/relics/mages-memento/",
+  "enDesc": "At start of combat, inflict 12 Frost on all enemies per Mage in combat."
  },
  "relic:2013": {
   "name": "Mage's Emblem",
   "ru": "Эмблема мага",
   "desc": "Если в бою есть маг, активные способности героев получают 100 к шансу критического удара.",
-  "wiki": "https://guild-run.wiki/ru/relics/mages-emblem/"
+  "wiki": "https://guild-run.wiki/ru/relics/mages-emblem/",
+  "enDesc": "If there is a Mage in combat, your Hero's active abilities gain 100 Crit."
  },
  "relic:2014": {
   "name": "Arcane Amplifier",
   "ru": "Усилитель чародейства",
   "desc": "Маги и мистики получают 50 к магии и 4 к восполнению маны.",
-  "wiki": "https://guild-run.wiki/ru/relics/arcane-amplifier/"
+  "wiki": "https://guild-run.wiki/ru/relics/arcane-amplifier/",
+  "enDesc": "Mages and Mystics gain 50 Magic and 4 Mana Regen."
  },
  "relic:2015": {
   "name": "Martial Amplifier",
   "ru": "Усилитель боя",
   "desc": "Ассасины, дуэлянты и воины получают 15 к шансу критического удара, 20 к скорости атаки и 25 к силе атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/martial-amplifier/"
+  "wiki": "https://guild-run.wiki/ru/relics/martial-amplifier/",
+  "enDesc": "Assassins, Duelists, and Warriors gain 15 Crit, 20 Attack Speed, and 25 Attack."
  },
  "relic:2016": {
   "name": "Defensive Amplifier",
   "ru": "Усилитель обороны",
   "desc": "Танки и авангард получают 45 к защите и 300 к макс. ОЗ.",
-  "wiki": "https://guild-run.wiki/ru/relics/defensive-amplifier/"
+  "wiki": "https://guild-run.wiki/ru/relics/defensive-amplifier/",
+  "enDesc": "Tanks and Vanguards gain 45 Defense and 300 Max HP."
  },
  "relic:2017": {
   "name": "Multiclass Conduit",
   "ru": "Межклассовый проводник",
   "desc": "Задание — Победить в бою, когда в отряде 4 или больше классов.\nНаграда — Получите случайные гербы: 3. Гербы — это предметы, которые дают герою дополнительный класс.",
-  "wiki": "https://guild-run.wiki/ru/relics/multiclass-conduit/"
+  "wiki": "https://guild-run.wiki/ru/relics/multiclass-conduit/",
+  "enDesc": "Quest — Win a combat with 4 or more combined classes in play.\nReward — Get 3 random Crest items. Crest items make a Hero count as having an additional class."
  },
  "relic:2018": {
   "name": "Deceleration Nexus",
   "ru": "Узел медлительности",
   "desc": "Каждый 2-й раз, когда срабатывает выжидание, вы получаете 1 кристалл.",
-  "wiki": "https://guild-run.wiki/ru/relics/deceleration-nexus/"
+  "wiki": "https://guild-run.wiki/ru/relics/deceleration-nexus/",
+  "enDesc": "Every 2 Stall triggers, gain 1 Shard."
  },
  "relic:2019": {
   "name": "Deceleration Reactor",
   "ru": "Реактор медлительности",
   "desc": "При срабатывании выжидания герои получают щит прочностью 10% от макс. ОЗ и 8 к восполнению маны.",
-  "wiki": "https://guild-run.wiki/ru/relics/deceleration-reactor/"
+  "wiki": "https://guild-run.wiki/ru/relics/deceleration-reactor/",
+  "enDesc": "On Stall trigger, give Heroes a 10% Max HP Shield and 8 Mana."
  },
  "relic:2020": {
   "name": "Deceleration Conduit",
   "ru": "Проводник медлительности",
   "desc": "Задание — Выжидание должно сработать 6 раз(а).\nНаграда — Способности, сопряженные с выжиданием, срабатывают на 6 сек. быстрее.",
-  "wiki": "https://guild-run.wiki/ru/relics/deceleration-conduit/"
+  "wiki": "https://guild-run.wiki/ru/relics/deceleration-conduit/",
+  "enDesc": "Quest — Trigger Stall 6 times.\nReward — Stall abilities trigger 6 seconds faster."
  },
  "relic:2021": {
   "name": "Acceleration Nexus",
   "ru": "Узел быстроты",
   "desc": "Каждый 2-й раз, когда срабатывает натиск, вы получаете 1кристалл.",
-  "wiki": "https://guild-run.wiki/ru/relics/acceleration-nexus/"
+  "wiki": "https://guild-run.wiki/ru/relics/acceleration-nexus/",
+  "enDesc": "Every 2 Rush triggers, gain 1 Shard."
  },
  "relic:2022": {
   "name": "Acceleration Reactor",
   "ru": "Реактор быстроты",
   "desc": "При срабатывании натиска герои получают 5 к шансу критического удара и 10к скорости атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/acceleration-reactor/"
+  "wiki": "https://guild-run.wiki/ru/relics/acceleration-reactor/",
+  "enDesc": "On Rush trigger, give Heroes 5 Crit and 10 Attack Speed."
  },
  "relic:2023": {
   "name": "Acceleration Conduit",
   "ru": "Проводник быстроты",
   "desc": "Задание — Натиск должен сработать 6 раз(а).\nНаграда — Способности, сопряженные с натиском, длятся на 3 сек. дольше.",
-  "wiki": "https://guild-run.wiki/ru/relics/acceleration-conduit/"
+  "wiki": "https://guild-run.wiki/ru/relics/acceleration-conduit/",
+  "enDesc": "Quest — Trigger Rush 6 times.\nReward — Rush abilities last 3 seconds longer."
  },
  "relic:2024": {
   "name": "Precision Nexus",
   "ru": "Узел точности",
   "desc": "Герой, выполнивший критический удар, восстанавливает 30 ОЗ и получает 3 маны.",
-  "wiki": "https://guild-run.wiki/ru/relics/precision-nexus/"
+  "wiki": "https://guild-run.wiki/ru/relics/precision-nexus/",
+  "enDesc": "On Crit, the Hero that Crit heals 30 and gains 3 Mana."
  },
  "relic:2025": {
   "name": "Precision Reactor",
   "ru": "Реактор точности",
   "desc": "Во время натиска (10) герои получают 60 к шансу критического удара.",
-  "wiki": "https://guild-run.wiki/ru/relics/precision-reactor/"
+  "wiki": "https://guild-run.wiki/ru/relics/precision-reactor/",
+  "enDesc": "For Rush (10), Heroes gain 60 Crit."
  },
  "relic:2026": {
   "name": "Precision Conduit",
   "ru": "Проводник точности",
   "desc": "Задание — Нанести критический удар 40 раз(а).\nНаграда — Критический удар снижает защиту цели на 3.",
-  "wiki": "https://guild-run.wiki/ru/relics/precision-conduit/"
+  "wiki": "https://guild-run.wiki/ru/relics/precision-conduit/",
+  "enDesc": "Quest — Crit 40 times.\nReward — On Crit, reduce the target's Defense by 3."
  },
  "relic:2027": {
   "name": "Shard Extractor",
   "ru": "Экстрактор кристаллов",
   "desc": "При победе в бою вы получаете 6 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/relics/shard-extractor/"
+  "wiki": "https://guild-run.wiki/ru/relics/shard-extractor/",
+  "enDesc": "On combat victory, gain 6 Shards."
  },
  "relic:2028": {
   "name": "Shard Constructor",
   "ru": "Конструктор кристаллов",
   "desc": "После выжидания (30) вы получаете 9 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/relics/shard-constructor/"
+  "wiki": "https://guild-run.wiki/ru/relics/shard-constructor/",
+  "enDesc": "After Stall (30), gain 9 Shards."
  },
  "relic:2029": {
   "name": "Generation Conduit",
   "ru": "Проводник созидания",
   "desc": "Задание — Сгенерировать 25 шт. кристаллов.\nНаграда — При генерации кристаллов герои получают 15 к шансу критического удара и 500 щита.",
-  "wiki": "https://guild-run.wiki/ru/relics/generation-conduit/"
+  "wiki": "https://guild-run.wiki/ru/relics/generation-conduit/",
+  "enDesc": "Quest — Generate 25 Shards.\nReward — On Shards generated, Heroes gain 15 Crit and 500 Shields."
  },
  "relic:2030": {
   "name": "Poison Amplifier",
   "ru": "Усилитель яда",
   "desc": "Накладываемый героями яд усиливается на 33%.",
-  "wiki": "https://guild-run.wiki/ru/relics/poison-amplifier/"
+  "wiki": "https://guild-run.wiki/ru/relics/poison-amplifier/",
+  "enDesc": "Whenever a Hero inflicts Poison, inflict 33% more."
  },
  "relic:2031": {
   "name": "Poison Catalyst",
   "ru": "Катализатор яда",
   "desc": "После выжидания (15) автоатаки наносят отравленному врагу дополнительный урон, равный количеству наложенных на него зарядов яда.",
-  "wiki": "https://guild-run.wiki/ru/relics/poison-catalyst/"
+  "wiki": "https://guild-run.wiki/ru/relics/poison-catalyst/",
+  "enDesc": "After Stall (15), whenever an enemy with Poison is auto attacked, they take damage equal to their Poison."
  },
  "relic:2032": {
   "name": "Poison Conduit",
   "ru": "Проводник яда",
   "desc": "Задание — Наложить 150 яда.\nНаграда — Когда герой накладывает яд, он получает 1 к магии и 1 к силе атаки за каждые 2 наложенных заряда яда.",
-  "wiki": "https://guild-run.wiki/ru/relics/poison-conduit/"
+  "wiki": "https://guild-run.wiki/ru/relics/poison-conduit/",
+  "enDesc": "Quest — Inflict 150 Poison.\nReward — Whenever a Hero inflicts Poison, they gain 1 Magic and 1 Attack per 2 Poison inflicted."
  },
  "relic:2033": {
   "name": "Frost Amplifier",
   "ru": "Усилитель мороза",
   "desc": "Накладываемый героями мороз усиливается на 33%.",
-  "wiki": "https://guild-run.wiki/ru/relics/frost-amplifier/"
+  "wiki": "https://guild-run.wiki/ru/relics/frost-amplifier/",
+  "enDesc": "Whenever a Hero inflicts Frost, inflict 33% more."
  },
  "relic:2034": {
   "name": "Frost Catalyst",
   "ru": "Катализатор мороза",
   "desc": "После выжидания (15, 30 и 45) все враги получают урон, равный количеству наложенных на них зарядов мороза, умноженному на 5.",
-  "wiki": "https://guild-run.wiki/ru/relics/frost-catalyst/"
+  "wiki": "https://guild-run.wiki/ru/relics/frost-catalyst/",
+  "enDesc": "After Stall (15, 30, and 45), all enemies receive damage equal to 5 times the amount of Frost they have."
  },
  "relic:2035": {
   "name": "Frost Conduit",
   "ru": "Проводник мороза",
   "desc": "Задание — Наложить 400 мороза.\nНаграда — Когда герой накладывает мороз, он получает 1 к магии и 1 к силе атаки за каждые 4 наложенных заряда мороза.",
-  "wiki": "https://guild-run.wiki/ru/relics/frost-conduit/"
+  "wiki": "https://guild-run.wiki/ru/relics/frost-conduit/",
+  "enDesc": "Quest — Inflict 400 Frost.\nReward — Whenever a Hero inflicts Frost, they gain 1 Magic and 1 Attack per 4 Frost inflicted."
  },
  "relic:2036": {
   "name": "Burn Amplifier",
   "ru": "Усилитель ожога",
   "desc": "Накладываемый героями ожог усиливается на 33%.",
-  "wiki": "https://guild-run.wiki/ru/relics/burn-amplifier/"
+  "wiki": "https://guild-run.wiki/ru/relics/burn-amplifier/",
+  "enDesc": "Whenever a Hero inflicts Burn, inflict 33% more."
  },
  "relic:2037": {
   "name": "Burn Catalyst",
   "ru": "Катализатор ожога",
   "desc": "Во время натиска (15) враги получают на 50% больше урона от ожога.",
-  "wiki": "https://guild-run.wiki/ru/relics/burn-catalyst/"
+  "wiki": "https://guild-run.wiki/ru/relics/burn-catalyst/",
+  "enDesc": "For Rush (15), enemies receive 50% more Burn damage."
  },
  "relic:2038": {
   "name": "Burn Conduit",
   "ru": "Проводник ожога",
   "desc": "Задание — Наложить 500 ожога.\nНаграда — Когда герой накладывает ожог, он получает 1 к магии и 1 к силе атаки за каждые 4 наложенных заряда ожога.",
-  "wiki": "https://guild-run.wiki/ru/relics/burn-conduit/"
+  "wiki": "https://guild-run.wiki/ru/relics/burn-conduit/",
+  "enDesc": "Quest — Inflict 500 Burn.\nReward — Whenever a Hero inflicts Burn, they gain 1 Magic and 1 Attack per 4 Burn inflicted."
  },
  "relic:2039": {
   "name": "Plague Harvester",
   "ru": "Жнец чумы",
   "desc": "После выжидания (15) герои получают 1 к защите и 1 к магии за каждое 25-е ослабление на всех врагах.",
-  "wiki": "https://guild-run.wiki/ru/relics/plague-harvester/"
+  "wiki": "https://guild-run.wiki/ru/relics/plague-harvester/",
+  "enDesc": "After Stall (15), Heroes gain 1 Defense and 1 Magic per 25 Debuffs on all enemies."
  },
  "relic:2040": {
   "name": "Plague Amplifier",
   "ru": "Усилитель чумы",
   "desc": "Во время натиска (12) все накладываемые на врагов ослабления получают дополнительно 1 шт. зарядов.",
-  "wiki": "https://guild-run.wiki/ru/relics/plague-amplifier/"
+  "wiki": "https://guild-run.wiki/ru/relics/plague-amplifier/",
+  "enDesc": "For Rush (12), if an enemy would gain a Debuff they gain 1 more."
  },
  "relic:2041": {
   "name": "Plague Conduit",
   "ru": "Проводник чумы",
   "desc": "Задание — Наложить ослабления: 750.\nНаграда — Получите 30 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/relics/plague-conduit/"
+  "wiki": "https://guild-run.wiki/ru/relics/plague-conduit/",
+  "enDesc": "Quest — Inflict 750 Debuffs.\nReward — Gain 30 Shards."
  },
  "relic:2042": {
   "name": "Shield Repriser",
   "ru": "Повторитель щита",
   "desc": "Щиты героя отражают врагу 100% нанесенного по ним урона.",
-  "wiki": "https://guild-run.wiki/ru/relics/shield-repriser/"
+  "wiki": "https://guild-run.wiki/ru/relics/shield-repriser/",
+  "enDesc": "Whenever an enemy damages a Hero's Shields, deal 100% of the damage back to the source."
  },
  "relic:2043": {
   "name": "Shield Bastion",
   "ru": "Бастион щита",
   "desc": "После выжидания (15) герои получают постоянный щит прочностью 33% от макс. ОЗ.",
-  "wiki": "https://guild-run.wiki/ru/relics/shield-bastion/"
+  "wiki": "https://guild-run.wiki/ru/relics/shield-bastion/",
+  "enDesc": "After Stall (15), Heroes gain a lasting 33% Max HP Shield."
  },
  "relic:2044": {
   "name": "Shield Conduit",
   "ru": "Проводник щита",
   "desc": "Задание — Наложить 7500 щита.\nНаграда — Пока у героев есть щит, они получают 100 к силе атаки и 100 к магии.",
-  "wiki": "https://guild-run.wiki/ru/relics/shield-conduit/"
+  "wiki": "https://guild-run.wiki/ru/relics/shield-conduit/",
+  "enDesc": "Quest — Apply 7500 Shields.\nReward — Heroes gain 100 Attack and 100 Magic while Shielded."
  },
  "relic:2045": {
   "name": "Combative Codex",
   "ru": "Боевой кодекс",
   "desc": "Герои получают X к силе атаки. В случае победы в бою этот бонус к силе атаки навсегда увеличивается на 6.",
-  "wiki": "https://guild-run.wiki/ru/relics/combative-codex/"
+  "wiki": "https://guild-run.wiki/ru/relics/combative-codex/",
+  "enDesc": "Heroes gain X Attack. On combat victory, permanently increase the Attack gained by 6."
  },
  "relic:2046": {
   "name": "Enchanted Codex",
   "ru": "Чародейский кодекс",
   "desc": "Герои получают X к магии. В случае победы в бою этот бонус к магии навсегда увеличивается на 6.",
-  "wiki": "https://guild-run.wiki/ru/relics/enchanted-codex/"
+  "wiki": "https://guild-run.wiki/ru/relics/enchanted-codex/",
+  "enDesc": "Heroes gain X Magic. On combat victory, permanently increase the Magic gained by 6."
  },
  "relic:2047": {
   "name": "Vampiric Codex",
   "ru": "Вампирский кодекс",
   "desc": "Герои получают X к вампиризму. В случае победы в бою этот бонус к вампиризму навсегда увеличивается на 2.",
-  "wiki": "https://guild-run.wiki/ru/relics/vampiric-codex/"
+  "wiki": "https://guild-run.wiki/ru/relics/vampiric-codex/",
+  "enDesc": "Heroes gain X Omnivamp. On combat victory, permanently increase the Omnivamp gained by 2."
  },
  "relic:2048": {
   "name": "Vital Codex",
   "ru": "Кодекс выживания",
   "desc": "Герои получают X к макс. ОЗ. В случае победы в бою этот бонус к макс. ОЗ навсегда увеличивается на 50.",
-  "wiki": "https://guild-run.wiki/ru/relics/vital-codex/"
+  "wiki": "https://guild-run.wiki/ru/relics/vital-codex/",
+  "enDesc": "Heroes gain X Max HP. On combat victory, permanently increase the Max HP gained by 50."
  },
  "relic:2049": {
   "name": "Plated Codex",
   "ru": "Латный кодекс",
   "desc": "Герои получают X к защите. В случае победы в бою этот бонус к защите навсегда увеличивается на 10.",
-  "wiki": "https://guild-run.wiki/ru/relics/plated-codex/"
+  "wiki": "https://guild-run.wiki/ru/relics/plated-codex/",
+  "enDesc": "Heroes gain X Defense. On combat victory, permanently increase the Defense gained by 10."
  },
  "relic:2050": {
   "name": "Precise Codex",
   "ru": "Кодекс точности",
   "desc": "Герои получают X к шансу критического удара. В случае победы в бою этот бонус к шансу критического удара навсегда увеличивается на 4.",
-  "wiki": "https://guild-run.wiki/ru/relics/precise-codex/"
+  "wiki": "https://guild-run.wiki/ru/relics/precise-codex/",
+  "enDesc": "Heroes gain X Crit. On combat victory, permanently increase the Crit gained by 4."
  },
  "relic:2051": {
   "name": "Swift Codex",
   "ru": "Кодекс стремительности",
   "desc": "Герои получают X к скорости атаки. В случае победы в бою этот бонус к скорости атаки навсегда увеличивается на 5.",
-  "wiki": "https://guild-run.wiki/ru/relics/swift-codex/"
+  "wiki": "https://guild-run.wiki/ru/relics/swift-codex/",
+  "enDesc": "Heroes gain X Attack Speed. On combat victory, permanently increase the Attack Speed gained by 5."
  },
  "relic:2052": {
   "name": "Frontline Embiggener",
   "ru": "Увеличитель передовой",
   "desc": "В начале боя герои переднего ряда получают 400 к макс. ОЗ и увеличиваются в размере.",
-  "wiki": "https://guild-run.wiki/ru/relics/frontline-embiggener/"
+  "wiki": "https://guild-run.wiki/ru/relics/frontline-embiggener/",
+  "enDesc": "At start of combat, Heroes in the front row gain 400 Max HP and grow in size."
  },
  "relic:2053": {
   "name": "Frontline Barricader",
   "ru": "Баррикада передовой",
   "desc": "В начале боя герои переднего ряда получают 60 к защите и увеличиваются в размере.",
-  "wiki": "https://guild-run.wiki/ru/relics/frontline-barricader/"
+  "wiki": "https://guild-run.wiki/ru/relics/frontline-barricader/",
+  "enDesc": "At start of combat, Heroes in the front row gain 60 Defense and grow in size."
  },
  "relic:2054": {
   "name": "Backline Sharpener",
   "ru": "Лезвие тыла",
   "desc": "В начале боя герои заднего ряда получают 25 к шансу критического удара и повышенную скорость передвижения.",
-  "wiki": "https://guild-run.wiki/ru/relics/backline-sharpener/"
+  "wiki": "https://guild-run.wiki/ru/relics/backline-sharpener/",
+  "enDesc": "At start of combat, Heroes in the back row gain 25 Crit and increased move speed."
  },
  "relic:2055": {
   "name": "Backline Quickener",
   "ru": "Ускоритель тыла",
   "desc": "В начале боя герои заднего ряда получают 40 к скорости атаки и повышенную скорость передвижения.",
-  "wiki": "https://guild-run.wiki/ru/relics/backline-quickener/"
+  "wiki": "https://guild-run.wiki/ru/relics/backline-quickener/",
+  "enDesc": "At start of combat, Heroes in the back row gain 40 Attack Speed and increased move speed."
  },
  "relic:2056": {
   "name": "Advanced Differentiator",
   "ru": "Продвинутый дифференциатор",
   "desc": "Обновление магазина дешевле на 2.",
-  "wiki": "https://guild-run.wiki/ru/relics/advanced-differentiator/"
+  "wiki": "https://guild-run.wiki/ru/relics/advanced-differentiator/",
+  "enDesc": "Shop rerolls cost 2 less."
  },
  "relic:2057": {
   "name": "Protective Differentiator",
   "ru": "Защитный дифференциатор",
   "desc": "После выжидания (15 и 30) герои получают постоянный щит прочностью 1% от макс. ОЗ за каждое обновление ассортимента в этом забеге.",
-  "wiki": "https://guild-run.wiki/ru/relics/protective-differentiator/"
+  "wiki": "https://guild-run.wiki/ru/relics/protective-differentiator/",
+  "enDesc": "After Stall (15 and 30), give Heroes a lasting 1% Max HP Shield for each time you've rerolled the shop this game."
  },
  "relic:2058": {
   "name": "Violence Conduit",
   "ru": "Проводник ярости",
   "desc": "Задание — Выполнить автоатаки 150 раз(а).\nНаграда — Первая автоатака каждого героя по каждому врагу получает 750 к шансу критического удара.",
-  "wiki": "https://guild-run.wiki/ru/relics/violence-conduit/"
+  "wiki": "https://guild-run.wiki/ru/relics/violence-conduit/",
+  "enDesc": "Quest — Auto attack 150 times.\nReward — Each Hero's first auto attack against each enemy gains 750 Crit."
  },
  "relic:2059": {
   "name": "Arcane Conduit",
   "ru": "Проводник чародейства",
   "desc": "Задание — Применить активные способности 15 раз(а).\nНаграда — Стартовая мана героев увеличена на 25.",
-  "wiki": "https://guild-run.wiki/ru/relics/arcane-conduit/"
+  "wiki": "https://guild-run.wiki/ru/relics/arcane-conduit/",
+  "enDesc": "Quest — Cast 15 Active Abilities.\nReward — Heroes gain 25 Starting Mana."
  },
  "relic:3000": {
   "name": "Warrior's Exaltation Prism",
   "ru": "Призма возвышения воина",
   "desc": "За каждое убийство воин получает +50% к силе атаки, восстанавливает 100% от макс. ОЗ и восполняет 100 маны.",
-  "wiki": "https://guild-run.wiki/ru/relics/warriors-exaltation-prism/"
+  "wiki": "https://guild-run.wiki/ru/relics/warriors-exaltation-prism/",
+  "enDesc": "Whenever a Warrior kills, they gain +50% Attack, heal 100% of their Max HP and gain 100 Mana."
  },
  "relic:3001": {
   "name": "Warrior's Sundering Filigree",
   "ru": "Филигрань рассечения воина",
   "desc": "Во время натиска (8) критические удары воинов снижают защиту врага на 15.",
-  "wiki": "https://guild-run.wiki/ru/relics/warriors-sundering-filigree/"
+  "wiki": "https://guild-run.wiki/ru/relics/warriors-sundering-filigree/",
+  "enDesc": "For Rush (8), whenever a Warrior Crits an enemy reduce the enemy's Defense by 15."
  },
  "relic:3002": {
   "name": "Tank's Intercession Prism",
   "ru": "Призма заступничества танка",
   "desc": "Танки получают 50 к защите за каждого врага, который выбрал их целью. Каждые 10 сек. танк с самым высоким текущим ОЗ провоцирует всех врагов.",
-  "wiki": "https://guild-run.wiki/ru/relics/tanks-intercession-prism/"
+  "wiki": "https://guild-run.wiki/ru/relics/tanks-intercession-prism/",
+  "enDesc": "Tanks gain 50 Defense per enemy targeting them. Every 10 Seconds, the Tank with the highest current HP Taunts all enemies."
  },
  "relic:3003": {
   "name": "Tank's Invigoration Filigree",
   "ru": "Филигрань бодрости танка",
   "desc": "После выжидания (20) танки получают 1 ОЗ/сек. за каждые 8 защиты.",
-  "wiki": "https://guild-run.wiki/ru/relics/tanks-invigoration-filigree/"
+  "wiki": "https://guild-run.wiki/ru/relics/tanks-invigoration-filigree/",
+  "enDesc": "After Stall (20), Tanks gain 1 HP/S per 8 Defense they have."
  },
  "relic:3004": {
   "name": "Vanguard's Frenzy Prism",
   "ru": "Призма неистовства авангарда",
   "desc": "Когда здоровье авангарда впервые за бой опускается ниже 50% макс. ОЗ, он получает +33% к скорости атаки, +33% к силе атаки и +33% к защите.",
-  "wiki": "https://guild-run.wiki/ru/relics/vanguards-frenzy-prism/"
+  "wiki": "https://guild-run.wiki/ru/relics/vanguards-frenzy-prism/",
+  "enDesc": "Whenever a Vanguard goes below 50% Max HP for the first time each combat they gain +33% Attack Speed, +33% Attack, and +33% Defense."
  },
  "relic:3005": {
   "name": "Vanguard's Amplification Filigree",
   "ru": "Усиливающая филигрань авангарда",
   "desc": "Во время натиска (8) авангард получает +100% к макс. ОЗ.",
-  "wiki": "https://guild-run.wiki/ru/relics/vanguards-amplification-filigree/"
+  "wiki": "https://guild-run.wiki/ru/relics/vanguards-amplification-filigree/",
+  "enDesc": "For Rush (8), Vanguards gain +100% Max HP."
  },
  "relic:3006": {
   "name": "Assassin's Elevation Prism",
   "ru": "Призма возвышения ассасина",
   "desc": "За каждое убийство ассасин получает постоянный бонус: 7 к шансу критического удара; а вы — 1 кристалл за каждый 100-й критический удар ассасина. (макс.: 10).",
-  "wiki": "https://guild-run.wiki/ru/relics/assassins-elevation-prism/"
+  "wiki": "https://guild-run.wiki/ru/relics/assassins-elevation-prism/",
+  "enDesc": "Whenever an Assassin kills an enemy they permanently gain 7 Crit then you gain 1 Shard per 100 Crit they have (Max: 10)."
  },
  "relic:3007": {
   "name": "Assassin's Supremacy Filigree",
   "ru": "Филигрань превосходства ассасина",
   "desc": "В начале боя ассасины получают скрытность на 5 секунд. Во время натиска (10) ассасины получают 200 к шансу критического удара.",
-  "wiki": "https://guild-run.wiki/ru/relics/assassins-supremacy-filigree/"
+  "wiki": "https://guild-run.wiki/ru/relics/assassins-supremacy-filigree/",
+  "enDesc": "At start of combat, Assassins gain Stealth for 5 seconds. For Rush (10), Assassins gain 200 Crit."
  },
  "relic:3008": {
   "name": "Duelist's Rhythm Prism",
   "ru": "Призма ритма дуэлянта",
   "desc": "Каждая автоатака дуэлянта накладывает на цель случайное ослабление: 2 яда, 4 мороза или 6 ожога.",
-  "wiki": "https://guild-run.wiki/ru/relics/duelists-rhythm-prism/"
+  "wiki": "https://guild-run.wiki/ru/relics/duelists-rhythm-prism/",
+  "enDesc": "Whenever a Duelist auto attacks, they randomly inflict 2 Poison, 4 Frost, or 6 Burn on their target."
  },
  "relic:3009": {
   "name": "Duelist's Profusion Filigree",
   "ru": "Филигрань изобилия дуэлянта",
   "desc": "После выжидания (10) автоатаки дуэлянтов также поражают ближайшего к цели врага, нанося 33% урона и применяя эффекты при попадании.",
-  "wiki": "https://guild-run.wiki/ru/relics/duelists-profusion-filigree/"
+  "wiki": "https://guild-run.wiki/ru/relics/duelists-profusion-filigree/",
+  "enDesc": "After Stall (10), whenever a Duelist auto attacks they also hit the nearest enemy to their target, dealing 33% damage and applying on-hit effects."
  },
  "relic:3010": {
   "name": "Duelist's Fury Filigree",
   "ru": "Филигрань ярости дуэлянта",
   "desc": "Во время натиска (10) дуэлянты получают 150 к скорости атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/duelists-fury-filigree/"
+  "wiki": "https://guild-run.wiki/ru/relics/duelists-fury-filigree/",
+  "enDesc": "For Rush (10), Duelists gain 150 Attack Speed."
  },
  "relic:3011": {
   "name": "Mystic's Inundation Prism",
   "ru": "Призма потока мистика",
   "desc": "Каждый раз, когда мистик накладывает щит на героя, ближайший враг получает урон в размере 100% от прочности щита.",
-  "wiki": "https://guild-run.wiki/ru/relics/mystics-inundation-prism/"
+  "wiki": "https://guild-run.wiki/ru/relics/mystics-inundation-prism/",
+  "enDesc": "Whenever a Mystic Shields a Hero, damage their nearest enemy for 100% of the Shield applied."
  },
  "relic:3012": {
   "name": "Mystic's Prosperity Filigree",
   "ru": "Филигрань процветания мистика",
   "desc": "Каждый раз, когда мистик применяет способность после выжидания (15), ближайший герой получает бонус к магии и силе атаки, равный 66% его восполнения маны.",
-  "wiki": "https://guild-run.wiki/ru/relics/mystics-prosperity-filigree/"
+  "wiki": "https://guild-run.wiki/ru/relics/mystics-prosperity-filigree/",
+  "enDesc": "Whenever a Mystic casts after Stall (15), they give the nearest Hero Magic and Attack equal to 66% of their Mana Regen."
  },
  "relic:3013": {
   "name": "Mage's Transmutation Prism",
   "ru": "Призма трансмутации мага",
   "desc": "Автоатаки мага наносят цели дополнительный урон, равный 100% его магии.",
-  "wiki": "https://guild-run.wiki/ru/relics/mages-transmutation-prism/"
+  "wiki": "https://guild-run.wiki/ru/relics/mages-transmutation-prism/",
+  "enDesc": "Whenever a Mage auto attacks, they deal bonus damage to their target equal to 100% of their Magic."
  },
  "relic:3014": {
   "name": "Mage's Administration Filigree",
   "ru": "Филигрань управления мага",
   "desc": "Каждый раз, когда маг применяет способность, враг с самым низким здоровьем получает урон, равный 400% его магии.",
-  "wiki": "https://guild-run.wiki/ru/relics/mages-administration-filigree/"
+  "wiki": "https://guild-run.wiki/ru/relics/mages-administration-filigree/",
+  "enDesc": "Whenever a Mage casts, they deal damage to the lowest-health enemy equal to 400% of their Magic."
  },
  "relic:3015": {
   "name": "Perfect Divergence Prism",
   "ru": "Призма полного расхождения",
   "desc": "В начале боя, если у всех героев в бою разные классы, все герои получают +25% ко всем базовым характеристикам.",
-  "wiki": "https://guild-run.wiki/ru/relics/perfect-divergence-prism/"
+  "wiki": "https://guild-run.wiki/ru/relics/perfect-divergence-prism/",
+  "enDesc": "At start of combat, if no Heroes in combat share a Class all Heroes gain +25% to all their basic stats."
  },
  "relic:3016": {
   "name": "Perfect Unity Prism",
   "ru": "Призма полного единства",
   "desc": "В начале боя, если у всех героев в бою один класс, все герои получают +20% ко всем базовым характеристикам.",
-  "wiki": "https://guild-run.wiki/ru/relics/perfect-unity-prism/"
+  "wiki": "https://guild-run.wiki/ru/relics/perfect-unity-prism/",
+  "enDesc": "At start of combat, if all Heroes in combat share a Class all Heroes gain +20% to all their basic stats."
  },
  "relic:3017": {
   "name": "Trigger Safeguard Activator",
   "ru": "Активатор заслона",
   "desc": "При срабатывании выжидания или натиска герои получают постоянный щит прочностью 10% от макс. ОЗ и 2 к восполнению маны.",
-  "wiki": "https://guild-run.wiki/ru/relics/trigger-safeguard-activator/"
+  "wiki": "https://guild-run.wiki/ru/relics/trigger-safeguard-activator/",
+  "enDesc": "On Stall or Rush trigger, give Heroes a lasting 10% Max HP Shield and 2 Mana Regen."
  },
  "relic:3018": {
   "name": "Trigger Bounty Activator",
   "ru": "Активатор изобилия",
   "desc": "Каждое второе срабатывание выжидания приносит вам 1 кристалл. Каждое второе срабатывание натиска приносит вам 1 кристалл.",
-  "wiki": "https://guild-run.wiki/ru/relics/trigger-bounty-activator/"
+  "wiki": "https://guild-run.wiki/ru/relics/trigger-bounty-activator/",
+  "enDesc": "Every other Stall trigger, gain 1 Shard. Every other Rush trigger, gain 1 Shard."
  },
  "relic:3019": {
   "name": "Trigger Synchrony Activator",
   "ru": "Активатор синхронии",
   "desc": "Каждое 3-е срабатывание выжидания оглушает всех врагов на 2 сек. Каждое 3-е срабатывание натиска оглушает всех врагов на 2 сек.",
-  "wiki": "https://guild-run.wiki/ru/relics/trigger-synchrony-activator/"
+  "wiki": "https://guild-run.wiki/ru/relics/trigger-synchrony-activator/",
+  "enDesc": "Every 3 Stall triggers, Stun all enemies for 2 seconds. Every 3 Rush triggers, Stun all enemies for 2 seconds."
  },
  "relic:3020": {
   "name": "Deceleration Ascendancy",
   "ru": "Возвышение медлительности",
   "desc": "Задание — Выжидание должно сработать 15 раз(а).\nНаграда — Способности, сопряженные с выжиданием, срабатывают на 9 сек. быстрее.",
-  "wiki": "https://guild-run.wiki/ru/relics/deceleration-ascendancy/"
+  "wiki": "https://guild-run.wiki/ru/relics/deceleration-ascendancy/",
+  "enDesc": "Quest — Trigger Stall 15 times.\nReward — Stall abilities trigger 9 seconds faster."
  },
  "relic:3021": {
   "name": "Deceleration Apotheosis",
   "ru": "Апофеоз медлительности",
   "desc": "После выжидания (25, 50 и 75) герои получают +15% ко всем базовым характеристикам.",
-  "wiki": "https://guild-run.wiki/ru/relics/deceleration-apotheosis/"
+  "wiki": "https://guild-run.wiki/ru/relics/deceleration-apotheosis/",
+  "enDesc": "After Stall (25, 50, and 75), give Heroes +15% to all their basic stats."
  },
  "relic:3022": {
   "name": "Deceleration Corruptor",
   "ru": "Медленная отрава",
   "desc": "После выжидания (15, 30 и 45) заряды яда на всех врагах удваиваются.",
-  "wiki": "https://guild-run.wiki/ru/relics/deceleration-corruptor/"
+  "wiki": "https://guild-run.wiki/ru/relics/deceleration-corruptor/",
+  "enDesc": "After Stall (15, 30, and 45), double the amount of Poison on all enemies."
  },
  "relic:3023": {
   "name": "Deceleration Aegis",
   "ru": "Эгида медлительности",
   "desc": "После выжидания (15, 30 и 45) герои получают постоянный щит прочностью 700.",
-  "wiki": "https://guild-run.wiki/ru/relics/deceleration-aegis/"
+  "wiki": "https://guild-run.wiki/ru/relics/deceleration-aegis/",
+  "enDesc": "After Stall (15, 30, and 45), Heroes gain 700 lasting Shields."
  },
  "relic:3024": {
   "name": "Deceleration Filigree",
   "ru": "Филигрань медлительности",
   "desc": "После выжидания (30и 60) вы получаете 12 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/relics/deceleration-filigree/"
+  "wiki": "https://guild-run.wiki/ru/relics/deceleration-filigree/",
+  "enDesc": "After Stall (30 and 60), gain 12 Shards."
  },
  "relic:3025": {
   "name": "Acceleration Ascendancy",
   "ru": "Возвышение быстроты",
   "desc": "Задание — Натиск должен сработать 15 раз(а).\nНаграда — Способности, сопряженные с натиском, длятся на 4 сек. дольше.",
-  "wiki": "https://guild-run.wiki/ru/relics/acceleration-ascendancy/"
+  "wiki": "https://guild-run.wiki/ru/relics/acceleration-ascendancy/",
+  "enDesc": "Quest — Trigger Rush 15 times.\nReward — Rush abilities last 4 seconds longer."
  },
  "relic:3026": {
   "name": "Acceleration Immunizer",
   "ru": "Оберег быстроты",
   "desc": "Во время натиска (2) герои не получают урон.",
-  "wiki": "https://guild-run.wiki/ru/relics/acceleration-immunizer/"
+  "wiki": "https://guild-run.wiki/ru/relics/acceleration-immunizer/",
+  "enDesc": "For Rush (2), Heroes are immune to damage."
  },
  "relic:3027": {
   "name": "Acceleration Prism",
   "ru": "Призма быстроты",
   "desc": "При срабатывании натиска герои получают 15 к шансу критического удара.",
-  "wiki": "https://guild-run.wiki/ru/relics/acceleration-prism/"
+  "wiki": "https://guild-run.wiki/ru/relics/acceleration-prism/",
+  "enDesc": "On Rush trigger, give Heroes 15 Crit."
  },
  "relic:3028": {
   "name": "Immolation Accelerator",
   "ru": "Ускоритель воспламенения",
   "desc": "При срабатывании натиска все враги получают 20 ожога.",
-  "wiki": "https://guild-run.wiki/ru/relics/immolation-accelerator/"
+  "wiki": "https://guild-run.wiki/ru/relics/immolation-accelerator/",
+  "enDesc": "On Rush trigger, inflict 20 Burn on all enemies."
  },
  "relic:3029": {
   "name": "Acceleration Filigree",
   "ru": "Филигрань быстроты",
   "desc": "Убийство во время натиска (20) приносит 12 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/relics/acceleration-filigree/"
+  "wiki": "https://guild-run.wiki/ru/relics/acceleration-filigree/",
+  "enDesc": "On kill for Rush (20), gain 12 Shards."
  },
  "relic:3030": {
   "name": "Plague Accelerator",
   "ru": "Ускоритель чумы",
   "desc": "Во время натиска (12) все накладываемые на врагов ослабления получают дополнительно 2 шт. зарядов.",
-  "wiki": "https://guild-run.wiki/ru/relics/plague-accelerator/"
+  "wiki": "https://guild-run.wiki/ru/relics/plague-accelerator/",
+  "enDesc": "For Rush (12), if an enemy would gain a Debuff they gain 2 more."
  },
  "relic:3031": {
   "name": "Critical Absorption Prism",
   "ru": "Призма критического поглощения",
   "desc": "Герой, выполнивший критический удар, похищает у цели 40 макс. ОЗ.",
-  "wiki": "https://guild-run.wiki/ru/relics/critical-absorption-prism/"
+  "wiki": "https://guild-run.wiki/ru/relics/critical-absorption-prism/",
+  "enDesc": "On Crit, the Hero that Crit steals 40 Max HP from their target."
  },
  "relic:3032": {
   "name": "Critical Ascendancy",
   "ru": "Критическое возвышение",
   "desc": "Задание — Нанести критический удар 100 раз(а).\nНаграда — Первая автоатака каждого героя по каждому врагу получает 1500 к шансу критического удара и оглушает на 2.5 сек.",
-  "wiki": "https://guild-run.wiki/ru/relics/critical-ascendancy/"
+  "wiki": "https://guild-run.wiki/ru/relics/critical-ascendancy/",
+  "enDesc": "Quest — Crit 100 times.\nReward — Each Hero's first auto attack against each enemy gains 1500 Crit and Stuns them for 2.5 seconds."
  },
  "relic:3033": {
   "name": "Venom Precision Prism",
   "ru": "Призма ядовитой точности",
   "desc": "Когда враг получает урон от яда, шанс критического удара героев растет на 2.",
-  "wiki": "https://guild-run.wiki/ru/relics/venom-precision-prism/"
+  "wiki": "https://guild-run.wiki/ru/relics/venom-precision-prism/",
+  "enDesc": "Whenever an enemy takes Poison damage, Heroes gain 2 Crit."
  },
  "relic:3034": {
   "name": "Shield Converter",
   "ru": "Преобразователь щита",
   "desc": "Когда на героя накладывают щит, ближайший враг получает урон, равный 50% от прочности этого щита.",
-  "wiki": "https://guild-run.wiki/ru/relics/shield-converter/"
+  "wiki": "https://guild-run.wiki/ru/relics/shield-converter/",
+  "enDesc": "Whenever a Hero gains Shields from any source but itself, damage the nearest enemy to them for 50% of the Shield applied."
  },
  "relic:3035": {
   "name": "Shield Ascendancy",
   "ru": "Возвышение щита",
   "desc": "Задание — Наложить 15000 щита.\nНаграда — Пока у героев есть щит, они получают +50% к защите и +50% к шансу критического удара.",
-  "wiki": "https://guild-run.wiki/ru/relics/shield-ascendancy/"
+  "wiki": "https://guild-run.wiki/ru/relics/shield-ascendancy/",
+  "enDesc": "Quest — Apply 15000 Shields.\nReward — Heroes gain +50% Defense and +50% Crit while Shielded."
  },
  "relic:3036": {
   "name": "Shield Investment Filigree",
   "ru": "Филигрань инвестиции в щит",
   "desc": "В начале боя и после выжидания (20) вы тратите 1 кристалл, чтобы наложить на всех героев 250 постоянного щита. Затем прочность накладываемого щита навсегда увеличивается на 50.",
-  "wiki": "https://guild-run.wiki/ru/relics/shield-investment-filigree/"
+  "wiki": "https://guild-run.wiki/ru/relics/shield-investment-filigree/",
+  "enDesc": "At start of combat and after Stall (20), spend 1 Shard to apply 250 lasting Shields to all Heroes, then permanently increase the amount of Shields this applies by 50."
  },
  "relic:3037": {
   "name": "Shard Maximizer",
   "ru": "Максимизатор кристаллов",
   "desc": "Вы получаете доход с накопленных кристаллов. В конце каждого боя вам начисляется [1 дополнительный кристалл за каждый 5-й кристалл на вашем счету (максимум: 20. Не учитывается при подсчете сгенерированных кристаллов).",
-  "wiki": "https://guild-run.wiki/ru/relics/shard-maximizer/"
+  "wiki": "https://guild-run.wiki/ru/relics/shard-maximizer/",
+  "enDesc": "Gain interest on saved Shards. At the end of each combat, gain 1 additional Shard per 5 Shards in your bank (Max: 20. Does not count towards generation)."
  },
  "relic:3038": {
   "name": "Shard Ascendancy",
   "ru": "Возвышение кристаллов",
   "desc": "Задание — Сгенерировать 25 шт. кристаллов.\nНаграда — Генерация кристаллов приносит еще 1 шт. кристаллов:.",
-  "wiki": "https://guild-run.wiki/ru/relics/shard-ascendancy/"
+  "wiki": "https://guild-run.wiki/ru/relics/shard-ascendancy/",
+  "enDesc": "Quest — Generate 25 Shards.\nReward — On Shards generated, generate 1 more Shard."
  },
  "relic:3039": {
   "name": "Shard Precision Prism",
   "ru": "Призма кристальной точности",
   "desc": "Герои получают шанс критического удара, равный количеству кристаллов на вашем счету (макс.: 1000).",
-  "wiki": "https://guild-run.wiki/ru/relics/shard-precision-prism/"
+  "wiki": "https://guild-run.wiki/ru/relics/shard-precision-prism/",
+  "enDesc": "Heroes gain Crit equal to the number of Shards in bank (Max: 1000)."
  },
  "relic:3040": {
   "name": "Poison Migrator",
   "ru": "Переносчик яда",
   "desc": "Когда враг погибает, его яд переносится на ближайшего врага.",
-  "wiki": "https://guild-run.wiki/ru/relics/poison-migrator/"
+  "wiki": "https://guild-run.wiki/ru/relics/poison-migrator/",
+  "enDesc": "Whenever an enemy dies, transfer their Poison to the nearest enemy."
  },
  "relic:3041": {
   "name": "Poison Ascendancy",
   "ru": "Возвышение яда",
   "desc": "Задание — Наложить 400 яда.\nНаграда — Когда враг впервые получает 50 яда, он теряет 33% макс. ОЗ, 66% силы атаки и 66% скорости атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/poison-ascendancy/"
+  "wiki": "https://guild-run.wiki/ru/relics/poison-ascendancy/",
+  "enDesc": "Quest — Inflict 400 Poison.\nReward — The first time each enemy reaches 50 Poison, they lose 33% Max HP, 66% Attack, and 66% Attack Speed."
  },
  "relic:3042": {
   "name": "Blight Resonance Prism",
   "ru": "Призма резонанса скверны",
   "desc": "Когда враг получает урон от яда или ожога, все соседние герои восстанавливают ОЗ в размере 50% от этого урона.",
-  "wiki": "https://guild-run.wiki/ru/relics/blight-resonance-prism/"
+  "wiki": "https://guild-run.wiki/ru/relics/blight-resonance-prism/",
+  "enDesc": "Whenever an enemy takes Poison or Burn damage, heal all adjacent Heroes to them for 50% of that damage."
  },
  "relic:3043": {
   "name": "Frost Migrator",
   "ru": "Переносчик мороза",
   "desc": "Когда враг погибает, его мороз переносится на ближайшего врага.",
-  "wiki": "https://guild-run.wiki/ru/relics/frost-migrator/"
+  "wiki": "https://guild-run.wiki/ru/relics/frost-migrator/",
+  "enDesc": "Whenever an enemy dies, transfer their Frost to the nearest enemy."
  },
  "relic:3044": {
   "name": "Frost Ascendancy",
   "ru": "Возвышение мороза",
   "desc": "Задание — Наложить 800 мороза.\nНаграда — Когда враг впервые получает 50 мороза, он получает оглушение на 2.5 сек.",
-  "wiki": "https://guild-run.wiki/ru/relics/frost-ascendancy/"
+  "wiki": "https://guild-run.wiki/ru/relics/frost-ascendancy/",
+  "enDesc": "Quest — Inflict 800 Frost.\nReward — The first time each enemy reaches 50 Frost, Stun them for 2.5 seconds."
  },
  "relic:3045": {
   "name": "Glacial Guard Prism",
   "ru": "Призма ледяного стража",
   "desc": "Когда герой накладывает мороз, он получает 6 щита за каждый наложенный заряд мороза.",
-  "wiki": "https://guild-run.wiki/ru/relics/glacial-guard-prism/"
+  "wiki": "https://guild-run.wiki/ru/relics/glacial-guard-prism/",
+  "enDesc": "Whenever a Hero inflicts Frost, they gain 6 Shields per Frost inflicted."
  },
  "relic:3046": {
   "name": "Burn Migrator",
   "ru": "Переносчик ожога",
   "desc": "Когда враг погибает, его ожог переносится на ближайшего врага.",
-  "wiki": "https://guild-run.wiki/ru/relics/burn-migrator/"
+  "wiki": "https://guild-run.wiki/ru/relics/burn-migrator/",
+  "enDesc": "Whenever an enemy dies, transfer their Burn to the nearest enemy."
  },
  "relic:3047": {
   "name": "Burn Ascendancy",
   "ru": "Возвышение ожога",
   "desc": "Задание — Наложить 1200 ожога.\nНаграда — Когда враг впервые получает 100 ожога, ближайший союзник врага получает 75 ожога.",
-  "wiki": "https://guild-run.wiki/ru/relics/burn-ascendancy/"
+  "wiki": "https://guild-run.wiki/ru/relics/burn-ascendancy/",
+  "enDesc": "Quest — Inflict 1200 Burn.\nReward — The first time each enemy reaches 100 Burn, inflict 75 Burn on their nearest ally."
  },
  "relic:3048": {
   "name": "Thermal Inverter",
   "ru": "Термальный инвертор",
   "desc": "Когда герой накладывает ожог, он также накладывает 50% от этого ожога в виде мороза. Когда герой накладывает мороз, он также накладывает 50% от этого мороза в виде ожога.",
-  "wiki": "https://guild-run.wiki/ru/relics/thermal-inverter/"
+  "wiki": "https://guild-run.wiki/ru/relics/thermal-inverter/",
+  "enDesc": "Whenever a Hero inflicts Burn, also inflict 50% of the Burn applied as Frost. Whenever a Hero inflicts Frost, also inflict 50% of the Frost applied as Burn."
  },
  "relic:3049": {
   "name": "Plague Velocitizer",
   "ru": "Разгон чумы",
   "desc": "Каждые 4 сек. герои получают 1 к скорости атаки и 2 к силе атаки за каждый тип ослабления на всех врагах.",
-  "wiki": "https://guild-run.wiki/ru/relics/plague-velocitizer/"
+  "wiki": "https://guild-run.wiki/ru/relics/plague-velocitizer/",
+  "enDesc": "Every 4 seconds, Heroes gain 1 Attack Speed and 2 Attack per type of Debuff on all enemies."
  },
  "relic:3050": {
   "name": "Plague Ascendancy",
   "ru": "Возвышение чумы",
   "desc": "Задание — Наложите на одного врага: 25 яда, 50 мороза и 75 ожога.\nНаграда — В начале боя накладывает 25 яда, 50 мороза и 75 ожога на всех врагов.",
-  "wiki": "https://guild-run.wiki/ru/relics/plague-ascendancy/"
+  "wiki": "https://guild-run.wiki/ru/relics/plague-ascendancy/",
+  "enDesc": "Quest — Inflict 25 Poison, 50 Frost, and 75 Burn on a single enemy.\nReward — At start of Combat, inflict 25 Poison, 50 Frost, and 75 Burn on all enemies."
  },
  "relic:3051": {
   "name": "Arcane Backup Prism",
   "ru": "Призма чародейского резерва",
   "desc": "Герои получают 20 к магии за каждый ранг каждого мага в резерве и 2 к восполнению маны за каждый ранг каждого мистика в резерве.",
-  "wiki": "https://guild-run.wiki/ru/relics/arcane-backup-prism/"
+  "wiki": "https://guild-run.wiki/ru/relics/arcane-backup-prism/",
+  "enDesc": "Heroes gain 20 Magic per rank of each Mage in the reserves and 2 Mana Regen per rank of each Mystic in the reserves."
  },
  "relic:3052": {
   "name": "Martial Backup Prism",
   "ru": "Призма ратного резерва",
   "desc": "Герои получают 10 к шансу критического удара за каждый ранг каждого ассасина в резерве, 15 к скорости атаки за каждый ранг каждого дуэлянта в резерве и 20 к силе атаки за каждый ранг каждого воина в резерве.",
-  "wiki": "https://guild-run.wiki/ru/relics/martial-backup-prism/"
+  "wiki": "https://guild-run.wiki/ru/relics/martial-backup-prism/",
+  "enDesc": "Heroes gain 10 Crit per rank of each Assassin in the reserves, 15 Attack Speed per rank of each Duelist in the reserves, and 20 Attack per rank of each Warrior in the reserves."
  },
  "relic:3053": {
   "name": "Defensive Backup Prism",
   "ru": "Призма защитного резерва",
   "desc": "Герои получают 30 к защите за каждый ранг каждого танка в резерве и 200 к макс. ОЗ за каждый ранг каждого героя класса авангард в резерве.",
-  "wiki": "https://guild-run.wiki/ru/relics/defensive-backup-prism/"
+  "wiki": "https://guild-run.wiki/ru/relics/defensive-backup-prism/",
+  "enDesc": "Heroes gain 30 Defense per rank of each Tank in the reserves and 200 Max HP per rank of each Vanguard in the reserves."
  },
  "relic:3054": {
   "name": "Momentous Differentiator",
   "ru": "Разгонный дифференциатор",
   "desc": "Герои получают 2 к скорости атаки за каждое обновление ассортимента магазина в этом забеге.",
-  "wiki": "https://guild-run.wiki/ru/relics/momentous-differentiator/"
+  "wiki": "https://guild-run.wiki/ru/relics/momentous-differentiator/",
+  "enDesc": "Heroes gain 2 Attack Speed for each time you've rerolled the shop this game."
  },
  "relic:3055": {
   "name": "Stalwart Differentiator",
   "ru": "Стойкий дифференциатор",
   "desc": "Герои получают 3 к защите за каждое обновление ассортимента магазина в этом забеге.",
-  "wiki": "https://guild-run.wiki/ru/relics/stalwart-differentiator/"
+  "wiki": "https://guild-run.wiki/ru/relics/stalwart-differentiator/",
+  "enDesc": "Heroes gain 3 Defense for each time you've rerolled the shop this game."
  },
  "relic:3056": {
   "name": "Alignment Ascendancy",
   "ru": "Возвышение сопряжения",
   "desc": "Задание — Натиск или выжидание должны сработать 25 раз (а).\nНаграда — При срабатывании натиска или выжидания герои получают 15 к скорости атаки и 15 к защите.",
-  "wiki": "https://guild-run.wiki/ru/relics/alignment-ascendancy/"
+  "wiki": "https://guild-run.wiki/ru/relics/alignment-ascendancy/",
+  "enDesc": "Quest — Trigger Rush or Stall 25 times.\nReward — On Rush or Stall trigger, Heroes gain 15 Attack Speed and 15 Defense."
  },
  "relic:3057": {
   "name": "Relic_3057",
@@ -2542,4532 +2965,4922 @@ const BOOK = {
   "wiki": "https://guildrun.wiki/ru/relics/",
   "warn": "Эффект неизвестен",
   "source": "https://redrift.gg/meta/_payload.json",
-  "general": true
+  "general": true,
+  "enDesc": "Redrift lists only the ID Relic_3057 in 4 runs with 3 wins. Its effect is unknown."
  },
  "relic:3058": {
   "name": "Golden Ascendancy",
   "ru": "Золотое возвышение",
   "desc": "Задание — Победить в бою, имея на счету 66 или больше кристаллов.\nНаграда — Получите случайные гербы: 5. Гербы — это предметы, которые дают герою дополнительный класс.",
-  "wiki": "https://guild-run.wiki/ru/relics/golden-ascendancy/"
+  "wiki": "https://guild-run.wiki/ru/relics/golden-ascendancy/",
+  "enDesc": "Quest — Win a combat with 66 or more Shards in your bank.\nReward — Get 5 random Crest items. Crest items make a Hero count as having an additional class."
  },
  "relic:3059": {
   "name": "Reserve Ascendancy",
   "ru": "Возвышение резерва",
   "desc": "Задание — Победить в бою, имея героев в резерве: 2.\nНаграда — В начале боя герои в резерве навсегда получают небольшой бонус ко всем характеристикам.",
-  "wiki": "https://guild-run.wiki/ru/relics/reserve-ascendancy/"
+  "wiki": "https://guild-run.wiki/ru/relics/reserve-ascendancy/",
+  "enDesc": "Quest — Win a combat with 2 Heroes in your reserves.\nReward — At start of combat, Heroes in the Reserves permanently gain a small amount of every stat."
  },
  "relic:3060": {
   "name": "Shard Energy Velocitizer",
   "ru": "Разгон энергии кристаллов",
   "desc": "Герои получают 1 к скорости атаки за каждый 5-й сгенерированный кристалл в этом забеге.",
-  "wiki": "https://guild-run.wiki/ru/relics/shard-energy-velocitizer/"
+  "wiki": "https://guild-run.wiki/ru/relics/shard-energy-velocitizer/",
+  "enDesc": "Heroes gain 1 Attack Speed per 5 Shards you've generated this game."
  },
  "relic:4000": {
   "name": "Warrior's Bloodshield Engine",
   "ru": "Механизм кровавого щита воина",
   "desc": "Герои получают 50 к силе атаки. Когда воин наносит урон, он получает постоянный щит прочностью 10% от нанесенного урона.",
-  "wiki": "https://guild-run.wiki/ru/relics/warriors-bloodshield-engine/"
+  "wiki": "https://guild-run.wiki/ru/relics/warriors-bloodshield-engine/",
+  "enDesc": "Heroes gain 50 Attack. Whenever a Warrior deals damage, they gain lasting Shields equal to 10% of the damage dealt."
  },
  "relic:4001": {
   "name": "Tank's Absolution Engine",
   "ru": "Механизм искупления танка",
   "desc": "Герои получают 60 к защите. После каждой 8-й автоатаки по танку, атакующего врага оглушает на 1.5 сек.",
-  "wiki": "https://guild-run.wiki/ru/relics/tanks-absolution-engine/"
+  "wiki": "https://guild-run.wiki/ru/relics/tanks-absolution-engine/",
+  "enDesc": "Heroes gain 60 Defense. Every 8 times a Tank is auto attacked, Stun that attacking enemy for 1.5 seconds."
  },
  "relic:4002": {
   "name": "Vanguard's Titanic Engine",
   "ru": "Титанический механизм авангарда",
   "desc": "Герои получают 400 к макс. ОЗ. Когда авангард выполняет автоатаку или подвергается автоатаке, его макс. ОЗ увеличивается на 10. За каждые 200 макс. ОЗ, накопленные таким образом, он получает 25 к силе атаки, а его размер увеличивается.",
-  "wiki": "https://guild-run.wiki/ru/relics/vanguards-titanic-engine/"
+  "wiki": "https://guild-run.wiki/ru/relics/vanguards-titanic-engine/",
+  "enDesc": "Heroes gain 400 Max HP. Whenever a Vanguard auto attacks or is auto attacked, they gain 10 Max HP. Every 200 Max HP gained this way, give them 25 Attack and increase their size."
  },
  "relic:4003": {
   "name": "Assassin's Ambush Engine",
   "ru": "Механизм засады ассасина",
   "desc": "Герои получают 30 к шансу критического удара. Когда ассасин выполняет автоатаку под действием скрытности, он накладывает на цель яд, равный 75% его шанса критического удара. В начале боя ассасины в 2-х задних рядах получают скрытность на 5 сек. и выбирают целью самого опасного врага.",
-  "wiki": "https://guild-run.wiki/ru/relics/assassins-ambush-engine/"
+  "wiki": "https://guild-run.wiki/ru/relics/assassins-ambush-engine/",
+  "enDesc": "Heroes gain 30 Crit. Whenever an Assassin auto attacks while Stealthed, they inflict Poison on their target equal to 75% of their Crit. At start of combat, Assassins in the back 2 rows gain Stealth for 5 seconds and target the most threatening enemy."
  },
  "relic:4004": {
   "name": "Duelist's Momentum Engine",
   "ru": "Механизм разгона дуэлянта",
   "desc": "Герои получают 40 к скорости атаки. Каждая автоатака дуэлянта наносит 5 дополнительного урона за каждую автоатаку, выполненную в этом бою.",
-  "wiki": "https://guild-run.wiki/ru/relics/duelists-momentum-engine/"
+  "wiki": "https://guild-run.wiki/ru/relics/duelists-momentum-engine/",
+  "enDesc": "Heroes gain 40 Attack Speed. Whenever a Duelist auto attacks, they deal 5 bonus damage for each time they have auto attacked this combat."
  },
  "relic:4005": {
   "name": "Mystic's Abundance Engine",
   "ru": "Механизм изобилия мистика",
   "desc": "Герои получают 8 к восполнению маны. Когда мистик накладывает щит на героя, тот получает постоянный щит прочностью 33% от этого щита.",
-  "wiki": "https://guild-run.wiki/ru/relics/mystics-abundance-engine/"
+  "wiki": "https://guild-run.wiki/ru/relics/mystics-abundance-engine/",
+  "enDesc": "Heroes gain 8 Mana Regen. Whenever a Mystic Shields a Hero, give that Hero lasting Shields equal to 33% of the Shield applied."
  },
  "relic:4006": {
   "name": "Mage's Cataclysm Engine",
   "ru": "Механизм катаклизма мага",
   "desc": "Герои получают 50 к магии. Когда маг применяет способность, он накладывает на всех врагов в своем радиусе атаки ожог и мороз, равные 15% его магии.",
-  "wiki": "https://guild-run.wiki/ru/relics/mages-cataclysm-engine/"
+  "wiki": "https://guild-run.wiki/ru/relics/mages-cataclysm-engine/",
+  "enDesc": "Heroes gain 50 Magic. Whenever a Mage casts, they inflict Burn and Frost on all enemies in their range equal to 15% of their Magic."
  },
  "relic:4007": {
   "name": "Slaughter Mandate",
   "ru": "Эдикт побоища",
   "desc": "Задание — Нанести 15000 урона автоатаками.\nНаграда — Размер отряда увеличится на 1 (макс.: 5).",
-  "wiki": "https://guild-run.wiki/ru/relics/slaughter-mandate/"
+  "wiki": "https://guild-run.wiki/ru/relics/slaughter-mandate/",
+  "enDesc": "Quest — Deal 15000 damage with auto attacks.\nReward — Increase your team size by 1 (Max: 5)."
  },
  "relic:4008": {
   "name": "Arcane Mandate",
   "ru": "Эдикт чародейства",
   "desc": "Задание — Нанести 15000 урона активными способностями.\nНаграда — Размер отряда увеличится на 1 (макс.: 5).",
-  "wiki": "https://guild-run.wiki/ru/relics/arcane-mandate/"
+  "wiki": "https://guild-run.wiki/ru/relics/arcane-mandate/",
+  "enDesc": "Quest — Deal 15000 damage with active abilities.\nReward — Increase your team size by 1 (Max: 5)."
  },
  "relic:4009": {
   "name": "Shelter Mandate",
   "ru": "Эдикт убежища",
   "desc": "Задание — Наложить 30000 щита.\nНаграда — Размер отряда увеличится на 1 (макс.: 5).",
-  "wiki": "https://guild-run.wiki/ru/relics/shelter-mandate/"
+  "wiki": "https://guild-run.wiki/ru/relics/shelter-mandate/",
+  "enDesc": "Quest — Apply 30000 Shields.\nReward — Increase your team size by 1 (Max: 5)."
  },
  "relic:4010": {
   "name": "Merchant Mandate",
   "ru": "Эдикт торговли",
   "desc": "Задание — Обновить магазин 8 раз(а), затем завершить бой.\nНаграда — Размер отряда увеличится на 1 (макс.: 5).",
-  "wiki": "https://guild-run.wiki/ru/relics/merchant-mandate/"
+  "wiki": "https://guild-run.wiki/ru/relics/merchant-mandate/",
+  "enDesc": "Quest — Reroll the shop 8 times, then complete a combat.\nReward — Increase your team size by 1 (Max: 5)."
  },
  "relic:4011": {
   "name": "Dominion Mandate",
   "ru": "Эдикт господства",
   "desc": "Задание — Наложить ослабления: 5000.\nНаграда — Размер отряда увеличится на 1 (макс.: 5).",
-  "wiki": "https://guild-run.wiki/ru/relics/dominion-mandate/"
+  "wiki": "https://guild-run.wiki/ru/relics/dominion-mandate/",
+  "enDesc": "Quest — Inflict 5000 Debuffs.\nReward — Increase your team size by 1 (Max: 5)."
  },
  "relic:4012": {
   "name": "Unity Mandate",
   "ru": "Эдикт единства",
   "desc": "Задание — Победить в бою, имея минимум 4-х героев одного класса в отряде или резерве.\nНаграда — Размер отряда увеличится на 1 (макс.: 5).",
-  "wiki": "https://guild-run.wiki/ru/relics/unity-mandate/"
+  "wiki": "https://guild-run.wiki/ru/relics/unity-mandate/",
+  "enDesc": "Quest — Win a combat with 4 or more heroes of the same class in combat or in the reserves.\nReward — Increase your team size by 1 (Max: 5)."
  },
  "relic:4013": {
   "name": "Omnity Mandate",
   "ru": "Эдикт разнообразия",
   "desc": "Задание — Победить в бою, имея героя со всеми 7-ю классами в отряде или резерве.\nНаграда — Размер отряда увеличится на 1 (макс.: 5).",
-  "wiki": "https://guild-run.wiki/ru/relics/omnity-mandate/"
+  "wiki": "https://guild-run.wiki/ru/relics/omnity-mandate/",
+  "enDesc": "Quest — Win a combat with a Hero of all 7 classes in combat or in the reserves.\nReward — Increase your team size by 1 (Max: 5)."
  },
  "relic:4014": {
   "name": "Greed Mandate",
   "ru": "Эдикт алчности",
   "desc": "Задание — Победить в бою, имея на счету 100 или больше кристаллов.\nНаграда — Размер отряда увеличится на 1 (макс.: 5).",
-  "wiki": "https://guild-run.wiki/ru/relics/greed-mandate/"
+  "wiki": "https://guild-run.wiki/ru/relics/greed-mandate/",
+  "enDesc": "Quest — Win a combat with 100 or more Shards in your bank.\nReward — Increase your team size by 1 (Max: 5)."
  },
  "relic:4015": {
   "name": "Deceleration Mandate",
   "ru": "Эдикт медлительности",
   "desc": "Задание — Выжидание должно сработать 25 раз(а).\nНаграда — Размер отряда увеличится на 1 (макс.: 5).",
-  "wiki": "https://guild-run.wiki/ru/relics/deceleration-mandate/"
+  "wiki": "https://guild-run.wiki/ru/relics/deceleration-mandate/",
+  "enDesc": "Quest — Trigger Stall 25 times.\nReward — Increase your team size by 1 (Max: 5)."
  },
  "relic:4016": {
   "name": "Acceleration Mandate",
   "ru": "Эдикт быстроты",
   "desc": "Задание — Натиск должен сработать 25 раз(а).\nНаграда — Размер отряда увеличится на 1 (макс.: 5).",
-  "wiki": "https://guild-run.wiki/ru/relics/acceleration-mandate/"
+  "wiki": "https://guild-run.wiki/ru/relics/acceleration-mandate/",
+  "enDesc": "Quest — Trigger Rush 25 times.\nReward — Increase your team size by 1 (Max: 5)."
  },
  "relic:4017": {
   "name": "Critical Singularity",
   "ru": "Критическая сингулярность",
   "desc": "В начале боя у каждого героя с шансом критического удара ниже 150 шанс критического удара становится равен 150. У каждого героя с шансом критического удара 150 или выше скорость атаки, сила атаки и магия становятся равны 150, если были ниже этого значения 150.",
-  "wiki": "https://guild-run.wiki/ru/relics/critical-singularity/"
+  "wiki": "https://guild-run.wiki/ru/relics/critical-singularity/",
+  "enDesc": "At start of combat, each Hero with less than 150 Crit has their Crit set to 150. Each Hero with 150 or more Crit has their Attack Speed, Attack, and Magic set to 150 if they had less than 150 of those stats."
  },
  "relic:4018": {
   "name": "Shield Fragmentation Engine",
   "ru": "Механизм фрагментации щита",
   "desc": "Щиты героя отражают врагу 350% нанесенного по ним урона.",
-  "wiki": "https://guild-run.wiki/ru/relics/shield-fragmentation-engine/"
+  "wiki": "https://guild-run.wiki/ru/relics/shield-fragmentation-engine/",
+  "enDesc": "Whenever an enemy damages a Hero's Shields, deal 350% of the damage back to the source."
  },
  "relic:4019": {
   "name": "Venom Amplification Engine",
   "ru": "Механизм усиления яда",
   "desc": "Когда враг получает 50 или больше урона ядом, он дополнительно получает урон, равный 4% его макс. ОЗ.",
-  "wiki": "https://guild-run.wiki/ru/relics/venom-amplification-engine/"
+  "wiki": "https://guild-run.wiki/ru/relics/venom-amplification-engine/",
+  "enDesc": "Whenever an enemy takes 50 or more damage from Poison, they also take damage equal to 4% of their Max HP."
  },
  "relic:4020": {
   "name": "Glacial Decay Engine",
   "ru": "Механизм ледяного распада",
   "desc": "Мороз теперь наносит врагам урон при уменьшении зарядов (как ожог).",
-  "wiki": "https://guild-run.wiki/ru/relics/glacial-decay-engine/"
+  "wiki": "https://guild-run.wiki/ru/relics/glacial-decay-engine/",
+  "enDesc": "Frost now deals damage to enemies when it ticks down (like Burn does)."
  },
  "relic:4021": {
   "name": "Burning Spiral Engine",
   "ru": "Механизм огненной спирали",
   "desc": "Когда враг с минимумом 100 шт. зарядов ожога погибает, все враги в большой области вокруг него получают урон, равный 66% его макс. ОЗ.",
-  "wiki": "https://guild-run.wiki/ru/relics/burning-spiral-engine/"
+  "wiki": "https://guild-run.wiki/ru/relics/burning-spiral-engine/",
+  "enDesc": "Whenever an enemy with 100 or more Burn dies, damage all enemies in a large area around them equal to 66% of their Max HP."
  },
  "relic:4022": {
   "name": "Plague Transmission Engine",
   "ru": "Механизм распространения чумы",
   "desc": "В начале боя и каждые 10 сек. все враги получают 10 яда, 20 мороза и 30 ожога.",
-  "wiki": "https://guild-run.wiki/ru/relics/plague-transmission-engine/"
+  "wiki": "https://guild-run.wiki/ru/relics/plague-transmission-engine/",
+  "enDesc": "At start of combat and every 10 seconds, inflict 10 Poison, 20 Frost, and 30 Burn on all enemies."
  },
  "relic:4023": {
   "name": "Deceleration Legacy Crystal",
   "ru": "Наследный хрусталь медлительности",
   "desc": "После выжидания (45) герои получают +1% к базовым характеристикам за каждое 2-е срабатывание выжидания в этом забеге.",
-  "wiki": "https://guild-run.wiki/ru/relics/deceleration-legacy-crystal/"
+  "wiki": "https://guild-run.wiki/ru/relics/deceleration-legacy-crystal/",
+  "enDesc": "After Stall (45), Heroes gain +1% basic stats for every 2 times you've triggered Stall this game."
  },
  "relic:4024": {
   "name": "The Riftbreaker",
   "ru": "Сокрушитель разлома",
   "desc": "После выжидания (90) разлом разрушается.",
-  "wiki": "https://guild-run.wiki/ru/relics/the-riftbreaker/"
+  "wiki": "https://guild-run.wiki/ru/relics/the-riftbreaker/",
+  "enDesc": "After Stall (90), break the rift."
  },
  "relic:4025": {
   "name": "Acceleration Legacy Crystal",
   "ru": "Наследный хрусталь быстроты",
   "desc": "Во время натиска (8) герои получают +1% к базовым характеристикам за каждое 2-е срабатывание натиска в этом забеге.",
-  "wiki": "https://guild-run.wiki/ru/relics/acceleration-legacy-crystal/"
+  "wiki": "https://guild-run.wiki/ru/relics/acceleration-legacy-crystal/",
+  "enDesc": "For Rush (8), Heroes gain +1% basic stats for every 2 times you've triggered Rush this game."
  },
  "relic:4026": {
   "name": "Godspeed Ascension Engine",
   "ru": "Механизм возвышения быстроты",
   "desc": "Во время натиска (1) герои получают +150% к базовым характеристикам.",
-  "wiki": "https://guild-run.wiki/ru/relics/godspeed-ascension-engine/"
+  "wiki": "https://guild-run.wiki/ru/relics/godspeed-ascension-engine/",
+  "enDesc": "For Rush (1), Heroes gain +150% basic stats."
  },
  "relic:4027": {
   "name": "Shard Power Extractor",
   "ru": "Экстрактор силы кристаллов",
   "desc": "При генерации кристаллов всем врагам наносится урон, равный 10% их макс. ОЗ (минимум: 2500 урона).",
-  "wiki": "https://guild-run.wiki/ru/relics/shard-power-extractor/"
+  "wiki": "https://guild-run.wiki/ru/relics/shard-power-extractor/",
+  "enDesc": "On Shards generated, deal damage to all enemies equal to 10% of their Max HP (Minimum: 2500 damage)."
  },
  "relic:4028": {
   "name": "Rift Storm Invoker",
   "ru": "Призыватель бури разлома",
   "desc": "Буря разлома начинается на 30 сек. раньше. Герои получают на 100% меньше урона от бури разлома.",
-  "wiki": "https://guild-run.wiki/ru/relics/rift-storm-invoker/"
+  "wiki": "https://guild-run.wiki/ru/relics/rift-storm-invoker/",
+  "enDesc": "The Rift Storm starts 30 seconds sooner. Heroes take 100% reduced damage from The Rift Storm."
  },
  "relic:4029": {
   "name": "Temporal Alignment Crystal",
   "ru": "Алмаз временного сопряжения",
   "desc": "При срабатывании выжидания наносит врагам 8 урона за каждое срабатывание натиска в этом забеге. При срабатывании натиска все герои получают 8 постоянного щита за каждое срабатывание выжидания в этой игре.",
-  "wiki": "https://guild-run.wiki/ru/relics/temporal-alignment-crystal/"
+  "wiki": "https://guild-run.wiki/ru/relics/temporal-alignment-crystal/",
+  "enDesc": "On Stall trigger, deal 8 damage to all enemies for each Rush you've triggered this game. On Rush trigger, give 8 lasting Shields to all Heroes for each Stall you've triggered this game."
  },
  "relic:4030": {
   "name": "Victory Mandate",
   "ru": "Эдикт победы",
   "desc": "Задание — Победить в бою 4 раз(а).\nНаграда — Размер отряда увеличится на 1 (макс.: 5).",
-  "wiki": "https://guild-run.wiki/ru/relics/victory-mandate/"
+  "wiki": "https://guild-run.wiki/ru/relics/victory-mandate/",
+  "enDesc": "Quest — Win 4 combats.\nReward — Increase your team size by 1 (Max: 5)."
  },
  "relic:4031": {
   "name": "Ascension Mandate",
   "ru": "Эдикт возвышения",
   "desc": "Задание — Победить в бою, имея в отряде героев минимум 3-х разных рангов.\nНаграда — Размер отряда увеличится на 1 (макс.: 5).",
-  "wiki": "https://guild-run.wiki/ru/relics/ascension-mandate/"
+  "wiki": "https://guild-run.wiki/ru/relics/ascension-mandate/",
+  "enDesc": "Quest — Win a combat with Heroes of 3 or more different ranks in combat.\nReward — Increase your team size by 1 (Max: 5)."
  },
  "relic:4032": {
   "name": "Critical Mandate",
   "ru": "Критический эдикт",
   "desc": "Задание — Нанести критический удар 200 раз(а).\nНаграда — Размер отряда увеличится на 1 (макс.: 5).",
-  "wiki": "https://guild-run.wiki/ru/relics/critical-mandate/"
+  "wiki": "https://guild-run.wiki/ru/relics/critical-mandate/",
+  "enDesc": "Quest — Crit 200 times.\nReward — Increase your team size by 1 (Max: 5)."
  },
  "relic:4033": {
   "name": "Temporal Mandate",
   "ru": "Эдикт времени",
   "desc": "Задание — Натиск или выжидание должны сработать 40 раз (а).\nНаграда — Размер отряда увеличится на 1 (макс.: 5).",
-  "wiki": "https://guild-run.wiki/ru/relics/temporal-mandate/"
+  "wiki": "https://guild-run.wiki/ru/relics/temporal-mandate/",
+  "enDesc": "Quest — Trigger Rush or Stall 40 times.\nReward — Increase your team size by 1 (Max: 5)."
  },
  "relic:4034": {
   "name": "Desperation Mandate",
   "ru": "Эдикт отчаяния",
   "desc": "Задание — Победить в бою, в конце которого остался только 1 выживший герой.\nНаграда — Размер отряда увеличится на 1 (макс.: 5).",
-  "wiki": "https://guild-run.wiki/ru/relics/desperation-mandate/"
+  "wiki": "https://guild-run.wiki/ru/relics/desperation-mandate/",
+  "enDesc": "Quest — Win a combat with only 1 surviving Hero.\nReward — Increase your team size by 1 (Max: 5)."
  },
  "relic:4035": {
   "name": "Defensive Energy Crystal",
   "ru": "Хрусталь защитной энергии",
   "desc": "В начале боя танки и авангард получают щит прочностью 100% от их макс. ОЗ. После выжидания (20 и 40) танки и авангард получают щит прочностью 1000% от их защиты.",
-  "wiki": "https://guild-run.wiki/ru/relics/defensive-energy-crystal/"
+  "wiki": "https://guild-run.wiki/ru/relics/defensive-energy-crystal/",
+  "enDesc": "At start of combat, Tanks and Vanguards gain Shields equal to 100% of their Max HP. After Stall (20 and 40), Tanks and Vanguards gain Shields equal to 1000% of their Defense."
  },
  "relic:4036": {
   "name": "Martial Energy Crystal",
   "ru": "Хрусталь ратной энергии",
   "desc": "Автоатаки ассасинов, дуэлянтов и воинов получают 100 к шансу критического удара.",
-  "wiki": "https://guild-run.wiki/ru/relics/martial-energy-crystal/"
+  "wiki": "https://guild-run.wiki/ru/relics/martial-energy-crystal/",
+  "enDesc": "Auto attacks by Assassins, Duelists, and Warriors gain 100 Crit."
  },
  "relic:4037": {
   "name": "Arcane Energy Crystal",
   "ru": "Хрусталь чародейской энергии",
   "desc": "Когда маг или мистик применяет способность, он наносит всем врагам урон, равный 100% его магии, и накладывает на всех героев щит прочностью 1000% от его восполнения маны.",
-  "wiki": "https://guild-run.wiki/ru/relics/arcane-energy-crystal/"
+  "wiki": "https://guild-run.wiki/ru/relics/arcane-energy-crystal/",
+  "enDesc": "Whenever a Mage or Mystic casts, they deal damage equal to 100% of their Magic to all enemies and apply Shields equal to 1000% of their Mana Regen to all Heroes."
  },
  "relic:4038": {
   "name": "Heroic Capacity Expander",
   "ru": "Вместилище героя",
   "desc": "Герои могут экипировать дополнительный предмет (макс.: 5).",
-  "wiki": "https://guild-run.wiki/ru/relics/heroic-capacity-expander/"
+  "wiki": "https://guild-run.wiki/ru/relics/heroic-capacity-expander/",
+  "enDesc": "Heroes can equip an additional item (Max: 5)."
  },
  "relic:4039": {
   "name": "Omnity Enforcer",
   "ru": "Орудие разнообразия",
   "desc": "Вы получаете все 7 шт. гербов. Гербы — это предметы, которые дают герою дополнительный класс во время боя.",
-  "wiki": "https://guild-run.wiki/ru/relics/omnity-enforcer/"
+  "wiki": "https://guild-run.wiki/ru/relics/omnity-enforcer/",
+  "enDesc": "Get all 7 Crests. Crests are items which make a Hero count as having an additional class during combat."
  },
  "relic:4500": {
   "name": "Harmony Crystal",
   "ru": "Хрусталь гармонии",
   "desc": "Размер отряда увеличится на 1 (макс.: 5).",
-  "wiki": "https://guild-run.wiki/ru/relics/harmony-crystal/"
+  "wiki": "https://guild-run.wiki/ru/relics/harmony-crystal/",
+  "enDesc": "Increase your team size by 1 (Max: 5)."
  },
  "relic:6001": {
   "name": "Starter Bundle",
   "ru": "Стартовый комплект",
   "desc": "Получите случайный обычный предмет, случайную обычную реликвию и 3 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/relics/starter-bundle/"
+  "wiki": "https://guild-run.wiki/ru/relics/starter-bundle/",
+  "enDesc": "Gain a random common item, a random common relic, and 3 Shards."
  },
  "relic:6002": {
   "name": "Bossy",
   "ru": "Командир",
   "desc": "Задание — Победить в бою 6 раз(а).\nНаграда — Получите 40 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/relics/bossy/"
+  "wiki": "https://guild-run.wiki/ru/relics/bossy/",
+  "enDesc": "Quest — Win 6 combats.\nReward — Gain 40 Shards."
  },
  "relic:6003": {
   "name": "Shard Pouch",
   "ru": "Мешочек кристаллов",
   "desc": "Получите 12 шт. кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/relics/shard-pouch/"
+  "wiki": "https://guild-run.wiki/ru/relics/shard-pouch/",
+  "enDesc": "Gain 12 Shards."
  },
  "relic:6004": {
   "name": "Item Windfall",
   "ru": "Дождь из предметов",
   "desc": "Получите случайные обычные предметы: 3.",
-  "wiki": "https://guild-run.wiki/ru/relics/item-windfall/"
+  "wiki": "https://guild-run.wiki/ru/relics/item-windfall/",
+  "enDesc": "Get 3 random common items."
  },
  "relic:6005": {
   "name": "Mystery Charm",
   "ru": "Загадочный талисман",
   "desc": "Получите случайную редкую реликвию.",
-  "wiki": "https://guild-run.wiki/ru/relics/mystery-charm/"
+  "wiki": "https://guild-run.wiki/ru/relics/mystery-charm/",
+  "enDesc": "Get a random rare relic."
  },
  "relic:6006": {
   "name": "Crest Windfall",
   "ru": "Дождь из гербов",
   "desc": "Получите два случайных предмета, которые дают герою дополнительный класс.",
-  "wiki": "https://guild-run.wiki/ru/relics/crest-windfall/"
+  "wiki": "https://guild-run.wiki/ru/relics/crest-windfall/",
+  "enDesc": "Get two random items which make a Hero count as having an additional class."
  },
  "relic:6007": {
   "name": "Relic Bazaar",
   "ru": "Ярмарка реликвий",
   "desc": "В магазине появляется дополнительная реликвия.",
-  "wiki": "https://guild-run.wiki/ru/relics/relic-bazaar/"
+  "wiki": "https://guild-run.wiki/ru/relics/relic-bazaar/",
+  "enDesc": "The shop shows an additional relic."
  },
  "relic:6008": {
   "name": "Item Bazaar",
   "ru": "Ярмарка предметов",
   "desc": "Стоимость предметов в кристаллах снижена на 2.",
-  "wiki": "https://guild-run.wiki/ru/relics/item-bazaar/"
+  "wiki": "https://guild-run.wiki/ru/relics/item-bazaar/",
+  "enDesc": "Items cost 2 fewer Shards."
  },
  "relic:6009": {
   "name": "Survivor Charm",
   "ru": "Талисман выжившего",
   "desc": "В конце боя получите 1 дополнительный кристалл за каждого выжившего героя.",
-  "wiki": "https://guild-run.wiki/ru/relics/survivor-charm/"
+  "wiki": "https://guild-run.wiki/ru/relics/survivor-charm/",
+  "enDesc": "Gain 1 extra Shard per surviving Hero at end of combat."
  },
  "relic:6010": {
   "name": "All In",
   "ru": "Ва-банк",
   "desc": "Получите 45 шт. кристаллов. Экстренная перемотка недоступна в начале игры.",
-  "wiki": "https://guild-run.wiki/ru/relics/all-in/"
+  "wiki": "https://guild-run.wiki/ru/relics/all-in/",
+  "enDesc": "Gain 45 Shards. Start with Emergency Rewind unavailable."
  },
  "relic:6012": {
   "name": "Quantity over Quality",
   "ru": "Количество в ущерб качеству",
   "desc": "Макс. размер отряда увеличивается на 1 (макс.: 5). Количество слотов предметов у героев уменьшено на 1 (мин.: 1).",
-  "wiki": "https://guild-run.wiki/ru/relics/quantity-over-quality/"
+  "wiki": "https://guild-run.wiki/ru/relics/quantity-over-quality/",
+  "enDesc": "Increase max team size by 1 (Max: 5). Heroes have 1 fewer item slot (Min: 1)."
  },
  "relic:6013": {
   "name": "Fast Track",
   "ru": "Кратчайший путь",
   "desc": "Мгновенно повышает ранг героя. Начальный запас уменьшен на 10 кристаллов.",
-  "wiki": "https://guild-run.wiki/ru/relics/fast-track/"
+  "wiki": "https://guild-run.wiki/ru/relics/fast-track/",
+  "enDesc": "Instantly rank up the above Hero. Start with 10 fewer Shards."
  },
  "relic:6014": {
   "name": "Vampirism",
   "ru": "Вампиризм",
   "desc": "Герои получают 10 к вампиризму.",
-  "wiki": "https://guild-run.wiki/ru/relics/vampirism/"
+  "wiki": "https://guild-run.wiki/ru/relics/vampirism/",
+  "enDesc": "Heroes gain 10 Omnivamp."
  },
  "relic:6015": {
   "name": "Stability System",
   "ru": "Система стабилизации",
   "desc": "Получите еще 25 шт. кристаллов после экстренной перемотки.",
-  "wiki": "https://guild-run.wiki/ru/relics/stability-system/"
+  "wiki": "https://guild-run.wiki/ru/relics/stability-system/",
+  "enDesc": "Emergency Rewind starts with 25 more Shards."
  },
  "relic:6016": {
   "name": "Quality over Quantity",
   "ru": "Меньше, да лучше",
   "desc": "Герои могут экипировать два дополнительных предмета (макс.: 6). Макс. размер отряда уменьшается на 1.",
-  "wiki": "https://guild-run.wiki/ru/relics/quality-over-quantity/"
+  "wiki": "https://guild-run.wiki/ru/relics/quality-over-quantity/",
+  "enDesc": "Heroes can equip two additional items (Max: 6). Max team size is decreased by 1."
  },
  "relic:6017": {
   "name": "Legacy Charm",
   "ru": "Талисман наследия",
   "desc": "Базовые характеристики героев увеличиваются на X% . Каждая 2-я победа в бою навсегда увеличивает показатель базовых характеристик на 1%.",
-  "wiki": "https://guild-run.wiki/ru/relics/legacy-charm/"
+  "wiki": "https://guild-run.wiki/ru/relics/legacy-charm/",
+  "enDesc": "Heroes gain X% basic stats. Every 2 combat victories, permanently increase the amount of basic stats by 1%."
  },
  "relic:6018": {
   "name": "Warrior Equipment",
   "ru": "Снаряжение воина",
   "desc": "Получите предмет для воинов.",
-  "wiki": "https://guild-run.wiki/ru/relics/warrior-equipment/"
+  "wiki": "https://guild-run.wiki/ru/relics/warrior-equipment/",
+  "enDesc": "Get an item which benefits Warriors."
  },
  "relic:6019": {
   "name": "Tank Equipment",
   "ru": "Снаряжение танка",
   "desc": "Получите предмет для танков.",
-  "wiki": "https://guild-run.wiki/ru/relics/tank-equipment/"
+  "wiki": "https://guild-run.wiki/ru/relics/tank-equipment/",
+  "enDesc": "Get an item which benefits Tanks."
  },
  "relic:6020": {
   "name": "Vanguard Equipment",
   "ru": "Снаряжение авангарда",
   "desc": "Получите предмет для авангарда.",
-  "wiki": "https://guild-run.wiki/ru/relics/vanguard-equipment/"
+  "wiki": "https://guild-run.wiki/ru/relics/vanguard-equipment/",
+  "enDesc": "Get an item which benefits Vanguards."
  },
  "relic:6021": {
   "name": "Assassin Equipment",
   "ru": "Снаряжение ассасина",
   "desc": "Получите предмет для ассасинов.",
-  "wiki": "https://guild-run.wiki/ru/relics/assassin-equipment/"
+  "wiki": "https://guild-run.wiki/ru/relics/assassin-equipment/",
+  "enDesc": "Get an item which benefits Assassins."
  },
  "relic:6022": {
   "name": "Duelist Equipment",
   "ru": "Снаряжение дуэлянта",
   "desc": "Получите предмет для дуэлянтов.",
-  "wiki": "https://guild-run.wiki/ru/relics/duelist-equipment/"
+  "wiki": "https://guild-run.wiki/ru/relics/duelist-equipment/",
+  "enDesc": "Get an item which benefits Duelists."
  },
  "relic:6023": {
   "name": "Mystic Equipment",
   "ru": "Снаряжение мистика",
   "desc": "Получите предмет для мистиков.",
-  "wiki": "https://guild-run.wiki/ru/relics/mystic-equipment/"
+  "wiki": "https://guild-run.wiki/ru/relics/mystic-equipment/",
+  "enDesc": "Get an item which benefits Mystics."
  },
  "relic:6024": {
   "name": "Mage Equipment",
   "ru": "Снаряжение мага",
   "desc": "Получите предмет для магов.",
-  "wiki": "https://guild-run.wiki/ru/relics/mage-equipment/"
+  "wiki": "https://guild-run.wiki/ru/relics/mage-equipment/",
+  "enDesc": "Get an item which benefits Mages."
  },
  "relic:6025": {
   "name": "Warrior Crest",
   "ru": "Герб воина",
   "desc": "Получите предмет, который добавляет герою класс воина в бою.",
-  "wiki": "https://guild-run.wiki/ru/relics/warrior-crest/"
+  "wiki": "https://guild-run.wiki/ru/relics/warrior-crest/",
+  "enDesc": "Get an item which makes a Hero count as a Warrior during combat."
  },
  "relic:6026": {
   "name": "Tank Crest",
   "ru": "Герб танка",
   "desc": "Получите предмет, который добавляет герою класс танка в бою.",
-  "wiki": "https://guild-run.wiki/ru/relics/tank-crest/"
+  "wiki": "https://guild-run.wiki/ru/relics/tank-crest/",
+  "enDesc": "Get an item which makes a Hero count as a Tank during combat."
  },
  "relic:6027": {
   "name": "Vanguard Crest",
   "ru": "Герб авангарда",
   "desc": "Получите предмет, который добавляет герою класс авангарда в бою.",
-  "wiki": "https://guild-run.wiki/ru/relics/vanguard-crest/"
+  "wiki": "https://guild-run.wiki/ru/relics/vanguard-crest/",
+  "enDesc": "Get an item which makes a Hero count as a Vanguard during combat."
  },
  "relic:6028": {
   "name": "Assassin Crest",
   "ru": "Герб ассасина",
   "desc": "Получите предмет, который добавляет герою класс ассасина в бою.",
-  "wiki": "https://guild-run.wiki/ru/relics/assassin-crest/"
+  "wiki": "https://guild-run.wiki/ru/relics/assassin-crest/",
+  "enDesc": "Get an item which makes a Hero count as an Assassin during combat."
  },
  "relic:6029": {
   "name": "Duelist Crest",
   "ru": "Герб дуэлянта",
   "desc": "Получите предмет, который добавляет герою класс дуэлянта в бою.",
-  "wiki": "https://guild-run.wiki/ru/relics/duelist-crest/"
+  "wiki": "https://guild-run.wiki/ru/relics/duelist-crest/",
+  "enDesc": "Get an item which makes a Hero count as a Duelist during combat."
  },
  "relic:6030": {
   "name": "Mystic Crest",
   "ru": "Герб мистика",
   "desc": "Получите предмет, который добавляет герою класс мистика в бою.",
-  "wiki": "https://guild-run.wiki/ru/relics/mystic-crest/"
+  "wiki": "https://guild-run.wiki/ru/relics/mystic-crest/",
+  "enDesc": "Get an item which makes a Hero count as a Mystic during combat."
  },
  "relic:6031": {
   "name": "Mage Crest",
   "ru": "Герб мага",
   "desc": "Получите предмет, который добавляет герою класс мага в бою.",
-  "wiki": "https://guild-run.wiki/ru/relics/mage-crest/"
+  "wiki": "https://guild-run.wiki/ru/relics/mage-crest/",
+  "enDesc": "Get an item which makes a Hero count as a Mage during combat."
  },
  "relic:6032": {
   "name": "Attack Parcel",
   "ru": "Сверток силы атаки",
   "desc": "Получите случайный редкий предмет с бонусом к силе атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/attack-parcel/"
+  "wiki": "https://guild-run.wiki/ru/relics/attack-parcel/",
+  "enDesc": "Get a random rare item that gives Attack."
  },
  "relic:6033": {
   "name": "Defense Parcel",
   "ru": "Сверток защиты",
   "desc": "Получите случайный редкий предмет с бонусом к защите.",
-  "wiki": "https://guild-run.wiki/ru/relics/defense-parcel/"
+  "wiki": "https://guild-run.wiki/ru/relics/defense-parcel/",
+  "enDesc": "Get a random rare item that gives Defense."
  },
  "relic:6034": {
   "name": "Health Parcel",
   "ru": "Сверток здоровья",
   "desc": "Получите случайный редкий предмет с бонусом к макс. ОЗ.",
-  "wiki": "https://guild-run.wiki/ru/relics/health-parcel/"
+  "wiki": "https://guild-run.wiki/ru/relics/health-parcel/",
+  "enDesc": "Get a random rare item that gives Max HP."
  },
  "relic:6035": {
   "name": "Crit Parcel",
   "ru": "Сверток шанса критического удара",
   "desc": "Получите случайный редкий предмет с бонусом к шансу критического удара.",
-  "wiki": "https://guild-run.wiki/ru/relics/crit-parcel/"
+  "wiki": "https://guild-run.wiki/ru/relics/crit-parcel/",
+  "enDesc": "Get a random rare item that gives Crit."
  },
  "relic:6036": {
   "name": "Attack Speed Parcel",
   "ru": "Сверток скорости атаки",
   "desc": "Получите случайный редкий предмет с бонусом к скорости атаки.",
-  "wiki": "https://guild-run.wiki/ru/relics/attack-speed-parcel/"
+  "wiki": "https://guild-run.wiki/ru/relics/attack-speed-parcel/",
+  "enDesc": "Get a random rare item that gives Attack Speed."
  },
  "relic:6037": {
   "name": "Mana Regen Parcel",
   "ru": "Сверток восполнения маны",
   "desc": "Получите случайный редкий предмет с бонусом к восполнению маны.",
-  "wiki": "https://guild-run.wiki/ru/relics/mana-regen-parcel/"
+  "wiki": "https://guild-run.wiki/ru/relics/mana-regen-parcel/",
+  "enDesc": "Get a random rare item that gives Mana Regen."
  },
  "relic:6038": {
   "name": "Magic Parcel",
   "ru": "Сверток магии",
   "desc": "Получите случайный редкий предмет с бонусом к магии.",
-  "wiki": "https://guild-run.wiki/ru/relics/magic-parcel/"
+  "wiki": "https://guild-run.wiki/ru/relics/magic-parcel/",
+  "enDesc": "Get a random rare item that gives Magic."
  },
  "hero:1": {
   "name": "Irini",
   "ru": "Ирини",
   "desc": "Без границ — Каждая автоатака дает 1 к скорости атаки. После выжидания (15) автоатаки наносят 100% Скорость атаки дополнительного урона.",
-  "wiki": "https://guildrun.wiki/ru/heroes/irini/"
+  "wiki": "https://guildrun.wiki/ru/heroes/irini/",
+  "enDesc": "Limitless — Each auto attack, gain 1 Attack Speed. After Stall (15), auto attacks deal 100% Attack Speed bonus damage."
  },
  "spec:101": {
   "name": "The Electric",
   "ru": "Заряженная",
   "desc": "Надвигающаяся гроза — Призывает молнию, которая наносит 10 (+20% Скорость атаки, +10% Сила атаки, +10% Магия) урона за каждое срабатывание выжидания и натиска в этом забеге.",
-  "wiki": "https://guildrun.wiki/ru/heroes/irini/#spec-101"
+  "wiki": "https://guildrun.wiki/ru/heroes/irini/#spec-101",
+  "enDesc": "Gathering Storm — Call down lightning, dealing 10 (+20% Attack Speed, +10% Attack, +10% Magic) damage per Stall and Rush triggered this game."
  },
  "spec:102": {
   "name": "The Mighty",
   "ru": "Могучая",
-  "desc": "— После выжидания (10), каждый раз, когда дуэлянт совершает автоатаку, он получает 0 (+1 per rank) к скорости атаки и 0 (+1 per rank) к силе атаки. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/heroes/irini/#spec-102"
+  "desc": "После выжидания (10), каждый раз, когда дуэлянт совершает автоатаку, он получает 0 (+1 за ранг) к скорости атаки и 0 (+1 за ранг) к силе атаки. Резерв.",
+  "wiki": "https://guildrun.wiki/ru/heroes/irini/#spec-102",
+  "enDesc": "After Stall (10), whenever a Duelist auto attacks it gains 0 (+1 per rank) Attack Speed and 0 (+1 per rank) Attack. Backup."
  },
  "spec:103": {
   "name": "The Olympic",
   "ru": "Богоподобная",
-  "desc": "— Получает уникальный предмет задания Гром Зевса.",
-  "wiki": "https://guildrun.wiki/ru/heroes/irini/#spec-103"
+  "desc": "Получает уникальный предмет задания Гром Зевса.",
+  "wiki": "https://guildrun.wiki/ru/heroes/irini/#spec-103",
+  "enDesc": "Gain the unique quest item Zeus's Thunder."
  },
  "hero:2": {
   "name": "Hoyoung",
   "ru": "Хо-янг",
   "desc": "Точный выстрел — Выпускает стрелу в самого дальнего врага. Она наносит 250 (+300% Сила атаки, +300% Магия) урона и получает еще 100% Шанс крит. удара+50% Ранг к шансу критического удара.",
-  "wiki": "https://guildrun.wiki/ru/heroes/hoyoung/"
+  "wiki": "https://guildrun.wiki/ru/heroes/hoyoung/",
+  "enDesc": "Killshot — Fire an arrow at the farthest enemy. It deals 250 (+300% Attack, +300% Magic) damage and gains 100% Crit+50% Rank additional Crit."
  },
  "spec:201": {
   "name": "The Conduit",
   "ru": "Проводник",
-  "desc": "— При убийстве врага получает скрытность на 4 сек. и постоянный бонус: 3 к восполнению маны. В начале боя другие ассасины и мистики получают все восполнение маны, накопленное этой способностью. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/heroes/hoyoung/#spec-201"
+  "desc": "При убийстве врага получает скрытность на 4 сек. и постоянный бонус: 3 к восполнению маны. В начале боя другие ассасины и мистики получают все восполнение маны, накопленное этой способностью. Резерв.",
+  "wiki": "https://guildrun.wiki/ru/heroes/hoyoung/#spec-201",
+  "enDesc": "On kill, permanently gain 3 Mana Regen and Stealth for 4 seconds. At start of combat, other Assassins and Mystics gain all Mana Regen gained from this ability. Backup."
  },
  "spec:202": {
   "name": "The Hunter",
   "ru": "Охотник",
-  "desc": "— Точный выстрел получает 50 (+50 per rank) к шансу критического удара первых 1 (+1 per rank) применений в каждом бою. При убийстве врага получает 1 шт. кристаллов за каждую клетку до врага.",
-  "wiki": "https://guildrun.wiki/ru/heroes/hoyoung/#spec-202"
+  "desc": "Точный выстрел получает 50 (+50 за ранг) к шансу критического удара первых 1 (+1 за ранг) применений в каждом бою. При убийстве врага получает 1 шт. кристаллов за каждую клетку до врага.",
+  "wiki": "https://guildrun.wiki/ru/heroes/hoyoung/#spec-202",
+  "enDesc": "Killshot gains 50 (+50 per rank) Crit the first 1 (+1 per rank) times it is cast each combat. On kill, gain 1 Shard for each hex from the enemy."
  },
  "spec:203": {
   "name": "The Sniper",
   "ru": "Снайпер",
-  "desc": "— Всегда выбирает целью самого дальнего врага. Автоатаки получают 10 (+10 per rank) к силе атаки и 3 (+3 per rank) к шансу критического удара за каждую клетку до врага.",
-  "wiki": "https://guildrun.wiki/ru/heroes/hoyoung/#spec-203"
+  "desc": "Всегда выбирает целью самого дальнего врага. Автоатаки получают 10 (+10 за ранг) к силе атаки и 3 (+3 за ранг) к шансу критического удара за каждую клетку до врага.",
+  "wiki": "https://guildrun.wiki/ru/heroes/hoyoung/#spec-203",
+  "enDesc": "Always choose to target the furthest enemy. Auto attacks gain 10 (+10 per rank) Attack and 3 (+3 per rank) Crit for each hex from the enemy."
  },
  "hero:3": {
   "name": "Reyna",
   "ru": "Рейна",
   "desc": "Тройная угроза — Комбо из 3 шт. ударов. Каждый удар считается автоатакой, которая наносит 100% (+100% Сила атаки, +50% Магия) урона (макс. 500) и дает Рейне постоянный щит прочностью 33% от нанесенного урона.",
-  "wiki": "https://guildrun.wiki/ru/heroes/reyna/"
+  "wiki": "https://guildrun.wiki/ru/heroes/reyna/",
+  "enDesc": "Triple Threat — Unleash a 3-punch combo. Each punch counts as an auto attack that deals 100% (+100% Attack, +50% Magic) damage (Max: 500%) and gives Reyna lasting Shields equal to 33% of the damage dealt."
  },
  "spec:301": {
   "name": "The Champion",
   "ru": "Чемпион",
   "desc": "3 — Получает 3 к силе атаки за каждое срабатывание натиска в этом забеге. Во время натиска (8) воины получают 1 к шансу критического удара и 1 вампиризма за каждое срабатывание натиска в этом забеге. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/heroes/reyna/#spec-301"
+  "wiki": "https://guildrun.wiki/ru/heroes/reyna/#spec-301",
+  "enDesc": "3 — Gain 3 Attack per Rush triggered this game. For Rush (8), Warriors gain 1 Crit and 1 Omnivamp per Rush triggered this game. Backup."
  },
  "spec:302": {
   "name": "The Brawler",
   "ru": "Задира",
-  "desc": "— Тройная угроза накладывает на 33% больше щита. Получает 1 к атаке за каждые 10 щита, пока сила атаки не достигнет 50% Макс. ОЗ.",
-  "wiki": "https://guildrun.wiki/ru/heroes/reyna/#spec-302"
+  "desc": "Тройная угроза накладывает на 33% больше щита. Получает 1 к атаке за каждые 10 щита, пока сила атаки не достигнет 50% Макс. ОЗ.",
+  "wiki": "https://guildrun.wiki/ru/heroes/reyna/#spec-302",
+  "enDesc": "Triple Threat applies 33% more Shields. Gain 1 Attack per 10 Shields, up to 50% Max Health Attack."
  },
  "spec:303": {
   "name": "The Boxer",
   "ru": "Боксер",
-  "desc": "— Каждая 3-я автоатака наносит 50 (+225% Сила атаки) дополнительного урона и накладывает 3 (+1 per 5 Скорость атаки) ожога.",
-  "wiki": "https://guildrun.wiki/ru/heroes/reyna/#spec-303"
+  "desc": "Каждая 3-я автоатака наносит 50 (+225% Сила атаки) дополнительного урона и накладывает 3 (+1 за каждые 5 Скорость атаки) ожога.",
+  "wiki": "https://guildrun.wiki/ru/heroes/reyna/#spec-303",
+  "enDesc": "Every 3 auto attacks, deal 50 (+225% Attack) bonus damage and inflict 3 (+1 per 5 Attack Speed) Burn."
  },
  "hero:4": {
   "name": "Yuuna",
   "ru": "Юна",
-  "desc": "Теневой шквал сюрикенов — Герой взмывает в воздух и бросает 1 (+1 per 40 Шанс крит. удара) шт. сюрикенов во врага с наименьшим запасом здоровья. Каждый сюрикен наносит 150 (+150% Сила атаки, +150% Магия) урона. Максимум сюрикенов: 10",
-  "wiki": "https://guildrun.wiki/ru/heroes/yuuna/"
+  "desc": "Теневой шквал сюрикенов — Герой взмывает в воздух и бросает 1 (+1 за каждые 40 Шанс крит. удара) шт. сюрикенов во врага с наименьшим запасом здоровья. Каждый сюрикен наносит 150 (+150% Сила атаки, +150% Магия) урона. Максимум сюрикенов: 10",
+  "wiki": "https://guildrun.wiki/ru/heroes/yuuna/",
+  "enDesc": "Shuriken Shadow Strike — Leap into the air and throw 1 (+1 per 40 Crit) shurikens at the lowest-health enemy for 150 (+150% Attack, +150% Magic) damage each. Max Shurikens: 10"
  },
  "spec:401": {
   "name": "The Shadow",
   "ru": "Тень",
-  "desc": "— Когда здоровье Юны опускается ниже 75% от макс. ОЗ, она получает скрытность на 4 сек. Срабатывает один раз за бой. Каждый раз, когда Юна получает скрытность, она получает 40 маны и получает постоянный бонус: 5 (+5 per rank) к шансу критического удара.",
-  "wiki": "https://guildrun.wiki/ru/heroes/yuuna/#spec-401"
+  "desc": "Когда здоровье Юны опускается ниже 75% от макс. ОЗ, она получает скрытность на 4 сек. Срабатывает один раз за бой. Каждый раз, когда Юна получает скрытность, она получает 40 маны и получает постоянный бонус: 5 (+5 за ранг) к шансу критического удара.",
+  "wiki": "https://guildrun.wiki/ru/heroes/yuuna/#spec-401",
+  "enDesc": "When Yuuna goes below 75% Max HP, she gains Stealth for 4 seconds. Triggers once per combat. Whenever Yuuna gains Stealth, she gains 40 Mana and permanently gains 5 (+5 per rank) Crit."
  },
  "spec:402": {
   "name": "The Collector",
   "ru": "Собирательница",
-  "desc": "— Теневой шквал сюрикенов выпускает дополнительный сюрикен. При убийстве врага получает 5 шт. кристаллов, а затем навсегда увеличивает количество кристаллов, генерируемых этой способностью, на 1. Срабатывает один раз за бой.",
-  "wiki": "https://guildrun.wiki/ru/heroes/yuuna/#spec-402"
+  "desc": "Теневой шквал сюрикенов выпускает дополнительный сюрикен. При убийстве врага получает 5 шт. кристаллов, а затем навсегда увеличивает количество кристаллов, генерируемых этой способностью, на 1. Срабатывает один раз за бой.",
+  "wiki": "https://guildrun.wiki/ru/heroes/yuuna/#spec-402",
+  "enDesc": "Shuriken Shadow Strike fires an additional shuriken. On kill, gain 5 Shards then permanently increase the Shards generated from this ability by 1. Triggers once per combat."
  },
  "spec:403": {
   "name": "The Nightshade",
   "ru": "Белладонна",
-  "desc": "— Теневой шквал сюрикенов получает 150% к шансу критического удара против отравленных врагов. Каждый раз, когда ассасин наносит критический удар, он накладывает 4 (+4 per rank) яда. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/heroes/yuuna/#spec-403"
+  "desc": "Теневой шквал сюрикенов получает 150% к шансу критического удара против отравленных врагов. Каждый раз, когда ассасин наносит критический удар, он накладывает 4 (+4 за ранг) яда. Резерв.",
+  "wiki": "https://guildrun.wiki/ru/heroes/yuuna/#spec-403",
+  "enDesc": "Shuriken Shadow Strike gains +150% Crit against Poisoned enemies. Whenever an Assassin Crits, they inflict 4 (+4 per rank) Poison. Backup."
  },
  "hero:5": {
   "name": "Zuri",
   "ru": "Зури",
-  "desc": "Каменная кожа — Критический удар дает постоянные бонусы: 1 к защите и 1 к магии. Срабатывает до 2 (+1 per 20 Шанс крит. удара, +1 per 60 Защита) раз(а) за бой.",
-  "wiki": "https://guildrun.wiki/ru/heroes/zuri/"
+  "desc": "Каменная кожа — Критический удар дает постоянные бонусы: 1 к защите и 1 к магии. Срабатывает до 2 (+1 за каждые 20 Шанс крит. удара, +1 за каждые 60 Защита) раз(а) за бой.",
+  "wiki": "https://guildrun.wiki/ru/heroes/zuri/",
+  "enDesc": "Stone Skin — On Crit, permanently gain 1 Defense and 1 Magic. Triggers 2 (+1 per 20 Crit, +1 per 60 Defense) times per combat."
  },
  "spec:501": {
   "name": "The Cruel",
   "ru": "Горгона",
   "desc": "Окаменение — Обращает в камень всех врагов, атакующих Зури, нанося 275 (+250% Магия) урона, накладывая 2 яда за каждое срабатывание Каменной кожи в этом забеге и оглушая на 4 сек.",
-  "wiki": "https://guildrun.wiki/ru/heroes/zuri/#spec-501"
+  "wiki": "https://guildrun.wiki/ru/heroes/zuri/#spec-501",
+  "enDesc": "Petrification — Petrify all enemies targeting Zuri, dealing 275 (+250% Magic) damage, inflicting 2 Poison per Stone Skin trigger this game, and Stunning for 4 seconds."
  },
  "spec:502": {
   "name": "The Serpent's Kiss",
   "ru": "Поцелуй змеи",
-  "desc": "— Получив урон от автоатаки, накладывает 1 (+1 per 60 Защита, +1 per 50 Магия) яда на атакующего и ускоряет восстановление здоровья на 0 (+1 per rank) ОЗ/сек.",
-  "wiki": "https://guildrun.wiki/ru/heroes/zuri/#spec-502"
+  "desc": "Получив урон от автоатаки, накладывает 1 (+1 за каждые 60 Защита, +1 за каждые 50 Магия) яда на атакующего и ускоряет восстановление здоровья на 0 (+1 за ранг) ОЗ/сек.",
+  "wiki": "https://guildrun.wiki/ru/heroes/zuri/#spec-502",
+  "enDesc": "When auto attacked, inflict 1 (+1 per 60 Defense, +1 per 50 Magic) Poison on the attacker and gain 0 (+1 per rank) HP/S."
  },
  "spec:503": {
   "name": "The Bladedancer",
   "ru": "Фехтовальщица",
-  "desc": "— Во время натиска (10) автоатаки наносят 5 (+100% Шанс крит. удара, +50% Магия) дополнительного урона и восстанавливают 5 (+100% Шанс крит. удара, +50% Магия) здоровья. После выжидания (20) автоатаки наносят 5 (+100% Шанс крит. удара, +50% Защита) дополнительного урона и восстанавливают 5 (+100% Шанс крит. удара, +50% Защита) здоровья.",
-  "wiki": "https://guildrun.wiki/ru/heroes/zuri/#spec-503"
+  "desc": "Во время натиска (10) автоатаки наносят 5 (+100% Шанс крит. удара, +50% Магия) дополнительного урона и восстанавливают 5 (+100% Шанс крит. удара, +50% Магия) здоровья. После выжидания (20) автоатаки наносят 5 (+100% Шанс крит. удара, +50% Защита) дополнительного урона и восстанавливают 5 (+100% Шанс крит. удара, +50% Защита) здоровья.",
+  "wiki": "https://guildrun.wiki/ru/heroes/zuri/#spec-503",
+  "enDesc": "For Rush (10), auto attacks deal 5 (+100% Crit, +50% Magic) bonus damage and heal 5 (+100% Crit, +50% Magic). After Stall (20), auto attacks deal 5 (+100% Crit, +50% Defense) bonus damage and heal 5 (+100% Crit, +50% Defense)."
  },
  "hero:6": {
   "name": "Aria",
   "ru": "Ария",
-  "desc": "Реквием — Выпускает энергетический луч в течение 2.5 сек. Каждые полсекунды он наносит 25 (+75% Магия) урона, накладывает 1 per 15 Магия мороза и 1 per 10 Магия ожога на всех врагов в области действия луча.",
-  "wiki": "https://guildrun.wiki/ru/heroes/aria/"
+  "desc": "Реквием — Выпускает энергетический луч в течение 2.5 сек. Каждые полсекунды он наносит 25 (+75% Магия) урона, накладывает 1 за каждые 15 Магия мороза и 1 за каждые 10 Магия ожога на всех врагов в области действия луча.",
+  "wiki": "https://guildrun.wiki/ru/heroes/aria/",
+  "enDesc": "Requiem Barrage — Channel an energy beam for 2.5 seconds. Each half second, deal 25 (+75% Magic) damage, inflict 1 per 15 Magic Frost, and inflict 1 per 10 Magic Burn to all enemies inside the beam."
  },
  "spec:601": {
   "name": "The Crescendo",
   "ru": "Крещендо",
-  "desc": "— При срабатывании выжидания получает постоянный бонус: 3 к магии. После выжидания (20, 40 и 60) получает +50% к магии и увеличивает длительность «Реквиема» на 1 сек.",
-  "wiki": "https://guildrun.wiki/ru/heroes/aria/#spec-601"
+  "desc": "При срабатывании выжидания получает постоянный бонус: 3 к магии. После выжидания (20, 40 и 60) получает +50% к магии и увеличивает длительность «Реквиема» на 1 сек.",
+  "wiki": "https://guildrun.wiki/ru/heroes/aria/#spec-601",
+  "enDesc": "On Stall trigger, permanently gain 3 Magic. After Stall (20, 40, and 60), gain +50% Magic and increase the duration of Requiem Barrage by 1 second."
  },
  "spec:602": {
   "name": "The Resplendent",
   "ru": "Лучезарная",
-  "desc": "— Маги накладывают на 20% (+10% per rank) больше ослаблений. Резерв. Ария накладывает дополнительные 50% ослаблений.",
-  "wiki": "https://guildrun.wiki/ru/heroes/aria/#spec-602"
+  "desc": "Маги накладывают на 20% (+10% за ранг) больше ослаблений. Резерв. Ария накладывает дополнительные 50% ослаблений.",
+  "wiki": "https://guildrun.wiki/ru/heroes/aria/#spec-602",
+  "enDesc": "Mages inflict 20% (+10% per rank) more Debuffs. Backup. Aria inflicts an additional 50% more Debuffs."
  },
  "spec:603": {
   "name": "The Harmony",
   "ru": "Гармония",
-  "desc": "— Реквием накладывает на героев 10 (+33% Магия, +300% Восполнение маны) щита.",
-  "wiki": "https://guildrun.wiki/ru/heroes/aria/#spec-603"
+  "desc": "Реквием накладывает на героев 10 (+33% Магия, +300% Восполнение маны) щита.",
+  "wiki": "https://guildrun.wiki/ru/heroes/aria/#spec-603",
+  "enDesc": "Requiem Barrage Shields Heroes for 10 (+33% Magic, +300% Mana Regen)."
  },
  "hero:7": {
   "name": "Nyx",
   "ru": "Никс",
   "desc": "Свирепость — Во время натиска (5) получает 5 (+25% Скорость атаки) к скорости атаки и 5 (+25% Сила атаки) к силе атаки за каждое срабатывание этой способности в бою. Каждая 12-я автоатака обновляет все способности Никс, сопряженные с натиском.",
-  "wiki": "https://guildrun.wiki/ru/heroes/nyx/"
+  "wiki": "https://guildrun.wiki/ru/heroes/nyx/",
+  "enDesc": "Ferality — For Rush (5), gain 5 (+25% Attack Speed) Attack Speed and 5 (+25% Attack) Attack for each time this ability has triggered this combat. Every 12 auto attacks, refresh all of Nyx's Rush abilities."
  },
  "spec:701": {
   "name": "The Keen-Eyed",
   "ru": "Зоркий глаз",
-  "desc": "— Ассасины и дуэлянты мгновенно убивают врагов, чей запас здоровья после полученного урона опускается ниже 20% (+5% per rank) от макс. ОЗ. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/heroes/nyx/#spec-701"
+  "desc": "Ассасины и дуэлянты мгновенно убивают врагов, чей запас здоровья после полученного урона опускается ниже 20% (+5% за ранг) от макс. ОЗ. Резерв.",
+  "wiki": "https://guildrun.wiki/ru/heroes/nyx/#spec-701",
+  "enDesc": "Assassins and Duelists instantly kill any enemies they damage below 20% (+5% per rank) Max HP. Backup."
  },
  "spec:702": {
   "name": "The Wild",
   "ru": "Дикое дитя",
   "desc": "Дикий шквал — Комбо из 5 ударов. Каждый удар считается автоатакой, которая наносит 100% (+50% Скорость атаки, +33% Магия, +33% Сила атаки) урона. Если во время комбо враг погибает, Никс прыгает к ближайшему врагу и повторно применяет эту способность.",
-  "wiki": "https://guildrun.wiki/ru/heroes/nyx/#spec-702"
+  "wiki": "https://guildrun.wiki/ru/heroes/nyx/#spec-702",
+  "enDesc": "Wild Flurry — Perform a 5-hit combo. Each hit counts as an auto attack that deals 100% (+50% Attack Speed, +33% Magic, +33% Attack) damage. If the enemy dies during the combo, Nyx jumps to the nearest enemy and re-casts this ability."
  },
  "spec:703": {
   "name": "The Spark",
   "ru": "Искра",
-  "desc": "— После выжидания (10) каждая автоатака накладывает 1 (+1 per 50 Скорость атаки) ожога. После выжидания (20) каждая автоатака накладывает 1 (+1 per 75 Скорость атаки) мороза. После выжидания (30) каждая автоатака накладывает 1 (+1 per 100 Скорость атаки) яда.",
-  "wiki": "https://guildrun.wiki/ru/heroes/nyx/#spec-703"
+  "desc": "После выжидания (10) каждая автоатака накладывает 1 (+1 за каждые 50 Скорость атаки) ожога. После выжидания (20) каждая автоатака накладывает 1 (+1 за каждые 75 Скорость атаки) мороза. После выжидания (30) каждая автоатака накладывает 1 (+1 за каждые 100 Скорость атаки) яда.",
+  "wiki": "https://guildrun.wiki/ru/heroes/nyx/#spec-703",
+  "enDesc": "After Stall (10), each auto attack inflicts 1 (+1 per 50 Attack Speed) Burn. After Stall (20), each auto attack inflicts 1 (+1 per 75 Attack Speed) Frost. After Stall (30), each auto attack inflicts 1 (+1 per 100 Attack Speed) Poison."
  },
  "hero:8": {
   "name": "Pollen",
   "ru": "Цветень",
-  "desc": "Цветочный ковер — Создает поле с цветами на 5 сек. Каждую секунду враги внутри поля получают 1 (+1 per 5 Восполнение маны) яда, а герои — 10 (+100% Магия) щита. Каждую секунду после выжидания (15), исцеляет героев в поле цветов на 10 (+50% Магия).",
-  "wiki": "https://guildrun.wiki/ru/heroes/pollen/"
+  "desc": "Цветочный ковер — Создает поле с цветами на 5 сек. Каждую секунду враги внутри поля получают 1 (+1 за каждые 5 Восполнение маны) яда, а герои — 10 (+100% Магия) щита. Каждую секунду после выжидания (15), исцеляет героев в поле цветов на 10 (+50% Магия).",
+  "wiki": "https://guildrun.wiki/ru/heroes/pollen/",
+  "enDesc": "Sanctuary of Bloom — Create a flower field for 5 seconds. Each second, inflict 1 (+1 per 5 Mana Regen) Poison on enemies and apply 10 (+100% Magic) Shields to Heroes inside the flower field. Each second after Stall (15), heal Heroes inside the flower field for 10 (+50% Magic)."
  },
  "spec:801": {
   "name": "The Bloomer",
   "ru": "Садовница",
-  "desc": "— После выжидания (15) удваивает исцеление и щит Цветочного ковра, а также увеличивает его длительность на 1 сек.",
-  "wiki": "https://guildrun.wiki/ru/heroes/pollen/#spec-801"
+  "desc": "После выжидания (15) удваивает исцеление и щит Цветочного ковра, а также увеличивает его длительность на 1 сек.",
+  "wiki": "https://guildrun.wiki/ru/heroes/pollen/#spec-801",
+  "enDesc": "After Stall (15), Double Sanctuary of Bloom's healing and Shielding. It lasts 1 second longer."
  },
  "spec:802": {
   "name": "The Fae's Kiss",
   "ru": "Поцелуй феи",
-  "desc": "— После выжидания (10), Цветочный ковер накладывает на 100% больше яда. После выжидания (30), увеличивает количество ослаблений у всех врагов на 33% (+33% per rank). Резерв.",
-  "wiki": "https://guildrun.wiki/ru/heroes/pollen/#spec-802"
+  "desc": "После выжидания (10), Цветочный ковер накладывает на 100% больше яда. После выжидания (30), увеличивает количество ослаблений у всех врагов на 33% (+33% за ранг). Резерв.",
+  "wiki": "https://guildrun.wiki/ru/heroes/pollen/#spec-802",
+  "enDesc": "After Stall (10), Sanctuary of Bloom inflicts 100% more Poison. After Stall (30), increase the amount of Debuffs on all enemies by 33% (+33% per rank). Backup."
  },
  "spec:803": {
   "name": "The Earth's Child",
   "ru": "Дитя Земли",
-  "desc": "— После выжидания (20), Цветочный ковер также накладывает 1 per 33 Магия мороза и 1 per 25 Магия ожога каждую секунду.",
-  "wiki": "https://guildrun.wiki/ru/heroes/pollen/#spec-803"
+  "desc": "После выжидания (20), Цветочный ковер также накладывает 1 за каждые 33 Магия мороза и 1 за каждые 25 Магия ожога каждую секунду.",
+  "wiki": "https://guildrun.wiki/ru/heroes/pollen/#spec-803",
+  "enDesc": "After Stall (20), Sanctuary of Bloom also inflicts 1 per 33 Magic Frost and 1 per 25 Magic Burn each second."
  },
  "hero:9": {
   "name": "Niklas",
   "ru": "Никлас",
-  "desc": "Горячая сделка — У Никласа есть дополнительный слот для предмета. Когда Никлас выживает в бою, предмет в его крайнем левом слоте расходуется, и он навсегда получает 50% (+25% per rank) характеристик этого предмета, а также кристаллы в количестве 80% от его ценности. Во время натиска (14) автоатаки накладывают 1 (+1 per 500 Макс. ОЗ) ожога за каждый экипированный предмет.",
-  "wiki": "https://guildrun.wiki/ru/heroes/niklas/"
+  "desc": "Горячая сделка — У Никласа есть дополнительный слот для предмета. Когда Никлас выживает в бою, предмет в его крайнем левом слоте расходуется, и он навсегда получает 50% (+25% за ранг) характеристик этого предмета, а также кристаллы в количестве 80% от его ценности. Во время натиска (14) автоатаки накладывают 1 (+1 за каждые 500 Макс. ОЗ) ожога за каждый экипированный предмет.",
+  "wiki": "https://guildrun.wiki/ru/heroes/niklas/",
+  "enDesc": "Red Hot Deals — Niklas has an extra item slot. When he survives combat, consume the item in his leftmost item slot to permanently gain 50% (+25% per rank) of its stats and Shards equal to 80% of its value. For Rush (14), auto attacks inflict 1 (+1 per 500 Max Health) Burn per equipped item."
  },
  "spec:901": {
   "name": "The Dealer",
   "ru": "Делец",
   "desc": "Махинация — Взмах булавой, наносящий 225 (+25% Макс. ОЗ, +200% Сила атаки, +150% Магия) урона и оглушающий на 3 сек. Каждое 4-е применение способности создает случайный предмет.",
-  "wiki": "https://guildrun.wiki/ru/heroes/niklas/#spec-901"
+  "wiki": "https://guildrun.wiki/ru/heroes/niklas/#spec-901",
+  "enDesc": "Wheel and Deal — Swing a mace to deal 225 (+25% Max Health, +200% Attack, +150% Magic) damage and Stun for 3 seconds. Every 4 casts, create a random item."
  },
  "spec:902": {
   "name": "The Executive",
   "ru": "Босс",
-  "desc": "— Получает слот для предмета. Во время натиска (15) получает 33% Макс. ОЗ щита за каждый экипированный предмет.",
-  "wiki": "https://guildrun.wiki/ru/heroes/niklas/#spec-902"
+  "desc": "Получает слот для предмета. Во время натиска (15) получает 33% Макс. ОЗ щита за каждый экипированный предмет.",
+  "wiki": "https://guildrun.wiki/ru/heroes/niklas/#spec-902",
+  "enDesc": "Gain an item slot. For Rush (15), gain 33% Max Health Shields per equipped item."
  },
  "spec:903": {
   "name": "The Hoarder",
   "ru": "Коллекционер",
-  "desc": "— Во время натиска (20), когда авангард или танк подвергается автоатаке, он наносит атакующему 1 урона за каждый кристалл, сгенерированный в этом забеге. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/heroes/niklas/#spec-903"
+  "desc": "Во время натиска (20), когда авангард или танк подвергается автоатаке, он наносит атакующему 1 урона за каждый кристалл, сгенерированный в этом забеге. Резерв.",
+  "wiki": "https://guildrun.wiki/ru/heroes/niklas/#spec-903",
+  "enDesc": "For Rush (20), whenever a Vanguard or Tank is auto attacked they deal 1 damage to the attacker per Shard generated this game. Backup."
  },
  "hero:10": {
   "name": "Fiona",
   "ru": "Фиона",
-  "desc": "Хранилище — Создает защитное хранилище. Накладывает 250 (+250% Магия) щита на 1 (+1 per 12 Восполнение маны) шт. героев с наименьшим текущим % макс. ОЗ.",
-  "wiki": "https://guildrun.wiki/ru/heroes/fiona/"
+  "desc": "Хранилище — Создает защитное хранилище. Накладывает 250 (+250% Магия) щита на 1 (+1 за каждые 12 Восполнение маны) шт. героев с наименьшим текущим % макс. ОЗ.",
+  "wiki": "https://guildrun.wiki/ru/heroes/fiona/",
+  "enDesc": "Vault Spark — Spark a protective vault. Apply 250 (+250% Magic) Shields to the 1 (+1 per 12 Mana Regen) lowest current % Max HP Heroes."
  },
  "spec:1001": {
   "name": "The Right Hand",
   "ru": "Правая рука",
-  "desc": "— Каждое 5-е применение способности создает случайный предмет и получает кристаллы: 2 (+2 per rank)",
-  "wiki": "https://guildrun.wiki/ru/heroes/fiona/#spec-1001"
+  "desc": "Каждое 5-е применение способности создает случайный предмет и получает кристаллы: 2 (+2 за ранг)",
+  "wiki": "https://guildrun.wiki/ru/heroes/fiona/#spec-1001",
+  "enDesc": "Every 5 casts, create a random item and gain 2 (+2 per rank) Shards."
  },
  "spec:1002": {
   "name": "The Lustrous",
   "ru": "Блистательная",
-  "desc": "— При применении способности, получает 33% Макс. ОЗ щита. Когда враг наносит урон герою с щитом, накладывает на этого врага 1 (+1 per rank) ожога. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/heroes/fiona/#spec-1002"
+  "desc": "При применении способности, получает 33% Макс. ОЗ щита. Когда враг наносит урон герою с щитом, накладывает на этого врага 1 (+1 за ранг) ожога. Резерв.",
+  "wiki": "https://guildrun.wiki/ru/heroes/fiona/#spec-1002",
+  "enDesc": "On cast, gain 33% Max Health Shields. Whenever an enemy damages a Shielded Hero, inflict 1 (+1 per rank) Burn on that enemy. Backup."
  },
  "spec:1003": {
   "name": "The Tycoon",
   "ru": "Магнат",
-  "desc": "— Каждое 5-е применение способности дает заряд магната. В начале боя герои получают 75 (+4 per 1 Восполнение маны) макс. ОЗ за каждый заряд магната. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/heroes/fiona/#spec-1003"
+  "desc": "Каждое 5-е применение способности дает заряд магната. В начале боя герои получают 75 (+4 за каждые 1 Восполнение маны) макс. ОЗ за каждый заряд магната. Резерв.",
+  "wiki": "https://guildrun.wiki/ru/heroes/fiona/#spec-1003",
+  "enDesc": "Every 5 casts, gain a Tycoon stack. At start of combat, Heroes gain 75 (+4 per 1 Mana Regen) Max HP per Tycoon stack. Backup."
  },
  "hero:11": {
   "name": "Rowan",
   "ru": "Роуэн",
-  "desc": "Живучесть — После выжидания (10) получает 2 (+1 per 100 Макс. ОЗ, +1 per 15 Защита) ОЗ/сек.",
-  "wiki": "https://guildrun.wiki/ru/heroes/rowan/"
+  "desc": "Живучесть — После выжидания (10) получает 2 (+1 за каждые 100 Макс. ОЗ, +1 за каждые 15 Защита) ОЗ/сек.",
+  "wiki": "https://guildrun.wiki/ru/heroes/rowan/",
+  "enDesc": "Hearty — After Stall (10), gain 2 (+1 per 100 Max Health, +1 per 15 Defense) HP/S."
  },
  "spec:1101": {
   "name": "The Tectonic",
   "ru": "Глыба",
   "desc": "Линия разлома — Дает Роуэну 25% Макс. ОЗ щита, затем наносит 50 (+25% Макс. ОЗ, +200% Защита, +100% Магия) урона и оглушает впереди стоящих врагов на 4 сек.",
-  "wiki": "https://guildrun.wiki/ru/heroes/rowan/#spec-1101"
+  "wiki": "https://guildrun.wiki/ru/heroes/rowan/#spec-1101",
+  "enDesc": "Fault Line — Gain 25% Max Health Shields, then deal 50 (+25% Max Health, +200% Defense, +100% Magic) damage and Stun enemies in front of Rowan for 4 seconds."
  },
  "spec:1102": {
   "name": "The Protector",
   "ru": "Защитник",
-  "desc": "— При автоатаке получает 3% Макс. ОЗ щита, затем наносит дополнительный урон в размере 75% (+25% per rank) от текущего щита (макс. урон: 1000% Макс. ОЗ).",
-  "wiki": "https://guildrun.wiki/ru/heroes/rowan/#spec-1102"
+  "desc": "При автоатаке получает 3% Макс. ОЗ щита, затем наносит дополнительный урон в размере 75% (+25% за ранг) от текущего щита (макс. урон: 1000% Макс. ОЗ).",
+  "wiki": "https://guildrun.wiki/ru/heroes/rowan/#spec-1102",
+  "enDesc": "On auto attack, gain 3% Max Health Shields, then deal bonus damage equal to 75% (+25% per rank) of current Shields (Max Damage: 1000% Max Health."
  },
  "spec:1103": {
   "name": "The Friend",
   "ru": "Опора",
   "desc": "5 — При срабатывании выжидания получает постоянные бонусы: 20 макс. ОЗ и 5 к защите. Резерв. Только в резерве: в начале боя танки и авангард получают всю защиту и макс. ОЗ, которые дает эта способность.",
-  "wiki": "https://guildrun.wiki/ru/heroes/rowan/#spec-1103"
+  "wiki": "https://guildrun.wiki/ru/heroes/rowan/#spec-1103",
+  "enDesc": "5 — On Stall trigger, permanently gain 20 Max HP and 5 Defense. Backup. Backup Only: At start of combat, Tanks and Vanguards gain all Defense and Max HP gained from this ability."
  },
  "hero:12": {
   "name": "Skorn",
   "ru": "Скорн",
-  "desc": "Возмездие — Когда герой подвергается автоатаке после выжидания (10), он наносит 2 (+100% Магия) урона и накладывает на атакующего 1 (+1 per 50 Защита) яда.",
-  "wiki": "https://guildrun.wiki/ru/heroes/skorn/"
+  "desc": "Возмездие — Когда герой подвергается автоатаке после выжидания (10), он наносит 2 (+100% Магия) урона и накладывает на атакующего 1 (+1 за каждые 50 Защита) яда.",
+  "wiki": "https://guildrun.wiki/ru/heroes/skorn/",
+  "enDesc": "Retribution — When auto attacked after Stall (10), deal 2 (+100% Magic) damage and inflict 1 (+1 per 50 Defense) Poison on the attacker."
  },
  "spec:1201": {
   "name": "The Haughty",
   "ru": "Наглец",
-  "desc": "Ну давайте! — Провоцирует всех врагов. Дает 100 (+100 per rank) щита, а также 10 (+10% Защита, +10% Магия) щита за каждое срабатывание выжидания в этом забеге. Через 5 сек. наносит всем врагам, атакующим Скорна, урон в размере 50% от оставшегося щита.",
-  "wiki": "https://guildrun.wiki/ru/heroes/skorn/#spec-1201"
+  "desc": "Ну давайте! — Провоцирует всех врагов. Дает 100 (+100 за ранг) щита, а также 10 (+10% Защита, +10% Магия) щита за каждое срабатывание выжидания в этом забеге. Через 5 сек. наносит всем врагам, атакующим Скорна, урон в размере 50% от оставшегося щита.",
+  "wiki": "https://guildrun.wiki/ru/heroes/skorn/#spec-1201",
+  "enDesc": "Come At Me! — Taunt all enemies. Gain 100 (+100 per rank) Shields plus 10 (+10% Defense, +10% Magic) Shields per Stall triggered this game. After 5 seconds, deal damage to all enemies targeting Skorn equal to 50% of his remaining Shields."
  },
  "spec:1202": {
   "name": "The Winter's Bite",
   "ru": "Морозный укус",
-  "desc": "— Каждый раз, когда Скорн накладывает яд, он накладывает столько же мороза. Накладывая мороз, Скорн получает 0 (+10 per rank) щита.",
-  "wiki": "https://guildrun.wiki/ru/heroes/skorn/#spec-1202"
+  "desc": "Каждый раз, когда Скорн накладывает яд, он накладывает столько же мороза. Накладывая мороз, Скорн получает 0 (+10 за ранг) щита.",
+  "wiki": "https://guildrun.wiki/ru/heroes/skorn/#spec-1202",
+  "enDesc": "Whenever Skorn inflicts Poison, he inflicts an equal amount of Frost. Whenever Skorn inflicts Frost, he gains 0 (+10 per rank) Shields."
  },
  "spec:1203": {
   "name": "The Bristleguard",
   "ru": "Колючий страж",
-  "desc": "— В начале боя за каждого танка в бою накладывает на всех врагов 10 (+10 per rank) яда и дает всем героям 10 (+10 per rank) защиты. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/heroes/skorn/#spec-1203"
+  "desc": "В начале боя за каждого танка в бою накладывает на всех врагов 10 (+10 за ранг) яда и дает всем героям 10 (+10 за ранг) защиты. Резерв.",
+  "wiki": "https://guildrun.wiki/ru/heroes/skorn/#spec-1203",
+  "enDesc": "At start of combat, for each Tank in combat inflict 10 (+10 per rank) Poison on all enemies and give 10 (+10 per rank) Defense to all Heroes. Backup."
  },
  "hero:13": {
   "name": "Logan",
   "ru": "Логан",
   "desc": "Казнь — Сокрушительный взмах топора, наносящий 150+100|200|400|600% Сила атаки+200% Магия урона. Логан становится сильнее, когда наносит урон этой способностью.",
-  "wiki": "https://guildrun.wiki/ru/heroes/logan/"
+  "wiki": "https://guildrun.wiki/ru/heroes/logan/",
+  "enDesc": "Execution — Swing a crushing axe to deal 150+100|200|400|600% Attack+200% Magic damage. Logan gains power by dealing damage with this ability."
  },
  "spec:1301": {
   "name": "The Iron",
   "ru": "Сталь",
-  "desc": "— Получает слот для предмета. Во время натиска (12), воины получают 0 (+2 per rank) к силе атаки и 0 (+2 per rank) к защите за каждое срабатывание натиска в этом забеге. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/heroes/logan/#spec-1301"
+  "desc": "Получает слот для предмета. Во время натиска (12), воины получают 0 (+2 за ранг) к силе атаки и 0 (+2 за ранг) к защите за каждое срабатывание натиска в этом забеге. Резерв.",
+  "wiki": "https://guildrun.wiki/ru/heroes/logan/#spec-1301",
+  "enDesc": "Gain an item slot. For Rush (12), Warriors gain 0 (+2 per rank) Attack and 0 (+2 per rank) Defense per Rush trigger this game. Backup."
  },
  "spec:1302": {
   "name": "The Juggernaut",
   "ru": "Джаггернаут",
-  "desc": "— Каждый раз, когда Логан наносит урон Казнью, он получает постоянный щит равный 75% (+50% per rank) нанесенного урона.",
-  "wiki": "https://guildrun.wiki/ru/heroes/logan/#spec-1302"
+  "desc": "Каждый раз, когда Логан наносит урон Казнью, он получает постоянный щит равный 75% (+50% за ранг) нанесенного урона.",
+  "wiki": "https://guildrun.wiki/ru/heroes/logan/#spec-1302",
+  "enDesc": "Whenever Logan deals damage with Execution, he gains lasting Shields equal to 75% (+50% per rank) of the damage dealt."
  },
  "spec:1303": {
   "name": "The Momentous",
   "ru": "Вершитель",
-  "desc": "— Убив врага, получает 40 маны и постоянные бонусы: 15 к силе атаки и 5 к шансу критического удара.",
-  "wiki": "https://guildrun.wiki/ru/heroes/logan/#spec-1303"
+  "desc": "Убив врага, получает 40 маны и постоянные бонусы: 15 к силе атаки и 5 к шансу критического удара.",
+  "wiki": "https://guildrun.wiki/ru/heroes/logan/#spec-1303",
+  "enDesc": "On kill, gain 40 Mana and permanently gain 15 Attack and 5 Crit."
  },
  "hero:14": {
   "name": "Funke",
   "ru": "Функе",
   "desc": "Пожар — Запускает огненный шар во всех врагов в радиусе атаки Функе, нанося 175 (+200% Магия) урона и накладывая 75% Магия ожога.",
-  "wiki": "https://guildrun.wiki/ru/heroes/funke/"
+  "wiki": "https://guildrun.wiki/ru/heroes/funke/",
+  "enDesc": "Wildfire — Blast a fireball at all enemies in Funke's range, dealing 175 (+200% Magic) damage and inflicting 75% Magic Burn."
  },
  "spec:1401": {
   "name": "The Stoked",
   "ru": "Разжигатель",
-  "desc": "— Маги получают 1 (+1 per rank) магии каждый раз, когда враг в их радиусе атаки получает урон от ожога. Резерв. Функе получает 1 маны каждый раз, когда враг в его радиусе атаки получает урон от ожога.",
-  "wiki": "https://guildrun.wiki/ru/heroes/funke/#spec-1401"
+  "desc": "Маги получают 1 (+1 за ранг) магии каждый раз, когда враг в их радиусе атаки получает урон от ожога. Резерв. Функе получает 1 маны каждый раз, когда враг в его радиусе атаки получает урон от ожога.",
+  "wiki": "https://guildrun.wiki/ru/heroes/funke/#spec-1401",
+  "enDesc": "Mages gain 1 (+1 per rank) Magic whenever an enemy in their range takes Burn damage. Backup. Funke gains 1 Mana whenever an enemy in his range takes Burn damage."
  },
  "spec:1402": {
   "name": "The Inferno",
   "ru": "Адское пламя",
-  "desc": "— Получает 2 к радиусу атаки. В начале боя и после выжидания (15) накладывает 25 (+1 per 3 Магия) ожога на всех врагов в радиусе.",
-  "wiki": "https://guildrun.wiki/ru/heroes/funke/#spec-1402"
+  "desc": "Получает 2 к радиусу атаки. В начале боя и после выжидания (15) накладывает 25 (+1 за каждые 3 Магия) ожога на всех врагов в радиусе.",
+  "wiki": "https://guildrun.wiki/ru/heroes/funke/#spec-1402",
+  "enDesc": "Gain 2 Attack Range. At start of combat and after Stall (15), inflict 25 (+1 per 3 Magic) Burn on all enemies in range."
  },
  "spec:1403": {
   "name": "The Detonator",
   "ru": "Подрывник",
-  "desc": "— При применении способности все враги в радиусе атаки получают периодический урон от ожога 7 (+7 per rank) раз(а).",
-  "wiki": "https://guildrun.wiki/ru/heroes/funke/#spec-1403"
+  "desc": "При применении способности все враги в радиусе атаки получают периодический урон от ожога 7 (+7 за ранг) раз(а).",
+  "wiki": "https://guildrun.wiki/ru/heroes/funke/#spec-1403",
+  "enDesc": "On cast, all enemies in range take 7 (+7 per rank) ticks of Burn damage."
  },
  "hero:15": {
   "name": "Tilly",
   "ru": "Тилли",
-  "desc": "Роскошный — Получает 25% Сила атаки к скорости атаки и 25% Скорость атаки к силе атаки. Каждая 25-я автоатака приносит кристаллы: 2 (+2 per rank) шт.",
-  "wiki": "https://guildrun.wiki/ru/heroes/tilly/"
+  "desc": "Роскошный — Получает 25% Сила атаки к скорости атаки и 25% Скорость атаки к силе атаки. Каждая 25-я автоатака приносит кристаллы: 2 (+2 за ранг) шт.",
+  "wiki": "https://guildrun.wiki/ru/heroes/tilly/",
+  "enDesc": "Luxurious — Gain 25% Attack Attack Speed and 25% Attack Speed Attack. Every 25 auto attacks, gain 2 (+2 per rank) Shards."
  },
  "spec:1501": {
   "name": "The Stylish",
   "ru": "Икона стиля",
-  "desc": "— Получает слот для предмета. Автоатака наносит дополнительный урон за каждый кристалл, сгенерированный в этом забеге.",
-  "wiki": "https://guildrun.wiki/ru/heroes/tilly/#spec-1501"
+  "desc": "Получает слот для предмета. Автоатака наносит дополнительный урон за каждый кристалл, сгенерированный в этом забеге.",
+  "wiki": "https://guildrun.wiki/ru/heroes/tilly/#spec-1501",
+  "enDesc": "Gain an item slot. On auto attack, deal bonus damage per Shard generated this game."
  },
  "spec:1502": {
   "name": "The Sharp",
   "ru": "Бритва",
-  "desc": "— Во время натиска (10) воины получают 8% (+8% per rank) к силе атаки и 4% (+4% per rank) к шансу критического удара. Резерв. После выжидания (20) дуэлянты получают 8% (+8% per rank) к скорости атаки и 4% (+4% per rank) к шансу критического удара. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/heroes/tilly/#spec-1502"
+  "desc": "Во время натиска (10) воины получают 8% (+8% за ранг) к силе атаки и 4% (+4% за ранг) к шансу критического удара. Резерв. После выжидания (20) дуэлянты получают 8% (+8% за ранг) к скорости атаки и 4% (+4% за ранг) к шансу критического удара. Резерв.",
+  "wiki": "https://guildrun.wiki/ru/heroes/tilly/#spec-1502",
+  "enDesc": "For Rush (10), Warriors gain 8% (+8% per rank) Attack and 4% (+4% per rank) Crit. Backup. After Stall (20), Duelists gain 8% (+8% per rank) Attack Speed and 4% (+4% per rank) Crit. Backup."
  },
  "spec:1503": {
   "name": "The Elegant",
   "ru": "Леди",
-  "desc": "Пируэт — Дает Тилли 4 (+4 per rank) шанс критического удара и 4 (+4 per rank) вампиризма, затем наносит 75 (+150% Сила атаки, +150% Скорость атаки, +150% Магия) урона всем врагам в радиусе атаки.",
-  "wiki": "https://guildrun.wiki/ru/heroes/tilly/#spec-1503"
+  "desc": "Пируэт — Дает Тилли 4 (+4 за ранг) шанс критического удара и 4 (+4 за ранг) вампиризма, затем наносит 75 (+150% Сила атаки, +150% Скорость атаки, +150% Магия) урона всем врагам в радиусе атаки.",
+  "wiki": "https://guildrun.wiki/ru/heroes/tilly/#spec-1503",
+  "enDesc": "Pirouette — Gain 4 (+4 per rank) Crit and 4 (+4 per rank) Omnivamp, then deal 75 (+150% Attack, +150% Attack Speed, +150% Magic) damage to all enemies in Tilly's range."
  },
  "hero:16": {
   "name": "Gustav",
   "ru": "Густав",
-  "desc": "Снежная буря — Создает снежную бурю на 5 сек. Каждую секунду накладывает 2 (+1 per 8 Восполнение маны) мороза и наносит 15 (+50% Магия) урона попавшим в бурю врагам. Накладывает на героев в области действия бури щит прочностью 10 (+75% Магия).",
-  "wiki": "https://guildrun.wiki/ru/heroes/gustav/"
+  "desc": "Снежная буря — Создает снежную бурю на 5 сек. Каждую секунду накладывает 2 (+1 за каждые 8 Восполнение маны) мороза и наносит 15 (+50% Магия) урона попавшим в бурю врагам. Накладывает на героев в области действия бури щит прочностью 10 (+75% Магия).",
+  "wiki": "https://guildrun.wiki/ru/heroes/gustav/",
+  "enDesc": "Blizzard — Create a Blizzard for 5 seconds. Each second, inflict 2 (+1 per 8 Mana Regen) Frost and deal 15 (+50% Magic) damage to enemies inside the Blizzard. Shield Heroes inside it for 10 (+75% Magic)."
  },
  "spec:1601": {
   "name": "The Investor",
   "ru": "Инвестор",
-  "desc": "— В начале боя тратит 4 шт. кристаллов и дает Густаву инвестицию. Все герои получают 2 к восполнению маны за каждую инвестицию. Резерв. Каждая 5-я инвестиция приносит 30 шт. кристаллов.",
-  "wiki": "https://guildrun.wiki/ru/heroes/gustav/#spec-1601"
+  "desc": "В начале боя тратит 4 шт. кристаллов и дает Густаву инвестицию. Все герои получают 2 к восполнению маны за каждую инвестицию. Резерв. Каждая 5-я инвестиция приносит 30 шт. кристаллов.",
+  "wiki": "https://guildrun.wiki/ru/heroes/gustav/#spec-1601",
+  "enDesc": "At start of combat, spend 4 Shards to give Gustav an Investment. Give all Heroes 2 Mana Regen per Investment. Backup. Every 5 Investments, gain 30 Shards."
  },
  "spec:1602": {
   "name": "The Glacier",
   "ru": "Айсберг",
-  "desc": "— Снежная буря накладывает на 75% Защита больше щита и всегда выбирает Густава целью. После выжидания (25 и 50) Густав получает постоянный бонус к защите: +2 (+2 per rank).",
-  "wiki": "https://guildrun.wiki/ru/heroes/gustav/#spec-1602"
+  "desc": "Снежная буря накладывает на 75% Защита больше щита и всегда выбирает Густава целью. После выжидания (25 и 50) Густав получает постоянный бонус к защите: +2 (+2 за ранг).",
+  "wiki": "https://guildrun.wiki/ru/heroes/gustav/#spec-1602",
+  "enDesc": "Blizzard applies 75% Defense more Shields and always targets Gustav. After Stall (25 and 50), permanently gain 2 (+2 per rank) Defense."
  },
  "spec:1603": {
   "name": "The Avalanche",
   "ru": "Лавина",
-  "desc": "— Применение способности приносит 1 шт. кристаллов. Генерация кристаллов дает 1 к восполнению маны и 5 к магии.",
-  "wiki": "https://guildrun.wiki/ru/heroes/gustav/#spec-1603"
+  "desc": "Применение способности приносит 1 шт. кристаллов. Генерация кристаллов дает 1 к восполнению маны и 5 к магии.",
+  "wiki": "https://guildrun.wiki/ru/heroes/gustav/#spec-1603",
+  "enDesc": "On cast, gain 1 Shard. On Shards generated, gain 1 Mana Regen and 5 Magic."
  },
  "hero:17": {
   "name": "Ratna",
   "ru": "Ратна",
-  "desc": "Звездопад — Призывает небесную магию, которая наносит 190+150|250|450|750% Магия урона. Если Звездопад убивает врага, герой получает постоянный бонус: 10 (+10 per rank) к магии. Если Звездопад наносит критический урон, все враги получают оглушение на .5 (+.5 per rank) сек.",
-  "wiki": "https://guildrun.wiki/ru/heroes/ratna/"
+  "desc": "Звездопад — Призывает небесную магию, которая наносит 190+150|250|450|750% Магия урона. Если Звездопад убивает врага, герой получает постоянный бонус: 10 (+10 за ранг) к магии. Если Звездопад наносит критический урон, все враги получают оглушение на .5 (+.5 за ранг) сек.",
+  "wiki": "https://guildrun.wiki/ru/heroes/ratna/",
+  "enDesc": "Starfall — Conjure celestial magic to deal 190+150|250|450|750% Magic damage. On kill, permanently gain 10 (+10 per rank) Magic. On Crit, Stun all enemies for.5 (+.5 per rank) seconds."
  },
  "spec:1701": {
   "name": "The Fashionable",
   "ru": "Модница",
-  "desc": "— Получает слот для предмета. В начале боя получает 45 к магии, 3 к восполнению маны и 6 ОЗ/сек. за уровень редкости каждого надетого предмета.",
-  "wiki": "https://guildrun.wiki/ru/heroes/ratna/#spec-1701"
+  "desc": "Получает слот для предмета. В начале боя получает 45 к магии, 3 к восполнению маны и 6 ОЗ/сек. за уровень редкости каждого надетого предмета.",
+  "wiki": "https://guildrun.wiki/ru/heroes/ratna/#spec-1701",
+  "enDesc": "Gain an item slot. At start of combat, gain 45 Magic, 3 Mana Regen, and 6 HP/S per rarity level of each equipped item."
  },
  "spec:1702": {
   "name": "The Ostentatious",
   "ru": "Звезда",
-  "desc": "— Применение способности дает остальным героям 25% Магия к магии и 25% Восполнение маны к восполнению маны. Только в резерве: в начале боя маги и мистики получают 25% Магия к магии и 25% Восполнение маны к восполнению маны.",
-  "wiki": "https://guildrun.wiki/ru/heroes/ratna/#spec-1702"
+  "desc": "Применение способности дает остальным героям 25% Магия к магии и 25% Восполнение маны к восполнению маны. Только в резерве: в начале боя маги и мистики получают 25% Магия к магии и 25% Восполнение маны к восполнению маны.",
+  "wiki": "https://guildrun.wiki/ru/heroes/ratna/#spec-1702",
+  "enDesc": "On cast, other Heroes gain 25% Magic and 25% Mana Regen. Backup Only: At start of combat, Mages and Mystics gain 25% Magic and 25% Mana Regen."
  },
  "spec:1703": {
   "name": "The Magnanimous",
   "ru": "Добрая душа",
-  "desc": "— Звездопад также поражает врага с наименьшим запасом здоровья при первых 2 (+1 per rank) применениях способности в каждом бою. При убийстве врага получает скрытность на 4 сек. и постоянный бонус: 3 (+2 per rank) к шансу критического удара.",
-  "wiki": "https://guildrun.wiki/ru/heroes/ratna/#spec-1703"
+  "desc": "Звездопад также поражает врага с наименьшим запасом здоровья при первых 2 (+1 за ранг) применениях способности в каждом бою. При убийстве врага получает скрытность на 4 сек. и постоянный бонус: 3 (+2 за ранг) к шансу критического удара.",
+  "wiki": "https://guildrun.wiki/ru/heroes/ratna/#spec-1703",
+  "enDesc": "Starfall also hits the lowest health enemy the first 2 (+1 per rank) times it is cast each combat. On kill, gain Stealth for 4 seconds and permanently gain 3 (+2 per rank) Crit."
  },
  "hero:18": {
   "name": "Rip",
   "ru": "Рип",
   "desc": "Кровожадность — Во время натиска (10) получает 5% Макс. ОЗ к силе атаки. Когда здоровье Рипа или врага рядом с ним впервые опускается ниже 50% макс. ОЗ, все способности Рипа, сопряженные с натиском, перезаряжаются и он получает 2% Макс. ОЗ к скорости атаки.",
-  "wiki": "https://guildrun.wiki/ru/heroes/rip/"
+  "wiki": "https://guildrun.wiki/ru/heroes/rip/",
+  "enDesc": "Bloodthirsty — For Rush (10), gain 5% Max Health Attack. Whenever Rip or an enemy adjacent to him first drops below 50% Max HP, refresh all of his Rush abilities and gain 2% Max Health Attack Speed."
  },
  "spec:1801": {
   "name": "The Glutton",
   "ru": "Обжора",
-  "desc": "— При срабатывании натиска получает постоянный бонус: 33 макс. ОЗ. Резерв. Только в резерве: в начале боя авангард получает все макс. ОЗ, которые дает эта способность.",
-  "wiki": "https://guildrun.wiki/ru/heroes/rip/#spec-1801"
+  "desc": "При срабатывании натиска получает постоянный бонус: 33 макс. ОЗ. Резерв. Только в резерве: в начале боя авангард получает все макс. ОЗ, которые дает эта способность.",
+  "wiki": "https://guildrun.wiki/ru/heroes/rip/#spec-1801",
+  "enDesc": "On Rush trigger, permanently gain 33 Max HP. Backup. Backup Only: At start of combat, Vanguards gain all Max HP gained from this ability."
  },
  "spec:1802": {
   "name": "The Enraged",
   "ru": "Зверь",
-  "desc": "Буйство — Приводит героя в ярость, повышая макс. ОЗ на 10% Макс. ОЗ + 250% Магия, скорость атаки на 5 (+5 per rank) и вампиризм на 2 (+2 per rank). Заряды этой способности суммируются.",
-  "wiki": "https://guildrun.wiki/ru/heroes/rip/#spec-1802"
+  "desc": "Буйство — Приводит героя в ярость, повышая макс. ОЗ на 10% Макс. ОЗ + 250% Магия, скорость атаки на 5 (+5 за ранг) и вампиризм на 2 (+2 за ранг). Заряды этой способности суммируются.",
+  "wiki": "https://guildrun.wiki/ru/heroes/rip/#spec-1802",
+  "enDesc": "Rampage — Enter a rage, gaining 10% Max Health + 250% Magic Max HP, 5 (+5 per rank) Attack Speed, and 2 (+2 per rank) Omnivamp. This ability stacks."
  },
  "spec:1803": {
   "name": "The Brute",
   "ru": "Мясник",
-  "desc": "— Критический удар крадет у цели 50% Шанс крит. удара здоровья.",
-  "wiki": "https://guildrun.wiki/ru/heroes/rip/#spec-1803"
+  "desc": "Критический удар крадет у цели 50% Шанс крит. удара здоровья.",
+  "wiki": "https://guildrun.wiki/ru/heroes/rip/#spec-1803",
+  "enDesc": "On Crit, steal 50% Crit Health from the target."
  },
  "hero:20": {
   "name": "Karsu",
   "ru": "Карсу",
-  "desc": "Снежная россыпь — Выпускает залп из 5 (+1 per 50 Скорость атаки) шт. стрел по ближайшим врагам. Каждая стрела наносит 25 (+100% Сила атаки, +100% Магия) урона и накладывает 3 (+2 per rank) мороза. Макс. стрел: 14",
-  "wiki": "https://guildrun.wiki/ru/heroes/karsu/"
+  "desc": "Снежная россыпь — Выпускает залп из 5 (+1 за каждые 50 Скорость атаки) шт. стрел по ближайшим врагам. Каждая стрела наносит 25 (+100% Сила атаки, +100% Магия) урона и накладывает 3 (+2 за ранг) мороза. Макс. стрел: 14",
+  "wiki": "https://guildrun.wiki/ru/heroes/karsu/",
+  "enDesc": "Snowpiercer — Loose a volley of 5 (+1 per 50 Attack Speed) arrows at nearby enemies. Each arrow deals 25 (+100% Attack, +100% Magic) damage and inflicts 3 (+2 per rank) Frost. Max Arrows: 14"
  },
  "spec:2001": {
   "name": "The Falling Snow",
   "ru": "Метель",
-  "desc": "33 — При автоатаке Макс. мана Карсу снижается на 1 (мин. 40). После выжидания (15) стрелы Снежной россыпи получают 33 (+33 per rank) к шансу критического удара.",
-  "wiki": "https://guildrun.wiki/ru/heroes/karsu/#spec-2001"
+  "desc": "33 — При автоатаке Макс. мана Карсу снижается на 1 (мин. 40). После выжидания (15) стрелы Снежной россыпи получают 33 (+33 за ранг) к шансу критического удара.",
+  "wiki": "https://guildrun.wiki/ru/heroes/karsu/#spec-2001",
+  "enDesc": "33 — On auto attack, reduce Karsu's Max Mana by 1 (Min: 40). After Stall (15), Snowpiercer arrows gain 33 (+33 per rank) Crit."
  },
  "spec:2002": {
   "name": "The Warband",
   "ru": "Воевода",
   "desc": "6 — Применение способности дает постоянные бонусы: 2 к шансу критического удара, 3 к силе атаки и 4 к скорости атаки. В начале боя остальные дуэлянты получают все характеристики, которые дает эта способность. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/heroes/karsu/#spec-2002"
+  "wiki": "https://guildrun.wiki/ru/heroes/karsu/#spec-2002",
+  "enDesc": "6 — On cast, permanently gain 2 Crit, 3 Attack, and 4 Attack Speed. At start of combat, other Duelists gain all stats gained from this ability. Backup."
  },
  "spec:2003": {
   "name": "The Frostbite",
   "ru": "Стужа",
-  "desc": "— Автоатака запускает дополнительную стрелу, которая накладывает 1 (+1 per 100 Скорость атаки) мороза и наносит 1% (+10% Сила атаки) урона обычной автоатаки.",
-  "wiki": "https://guildrun.wiki/ru/heroes/karsu/#spec-2003"
+  "desc": "Автоатака запускает дополнительную стрелу, которая накладывает 1 (+1 за каждые 100 Скорость атаки) мороза и наносит 1% (+10% Сила атаки) урона обычной автоатаки.",
+  "wiki": "https://guildrun.wiki/ru/heroes/karsu/#spec-2003",
+  "enDesc": "On auto attack, fire an additional arrow that inflicts 1 (+1 per 100 Attack Speed) Frost and deals 1% (+10% Attack) of normal auto attack damage."
  },
  "hero:21": {
   "name": "Ming",
   "ru": "Минг",
-  "desc": "Душевное пламя — Каждую секунду накладывает на соседних врагов 1 per 600 Макс. ОЗ ожога. Во время натиска (7) удваивает ожог.",
-  "wiki": "https://guildrun.wiki/ru/heroes/ming/"
+  "desc": "Душевное пламя — Каждую секунду накладывает на соседних врагов 1 за каждые 600 Макс. ОЗ ожога. Во время натиска (7) удваивает ожог.",
+  "wiki": "https://guildrun.wiki/ru/heroes/ming/",
+  "enDesc": "Inner Flame — Each second, inflict 1 per 600 Max Health Burn on adjacent enemies. For Rush (7), double the Burn."
  },
  "spec:2101": {
   "name": "The Searing",
   "ru": "Палящий",
   "desc": "Обжигающая мантра — Выпускает пламя, которое наносит 100 (+25% Макс. ОЗ, +100% Магия) урона, накладывая 7 ожога за каждое срабатывание натиска в этом забеге и оглушая всех окружающих врагов на 3 сек.",
-  "wiki": "https://guildrun.wiki/ru/heroes/ming/#spec-2101"
+  "wiki": "https://guildrun.wiki/ru/heroes/ming/#spec-2101",
+  "enDesc": "Searing Mantra — Channel flames to deal 100 (+25% Max Health, +100% Magic) damage, inflict 7 Burn per Rush triggered this game, and Stun all surrounding enemies for 3 seconds."
  },
  "spec:2102": {
   "name": "The Tempered",
   "ru": "Закаленный",
-  "desc": "— Во время натиска (15) авангард получает 20% (+30% per rank) макс. ОЗ. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/heroes/ming/#spec-2102"
+  "desc": "Во время натиска (15) авангард получает 20% (+30% за ранг) макс. ОЗ. Резерв.",
+  "wiki": "https://guildrun.wiki/ru/heroes/ming/#spec-2102",
+  "enDesc": "For Rush (15), Vanguards gain 20% (+30% per rank) Max HP. Backup."
  },
  "spec:2103": {
   "name": "The Enlightened",
   "ru": "Просветленный",
-  "desc": "— Увеличивает длительность способностей, сопряженных с натиском, на 0 (+2 per rank) сек. Во время натиска (1) Минг не получает урон.",
-  "wiki": "https://guildrun.wiki/ru/heroes/ming/#spec-2103"
+  "desc": "Увеличивает длительность способностей, сопряженных с натиском, на 0 (+2 за ранг) сек. Во время натиска (1) Минг не получает урон.",
+  "wiki": "https://guildrun.wiki/ru/heroes/ming/#spec-2103",
+  "enDesc": "Increase the duration of Rush abilities by 0 (+2 per rank) seconds. For Rush (1), Ming is immune to damage."
  },
  "hero:22": {
   "name": "Pimenta",
   "ru": "Пимента",
-  "desc": "Перцовый баллончик — Создает ядовитое облако вокруг Пименты на 4 сек. Каждую секунду наносит 5 (+75% Магия, +50% Защита) урона и накладывает 2 (+1 per 20 Защита) яда на врагов в ядовитом облаке. Каждую секунду после выжидания (15) получает 2 (+2 per rank) ОЗ/сек. за каждого врага в ядовитом облаке.",
-  "wiki": "https://guildrun.wiki/ru/heroes/pimenta/"
+  "desc": "Перцовый баллончик — Создает ядовитое облако вокруг Пименты на 4 сек. Каждую секунду наносит 5 (+75% Магия, +50% Защита) урона и накладывает 2 (+1 за каждые 20 Защита) яда на врагов в ядовитом облаке. Каждую секунду после выжидания (15) получает 2 (+2 за ранг) ОЗ/сек. за каждого врага в ядовитом облаке.",
+  "wiki": "https://guildrun.wiki/ru/heroes/pimenta/",
+  "enDesc": "Pepper Spray — Create a poison cloud around Pimenta for 4 seconds. Each second, deal 5 (+75% Magic, +50% Defense) damage and inflict 2 (+1 per 20 Defense) Poison to enemies in the poison cloud. Each second after Stall (15), gain 2 (+2 per rank) HP/S per enemy in the poison cloud."
  },
  "spec:2201": {
   "name": "The Spicy",
   "ru": "Перчинка",
-  "desc": "— Автоатака добавляет 2 (+1 per rank) шт. зарядов каждого ослабления, которое уже есть на цели, и наносит 10 (+75% Скорость атаки) дополнительного урона.",
-  "wiki": "https://guildrun.wiki/ru/heroes/pimenta/#spec-2201"
+  "desc": "Автоатака добавляет 2 (+1 за ранг) шт. зарядов каждого ослабления, которое уже есть на цели, и наносит 10 (+75% Скорость атаки) дополнительного урона.",
+  "wiki": "https://guildrun.wiki/ru/heroes/pimenta/#spec-2201",
+  "enDesc": "On auto attack, for each type of Debuff on the target inflict 2 (+1 per rank) more of that Debuff and deal 10 (+75% Attack Speed) bonus damage."
  },
  "spec:2202": {
   "name": "The Seasoned",
   "ru": "Искушенная",
-  "desc": "— Перцовый баллончик увеличивается в размере и действует на 1 сек. дольше. После выжидания (15) танки и маги получают 20 (+20 per rank) защиты. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/heroes/pimenta/#spec-2202"
+  "desc": "Перцовый баллончик увеличивается в размере и действует на 1 сек. дольше. После выжидания (15) танки и маги получают 20 (+20 за ранг) защиты. Резерв.",
+  "wiki": "https://guildrun.wiki/ru/heroes/pimenta/#spec-2202",
+  "enDesc": "Pepper Spray expands in size and lasts 1 second longer. After Stall (15), Tanks and Mages gain 20 (+20 per rank) Defense. Backup."
  },
  "spec:2203": {
   "name": "The Lover",
   "ru": "Возлюбленная",
-  "desc": "— В начале боя герои за спиной Пименты получают постоянный бонус: 15 к скорости атаки. Сал получает на 15 больше.",
-  "wiki": "https://guildrun.wiki/ru/heroes/pimenta/#spec-2203"
+  "desc": "В начале боя герои за спиной Пименты получают постоянный бонус: 15 к скорости атаки. Сал получает на 15 больше.",
+  "wiki": "https://guildrun.wiki/ru/heroes/pimenta/#spec-2203",
+  "enDesc": "At start of combat, Heroes directly behind Pimenta permanently gain 15 Attack Speed. Sal gains 15 more."
  },
  "hero:23": {
   "name": "Sal",
   "ru": "Сал",
-  "desc": "Вечная мерзлота — Атаки Сал становятся сильнее. Теперь они дополнительно поражают ближайшего врага к цели Сал. Это попадание наносит 10 (+50% Магия) дополнительного урона и накладывает 1 (+1 per rank) мороза. Заряды этой способности суммируются.",
-  "wiki": "https://guildrun.wiki/ru/heroes/sal/"
+  "desc": "Вечная мерзлота — Атаки Сал становятся сильнее. Теперь они дополнительно поражают ближайшего врага к цели Сал. Это попадание наносит 10 (+50% Магия) дополнительного урона и накладывает 1 (+1 за ранг) мороза. Заряды этой способности суммируются.",
+  "wiki": "https://guildrun.wiki/ru/heroes/sal/",
+  "enDesc": "Permafrost — Sal empowers her attacks, causing them to also hit the nearest enemy to Sal's target, dealing 10 (+50% Magic) bonus damage and inflicting 1 (+1 per rank) Frost. This ability stacks."
  },
  "spec:2301": {
   "name": "The Breezy",
   "ru": "Ветерок",
-  "desc": "— Каждый раз, когда маг или дуэлянт накладывает ослабление, он получает 0 (+1 per rank) к скорости атаки и 0 (+1 per rank) к магии. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/heroes/sal/#spec-2301"
+  "desc": "Каждый раз, когда маг или дуэлянт накладывает ослабление, он получает 0 (+1 за ранг) к скорости атаки и 0 (+1 за ранг) к магии. Резерв.",
+  "wiki": "https://guildrun.wiki/ru/heroes/sal/#spec-2301",
+  "enDesc": "Whenever a Mage or Duelist inflicts a Debuff, they gain 0 (+1 per rank) Attack Speed and 0 (+1 per rank) Magic. Backup."
  },
  "spec:2302": {
   "name": "The Lover",
   "ru": "Возлюбленная",
-  "desc": "— В начале боя герои прямо напротив Сал получают постоянный бонус: 20 к защите. Пимента получает на 20 больше.",
-  "wiki": "https://guildrun.wiki/ru/heroes/sal/#spec-2302"
+  "desc": "В начале боя герои прямо напротив Сал получают постоянный бонус: 20 к защите. Пимента получает на 20 больше.",
+  "wiki": "https://guildrun.wiki/ru/heroes/sal/#spec-2302",
+  "enDesc": "At start of combat, Heroes directly in front of Sal permanently gain 20 Defense. Pimenta gains 20 more."
  },
  "spec:2303": {
   "name": "The Brisk",
   "ru": "Прохлада",
-  "desc": "— Дополнительный урон от Вечной мерзлоты может наносить критический. удар. Критический удар накладывает 1 (+1 per rank) мороза. Применение способности дает Сал 33% Сила атаки + 33% Магия к шансу критического удара.",
-  "wiki": "https://guildrun.wiki/ru/heroes/sal/#spec-2303"
+  "desc": "Дополнительный урон от Вечной мерзлоты может наносить критический. удар. Критический удар накладывает 1 (+1 за ранг) мороза. Применение способности дает Сал 33% Сила атаки + 33% Магия к шансу критического удара.",
+  "wiki": "https://guildrun.wiki/ru/heroes/sal/#spec-2303",
+  "enDesc": "Bonus damage from Permafrost can Crit. On Crit, inflict 1 (+1 per rank) Frost. On cast, Sal gains 33% Attack + 33% Magic Crit."
  },
  "hero:24": {
   "name": "Dragomir",
   "ru": "Драгомир",
-  "desc": "Пожирание — Получает 1 (+10% Шанс крит. удара) вампиризма, затем наносит 250 (+250% Магия, +1000% Вампиризм) урона. Если Пожирание убивает врага, герой получает кристаллы: 2 (+2 per rank).",
-  "wiki": "https://guildrun.wiki/ru/heroes/dragomir/"
+  "desc": "Пожирание — Получает 1 (+10% Шанс крит. удара) вампиризма, затем наносит 250 (+250% Магия, +1000% Вампиризм) урона. Если Пожирание убивает врага, герой получает кристаллы: 2 (+2 за ранг).",
+  "wiki": "https://guildrun.wiki/ru/heroes/dragomir/",
+  "enDesc": "Devour — Gain 1 (+10% Crit) Omnivamp, then deal 250 (+250% Magic, +1000% Omnivamp) damage. On kill, gain 2 (+2 per rank) Shards."
  },
  "spec:2401": {
   "name": "The Greedy",
   "ru": "Алчный",
-  "desc": "— Убийство Пожиранием приносит на 2 (+1 per rank) больше кристаллов. Применение способности расходует 2 шт. кристаллов и дает постоянные бонусы: 1 (+1 per rank) к вампиризму и 1 (+1 per rank) к шансу критического удара.",
-  "wiki": "https://guildrun.wiki/ru/heroes/dragomir/#spec-2401"
+  "desc": "Убийство Пожиранием приносит на 2 (+1 за ранг) больше кристаллов. Применение способности расходует 2 шт. кристаллов и дает постоянные бонусы: 1 (+1 за ранг) к вампиризму и 1 (+1 за ранг) к шансу критического удара.",
+  "wiki": "https://guildrun.wiki/ru/heroes/dragomir/#spec-2401",
+  "enDesc": "Devour generates 2 (+1 per rank) more Shards on kill. On cast, consume 2 Shards to permanently gain 1 (+1 per rank) Omnivamp and 1 (+1 per rank) Crit."
  },
  "spec:2402": {
   "name": "The Sanguine",
   "ru": "Сангвиник",
-  "desc": "— Применение способности дает 0 (+5 per rank) к вампиризму и телепортирует за спину врага с наименьшим запасом здоровья. Убийство Пожиранием дает 60 маны и скрытность на 4 сек.",
-  "wiki": "https://guildrun.wiki/ru/heroes/dragomir/#spec-2402"
+  "desc": "Применение способности дает 0 (+5 за ранг) к вампиризму и телепортирует за спину врага с наименьшим запасом здоровья. Убийство Пожиранием дает 60 маны и скрытность на 4 сек.",
+  "wiki": "https://guildrun.wiki/ru/heroes/dragomir/#spec-2402",
+  "enDesc": "On cast, gain 0 (+5 per rank) Omnivamp and teleport behind the lowest health enemy. On Devour kill, gain 60 Mana and Stealth for 4 seconds."
  },
  "spec:2403": {
   "name": "The Kingpin",
   "ru": "Главарь",
-  "desc": "— Во время натиска (8) ассасины и авангард получают 1 к вампиризму и 1 к шансу критического удара за каждый кристалл, сгенерированный в этом забеге. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/heroes/dragomir/#spec-2403"
+  "desc": "Во время натиска (8) ассасины и авангард получают 1 к вампиризму и 1 к шансу критического удара за каждый кристалл, сгенерированный в этом забеге. Резерв.",
+  "wiki": "https://guildrun.wiki/ru/heroes/dragomir/#spec-2403",
+  "enDesc": "For Rush (8), Assassins and Vanguards gain 1 Omnivamp and 1 Crit per Shard generated this game. Backup."
  },
  "hero:26": {
   "name": "Kai",
   "ru": "Кай",
   "desc": "Решительный удар — Совершает мощную атаку, получая 300 (+400% Сила атаки, +250% Магия) щита. Через 2 сек. наносит окружающим врагам 100 (+150% Сила атаки) урона плюс дополнительный урон, равный оставшемуся щиту Кая.",
-  "wiki": "https://guildrun.wiki/ru/heroes/kai/"
+  "wiki": "https://guildrun.wiki/ru/heroes/kai/",
+  "enDesc": "Resolute Strike — Charge up a mighty attack, gaining 300 (+400% Attack, +250% Magic) Shields. After 2 seconds, deal 100 (+150% Attack) damage plus bonus damage equal to Kai's remaining Shields to surrounding enemies."
  },
  "spec:2601": {
   "name": "The Unstoppable",
   "ru": "Таран",
-  "desc": "— Кай получает на 60% (+25% Сила атаки) больше щита от всех источников. Каждое наложение щита на Кая дает ему 9 (+6 per rank) к силе атаки.",
-  "wiki": "https://guildrun.wiki/ru/heroes/kai/#spec-2601"
+  "desc": "Кай получает на 60% (+25% Сила атаки) больше щита от всех источников. Каждое наложение щита на Кая дает ему 9 (+6 за ранг) к силе атаки.",
+  "wiki": "https://guildrun.wiki/ru/heroes/kai/#spec-2601",
+  "enDesc": "Gain 60% (+25% Attack) more Shields from all sources. Whenever Kai gains Shields, he also gains 9 (+6 per rank) Attack."
  },
  "spec:2602": {
   "name": "The Bold",
   "ru": "Храбрец",
-  "desc": "— Решительный удар наносится на 1 сек. быстрее и поражает большую область. Применение способности после выжидания (15) дает 100 (+400% Защита) постоянного щита.",
-  "wiki": "https://guildrun.wiki/ru/heroes/kai/#spec-2602"
+  "desc": "Решительный удар наносится на 1 сек. быстрее и поражает большую область. Применение способности после выжидания (15) дает 100 (+400% Защита) постоянного щита.",
+  "wiki": "https://guildrun.wiki/ru/heroes/kai/#spec-2602",
+  "enDesc": "Resolute Strike hits 1 second faster and affects a larger area. On cast after Stall (15), gain 100 (+400% Defense) lasting Shields."
  },
  "spec:2603": {
   "name": "The Intrepid",
   "ru": "Сорвиголова",
-  "desc": "— При нанесении критического удара во время натиска (6) навсегда получает 1 (+1 per rank) к силе атаки и 100 (+200% Сила атаки) постоянного щита. Каждый раз, когда воин наносит критический удар, защита его цели снижается на 2 (+1 per rank). Резерв.",
-  "wiki": "https://guildrun.wiki/ru/heroes/kai/#spec-2603"
+  "desc": "При нанесении критического удара во время натиска (6) навсегда получает 1 (+1 за ранг) к силе атаки и 100 (+200% Сила атаки) постоянного щита. Каждый раз, когда воин наносит критический удар, защита его цели снижается на 2 (+1 за ранг). Резерв.",
+  "wiki": "https://guildrun.wiki/ru/heroes/kai/#spec-2603",
+  "enDesc": "On Crit for Rush (6), permanently gain 1 (+1 per rank) Attack and 100 (+200% Attack) lasting Shields. Whenever a Warrior Crits reduce their target's Defense by 2 (+1 per rank). Backup."
  },
  "hero:27": {
   "name": "Grace",
   "ru": "Грейс",
   "desc": "Избавление — Благословляет героя с наименьшим % макс. ОЗ, накладывая 125+150|300|600|900% Магия щита на 6 (+25% Восполнение маны) сек. и исцеляя его на половину этого значения. После выжидания (20) эта способность может выбирать и воскрешать погибших героев.",
-  "wiki": "https://guildrun.wiki/ru/heroes/grace/"
+  "wiki": "https://guildrun.wiki/ru/heroes/grace/",
+  "enDesc": "Salvation — Bless the lowest % Max HP Hero, applying 125+150|300|600|900% Magic Shields for 6 (+25% Mana Regen) seconds and healing them for half that amount. After Stall (20), this ability can target and resurrect dead Heroes."
  },
  "spec:2701": {
   "name": "The Selfless",
   "ru": "Альтруистка",
-  "desc": "— После выжидания (10) Спасение применяется ко всем героям. Только в резерве: После выжидания (20 и 40) накладывает на всех героев 200 (+200 per rank) щита и исцеляет их на половину этого значения.",
-  "wiki": "https://guildrun.wiki/ru/heroes/grace/#spec-2701"
+  "desc": "После выжидания (10) Спасение применяется ко всем героям. Только в резерве: После выжидания (20 и 40) накладывает на всех героев 200 (+200 за ранг) щита и исцеляет их на половину этого значения.",
+  "wiki": "https://guildrun.wiki/ru/heroes/grace/#spec-2701",
+  "enDesc": "After Stall (10), Salvation targets all Heroes. Backup Only: After Stall (20 and Stall 40), apply 200 (+200 per rank) Shields to all Heroes and heal them for half that amount."
  },
  "spec:2702": {
   "name": "The Benevolent",
   "ru": "Благодетельница",
-  "desc": "— Применение способности после выжидания (15) навсегда дает цели основные характеристики за каждый присвоенный ей класс. Эта способность срабатывает 1 (+1 per rank) раз(а) за бой.",
-  "wiki": "https://guildrun.wiki/ru/heroes/grace/#spec-2702"
+  "desc": "Применение способности после выжидания (15) навсегда дает цели основные характеристики за каждый присвоенный ей класс. Эта способность срабатывает 1 (+1 за ранг) раз(а) за бой.",
+  "wiki": "https://guildrun.wiki/ru/heroes/grace/#spec-2702",
+  "enDesc": "On cast after Stall (15), permanently give the target primary stats for each of their classes. This ability only triggers 1 (+1 per rank) times per combat."
  },
  "spec:2703": {
   "name": "The Radiant",
   "ru": "Светоч",
-  "desc": "— Каждый раз, когда мистик накладывает на героя щит, этот герой также получает 4 (+4 per rank) к силе атаки и магии. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/heroes/grace/#spec-2703"
+  "desc": "Каждый раз, когда мистик накладывает на героя щит, этот герой также получает 4 (+4 за ранг) к силе атаки и магии. Резерв.",
+  "wiki": "https://guildrun.wiki/ru/heroes/grace/#spec-2703",
+  "enDesc": "Whenever a Mystic Shields a Hero, give that Hero 4 (+4 per rank) Attack and Magic. Backup."
  },
  "upgrade:1": {
   "name": "Burning Attacks",
   "ru": "Огненные атаки",
-  "desc": "Автоатака накладывает 1 (+1 per 33 Скорость атаки) ожога (макс. 10).",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-1"
+  "desc": "Автоатака накладывает 1 (+1 за каждые 33 Скорость атаки) ожога (макс. 10).",
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-1",
+  "enDesc": "On auto attack, inflict 1 (+1 per 33 Attack Speed) Burn (Max: 10)."
  },
  "upgrade:2": {
   "name": "Burning Acceleration",
   "ru": "Огненное ускорение",
   "desc": "Когда дуэлянт атакует обожженного врага, он получает 2 к скорости атаки. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-2"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-2",
+  "enDesc": "Whenever a Duelist attacks an enemy with Burn, they gain 2 Attack Speed. Backup."
  },
  "upgrade:3": {
   "name": "Poisonous Attacks",
   "ru": "Ядовитые атаки",
-  "desc": "Автоатака накладывает 1 (+1 per 50 Скорость атаки) яда (макс. 6).",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-3"
+  "desc": "Автоатака накладывает 1 (+1 за каждые 50 Скорость атаки) яда (макс. 6).",
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-3",
+  "enDesc": "On auto attack, inflict 1 (+1 per 50 Attack Speed) Poison (Max: 6)."
  },
  "upgrade:4": {
   "name": "Poisonous Acceleration",
   "ru": "Ядовитое ускорение",
   "desc": "Когда дуэлянт атакует отравленного врага, он получает 2 к скорости атаки. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-4"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-4",
+  "enDesc": "Whenever a Duelist attacks an enemy with Poison, they gain 2 Attack Speed. Backup."
  },
  "upgrade:5": {
   "name": "Freezing Attacks",
   "ru": "Леденящие атаки",
-  "desc": "Автоатака накладывает 1 (+1 per 80 Скорость атаки) мороза (макс. 6).",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-5"
+  "desc": "Автоатака накладывает 1 (+1 за каждые 80 Скорость атаки) мороза (макс. 6).",
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-5",
+  "enDesc": "On auto attack, inflict 1 (+1 per 80 Attack Speed) Frost (Max: 6)."
  },
  "upgrade:6": {
   "name": "Freezing Acceleration",
   "ru": "Морозное ускорение",
   "desc": "Когда дуэлянт атакует замороженного врага, он получает 2 к скорости атаки. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-6"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-6",
+  "enDesc": "Whenever a Duelist attacks an enemy with Frost, they gain 2 Attack Speed. Backup."
  },
  "upgrade:7": {
   "name": "Debuff Velocity",
   "ru": "Сила за счет слабости",
   "desc": "Автоатака дает 1 к шансу критического удара и 1 к силе атаки за каждое ослабление на цели.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-7"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-7",
+  "enDesc": "On auto attack, gain 1 Crit and 1 Attack per Debuff on the target."
  },
  "upgrade:8": {
   "name": "Rush Dynamo",
   "ru": "Маховик натиска",
   "desc": "Дуэлянты получают 1 к скорости атаки за каждое срабатывание натиска в этом забеге. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-8"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-8",
+  "enDesc": "Duelists gain 1 Attack Speed per Rush trigger this game. Backup."
  },
  "upgrade:9": {
   "name": "Critical Timing",
   "ru": "Критический момент",
   "desc": "Во время натиска (10) дает +50% к шансу критического удара. После выжидания (20) дает +50% к шансу критического удара.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-9"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-9",
+  "enDesc": "For Rush (10), gain +50% Crit. After Stall (20), gain +50% Crit."
  },
  "upgrade:10": {
   "name": "Critical Invigoration",
   "ru": "Критическая бодрость",
   "desc": "Критический удар восстанавливает 50% Шанс крит. удара здоровья и дает 3 маны.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-10"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-10",
+  "enDesc": "On Crit, heal 50% Crit health and gain 3 Mana."
  },
  "upgrade:11": {
   "name": "Rolling Speed",
   "ru": "Обновленная скорость",
   "desc": "Дуэлянты получают 2 к скорости атаки за каждое обновление ассортимента в этом забеге. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-11"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-11",
+  "enDesc": "Duelists gain 2 Attack Speed per reroll this game. Backup."
  },
  "upgrade:12": {
   "name": "Golden Eye",
   "ru": "Золотой глаз",
   "desc": "Каждая 9-я автоатака приносит 1 кристалл.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-12"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-12",
+  "enDesc": "Every 9 auto attacks, gain 1 Shard."
  },
  "upgrade:13": {
   "name": "Ranger · ID 13",
   "ru": "Дальнобойность",
   "desc": "Дает +1 к радиусу атаки и 40 к скорости атаки.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-13"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-13",
+  "enDesc": "Gain 1 Range and 40 Attack Speed."
  },
  "upgrade:14": {
   "name": "Scaling Speed",
   "ru": "Разгон скорости",
   "desc": "В начале боя, если на соседней клетке находится только один герой, они оба навсегда получают 25 к скорости атаки.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-14"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-14",
+  "enDesc": "At start of combat, if this Hero is adjacent to exactly one other Hero they both permanently gain 25 Attack Speed."
  },
  "upgrade:15": {
   "name": "Stall Dynamo",
   "ru": "Маховик выжидания",
   "desc": "Дуэлянты получают 1 к скорости атаки за каждое срабатывание выжидания в этом забеге. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-15"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-15",
+  "enDesc": "Duelists gain 1 Attack Speed per Stall trigger this game. Backup."
  },
  "upgrade:47": {
   "name": "Critical Attack Growth",
   "ru": "Критическая мощь",
   "desc": "Критический удар навсегда дает 2 к силе атаки.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-47"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-47",
+  "enDesc": "On Crit, permanently gain 2 Attack."
  },
  "upgrade:48": {
   "name": "Critical Aggression",
   "ru": "Критическая агрессия",
   "desc": "Дает +100% к шансу критического удара во время натиска (10).",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-48"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-48",
+  "enDesc": "For Rush (10), gain +100% Crit."
  },
  "upgrade:49": {
   "name": "Rush Overdrive",
   "ru": "Предельный натиск",
   "desc": "Способности, сопряженные с натиском, длятся на 3 сек. дольше. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-49"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-49",
+  "enDesc": "Rush abilities last 3 seconds longer. Backup."
  },
  "upgrade:50": {
   "name": "Brutal Force",
   "ru": "Грубая сила",
   "desc": "+100 к атаке и +20 к вампиризму.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-50"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-50",
+  "enDesc": "Gain 100 Attack and 20 Omnivamp."
  },
  "upgrade:51": {
   "name": "Victorious Presence",
   "ru": "Дух победителя",
   "desc": "Каждая победа в бою дает воинам постоянный бонус к силе атаки: +25. Резерв",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-51"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-51",
+  "enDesc": "On combat victory, Warriors permanently gain 25 Attack. Backup."
  },
  "upgrade:52": {
   "name": "Fight and Win",
   "ru": "Бой до победы",
   "desc": "Нанесение урона во время натиска (8) дает постоянный щит прочностью 50% от нанесенного урона.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-52"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-52",
+  "enDesc": "On damage dealt for Rush (8), gain lasting Shields equal to 50% of the damage dealt."
  },
  "upgrade:53": {
   "name": "Critical Attacks",
   "ru": "Критические атаки",
   "desc": "Автоатаки этого героя получают 150 к шансу критического удара.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-53"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-53",
+  "enDesc": "This Hero's auto attacks gain 150 Crit."
  },
  "upgrade:54": {
   "name": "Hit Hard, Hit Fast",
   "ru": "Бей быстро, бей сильно",
   "desc": "Дает +100% к силе атаки во время натиска (8).",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-54"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-54",
+  "enDesc": "For Rush (8), gain +100% Attack."
  },
  "upgrade:55": {
   "name": "Ranger · ID 55",
   "ru": "Дальнобойность",
   "desc": "Дает +1 к радиусу атаки и 50 к силе атаки.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-55"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-55",
+  "enDesc": "Gain 1 Range and 50 Attack."
  },
  "upgrade:56": {
   "name": "Rush Strength",
   "ru": "Сила натиска",
   "desc": "Воины получают 2 к силе атаки за каждое срабатывание натиска в этом забеге. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-56"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-56",
+  "enDesc": "Warriors gain 2 Attack per Rush trigger this game. Backup."
  },
  "upgrade:57": {
   "name": "Shielding Presence",
   "ru": "Дух защитника",
-  "desc": "В начале боя воины получают 1000 (+500 per rank) постоянного щита. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-57"
+  "desc": "В начале боя воины получают 1000 (+500 за ранг) постоянного щита. Резерв.",
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-57",
+  "enDesc": "At start of combat, Warriors gain 1000 (+500 per rank) lasting Shields. Backup."
  },
  "upgrade:58": {
   "name": "Unfiltered Rage",
   "ru": "Нефильтрованная ярость",
   "desc": "+2 к вампиризму и +2 к шансу критического удара за каждые 1% недостающего здоровья героя.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-58"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-58",
+  "enDesc": "Gain 2 Omnivamp and 2 Crit per 1% of this Hero's missing health."
  },
  "upgrade:59": {
   "name": "Shield Power",
   "ru": "Сила щита",
   "desc": "Герой получает 1 к силе атаки за имеющиеся 8 щита (макс. бонус: 1000).",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-59"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-59",
+  "enDesc": "This Hero gains 1 Attack per 8 Shields it has (Max Bonus: 1000)."
  },
  "upgrade:60": {
   "name": "Scaling Attack",
   "ru": "Разгон атаки",
   "desc": "В начале боя, если на соседней клетке находится только один герой, они оба навсегда получают 33 к силе атаки.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-60"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-60",
+  "enDesc": "At start of combat, if this Hero is adjacent to exactly one other Hero they both permanently gain 33 Attack."
  },
  "upgrade:91": {
   "name": "Second Wind",
   "ru": "Второе дыхание",
   "desc": "После выжидания (30) восстанавливает 100% макс. ОЗ, получает 100 маны и +25% защиты.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-91"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-91",
+  "enDesc": "After Stall (30), heal 100% Max HP, gain 100 Mana, and gain +25% Defense."
  },
  "upgrade:92": {
   "name": "Stall Certainty · ID 92",
   "ru": "Расчетливое выжидание",
   "desc": "Способности, сопряженные с выжиданием, срабатывают на 6 сек. быстрее. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-92"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-92",
+  "enDesc": "Stall abilities trigger 6 seconds faster. Backup."
  },
  "upgrade:93": {
   "name": "Stalled Defense",
   "ru": "Отложенная защита",
   "desc": "Срабатывание выжидания дает 45 к защите.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-93"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-93",
+  "enDesc": "On Stall trigger, gain 45 Defense."
  },
  "upgrade:94": {
   "name": "Resolute",
   "ru": "Твердость",
   "desc": "Когда герой подвергается автоатаке, он получает 2 к защите.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-94"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-94",
+  "enDesc": "When auto attacked, gain 2 Defense."
  },
  "upgrade:95": {
   "name": "Distraction",
   "ru": "Диверсия",
   "desc": "После выжидания (10, 20,30, 40 и 50): Провоцирует всех врагов.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-95"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-95",
+  "enDesc": "After Stall (10, 20, 30, 40, and 50): Taunt all enemies."
  },
  "upgrade:96": {
   "name": "Freezing Presence",
   "ru": "Морозный дух",
   "desc": "Танки получают +33% к защите от урона врагов с морозом. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-96"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-96",
+  "enDesc": "Tanks gain +33% Defense against damage from enemies with Frost. Backup."
  },
  "upgrade:97": {
   "name": "Spiked",
   "ru": "Шипы",
   "desc": "Когда герой подвергается автоатаке, он наносит 50% Защита урона соседним врагам.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-97"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-97",
+  "enDesc": "When auto attacked, deal 50% Defense damage to adjacent enemies."
  },
  "upgrade:98": {
   "name": "The Best Offense...",
   "ru": "Лучшее нападение — это...",
   "desc": "Танки получают 1 к силе атаки и 1к магии за каждые 2 защиты. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-98"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-98",
+  "enDesc": "Tanks gain 1 Attack and 1 Magic per 2 Defense they have. Backup."
  },
  "upgrade:99": {
   "name": "Freezing Aura",
   "ru": "Морозная аура",
-  "desc": "Когда герой подвергается автоатаке, он накладывает 1 (+1 per 100 Защита) мороза на атакующего (макс.: 6).",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-99"
+  "desc": "Когда герой подвергается автоатаке, он накладывает 1 (+1 за каждые 100 Защита) мороза на атакующего (макс.: 6).",
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-99",
+  "enDesc": "When auto attacked, inflict 1 (+1 per 100 Defense) Frost on the attacker (Max: 6)."
  },
  "upgrade:100": {
   "name": "Freezing Restoration",
   "ru": "Целительный мороз",
   "desc": "Когда враг с морозом выполняет автоатаку по герою, герой получает 2 к ОЗ/сек.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-100"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-100",
+  "enDesc": "When auto attacked by an enemy with Frost, gain 2 HP/S."
  },
  "upgrade:101": {
   "name": "Poisonous Aura",
   "ru": "Ядовитая аура",
-  "desc": "Когда герой подвергается автоатаке, он накладывает 1 (+1 per 100 Защита) яда на атакующего (макс.: 6).",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-101"
+  "desc": "Когда герой подвергается автоатаке, он накладывает 1 (+1 за каждые 100 Защита) яда на атакующего (макс.: 6).",
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-101",
+  "enDesc": "When auto attacked, inflict 1 (+1 per 100 Defense) Poison on the attacker (Max: 6)."
  },
  "upgrade:102": {
   "name": "Poisonous Restoration",
   "ru": "Целительный яд",
   "desc": "Когда враг с ядом выполняет автоатаку по герою, герой получает 2 к ОЗ/сек.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-102"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-102",
+  "enDesc": "When auto attacked by an enemy with Poison, gain 2 HP/S."
  },
  "upgrade:103": {
   "name": "Poisonous Presence",
   "ru": "Ядовитый дух",
   "desc": "Танки получают +33% к защите от урона врагов с ядом. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-103"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-103",
+  "enDesc": "Tanks gain +33% Defense against damage from enemies with Poison. Backup."
  },
  "upgrade:104": {
   "name": "Protector",
   "ru": "Защитник",
   "desc": "Герой получает +20% к защите за каждого врага, выбравшего его целью.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-104"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-104",
+  "enDesc": "This Hero gains +20% Defense for each enemy targeting it."
  },
  "upgrade:105": {
   "name": "Rear Support",
   "ru": "Надежный тыл",
   "desc": "В начале боя, если герой находится в заднем ряду, все герои получают +75% к защите.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-105"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-105",
+  "enDesc": "At start of combat, if this Hero is in the back row all Heroes gain +75% Defense."
  },
  "upgrade:136": {
   "name": "Rolling Conduit",
   "ru": "Обновленная мана",
   "desc": "Мистики получают 1 к восполнению маны за каждое обновление ассортимента в этой игре. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-136"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-136",
+  "enDesc": "Mystics gain 1 Mana Regen for each reroll this game. Backup."
  },
  "upgrade:137": {
   "name": "Shard Weaver",
   "ru": "Ткач кристаллов",
   "desc": "Каждое второе применение способности дает кристаллы (3).",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-137"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-137",
+  "enDesc": "Every other cast, gain 3 Shards."
  },
  "upgrade:138": {
   "name": "Sideline Support",
   "ru": "Резервная поддержка",
-  "desc": "Только в резерве: в начале боя вы получаете 5 шт. кристаллов, а герои — 500 (+500 per rank) щита.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-138"
+  "desc": "Только в резерве: в начале боя вы получаете 5 шт. кристаллов, а герои — 500 (+500 за ранг) щита.",
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-138",
+  "enDesc": "Backup Only: At start of combat, gain 5 Shards and give Heroes 500 (+500 per rank) Shields."
  },
  "upgrade:139": {
   "name": "Stall Battery",
   "ru": "Отложенная подзарядка",
   "desc": "Срабатывание выжидания дает вам 1 кристалл, а героям — 3 к восполнению маны. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-139"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-139",
+  "enDesc": "On Stall trigger, gain 1 Shard and give Heroes 3 Mana Regen. Backup."
  },
  "upgrade:140": {
   "name": "Stall Enlightenment",
   "ru": "Отложенное просветление",
   "desc": "После выжидания(30) получает постоянный бонус: 5 к восполнению маны.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-140"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-140",
+  "enDesc": "After Stall (30), permanently gain 5 Mana Regen."
  },
  "upgrade:142": {
   "name": "Shield Magnification",
   "ru": "Прочный щит",
   "desc": "Герой накладывает на 50% больше щита.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-142"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-142",
+  "enDesc": "When this Hero applies Shields, apply 50% more Shields."
  },
  "upgrade:143": {
   "name": "Empowered Magic",
   "ru": "Сильная магия",
   "desc": "Применение способности дает другим героям 100% Восполнение маны к силе атаки и 100% Восполнение маны к магии.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-143"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-143",
+  "enDesc": "On cast, give other Heroes 100% Mana Regen Attack and 100% Mana Regen Magic."
  },
  "upgrade:144": {
   "name": "Shield Formation",
   "ru": "Защитный строй",
   "desc": "В начале боя дает герою и соседним героям 400 (+250% Магия, +1000% Восполнение маны) щита.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-144"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-144",
+  "enDesc": "At start of combat, give this Hero and adjacent Heroes 400 (+250% Magic, +1000% Mana Regen) Shields."
  },
  "upgrade:145": {
   "name": "Sideline Empowerment",
   "ru": "Резервное усиление",
-  "desc": "Только в резерве: в начале боя дает героям 4 (+4 per rank) к восполнению маны, 50 (+25 per rank) к силе атаки и 50 (+25 per rank) к магии.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-145"
+  "desc": "Только в резерве: в начале боя дает героям 4 (+4 за ранг) к восполнению маны, 50 (+25 за ранг) к силе атаки и 50 (+25 за ранг) к магии.",
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-145",
+  "enDesc": "Backup Only: At start of combat, give Heroes 4 (+4 per rank) Mana Regen, 50 (+25 per rank) Attack, and 50 (+25 per rank) Magic."
  },
  "upgrade:146": {
   "name": "Protective Magic",
   "ru": "Защитная магия",
   "desc": "Применение способности дает герою с наименьшим процентом здоровья 100 (+500% Восполнение маны) щита.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-146"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-146",
+  "enDesc": "On cast, give the lowest percent health Hero 100 (+500% Mana Regen) Shields."
  },
  "upgrade:147": {
   "name": "Arcane Growth",
   "ru": "Прирост чар",
   "desc": "Применение способности дает постоянный бонус: 4 к магии.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-147"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-147",
+  "enDesc": "On cast, permanently gain 4 Magic."
  },
  "upgrade:148": {
   "name": "Debuff Amplification",
   "ru": "Усиленные ослабления",
   "desc": "Применение способности увеличивает заряды каждого ослабления у врагов в радиусе атаки на 50% Восполнение маны.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-148"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-148",
+  "enDesc": "On cast, increase the amount of each Debuff on enemies in range by 50% Mana Regen."
  },
  "upgrade:149": {
   "name": "Debuff Channeling",
   "ru": "Бодрящие ослабления",
   "desc": "Применение способности дает 1 к восполнению маны за каждый тип ослабления на всех врагах.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-149"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-149",
+  "enDesc": "On cast, gain 1 Mana Regen for each type of Debuff on all enemies."
  },
  "upgrade:150": {
   "name": "Debuff Protection",
   "ru": "Защитные ослабления",
   "desc": "Применение способности дает герою с наименьшим процентом здоровья 1 щита за каждое 2е ослабление на врагах.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-150"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-150",
+  "enDesc": "On cast, give the lowest percent health Hero 1 Shield per 2 Debuffs on all enemies."
  },
  "upgrade:181": {
   "name": "Bulk Formation",
   "ru": "Массивный строй",
   "desc": "В начале боя дает герою и соседним героям 25% макс. ОЗ.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-181"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-181",
+  "enDesc": "At start of combat, give this Hero and adjacent Heroes 25% Max HP."
  },
  "upgrade:182": {
   "name": "Vindictive Shields",
   "ru": "Мстительный щит",
   "desc": "Когда здоровье героя впервые за бой опускается ниже 50% макс. ОЗ, он получает 50% Макс. ОЗ щита и наносит 50% Макс. ОЗ урона соседним врагам.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-182"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-182",
+  "enDesc": "The first time each combat this Hero goes below 50% Max HP, they gain 50% Max Health Shields and deal 50% Max Health damage to adjacent enemies."
  },
  "upgrade:183": {
   "name": "Calming Presence",
   "ru": "Дух покоя",
-  "desc": "Авангард получает 13 (+10 per rank) ОЗ/сек. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-183"
+  "desc": "Авангард получает 13 (+10 за ранг) ОЗ/сек. Резерв.",
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-183",
+  "enDesc": "Vanguards gain 13 (+10 per rank) HP/S. Backup."
  },
  "upgrade:185": {
   "name": "Intimidating Aura",
   "ru": "Устрашающая аура",
   "desc": "Каждую секунду наносит 3% Макс. ОЗ урона соседним врагам.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-185"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-185",
+  "enDesc": "Each second, deal 3% Max Health damage to adjacent enemies."
  },
  "upgrade:186": {
   "name": "Rushed Offense",
   "ru": "Агрессивный натиск",
   "desc": "Срабатывание натиска дает герою 100 макс. ОЗ, 12 к силе атаки и 10 к скорости атаки.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-186"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-186",
+  "enDesc": "On Rush trigger, gain 100 Max HP, 12 Attack, and 10 Attack Speed."
  },
  "upgrade:187": {
   "name": "Rushed Size",
   "ru": "Массивный натиск",
   "desc": "Дает +100% макс. ОЗ во время натиска (12).",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-187"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-187",
+  "enDesc": "For Rush (12), gain +100% Max HP."
  },
  "upgrade:189": {
   "name": "Burning Aura",
   "ru": "Огненная аура",
-  "desc": "Совершая автоатаку или подвергаясь ей, герой накладывает 1 (+1 per 800 Макс. ОЗ) ожога на врага (макс.: 7).",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-189"
+  "desc": "Совершая автоатаку или подвергаясь ей, герой накладывает 1 (+1 за каждые 800 Макс. ОЗ) ожога на врага (макс.: 7).",
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-189",
+  "enDesc": "On auto attack or when auto attacked, inflict 1 (+1 per 800 Max Health) Burn on the enemy (Max: 7)."
  },
  "upgrade:190": {
   "name": "Aggressive Presence",
   "ru": "Дух агрессии",
-  "desc": "Авангард получает 50 (+50 per rank) к силе атаки. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-190"
+  "desc": "Авангард получает 50 (+50 за ранг) к силе атаки. Резерв.",
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-190",
+  "enDesc": "Vanguards gain 50 (+50 per rank) Attack. Backup."
  },
  "upgrade:191": {
   "name": "Burning Eye",
   "ru": "Огненный глаз",
-  "desc": "В начале боя накладывает 30 (+1 per 50 Макс. ОЗ) ожога на всех врагов.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-191"
+  "desc": "В начале боя накладывает 30 (+1 за каждые 50 Макс. ОЗ) ожога на всех врагов.",
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-191",
+  "enDesc": "At start of combat, inflict 30 (+1 per 50 Max Health) Burn on all enemies."
  },
  "upgrade:192": {
   "name": "Burning Restoration",
   "ru": "Целительный огонь",
   "desc": "Совершая автоатаку или подвергаясь ей, получает 1 ОЗ/сек., если у врага есть ожог.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-192"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-192",
+  "enDesc": "On auto attack or when auto attacked, if the enemy has Burn gain 1 HP/S."
  },
  "upgrade:193": {
   "name": "Violent Presence",
   "ru": "Дух жестокости",
   "desc": "Совершая автоатаку или подвергаясь ей, авангард получает 25 щита. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-193"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-193",
+  "enDesc": "Whenever a Vanguard auto attacks or is auto attacked, they gain 25 Shields. Backup."
  },
  "upgrade:194": {
   "name": "Brutal Vitality",
   "ru": "Беспощадная живучесть",
   "desc": "+1000 к макс. ОЗ и +20 к вампиризму.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-194"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-194",
+  "enDesc": "Gain 1000 Max HP and 20 Omnivamp."
  },
  "upgrade:195": {
   "name": "Shield Line",
   "ru": "Линия щитов",
   "desc": "В начале боя накладывает щит на всех героев в передних 2 рядах 66% Макс. ОЗ.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-195"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-195",
+  "enDesc": "At start of combat, give all Heroes in the front 2 rows 66% Max Health Shields."
  },
  "upgrade:226": {
   "name": "Poisonous Burst",
   "ru": "Ядовитый выброс",
   "desc": "Критический удар накладывает на цель 1 (+10% Шанс крит. удара) яда.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-226"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-226",
+  "enDesc": "On Crit, inflict 1 (+10% Crit) Poison on the target."
  },
  "upgrade:227": {
   "name": "Poisonous Edge",
   "ru": "Ядовитое лезвие",
   "desc": "+80% к шансу критического удара против отравленных врагов.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-227"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-227",
+  "enDesc": "Gain +80% Crit against enemies with Poison."
  },
  "upgrade:229": {
   "name": "Poisonous Eye",
   "ru": "Ядовитый глаз",
   "desc": "В начале боя накладывает 30 (+50% Шанс крит. удара) яда на всех врагов.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-229"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-229",
+  "enDesc": "At start of combat, inflict 30 (+50% Crit) Poison on all enemies."
  },
  "upgrade:230": {
   "name": "Critical Defenses",
   "ru": "Критический заслон",
   "desc": "В начале боя герой получает 250% Шанс крит. удара к защите, если находится в переднем ряду.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-230"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-230",
+  "enDesc": "At start of combat, if this Hero is in the front row they gain 250% Crit Defense."
  },
  "upgrade:232": {
   "name": "Enforced Presence",
   "ru": "Дух превосходства",
   "desc": "Срабатывание натиска дает ассасинам 15 к шансу критического удара, 15 к силе атаки и 15 к магии. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-232"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-232",
+  "enDesc": "On Rush trigger, Assassins gain 15 Crit, 15 Attack, and 15 Magic. Backup."
  },
  "upgrade:233": {
   "name": "Critical Offense Growth",
   "ru": "Критический напор",
   "desc": "Критический удар дает 1 к силе атаки и 1 к магии.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-233"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-233",
+  "enDesc": "On Crit, permanently gain 1 Attack and 1 Magic."
  },
  "upgrade:234": {
   "name": "Aim True, Aim Quick",
   "ru": "Верный глаз, твердая рука",
   "desc": "Дает +100% к шансу критического удара во время натиска (10).",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-234"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-234",
+  "enDesc": "For Rush (10), gain +100% Crit."
  },
  "upgrade:235": {
   "name": "Shard Collector",
   "ru": "Добытчик",
   "desc": "Каждый второй критический удар генерирует 1 кристалл.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-235"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-235",
+  "enDesc": "Every other Crit, gain 1 Shard."
  },
  "upgrade:236": {
   "name": "Shard Plunderer",
   "ru": "Грабитель",
   "desc": "За каждое убийство дает 8 шт. кристаллов.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-236"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-236",
+  "enDesc": "On kill, gain 8 Shards."
  },
  "upgrade:237": {
   "name": "Banked Presence",
   "ru": "Дух богатства",
   "desc": "Во время натиска(10) ассасины получают 1 к шансу критического удара за каждый кристалл на счету. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-237"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-237",
+  "enDesc": "For Rush (10), Assassins gain 1 Crit per Shard in bank. Backup."
  },
  "upgrade:238": {
   "name": "Lurker",
   "ru": "Крадущийся в тени",
   "desc": "В начале боя получает скрытность на 5 сек. Совершив убийство получает скрытность на 5 сек.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-238"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-238",
+  "enDesc": "At start of combat, gain Stealth for 5 seconds. On kill, gain Stealth for 5 seconds."
  },
  "upgrade:239": {
   "name": "From the Shadows",
   "ru": "Скрытая угроза",
   "desc": "В начале боя, если герой находится в заднем ряду, он получает +100% к шансу критического удара и скрытность на 5 сек.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-239"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-239",
+  "enDesc": "At start of combat, if this Hero is in the back row they gain +100% Crit and Stealth for 5 seconds."
  },
  "upgrade:240": {
   "name": "Brutal Precision",
   "ru": "Беспощадная точность",
   "desc": "+60 к шансу критического удара и +20 к вампиризму.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-240"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-240",
+  "enDesc": "Gain 60 Crit and 20 Omnivamp."
  },
  "upgrade:271": {
   "name": "Mage Armor",
   "ru": "Броня мага",
   "desc": "В начале боя герой получает 100% Магия к защите, если находится в переднем ряду.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-271"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-271",
+  "enDesc": "At start of combat, if this Hero is in the front row they gain 100% Magic Defense."
  },
  "upgrade:272": {
   "name": "Hermit",
   "ru": "Отшельник",
   "desc": "В начале боя, если герой один в 2-х задних рядах, он получает +33% к магии и +50% к шансу критического удара.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-272"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-272",
+  "enDesc": "At start of combat, if this Hero is alone in the back 2 rows they gain +33% Magic and +50% Crit."
  },
  "upgrade:273": {
   "name": "Stall Certainty · ID 273",
   "ru": "Расчетливое выжидание",
   "desc": "Способности, сопряженные с выжиданием, срабатывают на 6 сек. быстрее. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-273"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-273",
+  "enDesc": "Stall abilities trigger 6 seconds faster. Backup."
  },
  "upgrade:274": {
   "name": "Enchanted Attacks",
   "ru": "Зачарованные атаки",
   "desc": "Автоатака наносит 100% Магия дополнительного урона.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-274"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-274",
+  "enDesc": "On auto attack, deal 100% Magic bonus damage."
  },
  "upgrade:275": {
   "name": "Arcane Destruction",
   "ru": "Разрушительные чары",
   "desc": "Применение способности дает 100 к шансу критического удара.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-275"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-275",
+  "enDesc": "On cast, gain 100 Crit."
  },
  "upgrade:276": {
   "name": "Burning Casts",
   "ru": "Огненные приемы",
   "desc": "Применение способности накладывает 50% Магия ожога на врагов в радиусе атаки.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-276"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-276",
+  "enDesc": "On cast, inflict 50% Magic Burn on enemies in range."
  },
  "upgrade:277": {
   "name": "Burning Absorption",
   "ru": "Подпитка огнем",
   "desc": "Применение способности дает 1 к магии за каждый 3-й заряд ожога на врагах в радиусе атаки.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-277"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-277",
+  "enDesc": "On cast, gain 1 Magic per 3 Burn on enemies in range."
  },
  "upgrade:278": {
   "name": "Stalled Heat",
   "ru": "Отложенный жар",
   "desc": "После выжидания (20) все враги получают 100% Магия ожога.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-278"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-278",
+  "enDesc": "After Stall (20), inflict 100% Magic Burn on all enemies."
  },
  "upgrade:279": {
   "name": "Magical Growth",
   "ru": "Магический прирост",
   "desc": "В начале боя маги получают постоянный бонус: 20 к магии. Резерв.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-279"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-279",
+  "enDesc": "At start of combat, Mages permanently gain 20 Magic. Backup."
  },
  "upgrade:280": {
   "name": "Freezing Casts",
   "ru": "Морозные приемы",
   "desc": "Применение способности накладывает 25% Магия мороза на врагов в радиусе атаки.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-280"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-280",
+  "enDesc": "On cast, inflict 25% Magic Frost on enemies in range."
  },
  "upgrade:281": {
   "name": "Freezing Absorption",
   "ru": "Подпитка морозом",
   "desc": "Применение способности дает 1 к магии за каждый 5-й заряд мороза на врагах в радиусе атаки.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-281"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-281",
+  "enDesc": "On cast, gain 1 Magic per 5 Frost on enemies in range."
  },
  "upgrade:282": {
   "name": "Stalled Cold",
   "ru": "Отложенный холод",
   "desc": "После выжидания (20) все враги получают 35% Магия мороза.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-282"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-282",
+  "enDesc": "After Stall (20), inflict 35% Magic Frost on all enemies."
  },
  "upgrade:283": {
   "name": "Stalled Growth",
   "ru": "Отложенный прирост",
   "desc": "После выжидания(25) получает постоянный бонус: 40 к магии.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-283"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-283",
+  "enDesc": "After Stall (25), permanently gain 40 Magic."
  },
  "upgrade:284": {
   "name": "Instacast",
   "ru": "Мгновенное чтение",
   "desc": "После выжидания (15, 30 и 45) получает 100 к мане.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-284"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-284",
+  "enDesc": "After Stall (15, 30, and 45), gain 100 Mana."
  },
  "upgrade:285": {
   "name": "Fast Cast",
   "ru": "Скорочтение",
   "desc": "+8 восполнения маны и +40 стартовой маны.",
-  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-285"
+  "wiki": "https://guildrun.wiki/ru/systems/rank-modifiers/#rm-285",
+  "enDesc": "Gain 8 Mana Regen and 40 Starting Mana."
  },
  "class:1": {
   "name": "Warrior",
   "ru": "Воин",
   "desc": "Воины используют силу атаки, чтобы наносить урон автоатаками и активными способностями. Механика воинов: критический удар, натиск, щит.",
-  "wiki": "https://guild-run.wiki/ru/classes/warrior/"
+  "wiki": "https://guild-run.wiki/ru/classes/warrior/",
+  "enDesc": "Warriors use Attack to deal damage with auto attacks and active abilities. Warrior Mechanics: Crit, Rush, Shields."
  },
  "class:2": {
   "name": "Tank",
   "ru": "Танк",
   "desc": "Танки используют защиту, чтобы оборонять союзников и мешать врагам. Механика танков: выжидание, яд, мороз.",
-  "wiki": "https://guild-run.wiki/ru/classes/tank/"
+  "wiki": "https://guild-run.wiki/ru/classes/tank/",
+  "enDesc": "Tanks use Defense to protect their allies and disrupt enemies. Tank Mechanics: Stall, Poison, Frost."
  },
  "class:3": {
   "name": "Vanguard",
   "ru": "Авангард",
   "desc": "Авангард использует макс. ОЗ, чтобы выдерживать и раздавать урон. Механика авангарда: натиск, щит, ожог.",
-  "wiki": "https://guild-run.wiki/ru/classes/vanguard/"
+  "wiki": "https://guild-run.wiki/ru/classes/vanguard/",
+  "enDesc": "Vanguards use Max HP to absorb and dish out damage. Vanguard Mechanics: Rush, Shields, Burn."
  },
  "class:4": {
   "name": "Assassin",
   "ru": "Ассасин",
   "desc": "Ассасины используют критические удары, чтобы наносить взрывной урон автоатаками и активными способностями. Механика ассасинов: шанс критического удара, кристаллы, яд, натиск, скрытность.",
-  "wiki": "https://guild-run.wiki/ru/classes/assassin/"
+  "wiki": "https://guild-run.wiki/ru/classes/assassin/",
+  "enDesc": "Assassins use Crit to deal bursts of damage with their auto attacks and active abilities. Assassin Mechanics: Crit, Shards, Poison, Rush, Stealth."
  },
  "class:5": {
   "name": "Duelist",
   "ru": "Дуэлянт",
   "desc": "Дуэлянты используют скорость атаки, чтобы быстро выполнять автоатаки. Механика дуэлянтов: выжидание, натиск, ослабления, шанс критического удара, кристаллы.",
-  "wiki": "https://guild-run.wiki/ru/classes/duelist/"
+  "wiki": "https://guild-run.wiki/ru/classes/duelist/",
+  "enDesc": "Duelists use Attack Speed to rapidly auto attack. Duelist Mechanics: Stall, Rush, Debuffs, Crit, Shards."
  },
  "class:6": {
   "name": "Mystic",
   "ru": "Мистик",
   "desc": "Мистики используют восполнение маны, чтобы чаще применять активную способность, помогая союзникам и мешая врагам. Механика мистиков: щит, кристаллы, ослабления, выжидание.",
-  "wiki": "https://guild-run.wiki/ru/classes/mystic/"
+  "wiki": "https://guild-run.wiki/ru/classes/mystic/",
+  "enDesc": "Mystics use Mana Regen to repeatedly cast their active ability, aiding allies and disrupting enemies. Mystic Mechanics: Shields, Shards, Debuffs, Stall."
  },
  "class:7": {
   "name": "Mage",
   "ru": "Маг",
   "desc": "Маги используют магию, чтобы наносить урон и мешать врагам активными способностями. Механика магов: выжидание, ожог, мороз.",
-  "wiki": "https://guild-run.wiki/ru/classes/mage/"
+  "wiki": "https://guild-run.wiki/ru/classes/mage/",
+  "enDesc": "Mages use Magic to deal damage and disrupt enemies with their active abilities. Mage Mechanics: Stall, Burn, Frost."
  },
  "event:Attack Boost": {
   "name": "Attack Boost",
   "ru": "Увеличение силы атаки",
-  "desc": "Permanently increase a Hero's Attack by 100.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2007/"
+  "desc": "Навсегда повысить силу атаки героя на 100.",
+  "wiki": "https://guildrun.wiki/ru/world/events/2007/",
+  "enDesc": "Permanently increase a Hero's Attack by 100."
  },
  "event:Attack Speed Boost": {
   "name": "Attack Speed Boost",
   "ru": "Увеличение скорости атаки",
-  "desc": "Permanently increase a Hero's Attack Speed by 80.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2010/"
+  "desc": "Навсегда повысить скорость атаки героя на 80.",
+  "wiki": "https://guildrun.wiki/ru/world/events/2010/",
+  "enDesc": "Permanently increase a Hero's Attack Speed by 80."
  },
  "event:Choose a Rare Relic": {
   "name": "Choose a Rare Relic",
   "ru": "Выбор редкой реликвии",
   "desc": "Выберите одну из трех редких реликвий.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2002/"
+  "wiki": "https://guildrun.wiki/ru/world/events/2002/",
+  "enDesc": "Choose from 1 of 3 rare relics."
  },
  "event:Choose an Epic Item": {
   "name": "Choose an Epic Item",
   "ru": "Выбор эпического предмета",
   "desc": "Выберите один из трех эпических предметов.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2001/"
+  "wiki": "https://guildrun.wiki/ru/world/events/2001/",
+  "enDesc": "Choose from 1 of 3 epic items."
  },
  "event:Crit Boost": {
   "name": "Crit Boost",
   "ru": "Увеличение шанса крит. удара",
-  "desc": "Permanently increase a Hero's Crit by 60.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2011/"
+  "desc": "Навсегда повысить шанс критического удара героя на 60.",
+  "wiki": "https://guildrun.wiki/ru/world/events/2011/",
+  "enDesc": "Permanently increase a Hero's Crit by 60."
  },
  "event:Crystalline Prison": {
   "name": "Crystalline Prison",
   "ru": "Хрустальная тюрьма",
   "desc": "Переучите одного героя или выберите постепенное усиление героев.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1014/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1014/",
+  "enDesc": "Retrain a Hero, or strengthen Heroes over time."
  },
  "event:Boost Defense": {
   "name": "Boost Defense",
-  "ru": "Boost Defense",
-  "desc": "Permanently increase a Hero's Defense by 120.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2009/"
+  "ru": "Усиление защиты",
+  "desc": "Навсегда повысить защиту героя на 120.",
+  "wiki": "https://guildrun.wiki/ru/world/events/2009/",
+  "enDesc": "Permanently increase a Hero's Defense by 120."
  },
  "event:Blessing of Hermes": {
   "name": "Blessing of Hermes",
-  "ru": "Blessing of Hermes",
+  "ru": "Благословение Гермеса",
   "desc": "Получить предмет.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1023/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1023/",
+  "enDesc": "Gain an item."
  },
  "event:Common Magic Item": {
   "name": "Common Magic Item",
-  "ru": "Common Magic Item",
+  "ru": "Обычный предмет на магию",
   "desc": "Получите обычный предмет, повышающий магию.",
-  "wiki": "https://guildrun.wiki/ru/world/events/803/"
+  "wiki": "https://guildrun.wiki/ru/world/events/803/",
+  "enDesc": "Get a common item that increases Magic."
  },
  "event:Common Attack Speed Item": {
   "name": "Common Attack Speed Item",
-  "ru": "Common Attack Speed Item",
+  "ru": "Обычный предмет на скорость атаки",
   "desc": "Получите обычный предмет, повышающий скорость атаки.",
-  "wiki": "https://guildrun.wiki/ru/world/events/805/"
+  "wiki": "https://guildrun.wiki/ru/world/events/805/",
+  "enDesc": "Get a common item that increases Attack Speed."
  },
  "event:HP/S Boost": {
   "name": "HP/S Boost",
   "ru": "Увеличение ОЗ/сек.",
-  "desc": "Permanently increase a Hero's HP/S by 40.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2014/"
+  "desc": "Навсегда повысить восстановление ОЗ в секунду героя на 40.",
+  "wiki": "https://guildrun.wiki/ru/world/events/2014/",
+  "enDesc": "Permanently increase a Hero's HP/S by 40."
  },
  "event:Magic Boost": {
   "name": "Magic Boost",
   "ru": "Увеличение магии",
-  "desc": "Permanently increase a Hero's Magic by 100.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2008/"
+  "desc": "Навсегда повысить магию героя на 100.",
+  "wiki": "https://guildrun.wiki/ru/world/events/2008/",
+  "enDesc": "Permanently increase a Hero's Magic by 100."
  },
  "event:Mana Regen Boost": {
   "name": "Mana Regen Boost",
   "ru": "Увеличение восполнения маны",
-  "desc": "Permanently increase a Hero's Mana Regen by 16.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2006/"
+  "desc": "Навсегда повысить восстановление маны героя на 16.",
+  "wiki": "https://guildrun.wiki/ru/world/events/2006/",
+  "enDesc": "Permanently increase a Hero's Mana Regen by 16."
  },
  "event:Max HP Boost": {
   "name": "Max HP Boost",
   "ru": "Увеличение макс. ОЗ",
-  "desc": "Permanently increase a Hero's Max HP by 800.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2005/"
+  "desc": "Навсегда повысить максимум ОЗ героя на 800.",
+  "wiki": "https://guildrun.wiki/ru/world/events/2005/",
+  "enDesc": "Permanently increase a Hero's Max HP by 800."
  },
  "event:A Few Shards": {
   "name": "A Few Shards",
-  "ru": "A Few Shards",
-  "desc": "Gain 5 Shards",
-  "wiki": "https://guildrun.wiki/ru/world/events/809/"
+  "ru": "Немного осколков",
+  "desc": "Получить 5 осколков.",
+  "wiki": "https://guildrun.wiki/ru/world/events/809/",
+  "enDesc": "Gain 5 Shards"
  },
  "event:Omnivamp Boost": {
   "name": "Omnivamp Boost",
   "ru": "Увеличение вампиризма",
-  "desc": "Permanently increase a Hero's Omnivamp by 40.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2013/"
+  "desc": "Навсегда повысить вампиризм героя на 40.",
+  "wiki": "https://guildrun.wiki/ru/world/events/2013/",
+  "enDesc": "Permanently increase a Hero's Omnivamp by 40."
  },
  "event:Random Epic Relic": {
   "name": "Random Epic Relic",
   "ru": "Случайная эпическая реликвия",
   "desc": "Получите случайную эпическую реликвию.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2003/"
+  "wiki": "https://guildrun.wiki/ru/world/events/2003/",
+  "enDesc": "Get a random epic relic."
  },
  "event:Rank-Up Re-Roll": {
   "name": "Rank-Up Re-Roll",
-  "ru": "Rank-Up Re-Roll",
+  "ru": "Повторный выбор улучшения ранга",
   "desc": "Переучить одного из героев и изменить его улучшение.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2004/"
+  "wiki": "https://guildrun.wiki/ru/world/events/2004/",
+  "enDesc": "Retrain an upgrade on one of your Heroes."
  },
  "event:S-Rank Hero": {
   "name": "S-Rank Hero",
   "ru": "Герой ранга S",
   "desc": "Получите героя ранга S одного из самых используемых вами классов.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2012/"
+  "wiki": "https://guildrun.wiki/ru/world/events/2012/",
+  "enDesc": "Get an S-Rank Hero from one of your most-played classes."
  },
  "event:Guild Master's Gift": {
   "name": "Guild Master's Gift",
-  "ru": "Guild Master's Gift",
+  "ru": "Дар главы гильдии",
   "desc": "Подарок для новой гильдии.",
-  "wiki": "https://guildrun.wiki/ru/world/events/506/"
+  "wiki": "https://guildrun.wiki/ru/world/events/506/",
+  "enDesc": "A gift for your newly-formed guild."
  },
  "event:Strange Fruits": {
   "name": "Strange Fruits",
   "ru": "Странные плоды",
   "desc": "Получите усиление сейчас или позже, но за определенную цену.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1019/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1019/",
+  "enDesc": "Gain immediate or future power, for a price."
  },
  "event:Path of Growth": {
   "name": "Path of Growth",
-  "ru": "Path of Growth",
+  "ru": "Путь роста",
   "desc": "Получите особый предмет или реликвию, которые пригодятся в будущем.",
-  "wiki": "https://guildrun.wiki/ru/world/events/505/"
+  "wiki": "https://guildrun.wiki/ru/world/events/505/",
+  "enDesc": "Get a special item or relic which pays off in the future."
  },
  "event:Path of Agression": {
   "name": "Path of Agression",
-  "ru": "Path of Agression",
+  "ru": "Путь нападения",
   "desc": "Получите особый предмет или реликвию с атакующими свойствами.",
-  "wiki": "https://guildrun.wiki/ru/world/events/503/"
+  "wiki": "https://guildrun.wiki/ru/world/events/503/",
+  "enDesc": "Get a special item or relic with offensive properties."
  },
  "event:First Campfire": {
   "name": "First Campfire",
   "ru": "Первый привал",
   "desc": "Минута покоя.",
-  "wiki": "https://guildrun.wiki/ru/world/events/600/"
+  "wiki": "https://guildrun.wiki/ru/world/events/600/",
+  "enDesc": "A moment of peace."
  },
  "event:Second Campfire": {
   "name": "Second Campfire",
   "ru": "Второй привал",
   "desc": "Минута покоя.",
-  "wiki": "https://guildrun.wiki/ru/world/events/601/"
+  "wiki": "https://guildrun.wiki/ru/world/events/601/",
+  "enDesc": "A moment of peace."
  },
  "event:The Curse of the Kiss": {
   "name": "The Curse of the Kiss",
   "ru": "Проклятие поцелуя",
   "desc": "Получите реликвии или предметы за определенную цену.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1006/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1006/",
+  "enDesc": "Gain relics or items for a price."
  },
  "event:The Debtor": {
   "name": "The Debtor",
   "ru": "Должник",
   "desc": "Выбирайте из числа реликвий возрастающей редкости ценой последствий.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1030/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1030/",
+  "enDesc": "Choose from relics of increasing rarity for a price."
  },
  "event:The Cartograph": {
   "name": "The Cartograph",
-  "ru": "The Cartograph",
+  "ru": "Картограф",
   "desc": "Получите реликвии или предметы позже.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1025/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1025/",
+  "enDesc": "Get relics or items in the future."
  },
  "event:The Fairy Ring": {
   "name": "The Fairy Ring",
   "ru": "Ведьмин круг",
   "desc": "Получите обычный предмет, эпический предмет или реликвию ценой последствий.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1028/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1028/",
+  "enDesc": "Gain an item, or gain an epic item or relic at a cost."
  },
  "event:Path of Sanctuary": {
   "name": "Path of Sanctuary",
-  "ru": "Path of Sanctuary",
+  "ru": "Путь защиты",
   "desc": "Получите особый предмет или реликвию с защитными свойствами.",
-  "wiki": "https://guildrun.wiki/ru/world/events/504/"
+  "wiki": "https://guildrun.wiki/ru/world/events/504/",
+  "enDesc": "Get a special item or relic with defensive properties."
  },
  "event:The Guild Banner": {
   "name": "The Guild Banner",
   "ru": "Знамя гильдии",
   "desc": "Создайте знамя для гильдии.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1013/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1013/",
+  "enDesc": "Craft a banner for your guild."
  },
  "event:The Nest": {
   "name": "The Nest",
   "ru": "Гнездо",
   "desc": "Подождите обычную реликвию или заберите более редкую ценой последствий.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1018/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1018/",
+  "enDesc": "Wait for a common relic, or take a rarer one at a cost."
  },
  "event:The Reflecting Pool": {
   "name": "The Reflecting Pool",
   "ru": "Зеркальный пруд",
   "desc": "Получите особые реликвии и предметы для самых используемых классов.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1022/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1022/",
+  "enDesc": "Gain special relics and items for your most-played classes."
  },
  "event:The Rift Puppy": {
   "name": "The Rift Puppy",
   "ru": "Щенок разлома",
   "desc": "Получите кристаллы позже или предмет ценой последствий сейчас.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1026/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1026/",
+  "enDesc": "Gain Shards in the future, or gain an item for a cost."
  },
  "event:The Ringing Fall": {
   "name": "The Ringing Fall",
   "ru": "Звенящий водопад",
   "desc": "Повысьте ранг героя ценой последствий или усильте героя позже.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1024/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1024/",
+  "enDesc": "Rank up a Hero at a price, or strengthen one later."
  },
  "event:The Slumbering Monster": {
   "name": "The Slumbering Monster",
   "ru": "Монстр в спячке",
   "desc": "Получите предмет. Более редкие предметы накладывают ожог на героев в следующем бою.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1017/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1017/",
+  "enDesc": "Gain an item. Rarer items Burn your Heroes next combat."
  },
  "event:The Void Beast": {
   "name": "The Void Beast",
   "ru": "Чудище Бездны",
   "desc": "Получите редкую реликвию за определенную цену.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1001/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1001/",
+  "enDesc": "Gain a rare relic for a price."
  },
  "event:The Well of Temptations": {
   "name": "The Well of Temptations",
   "ru": "Колодец искушений",
   "desc": "Испытайте удачу ради возрастающих по силе наград.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1029/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1029/",
+  "enDesc": "Gamble for increasingly powerful rewards."
  },
  "event:The Jagged Divide": {
   "name": "The Jagged Divide",
   "ru": "Зубчатый раскол",
   "desc": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1027/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1027/",
+  "enDesc": "Gain stats, or choose to fight stronger enemies for future rewards."
  },
  "event:Small Max HP Bonus": {
   "name": "Small Max HP Bonus",
-  "ru": "Small Max HP Bonus",
-  "desc": "Permanently increase a Hero's Max HP by 100.",
-  "wiki": "https://guildrun.wiki/ru/world/events/902/"
+  "ru": "Малый бонус к максимуму ОЗ",
+  "desc": "Навсегда повысить максимум ОЗ героя на 100.",
+  "wiki": "https://guildrun.wiki/ru/world/events/902/",
+  "enDesc": "Permanently increase a Hero's Max HP by 100."
  },
  "event:Small Mana Regen Bonus": {
   "name": "Small Mana Regen Bonus",
-  "ru": "Small Mana Regen Bonus",
-  "desc": "Permanently increase a Hero's Mana Regen by 2.",
-  "wiki": "https://guildrun.wiki/ru/world/events/903/"
+  "ru": "Малый бонус к восстановлению маны",
+  "desc": "Навсегда повысить восстановление маны героя на 2.",
+  "wiki": "https://guildrun.wiki/ru/world/events/903/",
+  "enDesc": "Permanently increase a Hero's Mana Regen by 2."
  },
  "event:Small Magic Bonus": {
   "name": "Small Magic Bonus",
-  "ru": "Small Magic Bonus",
-  "desc": "Permanently increase a Hero's Magic by 12.",
-  "wiki": "https://guildrun.wiki/ru/world/events/905/"
+  "ru": "Малый бонус к магии",
+  "desc": "Навсегда повысить магию героя на 12.",
+  "wiki": "https://guildrun.wiki/ru/world/events/905/",
+  "enDesc": "Permanently increase a Hero's Magic by 12."
  },
  "event:Small Attack Speed Bonus": {
   "name": "Small Attack Speed Bonus",
-  "ru": "Small Attack Speed Bonus",
-  "desc": "Permanently increase a Hero's Attack Speed by 10.",
-  "wiki": "https://guildrun.wiki/ru/world/events/907/"
+  "ru": "Малый бонус к скорости атаки",
+  "desc": "Навсегда повысить скорость атаки героя на 10.",
+  "wiki": "https://guildrun.wiki/ru/world/events/907/",
+  "enDesc": "Permanently increase a Hero's Attack Speed by 10."
  },
  "event:Trial: Demolition": {
   "name": "Trial: Demolition",
   "ru": "Испытание: уничтожение",
   "desc": "Быстро победите крепкого врага, чтобы получить кристаллы. За смерть или поражение в испытаниях нет штрафов.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1034/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1034/",
+  "enDesc": "Quickly defeat a durable enemy to earn Shards. There are no penalties for death or defeat in trial combats."
  },
  "event:Trial: Endurance": {
   "name": "Trial: Endurance",
   "ru": "Испытание: стойкость",
   "desc": "Продержитесь как можно дольше против бессмертных врагов, чтобы получить кристаллы. За смерть или поражение в испытаниях нет штрафов.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1033/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1033/",
+  "enDesc": "Survive as long as possible against immortal enemies to earn Shards. There are no penalties for death or defeat in trial combats."
  },
  "event:Trial: Rematch": {
   "name": "Trial: Rematch",
   "ru": "Испытание: реванш",
   "desc": "Победите босса первого акта с дополнительным усложнением, чтобы получить редкую реликвию. За смерть или поражение в испытаниях нет штрафов.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1035/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1035/",
+  "enDesc": "Defeat the Act 1 Boss with a challenging twist to earn a rare relic. There are no penalties for death or defeat in trial combats."
  },
  "event:Trial: Single Combat": {
   "name": "Trial: Single Combat",
   "ru": "Испытание: поединок",
   "desc": "Выберите одного героя, который будет сражаться за различные награды. За смерть или поражение в испытаниях нет штрафов.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1032/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1032/",
+  "enDesc": "Choose a single Hero to battle against an enemy for a variety of rewards. There are no penalties for death or defeat in trial combats."
  },
  "crossroad:Get a random epic relic.": {
   "name": "Get a random epic relic.",
   "ru": "Случайная эпическая реликвия",
-  "desc": "Get a random epic relic.",
+  "desc": "Получите случайную эпическую реликвию.",
   "wiki": "https://guildrun.wiki/ru/world/events/2003/",
-  "extra": "Получите случайную эпическую реликвию."
+  "enDesc": "Get a random epic relic."
  },
  "crossroad:Get an S-Rank Hero from one of your most-played classes.": {
   "name": "Get an S-Rank Hero from one of your most-played classes.",
   "ru": "Герой ранга S",
-  "desc": "Get an S-Rank Hero from one of your most-played classes.",
+  "desc": "Получите героя ранга S одного из самых используемых вами классов.",
   "wiki": "https://guildrun.wiki/ru/world/events/2012/",
-  "extra": "Получите героя ранга S одного из самых используемых вами классов."
+  "enDesc": "Get an S-Rank Hero from one of your most-played classes."
  },
  "crossroad:Choose from 1 of 3 epic items.": {
   "name": "Choose from 1 of 3 epic items.",
   "ru": "Выбор эпического предмета",
-  "desc": "Choose from 1 of 3 epic items.",
+  "desc": "Выберите один из трех эпических предметов.",
   "wiki": "https://guildrun.wiki/ru/world/events/2001/",
-  "extra": "Выберите один из трех эпических предметов."
+  "enDesc": "Choose from 1 of 3 epic items."
  },
  "crossroad:Choose from 1 of 3 rare relics.": {
   "name": "Choose from 1 of 3 rare relics.",
   "ru": "Выбор редкой реликвии",
-  "desc": "Choose from 1 of 3 rare relics.",
+  "desc": "Выберите одну из трех редких реликвий.",
   "wiki": "https://guildrun.wiki/ru/world/events/2002/",
-  "extra": "Выберите одну из трех редких реликвий."
+  "enDesc": "Choose from 1 of 3 rare relics."
  },
  "crossroad:Retrain an upgrade on one of your Heroes.": {
   "name": "Retrain an upgrade on one of your Heroes.",
-  "ru": "Rank-Up Re-Roll",
-  "desc": "Retrain an upgrade on one of your Heroes.",
+  "ru": "Повторный выбор улучшения ранга",
+  "desc": "Переучить одного из героев и изменить его улучшение.",
   "wiki": "https://guildrun.wiki/ru/world/events/2004/",
-  "extra": "Переучить одного из героев и изменить его улучшение."
+  "enDesc": "Retrain an upgrade on one of your Heroes."
  },
  "crossroad:Permanently increase a Hero's Mana Regen by 16.": {
   "name": "Permanently increase a Hero's Mana Regen by 16.",
   "ru": "Увеличение восполнения маны",
-  "desc": "Permanently increase a Hero's Mana Regen by 16.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2006/"
+  "desc": "Навсегда повысить восстановление маны героя на 16.",
+  "wiki": "https://guildrun.wiki/ru/world/events/2006/",
+  "enDesc": "Permanently increase a Hero's Mana Regen by 16."
  },
  "crossroad:獲得一個隨機史詩神器。": {
   "name": "獲得一個隨機史詩神器。",
   "ru": "Случайная эпическая реликвия",
-  "desc": "獲得一個隨機史詩神器。",
+  "desc": "Получите случайную эпическую реликвию.",
   "wiki": "https://guildrun.wiki/ru/world/events/2003/",
-  "extra": "Получите случайную эпическую реликвию."
+  "enDesc": "Get a random epic relic."
  },
  "crossroad:Permanently increase a Hero's Crit by 60.": {
   "name": "Permanently increase a Hero's Crit by 60.",
   "ru": "Увеличение шанса крит. удара",
-  "desc": "Permanently increase a Hero's Crit by 60.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2011/"
+  "desc": "Навсегда повысить шанс критического удара героя на 60.",
+  "wiki": "https://guildrun.wiki/ru/world/events/2011/",
+  "enDesc": "Permanently increase a Hero's Crit by 60."
  },
  "crossroad:Permanently increase a Hero's Attack Speed by 80.": {
   "name": "Permanently increase a Hero's Attack Speed by 80.",
   "ru": "Увеличение скорости атаки",
-  "desc": "Permanently increase a Hero's Attack Speed by 80.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2010/"
+  "desc": "Навсегда повысить скорость атаки героя на 80.",
+  "wiki": "https://guildrun.wiki/ru/world/events/2010/",
+  "enDesc": "Permanently increase a Hero's Attack Speed by 80."
  },
  "crossroad:從 3 個史詩物品中選擇 1 個。": {
   "name": "從 3 個史詩物品中選擇 1 個。",
   "ru": "Выбор эпического предмета",
-  "desc": "從 3 個史詩物品中選擇 1 個。",
+  "desc": "Выберите один из трех эпических предметов.",
   "wiki": "https://guildrun.wiki/ru/world/events/2001/",
-  "extra": "Выберите один из трех эпических предметов."
+  "enDesc": "Choose from 1 of 3 epic items."
  },
  "crossroad:從你最常遊玩的職業中獲得一名 S 級英雄。": {
   "name": "從你最常遊玩的職業中獲得一名 S 級英雄。",
   "ru": "Герой ранга S",
-  "desc": "從你最常遊玩的職業中獲得一名 S 級英雄。",
+  "desc": "Получите героя ранга S одного из самых используемых вами классов.",
   "wiki": "https://guildrun.wiki/ru/world/events/2012/",
-  "extra": "Получите героя ранга S одного из самых используемых вами классов."
+  "enDesc": "Get an S-Rank Hero from one of your most-played classes."
  },
  "crossroad:Permanently increase a Hero's Defense by 120.": {
   "name": "Permanently increase a Hero's Defense by 120.",
-  "ru": "Boost Defense",
-  "desc": "Permanently increase a Hero's Defense by 120.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2009/"
+  "ru": "Усиление защиты",
+  "desc": "Навсегда повысить защиту героя на 120.",
+  "wiki": "https://guildrun.wiki/ru/world/events/2009/",
+  "enDesc": "Permanently increase a Hero's Defense by 120."
  },
  "crossroad:Craft a banner for your guild.": {
   "name": "Craft a banner for your guild.",
   "ru": "Знамя гильдии",
-  "desc": "Craft a banner for your guild.",
+  "desc": "Создайте знамя для гильдии.",
   "wiki": "https://guildrun.wiki/ru/world/events/1013/",
-  "extra": "Создайте знамя для гильдии."
+  "enDesc": "Craft a banner for your guild."
  },
  "crossroad:에픽 아이템 3개 중 하나를 고릅니다.": {
   "name": "에픽 아이템 3개 중 하나를 고릅니다.",
   "ru": "Выбор эпического предмета",
-  "desc": "에픽 아이템 3개 중 하나를 고릅니다.",
+  "desc": "Выберите один из трех эпических предметов.",
   "wiki": "https://guildrun.wiki/ru/world/events/2001/",
-  "extra": "Выберите один из трех эпических предметов."
+  "enDesc": "Choose from 1 of 3 epic items."
  },
  "crossroad:Permanently increase a Hero's Attack by 100.": {
   "name": "Permanently increase a Hero's Attack by 100.",
   "ru": "Увеличение силы атаки",
-  "desc": "Permanently increase a Hero's Attack by 100.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2007/"
+  "desc": "Навсегда повысить силу атаки героя на 100.",
+  "wiki": "https://guildrun.wiki/ru/world/events/2007/",
+  "enDesc": "Permanently increase a Hero's Attack by 100."
  },
  "crossroad:Permanently increase a Hero's Omnivamp by 40.": {
   "name": "Permanently increase a Hero's Omnivamp by 40.",
   "ru": "Увеличение вампиризма",
-  "desc": "Permanently increase a Hero's Omnivamp by 40.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2013/"
+  "desc": "Навсегда повысить вампиризм героя на 40.",
+  "wiki": "https://guildrun.wiki/ru/world/events/2013/",
+  "enDesc": "Permanently increase a Hero's Omnivamp by 40."
  },
  "crossroad:Erschaffe ein Banner für deine Gilde.": {
   "name": "Erschaffe ein Banner für deine Gilde.",
   "ru": "Знамя гильдии",
-  "desc": "Erschaffe ein Banner für deine Gilde.",
+  "desc": "Создайте знамя для гильдии.",
   "wiki": "https://guildrun.wiki/ru/world/events/1013/",
-  "extra": "Создайте знамя для гильдии."
+  "enDesc": "Craft a banner for your guild."
  },
  "crossroad:Gain special relics and items for your most-played classes.": {
   "name": "Gain special relics and items for your most-played classes.",
   "ru": "Зеркальный пруд",
-  "desc": "Gain special relics and items for your most-played classes.",
+  "desc": "Получите особые реликвии и предметы для самых используемых классов.",
   "wiki": "https://guildrun.wiki/ru/world/events/1022/",
-  "extra": "Получите особые реликвии и предметы для самых используемых классов."
+  "enDesc": "Gain special relics and items for your most-played classes."
  },
  "crossroad:무작위 에픽 유물을 얻습니다.": {
   "name": "무작위 에픽 유물을 얻습니다.",
   "ru": "Случайная эпическая реликвия",
-  "desc": "무작위 에픽 유물을 얻습니다.",
+  "desc": "Получите случайную эпическую реликвию.",
   "wiki": "https://guildrun.wiki/ru/world/events/2003/",
-  "extra": "Получите случайную эпическую реликвию."
+  "enDesc": "Get a random epic relic."
  },
  "crossroad:Elige 1 objeto épico entre 3.": {
   "name": "Elige 1 objeto épico entre 3.",
   "ru": "Выбор эпического предмета",
-  "desc": "Elige 1 objeto épico entre 3.",
+  "desc": "Выберите один из трех эпических предметов.",
   "wiki": "https://guildrun.wiki/ru/world/events/2001/",
-  "extra": "Выберите один из трех эпических предметов."
+  "enDesc": "Choose from 1 of 3 epic items."
  },
  "crossroad:Permanently increase a Hero's Max HP by 800.": {
   "name": "Permanently increase a Hero's Max HP by 800.",
   "ru": "Увеличение макс. ОЗ",
-  "desc": "Permanently increase a Hero's Max HP by 800.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2005/"
+  "desc": "Навсегда повысить максимум ОЗ героя на 800.",
+  "wiki": "https://guildrun.wiki/ru/world/events/2005/",
+  "enDesc": "Permanently increase a Hero's Max HP by 800."
  },
  "crossroad:가장 많이 플레이한 클래스 중 하나에서 S 랭크 영웅을 얻습니다.": {
   "name": "가장 많이 플레이한 클래스 중 하나에서 S 랭크 영웅을 얻습니다.",
   "ru": "Герой ранга S",
-  "desc": "가장 많이 플레이한 클래스 중 하나에서 S 랭크 영웅을 얻습니다.",
+  "desc": "Получите героя ранга S одного из самых используемых вами классов.",
   "wiki": "https://guildrun.wiki/ru/world/events/2012/",
-  "extra": "Получите героя ранга S одного из самых используемых вами классов."
+  "enDesc": "Get an S-Rank Hero from one of your most-played classes."
  },
  "crossroad:從 3 個稀有神器中選擇 1 個。": {
   "name": "從 3 個稀有神器中選擇 1 個。",
   "ru": "Выбор редкой реликвии",
-  "desc": "從 3 個稀有神器中選擇 1 個。",
+  "desc": "Выберите одну из трех редких реликвий.",
   "wiki": "https://guildrun.wiki/ru/world/events/2002/",
-  "extra": "Выберите одну из трех редких реликвий."
+  "enDesc": "Choose from 1 of 3 rare relics."
  },
  "crossroad:Obtienes un héroe de rango S de una de las clases con las que más hayas jugado.": {
   "name": "Obtienes un héroe de rango S de una de las clases con las que más hayas jugado.",
   "ru": "Герой ранга S",
-  "desc": "Obtienes un héroe de rango S de una de las clases con las que más hayas jugado.",
+  "desc": "Получите героя ранга S одного из самых используемых вами классов.",
   "wiki": "https://guildrun.wiki/ru/world/events/2012/",
-  "extra": "Получите героя ранга S одного из самых используемых вами классов."
+  "enDesc": "Get an S-Rank Hero from one of your most-played classes."
  },
  "crossroad:Permanently increase a Hero's Magic by 100.": {
   "name": "Permanently increase a Hero's Magic by 100.",
   "ru": "Увеличение магии",
-  "desc": "Permanently increase a Hero's Magic by 100.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2008/"
+  "desc": "Навсегда повысить магию героя на 100.",
+  "wiki": "https://guildrun.wiki/ru/world/events/2008/",
+  "enDesc": "Permanently increase a Hero's Magic by 100."
  },
  "crossroad:길드 깃발을 만듭니다.": {
   "name": "길드 깃발을 만듭니다.",
   "ru": "Знамя гильдии",
-  "desc": "길드 깃발을 만듭니다.",
+  "desc": "Создайте знамя для гильдии.",
   "wiki": "https://guildrun.wiki/ru/world/events/1013/",
-  "extra": "Создайте знамя для гильдии."
+  "enDesc": "Craft a banner for your guild."
  },
  "crossroad:Obtienes una reliquia épica aleatoria.": {
   "name": "Obtienes una reliquia épica aleatoria.",
   "ru": "Случайная эпическая реликвия",
-  "desc": "Obtienes una reliquia épica aleatoria.",
+  "desc": "Получите случайную эпическую реликвию.",
   "wiki": "https://guildrun.wiki/ru/world/events/2003/",
-  "extra": "Получите случайную эпическую реликвию."
+  "enDesc": "Get a random epic relic."
  },
  "crossroad:Permanently increase a Hero's HP/S by 40.": {
   "name": "Permanently increase a Hero's HP/S by 40.",
   "ru": "Увеличение ОЗ/сек.",
-  "desc": "Permanently increase a Hero's HP/S by 40.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2014/"
+  "desc": "Навсегда повысить восстановление ОЗ в секунду героя на 40.",
+  "wiki": "https://guildrun.wiki/ru/world/events/2014/",
+  "enDesc": "Permanently increase a Hero's HP/S by 40."
  },
  "crossroad:길드의 깃발을 제작한다.": {
   "name": "길드의 깃발을 제작한다.",
   "ru": "Знамя гильдии",
-  "desc": "길드의 깃발을 제작한다.",
+  "desc": "Создайте знамя для гильдии.",
   "wiki": "https://guildrun.wiki/ru/world/events/1013/",
-  "extra": "Создайте знамя для гильдии."
+  "enDesc": "Craft a banner for your guild."
  },
  "crossroad:Gain an item. Rarer items Burn your Heroes next combat.": {
   "name": "Gain an item. Rarer items Burn your Heroes next combat.",
   "ru": "Монстр в спячке",
-  "desc": "Gain an item. Rarer items Burn your Heroes next combat.",
+  "desc": "Получите предмет. Более редкие предметы накладывают ожог на героев в следующем бою.",
   "wiki": "https://guildrun.wiki/ru/world/events/1017/",
-  "extra": "Получите предмет. Более редкие предметы накладывают ожог на героев в следующем бою."
+  "enDesc": "Gain an item. Rarer items Burn your Heroes next combat."
  },
  "crossroad:Elige 1 reliquia rara entre 3.": {
   "name": "Elige 1 reliquia rara entre 3.",
   "ru": "Выбор редкой реликвии",
-  "desc": "Elige 1 reliquia rara entre 3.",
+  "desc": "Выберите одну из трех редких реликвий.",
   "wiki": "https://guildrun.wiki/ru/world/events/2002/",
-  "extra": "Выберите одну из трех редких реликвий."
+  "enDesc": "Choose from 1 of 3 rare relics."
  },
  "crossroad:희귀 유물 3개 중 하나를 고릅니다.": {
   "name": "희귀 유물 3개 중 하나를 고릅니다.",
   "ru": "Выбор редкой реликвии",
-  "desc": "희귀 유물 3개 중 하나를 고릅니다.",
+  "desc": "Выберите одну из трех редких реликвий.",
   "wiki": "https://guildrun.wiki/ru/world/events/2002/",
-  "extra": "Выберите одну из трех редких реликвий."
+  "enDesc": "Choose from 1 of 3 rare relics."
  },
  "crossroad:Wähle 1 von 3 seltenen Relikten.": {
   "name": "Wähle 1 von 3 seltenen Relikten.",
   "ru": "Выбор редкой реликвии",
-  "desc": "Wähle 1 von 3 seltenen Relikten.",
+  "desc": "Выберите одну из трех редких реликвий.",
   "wiki": "https://guildrun.wiki/ru/world/events/2002/",
-  "extra": "Выберите одну из трех редких реликвий."
+  "enDesc": "Choose from 1 of 3 rare relics."
  },
  "crossroad:重新訓練其中一名英雄的升級。": {
   "name": "重新訓練其中一名英雄的升級。",
-  "ru": "Rank-Up Re-Roll",
-  "desc": "重新訓練其中一名英雄的升級。",
+  "ru": "Повторный выбор улучшения ранга",
+  "desc": "Переучить одного из героев и изменить его улучшение.",
   "wiki": "https://guildrun.wiki/ru/world/events/2004/",
-  "extra": "Переучить одного из героев и изменить его улучшение."
+  "enDesc": "Retrain an upgrade on one of your Heroes."
  },
  "crossroad:Wähle 1 von 3 epischen Gegenständen.": {
   "name": "Wähle 1 von 3 epischen Gegenständen.",
   "ru": "Выбор эпического предмета",
-  "desc": "Wähle 1 von 3 epischen Gegenständen.",
+  "desc": "Выберите один из трех эпических предметов.",
   "wiki": "https://guildrun.wiki/ru/world/events/2001/",
-  "extra": "Выберите один из трех эпических предметов."
+  "enDesc": "Choose from 1 of 3 epic items."
  },
  "crossroad:Fabrica un estandarte para tu gremio.": {
   "name": "Fabrica un estandarte para tu gremio.",
   "ru": "Знамя гильдии",
-  "desc": "Fabrica un estandarte para tu gremio.",
+  "desc": "Создайте знамя для гильдии.",
   "wiki": "https://guildrun.wiki/ru/world/events/1013/",
-  "extra": "Создайте знамя для гильдии."
+  "enDesc": "Craft a banner for your guild."
  },
  "crossroad:영웅 하나의 업그레이드 하나를 재훈련합니다.": {
   "name": "영웅 하나의 업그레이드 하나를 재훈련합니다.",
-  "ru": "Rank-Up Re-Roll",
-  "desc": "영웅 하나의 업그레이드 하나를 재훈련합니다.",
+  "ru": "Повторный выбор улучшения ранга",
+  "desc": "Переучить одного из героев и изменить его улучшение.",
   "wiki": "https://guildrun.wiki/ru/world/events/2004/",
-  "extra": "Переучить одного из героев и изменить его улучшение."
+  "enDesc": "Retrain an upgrade on one of your Heroes."
  },
  "crossroad:从 3 件史诗物品中选择 1 件。": {
   "name": "从 3 件史诗物品中选择 1 件。",
   "ru": "Выбор эпического предмета",
-  "desc": "从 3 件史诗物品中选择 1 件。",
+  "desc": "Выберите один из трех эпических предметов.",
   "wiki": "https://guildrun.wiki/ru/world/events/2001/",
-  "extra": "Выберите один из трех эпических предметов."
+  "enDesc": "Choose from 1 of 3 epic items."
  },
  "crossroad:获得一件随机史诗遗物。": {
   "name": "获得一件随机史诗遗物。",
   "ru": "Случайная эпическая реликвия",
-  "desc": "获得一件随机史诗遗物。",
+  "desc": "Получите случайную эпическую реликвию.",
   "wiki": "https://guildrun.wiki/ru/world/events/2003/",
-  "extra": "Получите случайную эпическую реликвию."
+  "enDesc": "Get a random epic relic."
  },
  "crossroad:대가를 치르고 당장의 힘이나 앞으로의 힘을 얻습니다.": {
   "name": "대가를 치르고 당장의 힘이나 앞으로의 힘을 얻습니다.",
   "ru": "Странные плоды",
-  "desc": "대가를 치르고 당장의 힘이나 앞으로의 힘을 얻습니다.",
+  "desc": "Получите усиление сейчас или позже, но за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1019/",
-  "extra": "Получите усиление сейчас или позже, но за определенную цену."
+  "enDesc": "Gain immediate or future power, for a price."
  },
  "crossroad:Prueba suerte y consigue recompensas cada vez mejores.": {
   "name": "Prueba suerte y consigue recompensas cada vez mejores.",
   "ru": "Колодец искушений",
-  "desc": "Prueba suerte y consigue recompensas cada vez mejores.",
+  "desc": "Испытайте удачу ради возрастающих по силе наград.",
   "wiki": "https://guildrun.wiki/ru/world/events/1029/",
-  "extra": "Испытайте удачу ради возрастающих по силе наград."
+  "enDesc": "Gamble for increasingly powerful rewards."
  },
  "crossroad:가장 많이 사용한 클래스를 위한 특별한 유물과 아이템을 얻는다.": {
   "name": "가장 많이 사용한 클래스를 위한 특별한 유물과 아이템을 얻는다.",
   "ru": "Зеркальный пруд",
-  "desc": "가장 많이 사용한 클래스를 위한 특별한 유물과 아이템을 얻는다.",
+  "desc": "Получите особые реликвии и предметы для самых используемых классов.",
   "wiki": "https://guildrun.wiki/ru/world/events/1022/",
-  "extra": "Получите особые реликвии и предметы для самых используемых классов."
+  "enDesc": "Gain special relics and items for your most-played classes."
  },
  "crossroad:Erhalte einen Helden mit Rang S aus einer deiner meistgespielten Klassen.": {
   "name": "Erhalte einen Helden mit Rang S aus einer deiner meistgespielten Klassen.",
   "ru": "Герой ранга S",
-  "desc": "Erhalte einen Helden mit Rang S aus einer deiner meistgespielten Klassen.",
+  "desc": "Получите героя ранга S одного из самых используемых вами классов.",
   "wiki": "https://guildrun.wiki/ru/world/events/2012/",
-  "extra": "Получите героя ранга S одного из самых используемых вами классов."
+  "enDesc": "Get an S-Rank Hero from one of your most-played classes."
  },
  "crossroad:Gain an item, or gain an epic item or relic at a cost.": {
   "name": "Gain an item, or gain an epic item or relic at a cost.",
   "ru": "Ведьмин круг",
-  "desc": "Gain an item, or gain an epic item or relic at a cost.",
+  "desc": "Получите обычный предмет, эпический предмет или реликвию ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1028/",
-  "extra": "Получите обычный предмет, эпический предмет или реликвию ценой последствий."
+  "enDesc": "Gain an item, or gain an epic item or relic at a cost."
  },
  "crossroad:Du erhältst Spezialrelikte und Gegenstände für deine meistgespielten Klassen.": {
   "name": "Du erhältst Spezialrelikte und Gegenstände für deine meistgespielten Klassen.",
   "ru": "Зеркальный пруд",
-  "desc": "Du erhältst Spezialrelikte und Gegenstände für deine meistgespielten Klassen.",
+  "desc": "Получите особые реликвии и предметы для самых используемых классов.",
   "wiki": "https://guildrun.wiki/ru/world/events/1022/",
-  "extra": "Получите особые реликвии и предметы для самых используемых классов."
+  "enDesc": "Gain special relics and items for your most-played classes."
  },
  "crossroad:Choose from relics of increasing rarity for a price.": {
   "name": "Choose from relics of increasing rarity for a price.",
   "ru": "Должник",
-  "desc": "Choose from relics of increasing rarity for a price.",
+  "desc": "Выбирайте из числа реликвий возрастающей редкости ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1030/",
-  "extra": "Выбирайте из числа реликвий возрастающей редкости ценой последствий."
+  "enDesc": "Choose from relics of increasing rarity for a price."
  },
  "crossroad:Erhalte einen Gegenstand. Seltenere Gegenstände belegen deine Helden im nächsten Kampf mit Brennen.": {
   "name": "Erhalte einen Gegenstand. Seltenere Gegenstände belegen deine Helden im nächsten Kampf mit Brennen.",
   "ru": "Монстр в спячке",
-  "desc": "Erhalte einen Gegenstand. Seltenere Gegenstände belegen deine Helden im nächsten Kampf mit Brennen.",
+  "desc": "Получите предмет. Более редкие предметы накладывают ожог на героев в следующем бою.",
   "wiki": "https://guildrun.wiki/ru/world/events/1017/",
-  "extra": "Получите предмет. Более редкие предметы накладывают ожог на героев в следующем бою."
+  "enDesc": "Gain an item. Rarer items Burn your Heroes next combat."
  },
  "crossroad:Obtenez des reliques et des objets spéciaux pour vos classes les plus jouées.": {
   "name": "Obtenez des reliques et des objets spéciaux pour vos classes les plus jouées.",
   "ru": "Зеркальный пруд",
-  "desc": "Obtenez des reliques et des objets spéciaux pour vos classes les plus jouées.",
+  "desc": "Получите особые реликвии и предметы для самых используемых классов.",
   "wiki": "https://guildrun.wiki/ru/world/events/1022/",
-  "extra": "Получите особые реликвии и предметы для самых используемых классов."
+  "enDesc": "Gain special relics and items for your most-played classes."
  },
  "crossroad:从 3 件稀有遗物中选择 1 件。": {
   "name": "从 3 件稀有遗物中选择 1 件。",
   "ru": "Выбор редкой реликвии",
-  "desc": "从 3 件稀有遗物中选择 1 件。",
+  "desc": "Выберите одну из трех редких реликвий.",
   "wiki": "https://guildrun.wiki/ru/world/events/2002/",
-  "extra": "Выберите одну из трех редких реликвий."
+  "enDesc": "Choose from 1 of 3 rare relics."
  },
  "crossroad:从你最常用的职业中获得一名 S 级英雄。。": {
   "name": "从你最常用的职业中获得一名 S 级英雄。。",
   "ru": "Герой ранга S",
-  "desc": "从你最常用的职业中获得一名 S 级英雄。。",
+  "desc": "Получите героя ранга S одного из самых используемых вами классов.",
   "wiki": "https://guildrun.wiki/ru/world/events/2012/",
-  "extra": "Получите героя ранга S одного из самых используемых вами классов."
+  "enDesc": "Get an S-Rank Hero from one of your most-played classes."
  },
  "crossroad:Warte auf ein gewöhnliches Relikt oder erhalte ein seltenes gegen einen Preis.": {
   "name": "Warte auf ein gewöhnliches Relikt oder erhalte ein seltenes gegen einen Preis.",
   "ru": "Гнездо",
-  "desc": "Warte auf ein gewöhnliches Relikt oder erhalte ein seltenes gegen einen Preis.",
+  "desc": "Подождите обычную реликвию или заберите более редкую ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1018/",
-  "extra": "Подождите обычную реликвию или заберите более редкую ценой последствий."
+  "enDesc": "Wait for a common relic, or take a rarer one at a cost."
  },
  "crossroad:获得最常用职业的的特殊遗物与物品。": {
   "name": "获得最常用职业的的特殊遗物与物品。",
   "ru": "Зеркальный пруд",
-  "desc": "获得最常用职业的的特殊遗物与物品。",
+  "desc": "Получите особые реликвии и предметы для самых используемых классов.",
   "wiki": "https://guildrun.wiki/ru/world/events/1022/",
-  "extra": "Получите особые реликвии и предметы для самых используемых классов."
+  "enDesc": "Gain special relics and items for your most-played classes."
  },
  "crossroad:Gain relics or items for a price.": {
   "name": "Gain relics or items for a price.",
   "ru": "Проклятие поцелуя",
-  "desc": "Gain relics or items for a price.",
+  "desc": "Получите реликвии или предметы за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1006/",
-  "extra": "Получите реликвии или предметы за определенную цену."
+  "enDesc": "Gain relics or items for a price."
  },
  "crossroad:為你的公會製作旗幟。": {
   "name": "為你的公會製作旗幟。",
   "ru": "Знамя гильдии",
-  "desc": "為你的公會製作旗幟。",
+  "desc": "Создайте знамя для гильдии.",
   "wiki": "https://guildrun.wiki/ru/world/events/1013/",
-  "extra": "Создайте знамя для гильдии."
+  "enDesc": "Craft a banner for your guild."
  },
  "crossroad:Gegen einen Preis erhältst du sofort oder in Zukunft eine Kraft.": {
   "name": "Gegen einen Preis erhältst du sofort oder in Zukunft eine Kraft.",
   "ru": "Странные плоды",
-  "desc": "Gegen einen Preis erhältst du sofort oder in Zukunft eine Kraft.",
+  "desc": "Получите усиление сейчас или позже, но за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1019/",
-  "extra": "Получите усиление сейчас или позже, но за определенную цену."
+  "enDesc": "Gain immediate or future power, for a price."
  },
  "crossroad:为你的战团制作一面旗帜。": {
   "name": "为你的战团制作一面旗帜。",
   "ru": "Знамя гильдии",
-  "desc": "为你的战团制作一面旗帜。",
+  "desc": "Создайте знамя для гильдии.",
   "wiki": "https://guildrun.wiki/ru/world/events/1013/",
-  "extra": "Создайте знамя для гильдии."
+  "enDesc": "Craft a banner for your guild."
  },
  "crossroad:Reentrena una mejora de uno de tus héroes.": {
   "name": "Reentrena una mejora de uno de tus héroes.",
-  "ru": "Rank-Up Re-Roll",
-  "desc": "Reentrena una mejora de uno de tus héroes.",
+  "ru": "Повторный выбор улучшения ранга",
+  "desc": "Переучить одного из героев и изменить его улучшение.",
   "wiki": "https://guildrun.wiki/ru/world/events/2004/",
-  "extra": "Переучить одного из героев и изменить его улучшение."
+  "enDesc": "Retrain an upgrade on one of your Heroes."
  },
  "crossroad:將一名英雄的爆擊永久提升 60。": {
   "name": "將一名英雄的爆擊永久提升 60。",
   "ru": "Увеличение шанса крит. удара",
-  "desc": "將一名英雄的爆擊永久提升 60。",
+  "desc": "Навсегда повысить шанс критического удара героя на 60.",
   "wiki": "https://guildrun.wiki/ru/world/events/2011/",
-  "extra": "Permanently increase a Hero's Crit by 60."
+  "enDesc": "Permanently increase a Hero's Crit by 60."
  },
  "crossroad:Gain immediate or future power, for a price.": {
   "name": "Gain immediate or future power, for a price.",
   "ru": "Странные плоды",
-  "desc": "Gain immediate or future power, for a price.",
+  "desc": "Получите усиление сейчас или позже, но за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1019/",
-  "extra": "Получите усиление сейчас или позже, но за определенную цену."
+  "enDesc": "Gain immediate or future power, for a price."
  },
  "crossroad:Erhalte einen Gegenstand oder einen epischen Gegenstand oder Relikt gegen einen Preis.": {
   "name": "Erhalte einen Gegenstand oder einen epischen Gegenstand oder Relikt gegen einen Preis.",
   "ru": "Ведьмин круг",
-  "desc": "Erhalte einen Gegenstand oder einen epischen Gegenstand oder Relikt gegen einen Preis.",
+  "desc": "Получите обычный предмет, эпический предмет или реликвию ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1028/",
-  "extra": "Получите обычный предмет, эпический предмет или реликвию ценой последствий."
+  "enDesc": "Gain an item, or gain an epic item or relic at a cost."
  },
  "crossroad:Gain a rare relic for a price.": {
   "name": "Gain a rare relic for a price.",
   "ru": "Чудище Бездны",
-  "desc": "Gain a rare relic for a price.",
+  "desc": "Получите редкую реликвию за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1001/",
-  "extra": "Получите редкую реликвию за определенную цену."
+  "enDesc": "Gain a rare relic for a price."
  },
  "crossroad:Du erhältst einen Gegenstand.": {
   "name": "Du erhältst einen Gegenstand.",
-  "ru": "Blessing of Hermes",
-  "desc": "Du erhältst einen Gegenstand.",
+  "ru": "Благословение Гермеса",
+  "desc": "Получить предмет.",
   "wiki": "https://guildrun.wiki/ru/world/events/1023/",
-  "extra": "Получить предмет."
+  "enDesc": "Gain an item."
  },
  "crossroad:Gain stats, or choose to fight stronger enemies for future rewards.": {
   "name": "Gain stats, or choose to fight stronger enemies for future rewards.",
   "ru": "Зубчатый раскол",
-  "desc": "Gain stats, or choose to fight stronger enemies for future rewards.",
+  "desc": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград.",
   "wiki": "https://guildrun.wiki/ru/world/events/1027/",
-  "extra": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград."
+  "enDesc": "Gain stats, or choose to fight stronger enemies for future rewards."
  },
  "crossroad:Aumenta permanentemente los Críticos de un héroe en 60.": {
   "name": "Aumenta permanentemente los Críticos de un héroe en 60.",
   "ru": "Увеличение шанса крит. удара",
-  "desc": "Aumenta permanentemente los Críticos de un héroe en 60.",
+  "desc": "Навсегда повысить шанс критического удара героя на 60.",
   "wiki": "https://guildrun.wiki/ru/world/events/2011/",
-  "extra": "Permanently increase a Hero's Crit by 60."
+  "enDesc": "Permanently increase a Hero's Crit by 60."
  },
  "crossroad:Erhalte ein zufälliges episches Relikt.": {
   "name": "Erhalte ein zufälliges episches Relikt.",
   "ru": "Случайная эпическая реликвия",
-  "desc": "Erhalte ein zufälliges episches Relikt.",
+  "desc": "Получите случайную эпическую реликвию.",
   "wiki": "https://guildrun.wiki/ru/world/events/2003/",
-  "extra": "Получите случайную эпическую реликвию."
+  "enDesc": "Get a random epic relic."
  },
  "crossroad:將一名英雄的攻擊永久提升 100。": {
   "name": "將一名英雄的攻擊永久提升 100。",
   "ru": "Увеличение силы атаки",
-  "desc": "將一名英雄的攻擊永久提升 100。",
+  "desc": "Навсегда повысить силу атаки героя на 100.",
   "wiki": "https://guildrun.wiki/ru/world/events/2007/",
-  "extra": "Permanently increase a Hero's Attack by 100."
+  "enDesc": "Permanently increase a Hero's Attack by 100."
  },
  "crossroad:將一名英雄的每秒獲得生命值永久提升 40。": {
   "name": "將一名英雄的每秒獲得生命值永久提升 40。",
   "ru": "Увеличение ОЗ/сек.",
-  "desc": "將一名英雄的每秒獲得生命值永久提升 40。",
+  "desc": "Навсегда повысить восстановление ОЗ в секунду героя на 40.",
   "wiki": "https://guildrun.wiki/ru/world/events/2014/",
-  "extra": "Permanently increase a Hero's HP/S by 40."
+  "enDesc": "Permanently increase a Hero's HP/S by 40."
  },
  "crossroad:將一名英雄的防禦永久提升 120。": {
   "name": "將一名英雄的防禦永久提升 120。",
-  "ru": "Boost Defense",
-  "desc": "將一名英雄的防禦永久提升 120。",
+  "ru": "Усиление защиты",
+  "desc": "Навсегда повысить защиту героя на 120.",
   "wiki": "https://guildrun.wiki/ru/world/events/2009/",
-  "extra": "Permanently increase a Hero's Defense by 120."
+  "enDesc": "Permanently increase a Hero's Defense by 120."
  },
  "crossroad:獲得你最常遊玩職業的特殊神器和物品。": {
   "name": "獲得你最常遊玩職業的特殊神器和物品。",
   "ru": "Зеркальный пруд",
-  "desc": "獲得你最常遊玩職業的特殊神器和物品。",
+  "desc": "Получите особые реликвии и предметы для самых используемых классов.",
   "wiki": "https://guildrun.wiki/ru/world/events/1022/",
-  "extra": "Получите особые реликвии и предметы для самых используемых классов."
+  "enDesc": "Gain special relics and items for your most-played classes."
  },
  "crossroad:Gain an item.": {
   "name": "Gain an item.",
-  "ru": "Blessing of Hermes",
-  "desc": "Gain an item.",
+  "ru": "Благословение Гермеса",
+  "desc": "Получить предмет.",
   "wiki": "https://guildrun.wiki/ru/world/events/1023/",
-  "extra": "Получить предмет."
+  "enDesc": "Gain an item."
  },
  "crossroad:Wait for a common relic, or take a rarer one at a cost.": {
   "name": "Wait for a common relic, or take a rarer one at a cost.",
   "ru": "Гнездо",
-  "desc": "Wait for a common relic, or take a rarer one at a cost.",
+  "desc": "Подождите обычную реликвию или заберите более редкую ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1018/",
-  "extra": "Подождите обычную реликвию или заберите более редкую ценой последствий."
+  "enDesc": "Wait for a common relic, or take a rarer one at a cost."
  },
  "crossroad:대가를 치르고 유물 또는 아이템을 얻는다.": {
   "name": "대가를 치르고 유물 또는 아이템을 얻는다.",
   "ru": "Проклятие поцелуя",
-  "desc": "대가를 치르고 유물 또는 아이템을 얻는다.",
+  "desc": "Получите реликвии или предметы за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1006/",
-  "extra": "Получите реликвии или предметы за определенную цену."
+  "enDesc": "Gain relics or items for a price."
  },
  "crossroad:Eine Verbesserung für einen deiner Helden aktualisieren.": {
   "name": "Eine Verbesserung für einen deiner Helden aktualisieren.",
-  "ru": "Rank-Up Re-Roll",
-  "desc": "Eine Verbesserung für einen deiner Helden aktualisieren.",
+  "ru": "Повторный выбор улучшения ранга",
+  "desc": "Переучить одного из героев и изменить его улучшение.",
   "wiki": "https://guildrun.wiki/ru/world/events/2004/",
-  "extra": "Переучить одного из героев и изменить его улучшение."
+  "enDesc": "Retrain an upgrade on one of your Heroes."
  },
  "crossroad:Erhöht das Angriffstempo eines Helden dauerhaft um 80.": {
   "name": "Erhöht das Angriffstempo eines Helden dauerhaft um 80.",
   "ru": "Увеличение скорости атаки",
-  "desc": "Erhöht das Angriffstempo eines Helden dauerhaft um 80.",
+  "desc": "Навсегда повысить скорость атаки героя на 80.",
   "wiki": "https://guildrun.wiki/ru/world/events/2010/",
-  "extra": "Permanently increase a Hero's Attack Speed by 80."
+  "enDesc": "Permanently increase a Hero's Attack Speed by 80."
  },
  "crossroad:Escolha 1 de 3 itens épicos.": {
   "name": "Escolha 1 de 3 itens épicos.",
   "ru": "Выбор эпического предмета",
-  "desc": "Escolha 1 de 3 itens épicos.",
+  "desc": "Выберите один из трех эпических предметов.",
   "wiki": "https://guildrun.wiki/ru/world/events/2001/",
-  "extra": "Выберите один из трех эпических предметов."
+  "enDesc": "Choose from 1 of 3 epic items."
  },
  "crossroad:Obtenha um Herói de nível S de uma das suas classes mais usadas.": {
   "name": "Obtenha um Herói de nível S de uma das suas classes mais usadas.",
   "ru": "Герой ранга S",
-  "desc": "Obtenha um Herói de nível S de uma das suas classes mais usadas.",
+  "desc": "Получите героя ранга S одного из самых используемых вами классов.",
   "wiki": "https://guildrun.wiki/ru/world/events/2012/",
-  "extra": "Получите героя ранга S одного из самых используемых вами классов."
+  "enDesc": "Get an S-Rank Hero from one of your most-played classes."
  },
  "crossroad:무작위 에픽 유물을 얻는다.": {
   "name": "무작위 에픽 유물을 얻는다.",
   "ru": "Случайная эпическая реликвия",
-  "desc": "무작위 에픽 유물을 얻는다.",
+  "desc": "Получите случайную эпическую реликвию.",
   "wiki": "https://guildrun.wiki/ru/world/events/2003/",
-  "extra": "Получите случайную эпическую реликвию."
+  "enDesc": "Get a random epic relic."
  },
  "crossroad:에픽 아이템 3개 중 1개를 선택한다.": {
   "name": "에픽 아이템 3개 중 1개를 선택한다.",
   "ru": "Выбор эпического предмета",
-  "desc": "에픽 아이템 3개 중 1개를 선택한다.",
+  "desc": "Выберите один из трех эпических предметов.",
   "wiki": "https://guildrun.wiki/ru/world/events/2001/",
-  "extra": "Выберите один из трех эпических предметов."
+  "enDesc": "Choose from 1 of 3 epic items."
  },
  "crossroad:희귀 유물 3개 중 1개를 선택하세요.": {
   "name": "희귀 유물 3개 중 1개를 선택하세요.",
   "ru": "Выбор редкой реликвии",
-  "desc": "희귀 유물 3개 중 1개를 선택하세요.",
+  "desc": "Выберите одну из трех редких реликвий.",
   "wiki": "https://guildrun.wiki/ru/world/events/2002/",
-  "extra": "Выберите одну из трех редких реликвий."
+  "enDesc": "Choose from 1 of 3 rare relics."
  },
  "crossroad:一名英雄的暴击永久增加 60。": {
   "name": "一名英雄的暴击永久增加 60。",
   "ru": "Увеличение шанса крит. удара",
-  "desc": "一名英雄的暴击永久增加 60。",
+  "desc": "Навсегда повысить шанс критического удара героя на 60.",
   "wiki": "https://guildrun.wiki/ru/world/events/2011/",
-  "extra": "Permanently increase a Hero's Crit by 60."
+  "enDesc": "Permanently increase a Hero's Crit by 60."
  },
  "crossroad:一名英雄的法术强度永久增加 100。": {
   "name": "一名英雄的法术强度永久增加 100。",
   "ru": "Увеличение магии",
-  "desc": "一名英雄的法术强度永久增加 100。",
+  "desc": "Навсегда повысить магию героя на 100.",
   "wiki": "https://guildrun.wiki/ru/world/events/2008/",
-  "extra": "Permanently increase a Hero's Magic by 100."
+  "enDesc": "Permanently increase a Hero's Magic by 100."
  },
  "crossroad:將一名英雄的法力恢復永久提升 16。": {
   "name": "將一名英雄的法力恢復永久提升 16。",
   "ru": "Увеличение восполнения маны",
-  "desc": "將一名英雄的法力恢復永久提升 16。",
+  "desc": "Навсегда повысить восстановление маны героя на 16.",
   "wiki": "https://guildrun.wiki/ru/world/events/2006/",
-  "extra": "Permanently increase a Hero's Mana Regen by 16."
+  "enDesc": "Permanently increase a Hero's Mana Regen by 16."
  },
  "crossroad:將一名英雄的魔法永久提升 100。": {
   "name": "將一名英雄的魔法永久提升 100。",
   "ru": "Увеличение магии",
-  "desc": "將一名英雄的魔法永久提升 100。",
+  "desc": "Навсегда повысить магию героя на 100.",
   "wiki": "https://guildrun.wiki/ru/world/events/2008/",
-  "extra": "Permanently increase a Hero's Magic by 100."
+  "enDesc": "Permanently increase a Hero's Magic by 100."
  },
  "crossroad:길드의 깃발을 만드세요.": {
   "name": "길드의 깃발을 만드세요.",
   "ru": "Знамя гильдии",
-  "desc": "길드의 깃발을 만드세요.",
+  "desc": "Создайте знамя для гильдии.",
   "wiki": "https://guildrun.wiki/ru/world/events/1013/",
-  "extra": "Создайте знамя для гильдии."
+  "enDesc": "Craft a banner for your guild."
  },
  "crossroad:아이템을 얻는다. 희귀할수록 다음 전투에서 아군이 화상을 입는다.": {
   "name": "아이템을 얻는다. 희귀할수록 다음 전투에서 아군이 화상을 입는다.",
   "ru": "Монстр в спячке",
-  "desc": "아이템을 얻는다. 희귀할수록 다음 전투에서 아군이 화상을 입는다.",
+  "desc": "Получите предмет. Более редкие предметы накладывают ожог на героев в следующем бою.",
   "wiki": "https://guildrun.wiki/ru/world/events/1017/",
-  "extra": "Получите предмет. Более редкие предметы накладывают ожог на героев в следующем бою."
+  "enDesc": "Gain an item. Rarer items Burn your Heroes next combat."
  },
  "crossroad:獲得一個物品。": {
   "name": "獲得一個物品。",
-  "ru": "Blessing of Hermes",
-  "desc": "獲得一個物品。",
+  "ru": "Благословение Гермеса",
+  "desc": "Получить предмет.",
   "wiki": "https://guildrun.wiki/ru/world/events/1023/",
-  "extra": "Получить предмет."
+  "enDesc": "Gain an item."
  },
  "crossroad:아이템을 얻거나, 대가를 치르고 에픽 아이템 또는 유물을 얻는다.": {
   "name": "아이템을 얻거나, 대가를 치르고 에픽 아이템 또는 유물을 얻는다.",
   "ru": "Ведьмин круг",
-  "desc": "아이템을 얻거나, 대가를 치르고 에픽 아이템 또는 유물을 얻는다.",
+  "desc": "Получите обычный предмет, эпический предмет или реликвию ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1028/",
-  "extra": "Получите обычный предмет, эпический предмет или реликвию ценой последствий."
+  "enDesc": "Gain an item, or gain an epic item or relic at a cost."
  },
  "crossroad:대가를 치르고 유물이나 아이템을 얻습니다.": {
   "name": "대가를 치르고 유물이나 아이템을 얻습니다.",
   "ru": "Проклятие поцелуя",
-  "desc": "대가를 치르고 유물이나 아이템을 얻습니다.",
+  "desc": "Получите реликвии или предметы за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1006/",
-  "extra": "Получите реликвии или предметы за определенную цену."
+  "enDesc": "Gain relics or items for a price."
  },
  "crossroad:Obtienes reliquias u objetos por un módico precio.": {
   "name": "Obtienes reliquias u objetos por un módico precio.",
   "ru": "Проклятие поцелуя",
-  "desc": "Obtienes reliquias u objetos por un módico precio.",
+  "desc": "Получите реликвии или предметы за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1006/",
-  "extra": "Получите реликвии или предметы за определенную цену."
+  "enDesc": "Gain relics or items for a price."
  },
  "crossroad:Beschaffe einen besonderen Gegenstand oder ein Relikt, das sich später auszahlt.": {
   "name": "Beschaffe einen besonderen Gegenstand oder ein Relikt, das sich später auszahlt.",
-  "ru": "Path of Growth",
-  "desc": "Beschaffe einen besonderen Gegenstand oder ein Relikt, das sich später auszahlt.",
+  "ru": "Путь роста",
+  "desc": "Получите особый предмет или реликвию, которые пригодятся в будущем.",
   "wiki": "https://guildrun.wiki/ru/world/events/505/",
-  "extra": "Получите особый предмет или реликвию, которые пригодятся в будущем."
+  "enDesc": "Get a special item or relic which pays off in the future."
  },
  "crossroad:Espera y consigue una reliquia común, o coge una de rareza superior y asume las consecuencias.": {
   "name": "Espera y consigue una reliquia común, o coge una de rareza superior y asume las consecuencias.",
   "ru": "Гнездо",
-  "desc": "Espera y consigue una reliquia común, o coge una de rareza superior y asume las consecuencias.",
+  "desc": "Подождите обычную реликвию или заберите более редкую ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1018/",
-  "extra": "Подождите обычную реликвию или заберите более редкую ценой последствий."
+  "enDesc": "Wait for a common relic, or take a rarer one at a cost."
  },
  "crossroad:付出一定代价，换取一件稀有遗物。": {
   "name": "付出一定代价，换取一件稀有遗物。",
   "ru": "Чудище Бездны",
-  "desc": "付出一定代价，换取一件稀有遗物。",
+  "desc": "Получите редкую реликвию за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1001/",
-  "extra": "Получите редкую реликвию за определенную цену."
+  "enDesc": "Gain a rare relic for a price."
  },
  "crossroad:获得物品。": {
   "name": "获得物品。",
-  "ru": "Blessing of Hermes",
-  "desc": "获得物品。",
+  "ru": "Благословение Гермеса",
+  "desc": "Получить предмет.",
   "wiki": "https://guildrun.wiki/ru/world/events/1023/",
-  "extra": "Получить предмет."
+  "enDesc": "Gain an item."
  },
  "crossroad:가장 많이 플레이한 클래스를 위한 특별한 유물과 아이템을 얻습니다.": {
   "name": "가장 많이 플레이한 클래스를 위한 특별한 유물과 아이템을 얻습니다.",
   "ru": "Зеркальный пруд",
-  "desc": "가장 많이 플레이한 클래스를 위한 특별한 유물과 아이템을 얻습니다.",
+  "desc": "Получите особые реликвии и предметы для самых используемых классов.",
   "wiki": "https://guildrun.wiki/ru/world/events/1022/",
-  "extra": "Получите особые реликвии и предметы для самых используемых классов."
+  "enDesc": "Gain special relics and items for your most-played classes."
  },
  "crossroad:3つのエピックアイテムから1つ選ぶ。": {
   "name": "3つのエピックアイテムから1つ選ぶ。",
   "ru": "Выбор эпического предмета",
-  "desc": "3つのエピックアイテムから1つ選ぶ。",
+  "desc": "Выберите один из трех эпических предметов.",
   "wiki": "https://guildrun.wiki/ru/world/events/2001/",
-  "extra": "Выберите один из трех эпических предметов."
+  "enDesc": "Choose from 1 of 3 epic items."
  },
  "crossroad:3つのレアレリックから1つ選ぶ。": {
   "name": "3つのレアレリックから1つ選ぶ。",
   "ru": "Выбор редкой реликвии",
-  "desc": "3つのレアレリックから1つ選ぶ。",
+  "desc": "Выберите одну из трех редких реликвий.",
   "wiki": "https://guildrun.wiki/ru/world/events/2002/",
-  "extra": "Выберите одну из трех редких реликвий."
+  "enDesc": "Choose from 1 of 3 rare relics."
  },
  "crossroad:Aumenta permanentemente la Velocidad de ataque de un héroe en 80.": {
   "name": "Aumenta permanentemente la Velocidad de ataque de un héroe en 80.",
   "ru": "Увеличение скорости атаки",
-  "desc": "Aumenta permanentemente la Velocidad de ataque de un héroe en 80.",
+  "desc": "Навсегда повысить скорость атаки героя на 80.",
   "wiki": "https://guildrun.wiki/ru/world/events/2010/",
-  "extra": "Permanently increase a Hero's Attack Speed by 80."
+  "enDesc": "Permanently increase a Hero's Attack Speed by 80."
  },
  "crossroad:Aumenta permanentemente los PS máx. de un héroe en 800.": {
   "name": "Aumenta permanentemente los PS máx. de un héroe en 800.",
   "ru": "Увеличение макс. ОЗ",
-  "desc": "Aumenta permanentemente los PS máx. de un héroe en 800.",
+  "desc": "Навсегда повысить максимум ОЗ героя на 800.",
   "wiki": "https://guildrun.wiki/ru/world/events/2005/",
-  "extra": "Permanently increase a Hero's Max HP by 800."
+  "enDesc": "Permanently increase a Hero's Max HP by 800."
  },
  "crossroad:Erhöht die Manawiederherstellung eines Helden dauerhaft um 16.": {
   "name": "Erhöht die Manawiederherstellung eines Helden dauerhaft um 16.",
   "ru": "Увеличение восполнения маны",
-  "desc": "Erhöht die Manawiederherstellung eines Helden dauerhaft um 16.",
+  "desc": "Навсегда повысить восстановление маны героя на 16.",
   "wiki": "https://guildrun.wiki/ru/world/events/2006/",
-  "extra": "Permanently increase a Hero's Mana Regen by 16."
+  "enDesc": "Permanently increase a Hero's Mana Regen by 16."
  },
  "crossroad:Erhöht KRIT bei einem Helden dauerhaft um 60.": {
   "name": "Erhöht KRIT bei einem Helden dauerhaft um 60.",
   "ru": "Увеличение шанса крит. удара",
-  "desc": "Erhöht KRIT bei einem Helden dauerhaft um 60.",
+  "desc": "Навсегда повысить шанс критического удара героя на 60.",
   "wiki": "https://guildrun.wiki/ru/world/events/2011/",
-  "extra": "Permanently increase a Hero's Crit by 60."
+  "enDesc": "Permanently increase a Hero's Crit by 60."
  },
  "crossroad:Erhöht Omnivamp bei einem Helden dauerhaft um 40.": {
   "name": "Erhöht Omnivamp bei einem Helden dauerhaft um 40.",
   "ru": "Увеличение вампиризма",
-  "desc": "Erhöht Omnivamp bei einem Helden dauerhaft um 40.",
+  "desc": "Навсегда повысить вампиризм героя на 40.",
   "wiki": "https://guildrun.wiki/ru/world/events/2013/",
-  "extra": "Permanently increase a Hero's Omnivamp by 40."
+  "enDesc": "Permanently increase a Hero's Omnivamp by 40."
  },
  "crossroad:Retreine uma melhoria de um dos seus Heróis.": {
   "name": "Retreine uma melhoria de um dos seus Heróis.",
-  "ru": "Rank-Up Re-Roll",
-  "desc": "Retreine uma melhoria de um dos seus Heróis.",
+  "ru": "Повторный выбор улучшения ранга",
+  "desc": "Переучить одного из героев и изменить его улучшение.",
   "wiki": "https://guildrun.wiki/ru/world/events/2004/",
-  "extra": "Переучить одного из героев и изменить его улучшение."
+  "enDesc": "Retrain an upgrade on one of your Heroes."
  },
  "crossroad:가장 많이 사용한 클래스 중 하나에서 S랭크 히어로를 영입한다.": {
   "name": "가장 많이 사용한 클래스 중 하나에서 S랭크 히어로를 영입한다.",
   "ru": "Герой ранга S",
-  "desc": "가장 많이 사용한 클래스 중 하나에서 S랭크 히어로를 영입한다.",
+  "desc": "Получите героя ранга S одного из самых используемых вами классов.",
   "wiki": "https://guildrun.wiki/ru/world/events/2012/",
-  "extra": "Получите героя ранга S одного из самых используемых вами классов."
+  "enDesc": "Get an S-Rank Hero from one of your most-played classes."
  },
  "crossroad:대가를 치르고 희귀 유물을 얻으세요.": {
   "name": "대가를 치르고 희귀 유물을 얻으세요.",
   "ru": "Чудище Бездны",
-  "desc": "대가를 치르고 희귀 유물을 얻으세요.",
+  "desc": "Получите редкую реликвию за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1001/",
-  "extra": "Получите редкую реликвию за определенную цену."
+  "enDesc": "Gain a rare relic for a price."
  },
  "crossroad:레어 유물 3개 중 1개를 선택한다.": {
   "name": "레어 유물 3개 중 1개를 선택한다.",
   "ru": "Выбор редкой реликвии",
-  "desc": "레어 유물 3개 중 1개를 선택한다.",
+  "desc": "Выберите одну из трех редких реликвий.",
   "wiki": "https://guildrun.wiki/ru/world/events/2002/",
-  "extra": "Выберите одну из трех редких реликвий."
+  "enDesc": "Choose from 1 of 3 rare relics."
  },
  "crossroad:영웅 하나의 공격력이 100 영구히 증가합니다.": {
   "name": "영웅 하나의 공격력이 100 영구히 증가합니다.",
   "ru": "Увеличение силы атаки",
-  "desc": "영웅 하나의 공격력이 100 영구히 증가합니다.",
+  "desc": "Навсегда повысить силу атаки героя на 100.",
   "wiki": "https://guildrun.wiki/ru/world/events/2007/",
-  "extra": "Permanently increase a Hero's Attack by 100."
+  "enDesc": "Permanently increase a Hero's Attack by 100."
  },
  "crossroad:영웅 하나의 마나 재생이 16 영구히 증가합니다.": {
   "name": "영웅 하나의 마나 재생이 16 영구히 증가합니다.",
   "ru": "Увеличение восполнения маны",
-  "desc": "영웅 하나의 마나 재생이 16 영구히 증가합니다.",
+  "desc": "Навсегда повысить восстановление маны героя на 16.",
   "wiki": "https://guildrun.wiki/ru/world/events/2006/",
-  "extra": "Permanently increase a Hero's Mana Regen by 16."
+  "enDesc": "Permanently increase a Hero's Mana Regen by 16."
  },
  "crossroad:영웅 하나의 모든 피해 흡혈이 40 영구히 증가합니다.": {
   "name": "영웅 하나의 모든 피해 흡혈이 40 영구히 증가합니다.",
   "ru": "Увеличение вампиризма",
-  "desc": "영웅 하나의 모든 피해 흡혈이 40 영구히 증가합니다.",
+  "desc": "Навсегда повысить вампиризм героя на 40.",
   "wiki": "https://guildrun.wiki/ru/world/events/2013/",
-  "extra": "Permanently increase a Hero's Omnivamp by 40."
+  "enDesc": "Permanently increase a Hero's Omnivamp by 40."
  },
  "crossroad:영웅 하나의 방어력이 120 영구히 증가합니다.": {
   "name": "영웅 하나의 방어력이 120 영구히 증가합니다.",
-  "ru": "Boost Defense",
-  "desc": "영웅 하나의 방어력이 120 영구히 증가합니다.",
+  "ru": "Усиление защиты",
+  "desc": "Навсегда повысить защиту героя на 120.",
   "wiki": "https://guildrun.wiki/ru/world/events/2009/",
-  "extra": "Permanently increase a Hero's Defense by 120."
+  "enDesc": "Permanently increase a Hero's Defense by 120."
  },
  "crossroad:영웅 하나의 최대 체력이 800 영구히 증가합니다.": {
   "name": "영웅 하나의 최대 체력이 800 영구히 증가합니다.",
   "ru": "Увеличение макс. ОЗ",
-  "desc": "영웅 하나의 최대 체력이 800 영구히 증가합니다.",
+  "desc": "Навсегда повысить максимум ОЗ героя на 800.",
   "wiki": "https://guildrun.wiki/ru/world/events/2005/",
-  "extra": "Permanently increase a Hero's Max HP by 800."
+  "enDesc": "Permanently increase a Hero's Max HP by 800."
  },
  "crossroad:영웅 하나의 치명타가 60 영구히 증가합니다.": {
   "name": "영웅 하나의 치명타가 60 영구히 증가합니다.",
   "ru": "Увеличение шанса крит. удара",
-  "desc": "영웅 하나의 치명타가 60 영구히 증가합니다.",
+  "desc": "Навсегда повысить шанс критического удара героя на 60.",
   "wiki": "https://guildrun.wiki/ru/world/events/2011/",
-  "extra": "Permanently increase a Hero's Crit by 60."
+  "enDesc": "Permanently increase a Hero's Crit by 60."
  },
  "crossroad:점점 더 강력한 보상을 위해 도박을 해보세요.": {
   "name": "점점 더 강력한 보상을 위해 도박을 해보세요.",
   "ru": "Колодец искушений",
-  "desc": "점점 더 강력한 보상을 위해 도박을 해보세요.",
+  "desc": "Испытайте удачу ради возрастающих по силе наград.",
   "wiki": "https://guildrun.wiki/ru/world/events/1029/",
-  "extra": "Испытайте удачу ради возрастающих по силе наград."
+  "enDesc": "Gamble for increasingly powerful rewards."
  },
  "crossroad:ヒーローひとりの秒間HP回復を恒久的に40増加させる。": {
   "name": "ヒーローひとりの秒間HP回復を恒久的に40増加させる。",
   "ru": "Увеличение ОЗ/сек.",
-  "desc": "ヒーローひとりの秒間HP回復を恒久的に40増加させる。",
+  "desc": "Навсегда повысить восстановление ОЗ в секунду героя на 40.",
   "wiki": "https://guildrun.wiki/ru/world/events/2014/",
-  "extra": "Permanently increase a Hero's HP/S by 40."
+  "enDesc": "Permanently increase a Hero's HP/S by 40."
  },
  "crossroad:將一名英雄的全能吸血永久提升 40。": {
   "name": "將一名英雄的全能吸血永久提升 40。",
   "ru": "Увеличение вампиризма",
-  "desc": "將一名英雄的全能吸血永久提升 40。",
+  "desc": "Навсегда повысить вампиризм героя на 40.",
   "wiki": "https://guildrun.wiki/ru/world/events/2013/",
-  "extra": "Permanently increase a Hero's Omnivamp by 40."
+  "enDesc": "Permanently increase a Hero's Omnivamp by 40."
  },
  "crossroad:將一名英雄的最大生命值永久提升 800。": {
   "name": "將一名英雄的最大生命值永久提升 800。",
   "ru": "Увеличение макс. ОЗ",
-  "desc": "將一名英雄的最大生命值永久提升 800。",
+  "desc": "Навсегда повысить максимум ОЗ героя на 800.",
   "wiki": "https://guildrun.wiki/ru/world/events/2005/",
-  "extra": "Permanently increase a Hero's Max HP by 800."
+  "enDesc": "Permanently increase a Hero's Max HP by 800."
  },
  "crossroad:將一名英雄的攻擊速度永久提升 80。": {
   "name": "將一名英雄的攻擊速度永久提升 80。",
   "ru": "Увеличение скорости атаки",
-  "desc": "將一名英雄的攻擊速度永久提升 80。",
+  "desc": "Навсегда повысить скорость атаки героя на 80.",
   "wiki": "https://guildrun.wiki/ru/world/events/2010/",
-  "extra": "Permanently increase a Hero's Attack Speed by 80."
+  "enDesc": "Permanently increase a Hero's Attack Speed by 80."
  },
  "crossroad:아이템을 얻습니다.": {
   "name": "아이템을 얻습니다.",
-  "ru": "Blessing of Hermes",
-  "desc": "아이템을 얻습니다.",
+  "ru": "Благословение Гермеса",
+  "desc": "Получить предмет.",
   "wiki": "https://guildrun.wiki/ru/world/events/1023/",
-  "extra": "Получить предмет."
+  "enDesc": "Gain an item."
  },
  "crossroad:아이템을 얻습니다. 더 희귀한 아이템을 고르면 다음 전투에서 영웅들이 화상을 입습니다.": {
   "name": "아이템을 얻습니다. 더 희귀한 아이템을 고르면 다음 전투에서 영웅들이 화상을 입습니다.",
   "ru": "Монстр в спячке",
-  "desc": "아이템을 얻습니다. 더 희귀한 아이템을 고르면 다음 전투에서 영웅들이 화상을 입습니다.",
+  "desc": "Получите предмет. Более редкие предметы накладывают ожог на героев в следующем бою.",
   "wiki": "https://guildrun.wiki/ru/world/events/1017/",
-  "extra": "Получите предмет. Более редкие предметы накладывают ожог на героев в следующем бою."
+  "enDesc": "Gain an item. Rarer items Burn your Heroes next combat."
  },
  "crossroad:最も多く使ったクラス用の特別なレリックまたはアイテムを得る。": {
   "name": "最も多く使ったクラス用の特別なレリックまたはアイテムを得る。",
   "ru": "Зеркальный пруд",
-  "desc": "最も多く使ったクラス用の特別なレリックまたはアイテムを得る。",
+  "desc": "Получите особые реликвии и предметы для самых используемых классов.",
   "wiki": "https://guildrun.wiki/ru/world/events/1022/",
-  "extra": "Получите особые реликвии и предметы для самых используемых классов."
+  "enDesc": "Gain special relics and items for your most-played classes."
  },
  "crossroad:Ganhe um item. Itens mais Raros causam Queimaduras nos Heróis no próximo combate.": {
   "name": "Ganhe um item. Itens mais Raros causam Queimaduras nos Heróis no próximo combate.",
   "ru": "Монстр в спячке",
-  "desc": "Ganhe um item. Itens mais Raros causam Queimaduras nos Heróis no próximo combate.",
+  "desc": "Получите предмет. Более редкие предметы накладывают ожог на героев в следующем бою.",
   "wiki": "https://guildrun.wiki/ru/world/events/1017/",
-  "extra": "Получите предмет. Более редкие предметы накладывают ожог на героев в следующем бою."
+  "enDesc": "Gain an item. Rarer items Burn your Heroes next combat."
  },
  "crossroad:대가를 치르고 레어 유물을 얻는다.": {
   "name": "대가를 치르고 레어 유물을 얻는다.",
   "ru": "Чудище Бездны",
-  "desc": "대가를 치르고 레어 유물을 얻는다.",
+  "desc": "Получите редкую реликвию за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1001/",
-  "extra": "Получите редкую реликвию за определенную цену."
+  "enDesc": "Gain a rare relic for a price."
  },
  "crossroad:Aktualisiere einen Helden oder stärke Helden über Zeit.": {
   "name": "Aktualisiere einen Helden oder stärke Helden über Zeit.",
   "ru": "Хрустальная тюрьма",
-  "desc": "Aktualisiere einen Helden oder stärke Helden über Zeit.",
+  "desc": "Переучите одного героя или выберите постепенное усиление героев.",
   "wiki": "https://guildrun.wiki/ru/world/events/1014/",
-  "extra": "Переучите одного героя или выберите постепенное усиление героев."
+  "enDesc": "Retrain a Hero, or strengthen Heroes over time."
  },
  "crossroad:Gain 5 Shards.": {
   "name": "Gain 5 Shards.",
-  "ru": "A Few Shards",
-  "desc": "Gain 5 Shards.",
+  "ru": "Немного осколков",
+  "desc": "Получить 5 осколков.",
   "wiki": "https://guildrun.wiki/ru/world/events/809/",
-  "extra": "Gain 5 Shards"
+  "enDesc": "Gain 5 Shards"
  },
  "crossroad:Ganhe Cristais no futuro, ou ganhe um item por um preço.": {
   "name": "Ganhe Cristais no futuro, ou ganhe um item por um preço.",
   "ru": "Щенок разлома",
-  "desc": "Ganhe Cristais no futuro, ou ganhe um item por um preço.",
+  "desc": "Получите кристаллы позже или предмет ценой последствий сейчас.",
   "wiki": "https://guildrun.wiki/ru/world/events/1026/",
-  "extra": "Получите кристаллы позже или предмет ценой последствий сейчас."
+  "enDesc": "Gain Shards in the future, or gain an item for a cost."
  },
  "crossroad:Aumenta permanentemente la Defensa de un héroe en 120.": {
   "name": "Aumenta permanentemente la Defensa de un héroe en 120.",
-  "ru": "Boost Defense",
-  "desc": "Aumenta permanentemente la Defensa de un héroe en 120.",
+  "ru": "Усиление защиты",
+  "desc": "Навсегда повысить защиту героя на 120.",
   "wiki": "https://guildrun.wiki/ru/world/events/2009/",
-  "extra": "Permanently increase a Hero's Defense by 120."
+  "enDesc": "Permanently increase a Hero's Defense by 120."
  },
  "crossroad:Aumenta permanentemente la Magia de un héroe en 100.": {
   "name": "Aumenta permanentemente la Magia de un héroe en 100.",
   "ru": "Увеличение магии",
-  "desc": "Aumenta permanentemente la Magia de un héroe en 100.",
+  "desc": "Навсегда повысить магию героя на 100.",
   "wiki": "https://guildrun.wiki/ru/world/events/2008/",
-  "extra": "Permanently increase a Hero's Magic by 100."
+  "enDesc": "Permanently increase a Hero's Magic by 100."
  },
  "crossroad:Erhöht die max. TP eines Helden dauerhaft um 800.": {
   "name": "Erhöht die max. TP eines Helden dauerhaft um 800.",
   "ru": "Увеличение макс. ОЗ",
-  "desc": "Erhöht die max. TP eines Helden dauerhaft um 800.",
+  "desc": "Навсегда повысить максимум ОЗ героя на 800.",
   "wiki": "https://guildrun.wiki/ru/world/events/2005/",
-  "extra": "Permanently increase a Hero's Max HP by 800."
+  "enDesc": "Permanently increase a Hero's Max HP by 800."
  },
  "crossroad:Erhöht die Verteidigung eines Helden dauerhaft um 120.": {
   "name": "Erhöht die Verteidigung eines Helden dauerhaft um 120.",
-  "ru": "Boost Defense",
-  "desc": "Erhöht die Verteidigung eines Helden dauerhaft um 120.",
+  "ru": "Усиление защиты",
+  "desc": "Навсегда повысить защиту героя на 120.",
   "wiki": "https://guildrun.wiki/ru/world/events/2009/",
-  "extra": "Permanently increase a Hero's Defense by 120."
+  "enDesc": "Permanently increase a Hero's Defense by 120."
  },
  "crossroad:Escolha 1 de 3 relíquias Raras.": {
   "name": "Escolha 1 de 3 relíquias Raras.",
   "ru": "Выбор редкой реликвии",
-  "desc": "Escolha 1 de 3 relíquias Raras.",
+  "desc": "Выберите одну из трех редких реликвий.",
   "wiki": "https://guildrun.wiki/ru/world/events/2002/",
-  "extra": "Выберите одну из трех редких реликвий."
+  "enDesc": "Choose from 1 of 3 rare relics."
  },
  "crossroad:Obtenha uma relíquia épica aleatória.": {
   "name": "Obtenha uma relíquia épica aleatória.",
   "ru": "Случайная эпическая реликвия",
-  "desc": "Obtenha uma relíquia épica aleatória.",
+  "desc": "Получите случайную эпическую реликвию.",
   "wiki": "https://guildrun.wiki/ru/world/events/2003/",
-  "extra": "Получите случайную эпическую реликвию."
+  "enDesc": "Get a random epic relic."
  },
  "crossroad:Permanently increase a Hero's Attack Speed by 10.": {
   "name": "Permanently increase a Hero's Attack Speed by 10.",
-  "ru": "Small Attack Speed Bonus",
-  "desc": "Permanently increase a Hero's Attack Speed by 10.",
-  "wiki": "https://guildrun.wiki/ru/world/events/907/"
+  "ru": "Малый бонус к скорости атаки",
+  "desc": "Навсегда повысить скорость атаки героя на 10.",
+  "wiki": "https://guildrun.wiki/ru/world/events/907/",
+  "enDesc": "Permanently increase a Hero's Attack Speed by 10."
  },
  "crossroad:Навсегда увеличьте магию героя на 100.": {
   "name": "Навсегда увеличьте магию героя на 100.",
   "ru": "Увеличение магии",
-  "desc": "Навсегда увеличьте магию героя на 100.",
+  "desc": "Навсегда повысить магию героя на 100.",
   "wiki": "https://guildrun.wiki/ru/world/events/2008/",
-  "extra": "Permanently increase a Hero's Magic by 100."
+  "enDesc": "Permanently increase a Hero's Magic by 100."
  },
  "crossroad:Переучить одного из героев и изменить его улучшение.": {
   "name": "Переучить одного из героев и изменить его улучшение.",
-  "ru": "Rank-Up Re-Roll",
+  "ru": "Повторный выбор улучшения ранга",
   "desc": "Переучить одного из героев и изменить его улучшение.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2004/"
+  "wiki": "https://guildrun.wiki/ru/world/events/2004/",
+  "enDesc": "Retrain an upgrade on one of your Heroes."
  },
  "crossroad:Получите героя ранга S одного из самых используемых вами классов.": {
   "name": "Получите героя ранга S одного из самых используемых вами классов.",
   "ru": "Герой ранга S",
-  "desc": "Получите героя ранга S одного из самых используемых вами классов.",
+  "desc": "Получите героя ранга S одного из самых используемых вами классов.",
   "wiki": "https://guildrun.wiki/ru/world/events/2012/",
-  "extra": "Получите героя ранга S одного из самых используемых вами классов."
+  "enDesc": "Get an S-Rank Hero from one of your most-played classes."
  },
  "crossroad:Получите особый предмет или реликвию с защитными свойствами.": {
   "name": "Получите особый предмет или реликвию с защитными свойствами.",
-  "ru": "Path of Sanctuary",
+  "ru": "Путь защиты",
   "desc": "Получите особый предмет или реликвию с защитными свойствами.",
-  "wiki": "https://guildrun.wiki/ru/world/events/504/"
+  "wiki": "https://guildrun.wiki/ru/world/events/504/",
+  "enDesc": "Get a special item or relic with defensive properties."
  },
  "crossroad:Получите случайную эпическую реликвию.": {
   "name": "Получите случайную эпическую реликвию.",
   "ru": "Случайная эпическая реликвия",
   "desc": "Получите случайную эпическую реликвию.",
-  "wiki": "https://guildrun.wiki/ru/world/events/2003/"
+  "wiki": "https://guildrun.wiki/ru/world/events/2003/",
+  "enDesc": "Get a random epic relic."
  },
  "crossroad:Получить предмет.": {
   "name": "Получить предмет.",
-  "ru": "Blessing of Hermes",
+  "ru": "Благословение Гермеса",
   "desc": "Получить предмет.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1023/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1023/",
+  "enDesc": "Gain an item."
  },
  "crossroad:가장 많이 플레이한 직업 중 하나에서 S등급 영웅을 획득하세요.": {
   "name": "가장 많이 플레이한 직업 중 하나에서 S등급 영웅을 획득하세요.",
   "ru": "Герой ранга S",
-  "desc": "가장 많이 플레이한 직업 중 하나에서 S등급 영웅을 획득하세요.",
+  "desc": "Получите героя ранга S одного из самых используемых вами классов.",
   "wiki": "https://guildrun.wiki/ru/world/events/2012/",
-  "extra": "Получите героя ранга S одного из самых используемых вами классов."
+  "enDesc": "Get an S-Rank Hero from one of your most-played classes."
  },
  "crossroad:가장 많이 플레이한 직업에 대한 특별한 유물과 아이템을 얻으세요.": {
   "name": "가장 많이 플레이한 직업에 대한 특별한 유물과 아이템을 얻으세요.",
   "ru": "Зеркальный пруд",
-  "desc": "가장 많이 플레이한 직업에 대한 특별한 유물과 아이템을 얻으세요.",
+  "desc": "Получите особые реликвии и предметы для самых используемых классов.",
   "wiki": "https://guildrun.wiki/ru/world/events/1022/",
-  "extra": "Получите особые реликвии и предметы для самых используемых классов."
+  "enDesc": "Gain special relics and items for your most-played classes."
  },
  "crossroad:마력을 올려 주는 일반 아이템을 얻습니다.": {
   "name": "마력을 올려 주는 일반 아이템을 얻습니다.",
-  "ru": "Common Magic Item",
-  "desc": "마력을 올려 주는 일반 아이템을 얻습니다.",
+  "ru": "Обычный предмет на магию",
+  "desc": "Получите обычный предмет, повышающий магию.",
   "wiki": "https://guildrun.wiki/ru/world/events/803/",
-  "extra": "Получите обычный предмет, повышающий магию."
+  "enDesc": "Get a common item that increases Magic."
  },
  "crossroad:무작위 영웅 등급 유물을 얻습니다.": {
   "name": "무작위 영웅 등급 유물을 얻습니다.",
   "ru": "Случайная эпическая реликвия",
-  "desc": "무작위 영웅 등급 유물을 얻습니다.",
+  "desc": "Получите случайную эпическую реликвию.",
   "wiki": "https://guildrun.wiki/ru/world/events/2003/",
-  "extra": "Получите случайную эпическую реликвию."
+  "enDesc": "Get a random epic relic."
  },
  "crossroad:샤드 5개를 얻습니다.": {
   "name": "샤드 5개를 얻습니다.",
-  "ru": "A Few Shards",
-  "desc": "샤드 5개를 얻습니다.",
+  "ru": "Немного осколков",
+  "desc": "Получить 5 осколков.",
   "wiki": "https://guildrun.wiki/ru/world/events/809/",
-  "extra": "Gain 5 Shards"
+  "enDesc": "Gain 5 Shards"
  },
  "crossroad:아이템을 얻거나, 대가를 치르고 영웅 등급 아이템이나 유물을 얻으세요.": {
   "name": "아이템을 얻거나, 대가를 치르고 영웅 등급 아이템이나 유물을 얻으세요.",
   "ru": "Ведьмин круг",
-  "desc": "아이템을 얻거나, 대가를 치르고 영웅 등급 아이템이나 유물을 얻으세요.",
+  "desc": "Получите обычный предмет, эпический предмет или реликвию ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1028/",
-  "extra": "Получите обычный предмет, эпический предмет или реликвию ценой последствий."
+  "enDesc": "Gain an item, or gain an epic item or relic at a cost."
  },
  "crossroad:아이템을 얻으세요. 더 희귀한 아이템을 고르면 다음 전투에서 영웅들이 화상을 입습니다.": {
   "name": "아이템을 얻으세요. 더 희귀한 아이템을 고르면 다음 전투에서 영웅들이 화상을 입습니다.",
   "ru": "Монстр в спячке",
-  "desc": "아이템을 얻으세요. 더 희귀한 아이템을 고르면 다음 전투에서 영웅들이 화상을 입습니다.",
+  "desc": "Получите предмет. Более редкие предметы накладывают ожог на героев в следующем бою.",
   "wiki": "https://guildrun.wiki/ru/world/events/1017/",
-  "extra": "Получите предмет. Более редкие предметы накладывают ожог на героев в следующем бою."
+  "enDesc": "Gain an item. Rarer items Burn your Heroes next combat."
  },
  "crossroad:영웅 하나의 초당 체력 회복이 40 영구히 증가합니다.": {
   "name": "영웅 하나의 초당 체력 회복이 40 영구히 증가합니다.",
   "ru": "Увеличение ОЗ/сек.",
-  "desc": "영웅 하나의 초당 체력 회복이 40 영구히 증가합니다.",
+  "desc": "Навсегда повысить восстановление ОЗ в секунду героя на 40.",
   "wiki": "https://guildrun.wiki/ru/world/events/2014/",
-  "extra": "Permanently increase a Hero's HP/S by 40."
+  "enDesc": "Permanently increase a Hero's HP/S by 40."
  },
  "crossroad:영웅 한 명의 강화 효과를 다시 훈련시키세요.": {
   "name": "영웅 한 명의 강화 효과를 다시 훈련시키세요.",
-  "ru": "Rank-Up Re-Roll",
-  "desc": "영웅 한 명의 강화 효과를 다시 훈련시키세요.",
+  "ru": "Повторный выбор улучшения ранга",
+  "desc": "Переучить одного из героев и изменить его улучшение.",
   "wiki": "https://guildrun.wiki/ru/world/events/2004/",
-  "extra": "Переучить одного из героев и изменить его улучшение."
+  "enDesc": "Retrain an upgrade on one of your Heroes."
  },
  "crossroad:영웅의 공격 속도를 영구적으로 80 증가시킵니다.": {
   "name": "영웅의 공격 속도를 영구적으로 80 증가시킵니다.",
   "ru": "Увеличение скорости атаки",
-  "desc": "영웅의 공격 속도를 영구적으로 80 증가시킵니다.",
+  "desc": "Навсегда повысить скорость атаки героя на 80.",
   "wiki": "https://guildrun.wiki/ru/world/events/2010/",
-  "extra": "Permanently increase a Hero's Attack Speed by 80."
+  "enDesc": "Permanently increase a Hero's Attack Speed by 80."
  },
  "crossroad:영웅의 마나 재생이 영구적으로 16 증가합니다.": {
   "name": "영웅의 마나 재생이 영구적으로 16 증가합니다.",
   "ru": "Увеличение восполнения маны",
-  "desc": "영웅의 마나 재생이 영구적으로 16 증가합니다.",
+  "desc": "Навсегда повысить восстановление маны героя на 16.",
   "wiki": "https://guildrun.wiki/ru/world/events/2006/",
-  "extra": "Permanently increase a Hero's Mana Regen by 16."
+  "enDesc": "Permanently increase a Hero's Mana Regen by 16."
  },
  "crossroad:영웅의 모든 피해 흡혈을 영구적으로 40 증가시킵니다.": {
   "name": "영웅의 모든 피해 흡혈을 영구적으로 40 증가시킵니다.",
   "ru": "Увеличение вампиризма",
-  "desc": "영웅의 모든 피해 흡혈을 영구적으로 40 증가시킵니다.",
+  "desc": "Навсегда повысить вампиризм героя на 40.",
   "wiki": "https://guildrun.wiki/ru/world/events/2013/",
-  "extra": "Permanently increase a Hero's Omnivamp by 40."
+  "enDesc": "Permanently increase a Hero's Omnivamp by 40."
  },
  "crossroad:영웅의 방어력을 영구적으로 120 증가시킵니다.": {
   "name": "영웅의 방어력을 영구적으로 120 증가시킵니다.",
-  "ru": "Boost Defense",
-  "desc": "영웅의 방어력을 영구적으로 120 증가시킵니다.",
+  "ru": "Усиление защиты",
+  "desc": "Навсегда повысить защиту героя на 120.",
   "wiki": "https://guildrun.wiki/ru/world/events/2009/",
-  "extra": "Permanently increase a Hero's Defense by 120."
+  "enDesc": "Permanently increase a Hero's Defense by 120."
  },
  "crossroad:히어로 1명의 공격 속도를 80만큼 영구적으로 증가시킨다.": {
   "name": "히어로 1명의 공격 속도를 80만큼 영구적으로 증가시킨다.",
   "ru": "Увеличение скорости атаки",
-  "desc": "히어로 1명의 공격 속도를 80만큼 영구적으로 증가시킨다.",
+  "desc": "Навсегда повысить скорость атаки героя на 80.",
   "wiki": "https://guildrun.wiki/ru/world/events/2010/",
-  "extra": "Permanently increase a Hero's Attack Speed by 80."
+  "enDesc": "Permanently increase a Hero's Attack Speed by 80."
  },
  "crossroad:히어로 1명의 공격력을 100만큼 영구적으로 증가시킨다.": {
   "name": "히어로 1명의 공격력을 100만큼 영구적으로 증가시킨다.",
   "ru": "Увеличение силы атаки",
-  "desc": "히어로 1명의 공격력을 100만큼 영구적으로 증가시킨다.",
+  "desc": "Навсегда повысить силу атаки героя на 100.",
   "wiki": "https://guildrun.wiki/ru/world/events/2007/",
-  "extra": "Permanently increase a Hero's Attack by 100."
+  "enDesc": "Permanently increase a Hero's Attack by 100."
  },
  "crossroad:히어로 1명의 업그레이드를 재훈련한다.": {
   "name": "히어로 1명의 업그레이드를 재훈련한다.",
-  "ru": "Rank-Up Re-Roll",
-  "desc": "히어로 1명의 업그레이드를 재훈련한다.",
+  "ru": "Повторный выбор улучшения ранга",
+  "desc": "Переучить одного из героев и изменить его улучшение.",
   "wiki": "https://guildrun.wiki/ru/world/events/2004/",
-  "extra": "Переучить одного из героев и изменить его улучшение."
+  "enDesc": "Retrain an upgrade on one of your Heroes."
  },
  "crossroad:히어로 1명의 초당 체력 회복을 40만큼 영구적으로 증가시킨다.": {
   "name": "히어로 1명의 초당 체력 회복을 40만큼 영구적으로 증가시킨다.",
   "ru": "Увеличение ОЗ/сек.",
-  "desc": "히어로 1명의 초당 체력 회복을 40만큼 영구적으로 증가시킨다.",
+  "desc": "Навсегда повысить восстановление ОЗ в секунду героя на 40.",
   "wiki": "https://guildrun.wiki/ru/world/events/2014/",
-  "extra": "Permanently increase a Hero's HP/S by 40."
+  "enDesc": "Permanently increase a Hero's HP/S by 40."
  },
  "crossroad:히어로 1명의 최대 체력을 800만큼 영구적으로 증가시킨다.": {
   "name": "히어로 1명의 최대 체력을 800만큼 영구적으로 증가시킨다.",
   "ru": "Увеличение макс. ОЗ",
-  "desc": "히어로 1명의 최대 체력을 800만큼 영구적으로 증가시킨다.",
+  "desc": "Навсегда повысить максимум ОЗ героя на 800.",
   "wiki": "https://guildrun.wiki/ru/world/events/2005/",
-  "extra": "Permanently increase a Hero's Max HP by 800."
+  "enDesc": "Permanently increase a Hero's Max HP by 800."
  },
  "crossroad:ヒーローひとりの魔力を恒久的に100増加させる。": {
   "name": "ヒーローひとりの魔力を恒久的に100増加させる。",
   "ru": "Увеличение магии",
-  "desc": "ヒーローひとりの魔力を恒久的に100増加させる。",
+  "desc": "Навсегда повысить магию героя на 100.",
   "wiki": "https://guildrun.wiki/ru/world/events/2008/",
-  "extra": "Permanently increase a Hero's Magic by 100."
+  "enDesc": "Permanently increase a Hero's Magic by 100."
  },
  "crossroad:一名英雄的全能吸血永久增加 40。": {
   "name": "一名英雄的全能吸血永久增加 40。",
   "ru": "Увеличение вампиризма",
-  "desc": "一名英雄的全能吸血永久增加 40。",
+  "desc": "Навсегда повысить вампиризм героя на 40.",
   "wiki": "https://guildrun.wiki/ru/world/events/2013/",
-  "extra": "Permanently increase a Hero's Omnivamp by 40."
+  "enDesc": "Permanently increase a Hero's Omnivamp by 40."
  },
  "crossroad:一名英雄的攻击速度永久增加 80。": {
   "name": "一名英雄的攻击速度永久增加 80。",
   "ru": "Увеличение скорости атаки",
-  "desc": "一名英雄的攻击速度永久增加 80。",
+  "desc": "Навсегда повысить скорость атаки героя на 80.",
   "wiki": "https://guildrun.wiki/ru/world/events/2010/",
-  "extra": "Permanently increase a Hero's Attack Speed by 80."
+  "enDesc": "Permanently increase a Hero's Attack Speed by 80."
  },
  "crossroad:最も多く使ったクラスのひとつから、Sランクヒーローを仲間にする。": {
   "name": "最も多く使ったクラスのひとつから、Sランクヒーローを仲間にする。",
   "ru": "Герой ранга S",
-  "desc": "最も多く使ったクラスのひとつから、Sランクヒーローを仲間にする。",
+  "desc": "Получите героя ранга S одного из самых используемых вами классов.",
   "wiki": "https://guildrun.wiki/ru/world/events/2012/",
-  "extra": "Получите героя ранга S одного из самых используемых вами классов."
+  "enDesc": "Get an S-Rank Hero from one of your most-played classes."
  },
  "crossroad:將一名英雄的法力恢復永久提升 2。": {
   "name": "將一名英雄的法力恢復永久提升 2。",
-  "ru": "Small Mana Regen Bonus",
-  "desc": "將一名英雄的法力恢復永久提升 2。",
+  "ru": "Малый бонус к восстановлению маны",
+  "desc": "Навсегда повысить восстановление маны героя на 2.",
   "wiki": "https://guildrun.wiki/ru/world/events/903/",
-  "extra": "Permanently increase a Hero's Mana Regen by 2."
+  "enDesc": "Permanently increase a Hero's Mana Regen by 2."
  },
  "crossroad:獲得提升魔法的一般物品。": {
   "name": "獲得提升魔法的一般物品。",
-  "ru": "Common Magic Item",
-  "desc": "獲得提升魔法的一般物品。",
+  "ru": "Обычный предмет на магию",
+  "desc": "Получите обычный предмет, повышающий магию.",
   "wiki": "https://guildrun.wiki/ru/world/events/803/",
-  "extra": "Получите обычный предмет, повышающий магию."
+  "enDesc": "Get a common item that increases Magic."
  },
  "crossroad:获得 5 个碎晶。": {
   "name": "获得 5 个碎晶。",
-  "ru": "A Few Shards",
-  "desc": "获得 5 个碎晶。",
+  "ru": "Немного осколков",
+  "desc": "Получить 5 осколков.",
   "wiki": "https://guildrun.wiki/ru/world/events/809/",
-  "extra": "Gain 5 Shards"
+  "enDesc": "Gain 5 Shards"
  },
  "crossroad:Gamble for increasingly powerful rewards.": {
   "name": "Gamble for increasingly powerful rewards.",
   "ru": "Колодец искушений",
-  "desc": "Gamble for increasingly powerful rewards.",
+  "desc": "Испытайте удачу ради возрастающих по силе наград.",
   "wiki": "https://guildrun.wiki/ru/world/events/1029/",
-  "extra": "Испытайте удачу ради возрастающих по силе наград."
+  "enDesc": "Gamble for increasingly powerful rewards."
  },
  "crossroad:付出一定代价，换取一件遗物或物品。": {
   "name": "付出一定代价，换取一件遗物或物品。",
   "ru": "Проклятие поцелуя",
-  "desc": "付出一定代价，换取一件遗物或物品。",
+  "desc": "Получите реликвии или предметы за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1006/",
-  "extra": "Получите реликвии или предметы за определенную цену."
+  "enDesc": "Gain relics or items for a price."
  },
  "crossroad:Gain Shards in the future, or gain an item for a cost.": {
   "name": "Gain Shards in the future, or gain an item for a cost.",
   "ru": "Щенок разлома",
-  "desc": "Gain Shards in the future, or gain an item for a cost.",
+  "desc": "Получите кристаллы позже или предмет ценой последствий сейчас.",
   "wiki": "https://guildrun.wiki/ru/world/events/1026/",
-  "extra": "Получите кристаллы позже или предмет ценой последствий сейчас."
+  "enDesc": "Gain Shards in the future, or gain an item for a cost."
  },
  "crossroad:Создайте знамя для гильдии.": {
   "name": "Создайте знамя для гильдии.",
   "ru": "Знамя гильдии",
   "desc": "Создайте знамя для гильдии.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1013/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1013/",
+  "enDesc": "Craft a banner for your guild."
  },
  "crossroad:능력치를 얻거나, 나중의 보상을 위해 더 강한 적과 싸우세요.": {
   "name": "능력치를 얻거나, 나중의 보상을 위해 더 강한 적과 싸우세요.",
   "ru": "Зубчатый раскол",
-  "desc": "능력치를 얻거나, 나중의 보상을 위해 더 강한 적과 싸우세요.",
+  "desc": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград.",
   "wiki": "https://guildrun.wiki/ru/world/events/1027/",
-  "extra": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград."
+  "enDesc": "Gain stats, or choose to fight stronger enemies for future rewards."
  },
  "crossroad:Confectionnez une bannière pour votre guilde.": {
   "name": "Confectionnez une bannière pour votre guilde.",
   "ru": "Знамя гильдии",
-  "desc": "Confectionnez une bannière pour votre guilde.",
+  "desc": "Создайте знамя для гильдии.",
   "wiki": "https://guildrun.wiki/ru/world/events/1013/",
-  "extra": "Создайте знамя для гильдии."
+  "enDesc": "Craft a banner for your guild."
  },
  "crossroad:Ganhe relíquias ou itens, por um preço.": {
   "name": "Ganhe relíquias ou itens, por um preço.",
   "ru": "Проклятие поцелуя",
-  "desc": "Ganhe relíquias ou itens, por um preço.",
+  "desc": "Получите реликвии или предметы за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1006/",
-  "extra": "Получите реликвии или предметы за определенную цену."
+  "enDesc": "Gain relics or items for a price."
  },
  "crossroad:Erhalte Werte oder kämpfe für spätere Belohnungen gegen stärkere Gegner.": {
   "name": "Erhalte Werte oder kämpfe für spätere Belohnungen gegen stärkere Gegner.",
   "ru": "Зубчатый раскол",
-  "desc": "Erhalte Werte oder kämpfe für spätere Belohnungen gegen stärkere Gegner.",
+  "desc": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград.",
   "wiki": "https://guildrun.wiki/ru/world/events/1027/",
-  "extra": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград."
+  "enDesc": "Gain stats, or choose to fight stronger enemies for future rewards."
  },
  "crossroad:付出一定代价，挑选稀有度更高的遗物。": {
   "name": "付出一定代价，挑选稀有度更高的遗物。",
   "ru": "Должник",
-  "desc": "付出一定代价，挑选稀有度更高的遗物。",
+  "desc": "Выбирайте из числа реликвий возрастающей редкости ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1030/",
-  "extra": "Выбирайте из числа реликвий возрастающей редкости ценой последствий."
+  "enDesc": "Choose from relics of increasing rarity for a price."
  },
  "crossroad:代償と引き換えに、段階的に希少になるレリックから選ぶ。": {
   "name": "代償と引き換えに、段階的に希少になるレリックから選ぶ。",
   "ru": "Должник",
-  "desc": "代償と引き換えに、段階的に希少になるレリックから選ぶ。",
+  "desc": "Выбирайте из числа реликвий возрастающей редкости ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1030/",
-  "extra": "Выбирайте из числа реликвий возрастающей редкости ценой последствий."
+  "enDesc": "Choose from relics of increasing rarity for a price."
  },
  "crossroad:賭一把，每賭一次都可能獲得更強大的獎勵。": {
   "name": "賭一把，每賭一次都可能獲得更強大的獎勵。",
   "ru": "Колодец искушений",
-  "desc": "賭一把，每賭一次都可能獲得更強大的獎勵。",
+  "desc": "Испытайте удачу ради возрастающих по силе наград.",
   "wiki": "https://guildrun.wiki/ru/world/events/1029/",
-  "extra": "Испытайте удачу ради возрастающих по силе наград."
+  "enDesc": "Gamble for increasingly powerful rewards."
  },
  "crossroad:대가를 치르고 즉각적인 힘 혹은 미래의 힘을 얻는다.": {
   "name": "대가를 치르고 즉각적인 힘 혹은 미래의 힘을 얻는다.",
   "ru": "Странные плоды",
-  "desc": "대가를 치르고 즉각적인 힘 혹은 미래의 힘을 얻는다.",
+  "desc": "Получите усиление сейчас или позже, но за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1019/",
-  "extra": "Получите усиление сейчас или позже, но за определенную цену."
+  "enDesc": "Gain immediate or future power, for a price."
  },
  "crossroad:Obtenez une relique rare, moyennant un prix.": {
   "name": "Obtenez une relique rare, moyennant un prix.",
   "ru": "Чудище Бездны",
-  "desc": "Obtenez une relique rare, moyennant un prix.",
+  "desc": "Получите редкую реликвию за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1001/",
-  "extra": "Получите редкую реликвию за определенную цену."
+  "enDesc": "Gain a rare relic for a price."
  },
  "crossroad:Permanently increase a Hero's Max HP by 100.": {
   "name": "Permanently increase a Hero's Max HP by 100.",
-  "ru": "Small Max HP Bonus",
-  "desc": "Permanently increase a Hero's Max HP by 100.",
-  "wiki": "https://guildrun.wiki/ru/world/events/902/"
+  "ru": "Малый бонус к максимуму ОЗ",
+  "desc": "Навсегда повысить максимум ОЗ героя на 100.",
+  "wiki": "https://guildrun.wiki/ru/world/events/902/",
+  "enDesc": "Permanently increase a Hero's Max HP by 100."
  },
  "crossroad:Подождите обычную реликвию или заберите более редкую ценой последствий.": {
   "name": "Подождите обычную реликвию или заберите более редкую ценой последствий.",
   "ru": "Гнездо",
   "desc": "Подождите обычную реликвию или заберите более редкую ценой последствий.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1018/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1018/",
+  "enDesc": "Wait for a common relic, or take a rarer one at a cost."
  },
  "crossroad:Получите кристаллы позже или предмет ценой последствий сейчас.": {
   "name": "Получите кристаллы позже или предмет ценой последствий сейчас.",
   "ru": "Щенок разлома",
   "desc": "Получите кристаллы позже или предмет ценой последствий сейчас.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1026/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1026/",
+  "enDesc": "Gain Shards in the future, or gain an item for a cost."
  },
  "crossroad:Получите реликвии или предметы позже.": {
   "name": "Получите реликвии или предметы позже.",
-  "ru": "The Cartograph",
+  "ru": "Картограф",
   "desc": "Получите реликвии или предметы позже.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1025/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1025/",
+  "enDesc": "Get relics or items in the future."
  },
  "crossroad:더 큰 대가를 치를수록 더 희귀한 유물을 선택할 수 있습니다.": {
   "name": "더 큰 대가를 치를수록 더 희귀한 유물을 선택할 수 있습니다.",
   "ru": "Должник",
-  "desc": "더 큰 대가를 치를수록 더 희귀한 유물을 선택할 수 있습니다.",
+  "desc": "Выбирайте из числа реликвий возрастающей редкости ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1030/",
-  "extra": "Выбирайте из числа реликвий возрастающей редкости ценой последствий."
+  "enDesc": "Choose from relics of increasing rarity for a price."
  },
  "crossroad:방어 속성을 지닌 특별한 아이템이나 유물을 얻으세요.": {
   "name": "방어 속성을 지닌 특별한 아이템이나 유물을 얻으세요.",
-  "ru": "Path of Sanctuary",
-  "desc": "방어 속성을 지닌 특별한 아이템이나 유물을 얻으세요.",
+  "ru": "Путь защиты",
+  "desc": "Получите особый предмет или реликвию с защитными свойствами.",
   "wiki": "https://guildrun.wiki/ru/world/events/504/",
-  "extra": "Получите особый предмет или реликвию с защитными свойствами."
+  "enDesc": "Get a special item or relic with defensive properties."
  },
  "crossroad:Ein Moment des Friedens.": {
   "name": "Ein Moment des Friedens.",
   "ru": "Привал",
-  "desc": "Ein Moment des Friedens.",
+  "desc": "Минута покоя.",
   "wiki": "https://guildrun.wiki/ru/world/events/600/",
-  "extra": "Минута покоя. Текст встречается на обоих привалах.",
-  "source": "https://guildrun.wiki/ru/world/events/601/"
+  "extra": "Текст встречается на обоих привалах.",
+  "source": "https://guildrun.wiki/ru/world/events/601/",
+  "enDesc": "A moment of peace.",
+  "enExtra": "This text appears at both campfires."
  },
  "crossroad:耐心等待以获取普通遗物，或支付一定代价以获取稀有度更高的遗物。": {
   "name": "耐心等待以获取普通遗物，或支付一定代价以获取稀有度更高的遗物。",
   "ru": "Гнездо",
-  "desc": "耐心等待以获取普通遗物，或支付一定代价以获取稀有度更高的遗物。",
+  "desc": "Подождите обычную реликвию или заберите более редкую ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1018/",
-  "extra": "Подождите обычную реликвию или заберите более редкую ценой последствий."
+  "enDesc": "Wait for a common relic, or take a rarer one at a cost."
  },
  "crossroad:Permanently increase a Hero's Mana Regen by 2.": {
   "name": "Permanently increase a Hero's Mana Regen by 2.",
-  "ru": "Small Mana Regen Bonus",
-  "desc": "Permanently increase a Hero's Mana Regen by 2.",
-  "wiki": "https://guildrun.wiki/ru/world/events/903/"
+  "ru": "Малый бонус к восстановлению маны",
+  "desc": "Навсегда повысить восстановление маны героя на 2.",
+  "wiki": "https://guildrun.wiki/ru/world/events/903/",
+  "enDesc": "Permanently increase a Hero's Mana Regen by 2."
  },
  "crossroad:도박을 걸어 점점 더 강력한 보상을 노린다.": {
   "name": "도박을 걸어 점점 더 강력한 보상을 노린다.",
   "ru": "Колодец искушений",
-  "desc": "도박을 걸어 점점 더 강력한 보상을 노린다.",
+  "desc": "Испытайте удачу ради возрастающих по силе наград.",
   "wiki": "https://guildrun.wiki/ru/world/events/1029/",
-  "extra": "Испытайте удачу ради возрастающих по силе наград."
+  "enDesc": "Gamble for increasingly powerful rewards."
  },
  "crossroad:Spiele um zunehmend bessere Belohnungen.": {
   "name": "Spiele um zunehmend bessere Belohnungen.",
   "ru": "Колодец искушений",
-  "desc": "Spiele um zunehmend bessere Belohnungen.",
+  "desc": "Испытайте удачу ради возрастающих по силе наград.",
   "wiki": "https://guildrun.wiki/ru/world/events/1029/",
-  "extra": "Испытайте удачу ради возрастающих по силе наград."
+  "enDesc": "Gamble for increasingly powerful rewards."
  },
  "crossroad:A moment of peace.": {
   "name": "A moment of peace.",
   "ru": "Привал",
-  "desc": "A moment of peace.",
+  "desc": "Минута покоя.",
   "wiki": "https://guildrun.wiki/ru/world/events/600/",
-  "extra": "Минута покоя. Текст встречается на обоих привалах.",
-  "source": "https://guildrun.wiki/ru/world/events/601/"
+  "extra": "Текст встречается на обоих привалах.",
+  "source": "https://guildrun.wiki/ru/world/events/601/",
+  "enDesc": "A moment of peace.",
+  "enExtra": "This text appears at both campfires."
  },
  "crossroad:Obtienes poder ahora o en el futuro por un módico precio.": {
   "name": "Obtienes poder ahora o en el futuro por un módico precio.",
   "ru": "Странные плоды",
-  "desc": "Obtienes poder ahora o en el futuro por un módico precio.",
+  "desc": "Получите усиление сейчас или позже, но за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1019/",
-  "extra": "Получите усиление сейчас или позже, но за определенную цену."
+  "enDesc": "Gain immediate or future power, for a price."
  },
  "crossroad:Obtienes un objeto o reliquia especial que te será útil en el futuro.": {
   "name": "Obtienes un objeto o reliquia especial que te será útil en el futuro.",
-  "ru": "Path of Growth",
-  "desc": "Obtienes un objeto o reliquia especial que te será útil en el futuro.",
+  "ru": "Путь роста",
+  "desc": "Получите особый предмет или реликвию, которые пригодятся в будущем.",
   "wiki": "https://guildrun.wiki/ru/world/events/505/",
-  "extra": "Получите особый предмет или реликвию, которые пригодятся в будущем."
+  "enDesc": "Get a special item or relic which pays off in the future."
  },
  "crossroad:점점 강력해지는 보상을 걸고 운을 시험합니다.": {
   "name": "점점 강력해지는 보상을 걸고 운을 시험합니다.",
   "ru": "Колодец искушений",
-  "desc": "점점 강력해지는 보상을 걸고 운을 시험합니다.",
+  "desc": "Испытайте удачу ради возрастающих по силе наград.",
   "wiki": "https://guildrun.wiki/ru/world/events/1029/",
-  "extra": "Испытайте удачу ради возрастающих по силе наград."
+  "enDesc": "Gamble for increasingly powerful rewards."
  },
  "crossroad:Retrain a Hero, or strengthen Heroes over time.": {
   "name": "Retrain a Hero, or strengthen Heroes over time.",
   "ru": "Хрустальная тюрьма",
-  "desc": "Retrain a Hero, or strengthen Heroes over time.",
+  "desc": "Переучите одного героя или выберите постепенное усиление героев.",
   "wiki": "https://guildrun.wiki/ru/world/events/1014/",
-  "extra": "Переучите одного героя или выберите постепенное усиление героев."
+  "enDesc": "Retrain a Hero, or strengthen Heroes over time."
  },
  "crossroad:Stufe einen Helden gegen einen Preis auf, oder stärke ihn später.": {
   "name": "Stufe einen Helden gegen einen Preis auf, oder stärke ihn später.",
   "ru": "Звенящий водопад",
-  "desc": "Stufe einen Helden gegen einen Preis auf, oder stärke ihn später.",
+  "desc": "Повысьте ранг героя ценой последствий или усильте героя позже.",
   "wiki": "https://guildrun.wiki/ru/world/events/1024/",
-  "extra": "Повысьте ранг героя ценой последствий или усильте героя позже."
+  "enDesc": "Rank up a Hero at a price, or strengthen one later."
  },
  "crossroad:Attendez une relique commune, ou prenez-en une plus rare, moyennant un prix.": {
   "name": "Attendez une relique commune, ou prenez-en une plus rare, moyennant un prix.",
   "ru": "Гнездо",
-  "desc": "Attendez une relique commune, ou prenez-en une plus rare, moyennant un prix.",
+  "desc": "Подождите обычную реликвию или заберите более редкую ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1018/",
-  "extra": "Подождите обычную реликвию или заберите более редкую ценой последствий."
+  "enDesc": "Wait for a common relic, or take a rarer one at a cost."
  },
  "crossroad:나중에 샤드를 얻거나, 대가를 치르고 아이템을 얻습니다.": {
   "name": "나중에 샤드를 얻거나, 대가를 치르고 아이템을 얻습니다.",
   "ru": "Щенок разлома",
-  "desc": "나중에 샤드를 얻거나, 대가를 치르고 아이템을 얻습니다.",
+  "desc": "Получите кристаллы позже или предмет ценой последствий сейчас.",
   "wiki": "https://guildrun.wiki/ru/world/events/1026/",
-  "extra": "Получите кристаллы позже или предмет ценой последствий сейчас."
+  "enDesc": "Gain Shards in the future, or gain an item for a cost."
  },
  "crossroad:Aumente permanentemente a Iniciativa de um Herói em 10.": {
   "name": "Aumente permanentemente a Iniciativa de um Herói em 10.",
-  "ru": "Small Attack Speed Bonus",
-  "desc": "Aumente permanentemente a Iniciativa de um Herói em 10.",
+  "ru": "Малый бонус к скорости атаки",
+  "desc": "Навсегда повысить скорость атаки героя на 10.",
   "wiki": "https://guildrun.wiki/ru/world/events/907/",
-  "extra": "Permanently increase a Hero's Attack Speed by 10."
+  "enDesc": "Permanently increase a Hero's Attack Speed by 10."
  },
  "crossroad:Get a common item that increases Magic.": {
   "name": "Get a common item that increases Magic.",
-  "ru": "Common Magic Item",
-  "desc": "Get a common item that increases Magic.",
+  "ru": "Обычный предмет на магию",
+  "desc": "Получите обычный предмет, повышающий магию.",
   "wiki": "https://guildrun.wiki/ru/world/events/803/",
-  "extra": "Получите обычный предмет, повышающий магию."
+  "enDesc": "Get a common item that increases Magic."
  },
  "crossroad:Permanently increase a Hero's Magic by 12.": {
   "name": "Permanently increase a Hero's Magic by 12.",
-  "ru": "Small Magic Bonus",
-  "desc": "Permanently increase a Hero's Magic by 12.",
-  "wiki": "https://guildrun.wiki/ru/world/events/905/"
+  "ru": "Малый бонус к магии",
+  "desc": "Навсегда повысить магию героя на 12.",
+  "wiki": "https://guildrun.wiki/ru/world/events/905/",
+  "enDesc": "Permanently increase a Hero's Magic by 12."
  },
  "crossroad:Испытайте удачу ради возрастающих по силе наград.": {
   "name": "Испытайте удачу ради возрастающих по силе наград.",
   "ru": "Колодец искушений",
   "desc": "Испытайте удачу ради возрастающих по силе наград.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1029/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1029/",
+  "enDesc": "Gamble for increasingly powerful rewards."
  },
  "crossroad:Повысьте ранг героя ценой последствий или усильте героя позже.": {
   "name": "Повысьте ранг героя ценой последствий или усильте героя позже.",
   "ru": "Звенящий водопад",
   "desc": "Повысьте ранг героя ценой последствий или усильте героя позже.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1024/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1024/",
+  "enDesc": "Rank up a Hero at a price, or strengthen one later."
  },
  "crossroad:Получите особый предмет или реликвию, которые пригодятся в будущем.": {
   "name": "Получите особый предмет или реликвию, которые пригодятся в будущем.",
-  "ru": "Path of Growth",
+  "ru": "Путь роста",
   "desc": "Получите особый предмет или реликвию, которые пригодятся в будущем.",
-  "wiki": "https://guildrun.wiki/ru/world/events/505/"
+  "wiki": "https://guildrun.wiki/ru/world/events/505/",
+  "enDesc": "Get a special item or relic which pays off in the future."
  },
  "crossroad:Получите редкую реликвию за определенную цену.": {
   "name": "Получите редкую реликвию за определенную цену.",
   "ru": "Чудище Бездны",
   "desc": "Получите редкую реликвию за определенную цену.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1001/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1001/",
+  "enDesc": "Gain a rare relic for a price."
  },
  "crossroad:Получите реликвии или предметы за определенную цену.": {
   "name": "Получите реликвии или предметы за определенную цену.",
   "ru": "Проклятие поцелуя",
   "desc": "Получите реликвии или предметы за определенную цену.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1006/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1006/",
+  "enDesc": "Gain relics or items for a price."
  },
  "crossroad:영웅의 마나 재생이 영구적으로 2 증가합니다.": {
   "name": "영웅의 마나 재생이 영구적으로 2 증가합니다.",
-  "ru": "Small Mana Regen Bonus",
-  "desc": "영웅의 마나 재생이 영구적으로 2 증가합니다.",
+  "ru": "Малый бонус к восстановлению маны",
+  "desc": "Навсегда повысить восстановление маны героя на 2.",
   "wiki": "https://guildrun.wiki/ru/world/events/903/",
-  "extra": "Permanently increase a Hero's Mana Regen by 2."
+  "enDesc": "Permanently increase a Hero's Mana Regen by 2."
  },
  "crossroad:將一名英雄的攻擊速度永久提升 10。": {
   "name": "將一名英雄的攻擊速度永久提升 10。",
-  "ru": "Small Attack Speed Bonus",
-  "desc": "將一名英雄的攻擊速度永久提升 10。",
+  "ru": "Малый бонус к скорости атаки",
+  "desc": "Навсегда повысить скорость атаки героя на 10.",
   "wiki": "https://guildrun.wiki/ru/world/events/907/",
-  "extra": "Permanently increase a Hero's Attack Speed by 10."
+  "enDesc": "Permanently increase a Hero's Attack Speed by 10."
  },
  "crossroad:獲得 5 個碎片。": {
   "name": "獲得 5 個碎片。",
-  "ru": "A Few Shards",
-  "desc": "獲得 5 個碎片。",
+  "ru": "Немного осколков",
+  "desc": "Получить 5 осколков.",
   "wiki": "https://guildrun.wiki/ru/world/events/809/",
-  "extra": "Gain 5 Shards"
+  "enDesc": "Gain 5 Shards"
  },
  "crossroad:獲得提升攻擊速度的一般物品。": {
   "name": "獲得提升攻擊速度的一般物品。",
-  "ru": "Common Attack Speed Item",
-  "desc": "獲得提升攻擊速度的一般物品。",
+  "ru": "Обычный предмет на скорость атаки",
+  "desc": "Получите обычный предмет, повышающий скорость атаки.",
   "wiki": "https://guildrun.wiki/ru/world/events/805/",
-  "extra": "Получите обычный предмет, повышающий скорость атаки."
+  "enDesc": "Get a common item that increases Attack Speed."
  },
  "crossroad:아이템을 얻는다.": {
   "name": "아이템을 얻는다.",
-  "ru": "Blessing of Hermes",
-  "desc": "아이템을 얻는다.",
+  "ru": "Благословение Гермеса",
+  "desc": "Получить предмет.",
   "wiki": "https://guildrun.wiki/ru/world/events/1023/",
-  "extra": "Получить предмет."
+  "enDesc": "Gain an item."
  },
  "crossroad:Crie um estandarte para sua guilda.": {
   "name": "Crie um estandarte para sua guilda.",
   "ru": "Знамя гильдии",
-  "desc": "Crie um estandarte para sua guilda.",
+  "desc": "Создайте знамя для гильдии.",
   "wiki": "https://guildrun.wiki/ru/world/events/1013/",
-  "extra": "Создайте знамя для гильдии."
+  "enDesc": "Craft a banner for your guild."
  },
  "crossroad:Get a common item that increases Attack Speed.": {
   "name": "Get a common item that increases Attack Speed.",
-  "ru": "Common Attack Speed Item",
-  "desc": "Get a common item that increases Attack Speed.",
+  "ru": "Обычный предмет на скорость атаки",
+  "desc": "Получите обычный предмет, повышающий скорость атаки.",
   "wiki": "https://guildrun.wiki/ru/world/events/805/",
-  "extra": "Получите обычный предмет, повышающий скорость атаки."
+  "enDesc": "Get a common item that increases Attack Speed."
  },
  "crossroad:Переучите одного героя или выберите постепенное усиление героев.": {
   "name": "Переучите одного героя или выберите постепенное усиление героев.",
   "ru": "Хрустальная тюрьма",
   "desc": "Переучите одного героя или выберите постепенное усиление героев.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1014/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1014/",
+  "enDesc": "Retrain a Hero, or strengthen Heroes over time."
  },
  "crossroad:나중에 파편을 얻거나 비용을 들여 아이템을 얻으세요.": {
   "name": "나중에 파편을 얻거나 비용을 들여 아이템을 얻으세요.",
   "ru": "Щенок разлома",
-  "desc": "나중에 파편을 얻거나 비용을 들여 아이템을 얻으세요.",
+  "desc": "Получите кристаллы позже или предмет ценой последствий сейчас.",
   "wiki": "https://guildrun.wiki/ru/world/events/1026/",
-  "extra": "Получите кристаллы позже или предмет ценой последствий сейчас."
+  "enDesc": "Gain Shards in the future, or gain an item for a cost."
  },
  "crossroad:영웅을 재훈련하거나 시간이 지남에 따라 영웅을 강화하세요.": {
   "name": "영웅을 재훈련하거나 시간이 지남에 따라 영웅을 강화하세요.",
   "ru": "Хрустальная тюрьма",
-  "desc": "영웅을 재훈련하거나 시간이 지남에 따라 영웅을 강화하세요.",
+  "desc": "Переучите одного героя или выберите постепенное усиление героев.",
   "wiki": "https://guildrun.wiki/ru/world/events/1014/",
-  "extra": "Переучите одного героя или выберите постепенное усиление героев."
+  "enDesc": "Retrain a Hero, or strengthen Heroes over time."
  },
  "crossroad:Escolha dentre relíquias cada vez mais raras por um preço.": {
   "name": "Escolha dentre relíquias cada vez mais raras por um preço.",
   "ru": "Должник",
-  "desc": "Escolha dentre relíquias cada vez mais raras por um preço.",
+  "desc": "Выбирайте из числа реликвий возрастающей редкости ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1030/",
-  "extra": "Выбирайте из числа реликвий возрастающей редкости ценой последствий."
+  "enDesc": "Choose from relics of increasing rarity for a price."
  },
  "crossroad:Wähle gegen einen Preis aus Relikten von zunehmender Seltenheit.": {
   "name": "Wähle gegen einen Preis aus Relikten von zunehmender Seltenheit.",
   "ru": "Должник",
-  "desc": "Wähle gegen einen Preis aus Relikten von zunehmender Seltenheit.",
+  "desc": "Выбирайте из числа реликвий возрастающей редкости ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1030/",
-  "extra": "Выбирайте из числа реликвий возрастающей редкости ценой последствий."
+  "enDesc": "Choose from relics of increasing rarity for a price."
  },
  "crossroad:능력치를 얻거나, 더 강한 적과 싸우고 나중에 보상을 받습니다.": {
   "name": "능력치를 얻거나, 더 강한 적과 싸우고 나중에 보상을 받습니다.",
   "ru": "Зубчатый раскол",
-  "desc": "능력치를 얻거나, 더 강한 적과 싸우고 나중에 보상을 받습니다.",
+  "desc": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград.",
   "wiki": "https://guildrun.wiki/ru/world/events/1027/",
-  "extra": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград."
+  "enDesc": "Gain stats, or choose to fight stronger enemies for future rewards."
  },
  "crossroad:ギルドの旗を仕立てる。": {
   "name": "ギルドの旗を仕立てる。",
   "ru": "Знамя гильдии",
-  "desc": "ギルドの旗を仕立てる。",
+  "desc": "Создайте знамя для гильдии.",
   "wiki": "https://guildrun.wiki/ru/world/events/1013/",
-  "extra": "Создайте знамя для гильдии."
+  "enDesc": "Craft a banner for your guild."
  },
  "crossroad:代償と引き換えに、すぐ得られる力か後に実る力を選ぶ。": {
   "name": "代償と引き換えに、すぐ得られる力か後に実る力を選ぶ。",
   "ru": "Странные плоды",
-  "desc": "代償と引き換えに、すぐ得られる力か後に実る力を選ぶ。",
+  "desc": "Получите усиление сейчас или позже, но за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1019/",
-  "extra": "Получите усиление сейчас или позже, но за определенную цену."
+  "enDesc": "Gain immediate or future power, for a price."
  },
  "crossroad:重新训练一名英雄，或随着时间的推移强化英雄。": {
   "name": "重新训练一名英雄，或随着时间的推移强化英雄。",
   "ru": "Хрустальная тюрьма",
-  "desc": "重新训练一名英雄，或随着时间的推移强化英雄。",
+  "desc": "Переучите одного героя или выберите постепенное усиление героев.",
   "wiki": "https://guildrun.wiki/ru/world/events/1014/",
-  "extra": "Переучите одного героя или выберите постепенное усиление героев."
+  "enDesc": "Retrain a Hero, or strengthen Heroes over time."
  },
  "crossroad:일반 유물을 기다리거나, 대가를 치르고 더 희귀한 것을 빼앗는다.": {
   "name": "일반 유물을 기다리거나, 대가를 치르고 더 희귀한 것을 빼앗는다.",
   "ru": "Гнездо",
-  "desc": "일반 유물을 기다리거나, 대가를 치르고 더 희귀한 것을 빼앗는다.",
+  "desc": "Подождите обычную реликвию или заберите более редкую ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1018/",
-  "extra": "Подождите обычную реликвию или заберите более редкую ценой последствий."
+  "enDesc": "Wait for a common relic, or take a rarer one at a cost."
  },
  "crossroad:Obtienes un objeto.": {
   "name": "Obtienes un objeto.",
-  "ru": "Blessing of Hermes",
-  "desc": "Obtienes un objeto.",
+  "ru": "Благословение Гермеса",
+  "desc": "Получить предмет.",
   "wiki": "https://guildrun.wiki/ru/world/events/1023/",
-  "extra": "Получить предмет."
+  "enDesc": "Gain an item."
  },
  "crossroad:대가를 치르고 점점 더 희귀한 유물 중에서 선택합니다.": {
   "name": "대가를 치르고 점점 더 희귀한 유물 중에서 선택합니다.",
   "ru": "Должник",
-  "desc": "대가를 치르고 점점 더 희귀한 유물 중에서 선택합니다.",
+  "desc": "Выбирайте из числа реликвий возрастающей редкости ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1030/",
-  "extra": "Выбирайте из числа реликвий возрастающей редкости ценой последствий."
+  "enDesc": "Choose from relics of increasing rarity for a price."
  },
  "crossroad:冒险赌上一把，获取更丰厚的奖励。": {
   "name": "冒险赌上一把，获取更丰厚的奖励。",
   "ru": "Колодец искушений",
-  "desc": "冒险赌上一把，获取更丰厚的奖励。",
+  "desc": "Испытайте удачу ради возрастающих по силе наград.",
   "wiki": "https://guildrun.wiki/ru/world/events/1029/",
-  "extra": "Испытайте удачу ради возрастающих по силе наград."
+  "enDesc": "Gamble for increasingly powerful rewards."
  },
  "crossroad:Rank up a Hero at a price, or strengthen one later.": {
   "name": "Rank up a Hero at a price, or strengthen one later.",
   "ru": "Звенящий водопад",
-  "desc": "Rank up a Hero at a price, or strengthen one later.",
+  "desc": "Повысьте ранг героя ценой последствий или усильте героя позже.",
   "wiki": "https://guildrun.wiki/ru/world/events/1024/",
-  "extra": "Повысьте ранг героя ценой последствий или усильте героя позже."
+  "enDesc": "Rank up a Hero at a price, or strengthen one later."
  },
  "crossroad:공격 특화의 특별한 아이템 또는 유물을 얻는다.": {
   "name": "공격 특화의 특별한 아이템 또는 유물을 얻는다.",
-  "ru": "Path of Agression",
-  "desc": "공격 특화의 특별한 아이템 또는 유물을 얻는다.",
+  "ru": "Путь нападения",
+  "desc": "Получите особый предмет или реликвию с атакующими свойствами.",
   "wiki": "https://guildrun.wiki/ru/world/events/503/",
-  "extra": "Получите особый предмет или реликвию с атакующими свойствами."
+  "enDesc": "Get a special item or relic with offensive properties."
  },
  "crossroad:Obtenez un objet. Les objets plus rares infligent de la Brûlure à vos héros lors du prochain combat.": {
   "name": "Obtenez un objet. Les objets plus rares infligent de la Brûlure à vos héros lors du prochain combat.",
   "ru": "Монстр в спячке",
-  "desc": "Obtenez un objet. Les objets plus rares infligent de la Brûlure à vos héros lors du prochain combat.",
+  "desc": "Получите предмет. Более редкие предметы накладывают ожог на героев в следующем бою.",
   "wiki": "https://guildrun.wiki/ru/world/events/1017/",
-  "extra": "Получите предмет. Более редкие предметы накладывают ожог на героев в следующем бою."
+  "enDesc": "Gain an item. Rarer items Burn your Heroes next combat."
  },
  "crossroad:Gegen einen Preis erhältst du Relikte oder Gegenstände.": {
   "name": "Gegen einen Preis erhältst du Relikte oder Gegenstände.",
   "ru": "Проклятие поцелуя",
-  "desc": "Gegen einen Preis erhältst du Relikte oder Gegenstände.",
+  "desc": "Получите реликвии или предметы за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1006/",
-  "extra": "Получите реликвии или предметы за определенную цену."
+  "enDesc": "Gain relics or items for a price."
  },
  "crossroad:Obtienes una reliquia rara por un módico precio.": {
   "name": "Obtienes una reliquia rara por un módico precio.",
   "ru": "Чудище Бездны",
-  "desc": "Obtienes una reliquia rara por un módico precio.",
+  "desc": "Получите редкую реликвию за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1001/",
-  "extra": "Получите редкую реликвию за определенную цену."
+  "enDesc": "Gain a rare relic for a price."
  },
  "crossroad:대가를 치르고 점점 더 희귀해지는 유물 중에서 선택한다.": {
   "name": "대가를 치르고 점점 더 희귀해지는 유물 중에서 선택한다.",
   "ru": "Должник",
-  "desc": "대가를 치르고 점점 더 희귀해지는 유물 중에서 선택한다.",
+  "desc": "Выбирайте из числа реликвий возрастающей редкости ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1030/",
-  "extra": "Выбирайте из числа реликвий возрастающей редкости ценой последствий."
+  "enDesc": "Choose from relics of increasing rarity for a price."
  },
  "crossroad:Gegen einen Preis erhältst du ein seltenes Relikt.": {
   "name": "Gegen einen Preis erhältst du ein seltenes Relikt.",
   "ru": "Чудище Бездны",
-  "desc": "Gegen einen Preis erhältst du ein seltenes Relikt.",
+  "desc": "Получите редкую реликвию за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1001/",
-  "extra": "Получите редкую реликвию за определенную цену."
+  "enDesc": "Gain a rare relic for a price."
  },
  "crossroad:Obtienes fragmentos en el futuro, o consigue un objeto y asume las consecuencias.": {
   "name": "Obtienes fragmentos en el futuro, o consigue un objeto y asume las consecuencias.",
   "ru": "Щенок разлома",
-  "desc": "Obtienes fragmentos en el futuro, o consigue un objeto y asume las consecuencias.",
+  "desc": "Получите кристаллы позже или предмет ценой последствий сейчас.",
   "wiki": "https://guildrun.wiki/ru/world/events/1026/",
-  "extra": "Получите кристаллы позже или предмет ценой последствий сейчас."
+  "enDesc": "Gain Shards in the future, or gain an item for a cost."
  },
  "crossroad:Получите характеристики или сразитесь с более сильными врагами ради будущих наград.": {
   "name": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград.",
   "ru": "Зубчатый раскол",
   "desc": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1027/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1027/",
+  "enDesc": "Gain stats, or choose to fight stronger enemies for future rewards."
  },
  "crossroad:대가를 치르고 영웅의 등급을 올리거나, 나중에 영웅을 강화하세요.": {
   "name": "대가를 치르고 영웅의 등급을 올리거나, 나중에 영웅을 강화하세요.",
   "ru": "Звенящий водопад",
-  "desc": "대가를 치르고 영웅의 등급을 올리거나, 나중에 영웅을 강화하세요.",
+  "desc": "Повысьте ранг героя ценой последствий или усильте героя позже.",
   "wiki": "https://guildrun.wiki/ru/world/events/1024/",
-  "extra": "Повысьте ранг героя ценой последствий или усильте героя позже."
+  "enDesc": "Rank up a Hero at a price, or strengthen one later."
  },
  "crossroad:아이템을 획득하세요.": {
   "name": "아이템을 획득하세요.",
-  "ru": "Blessing of Hermes",
-  "desc": "아이템을 획득하세요.",
+  "ru": "Благословение Гермеса",
+  "desc": "Получить предмет.",
   "wiki": "https://guildrun.wiki/ru/world/events/1023/",
-  "extra": "Получить предмет."
+  "enDesc": "Gain an item."
  },
  "crossroad:在后续游戏中获得碎晶，或是付出一定代价换取物品。": {
   "name": "在后续游戏中获得碎晶，或是付出一定代价换取物品。",
   "ru": "Щенок разлома",
-  "desc": "在后续游戏中获得碎晶，或是付出一定代价换取物品。",
+  "desc": "Получите кристаллы позже или предмет ценой последствий сейчас.",
   "wiki": "https://guildrun.wiki/ru/world/events/1026/",
-  "extra": "Получите кристаллы позже или предмет ценой последствий сейчас."
+  "enDesc": "Gain Shards in the future, or gain an item for a cost."
  },
  "crossroad:Elige entre reliquias de rareza cada vez mayor por un módico precio.": {
   "name": "Elige entre reliquias de rareza cada vez mayor por un módico precio.",
   "ru": "Должник",
-  "desc": "Elige entre reliquias de rareza cada vez mayor por un módico precio.",
+  "desc": "Выбирайте из числа реликвий возрастающей редкости ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1030/",
-  "extra": "Выбирайте из числа реликвий возрастающей редкости ценой последствий."
+  "enDesc": "Choose from relics of increasing rarity for a price."
  },
  "crossroad:미래에 도움이 될 특별한 아이템이나 유물을 얻으세요.": {
   "name": "미래에 도움이 될 특별한 아이템이나 유물을 얻으세요.",
-  "ru": "Path of Growth",
-  "desc": "미래에 도움이 될 특별한 아이템이나 유물을 얻으세요.",
+  "ru": "Путь роста",
+  "desc": "Получите особый предмет или реликвию, которые пригодятся в будущем.",
   "wiki": "https://guildrun.wiki/ru/world/events/505/",
-  "extra": "Получите особый предмет или реликвию, которые пригодятся в будущем."
+  "enDesc": "Get a special item or relic which pays off in the future."
  },
  "crossroad:获得一件物品。如果获得稀有度更高的物品，所有英雄将在下一场战斗中被施加燃烧状态。": {
   "name": "获得一件物品。如果获得稀有度更高的物品，所有英雄将在下一场战斗中被施加燃烧状态。",
   "ru": "Монстр в спячке",
-  "desc": "获得一件物品。如果获得稀有度更高的物品，所有英雄将在下一场战斗中被施加燃烧状态。",
+  "desc": "Получите предмет. Более редкие предметы накладывают ожог на героев в следующем бою.",
   "wiki": "https://guildrun.wiki/ru/world/events/1017/",
-  "extra": "Получите предмет. Более редкие предметы накладывают ожог на героев в следующем бою."
+  "enDesc": "Gain an item. Rarer items Burn your Heroes next combat."
  },
  "crossroad:Get relics or items in the future.": {
   "name": "Get relics or items in the future.",
-  "ru": "The Cartograph",
-  "desc": "Get relics or items in the future.",
+  "ru": "Картограф",
+  "desc": "Получите реликвии или предметы позже.",
   "wiki": "https://guildrun.wiki/ru/world/events/1025/",
-  "extra": "Получите реликвии или предметы позже."
+  "enDesc": "Get relics or items in the future."
  },
  "crossroad:Obtenez un objet.": {
   "name": "Obtenez un objet.",
-  "ru": "Blessing of Hermes",
-  "desc": "Obtenez un objet.",
+  "ru": "Благословение Гермеса",
+  "desc": "Получить предмет.",
   "wiki": "https://guildrun.wiki/ru/world/events/1023/",
-  "extra": "Получить предмет."
+  "enDesc": "Gain an item."
  },
  "crossroad:Obtenez des reliques ou des objets, moyennant un prix.": {
   "name": "Obtenez des reliques ou des objets, moyennant un prix.",
   "ru": "Проклятие поцелуя",
-  "desc": "Obtenez des reliques ou des objets, moyennant un prix.",
+  "desc": "Получите реликвии или предметы за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1006/",
-  "extra": "Получите реликвии или предметы за определенную цену."
+  "enDesc": "Gain relics or items for a price."
  },
  "crossroad:Erhalte später Relikte oder Gegenstände.": {
   "name": "Erhalte später Relikte oder Gegenstände.",
-  "ru": "The Cartograph",
-  "desc": "Erhalte später Relikte oder Gegenstände.",
+  "ru": "Картограф",
+  "desc": "Получите реликвии или предметы позже.",
   "wiki": "https://guildrun.wiki/ru/world/events/1025/",
-  "extra": "Получите реликвии или предметы позже."
+  "enDesc": "Get relics or items in the future."
  },
  "crossroad:Получите усиление сейчас или позже, но за определенную цену.": {
   "name": "Получите усиление сейчас или позже, но за определенную цену.",
   "ru": "Странные плоды",
   "desc": "Получите усиление сейчас или позже, но за определенную цену.",
-  "wiki": "https://guildrun.wiki/ru/world/events/1019/"
+  "wiki": "https://guildrun.wiki/ru/world/events/1019/",
+  "enDesc": "Gain immediate or future power, for a price."
  },
  "crossroad:공격에 도움이 되는 특별한 아이템이나 유물을 얻습니다.": {
   "name": "공격에 도움이 되는 특별한 아이템이나 유물을 얻습니다.",
-  "ru": "Path of Agression",
-  "desc": "공격에 도움이 되는 특별한 아이템이나 유물을 얻습니다.",
+  "ru": "Путь нападения",
+  "desc": "Получите особый предмет или реликвию с атакующими свойствами.",
   "wiki": "https://guildrun.wiki/ru/world/events/503/",
-  "extra": "Получите особый предмет или реликвию с атакующими свойствами."
+  "enDesc": "Get a special item or relic with offensive properties."
  },
  "crossroad:Минута покоя.": {
   "name": "Минута покоя.",
   "ru": "Привал",
   "desc": "Минута покоя.",
   "wiki": "https://guildrun.wiki/ru/world/events/600/",
-  "extra": "Минута покоя. Текст встречается на обоих привалах.",
-  "source": "https://guildrun.wiki/ru/world/events/601/"
+  "extra": "Текст встречается на обоих привалах.",
+  "source": "https://guildrun.wiki/ru/world/events/601/",
+  "enDesc": "A moment of peace.",
+  "enExtra": "This text appears at both campfires."
  },
  "crossroad:Obtienes un objeto, o consigue una reliquia o un objeto épicos y asume las consecuencias.": {
   "name": "Obtienes un objeto, o consigue una reliquia o un objeto épicos y asume las consecuencias.",
   "ru": "Ведьмин круг",
-  "desc": "Obtienes un objeto, o consigue una reliquia o un objeto épicos y asume las consecuencias.",
+  "desc": "Получите обычный предмет, эпический предмет или реликвию ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1028/",
-  "extra": "Получите обычный предмет, эпический предмет или реликвию ценой последствий."
+  "enDesc": "Gain an item, or gain an epic item or relic at a cost."
  },
  "crossroad:Ganhe um item, ou ganhe um item ou relíquia épicos por um preço.": {
   "name": "Ganhe um item, ou ganhe um item ou relíquia épicos por um preço.",
   "ru": "Ведьмин круг",
-  "desc": "Ganhe um item, ou ganhe um item ou relíquia épicos por um preço.",
+  "desc": "Получите обычный предмет, эпический предмет или реликвию ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1028/",
-  "extra": "Получите обычный предмет, эпический предмет или реликвию ценой последствий."
+  "enDesc": "Gain an item, or gain an epic item or relic at a cost."
  },
  "crossroad:获取属性加成，或是选择迎击强敌以换取后续游戏奖励。": {
   "name": "获取属性加成，或是选择迎击强敌以换取后续游戏奖励。",
   "ru": "Зубчатый раскол",
-  "desc": "获取属性加成，或是选择迎击强敌以换取后续游戏奖励。",
+  "desc": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград.",
   "wiki": "https://guildrun.wiki/ru/world/events/1027/",
-  "extra": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград."
+  "enDesc": "Gain stats, or choose to fight stronger enemies for future rewards."
  },
  "crossroad:Gagnez des Éclats plus tard, ou obtenez un objet moyennant un prix.": {
   "name": "Gagnez des Éclats plus tard, ou obtenez un objet moyennant un prix.",
   "ru": "Щенок разлома",
-  "desc": "Gagnez des Éclats plus tard, ou obtenez un objet moyennant un prix.",
+  "desc": "Получите кристаллы позже или предмет ценой последствий сейчас.",
   "wiki": "https://guildrun.wiki/ru/world/events/1026/",
-  "extra": "Получите кристаллы позже или предмет ценой последствий сейчас."
+  "enDesc": "Gain Shards in the future, or gain an item for a cost."
  },
  "crossroad:나중에 유물이나 아이템을 얻는다.": {
   "name": "나중에 유물이나 아이템을 얻는다.",
-  "ru": "The Cartograph",
-  "desc": "나중에 유물이나 아이템을 얻는다.",
+  "ru": "Картограф",
+  "desc": "Получите реликвии или предметы позже.",
   "wiki": "https://guildrun.wiki/ru/world/events/1025/",
-  "extra": "Получите реликвии или предметы позже."
+  "enDesc": "Get relics or items in the future."
  },
  "crossroad:Obtenha uma relíquia ou item especial com propriedades defensivas.": {
   "name": "Obtenha uma relíquia ou item especial com propriedades defensivas.",
-  "ru": "Path of Sanctuary",
-  "desc": "Obtenha uma relíquia ou item especial com propriedades defensivas.",
+  "ru": "Путь защиты",
+  "desc": "Получите особый предмет или реликвию с защитными свойствами.",
   "wiki": "https://guildrun.wiki/ru/world/events/504/",
-  "extra": "Получите особый предмет или реликвию с защитными свойствами."
+  "enDesc": "Get a special item or relic with defensive properties."
  },
  "crossroad:付出代價，獲得一個稀有神器。": {
   "name": "付出代價，獲得一個稀有神器。",
   "ru": "Чудище Бездны",
-  "desc": "付出代價，獲得一個稀有神器。",
+  "desc": "Получите редкую реликвию за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1001/",
-  "extra": "Получите редкую реликвию за определенную цену."
+  "enDesc": "Gain a rare relic for a price."
  },
  "crossroad:付出代價，立即獲得力量或在未來獲得力量。": {
   "name": "付出代價，立即獲得力量或在未來獲得力量。",
   "ru": "Странные плоды",
-  "desc": "付出代價，立即獲得力量或在未來獲得力量。",
+  "desc": "Получите усиление сейчас или позже, но за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1019/",
-  "extra": "Получите усиление сейчас или позже, но за определенную цену."
+  "enDesc": "Gain immediate or future power, for a price."
  },
  "crossroad:付出一定代价，换取当下或未来的力量。": {
   "name": "付出一定代价，换取当下或未来的力量。",
   "ru": "Странные плоды",
-  "desc": "付出一定代价，换取当下或未来的力量。",
+  "desc": "Получите усиление сейчас или позже, но за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1019/",
-  "extra": "Получите усиление сейчас или позже, но за определенную цену."
+  "enDesc": "Gain immediate or future power, for a price."
  },
  "crossroad:아이템을 얻거나, 대가를 치르고 에픽 아이템이나 유물을 얻습니다.": {
   "name": "아이템을 얻거나, 대가를 치르고 에픽 아이템이나 유물을 얻습니다.",
   "ru": "Ведьмин круг",
-  "desc": "아이템을 얻거나, 대가를 치르고 에픽 아이템이나 유물을 얻습니다.",
+  "desc": "Получите обычный предмет, эпический предмет или реликвию ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1028/",
-  "extra": "Получите обычный предмет, эпический предмет или реликвию ценой последствий."
+  "enDesc": "Gain an item, or gain an epic item or relic at a cost."
  },
  "crossroad:获得一件物品，或是付出一定代价以换取史诗级物品或遗物。": {
   "name": "获得一件物品，或是付出一定代价以换取史诗级物品或遗物。",
   "ru": "Ведьмин круг",
-  "desc": "获得一件物品，或是付出一定代价以换取史诗级物品或遗物。",
+  "desc": "Получите обычный предмет, эпический предмет или реликвию ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1028/",
-  "extra": "Получите обычный предмет, эпический предмет или реликвию ценой последствий."
+  "enDesc": "Gain an item, or gain an epic item or relic at a cost."
  },
  "crossroad:Obtenez des reliques ou des objets plus tard.": {
   "name": "Obtenez des reliques ou des objets plus tard.",
-  "ru": "The Cartograph",
-  "desc": "Obtenez des reliques ou des objets plus tard.",
+  "ru": "Картограф",
+  "desc": "Получите реликвии или предметы позже.",
   "wiki": "https://guildrun.wiki/ru/world/events/1025/",
-  "extra": "Получите реликвии или предметы позже."
+  "enDesc": "Get relics or items in the future."
  },
  "crossroad:獲得一個物品。若要拿取更稀有的物品，會在下一場戰鬥使你的英雄燃燒。": {
   "name": "獲得一個物品。若要拿取更稀有的物品，會在下一場戰鬥使你的英雄燃燒。",
   "ru": "Монстр в спячке",
-  "desc": "獲得一個物品。若要拿取更稀有的物品，會在下一場戰鬥使你的英雄燃燒。",
+  "desc": "Получите предмет. Более редкие предметы накладывают ожог на героев в следующем бою.",
   "wiki": "https://guildrun.wiki/ru/world/events/1017/",
-  "extra": "Получите предмет. Более редкие предметы накладывают ожог на героев в следующем бою."
+  "enDesc": "Gain an item. Rarer items Burn your Heroes next combat."
  },
  "crossroad:從稀有度逐漸提升的神器中做選擇，但要付出代價。": {
   "name": "從稀有度逐漸提升的神器中做選擇，但要付出代價。",
   "ru": "Должник",
-  "desc": "從稀有度逐漸提升的神器中做選擇，但要付出代價。",
+  "desc": "Выбирайте из числа реликвий возрастающей редкости ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1030/",
-  "extra": "Выбирайте из числа реликвий возрастающей редкости ценой последствий."
+  "enDesc": "Choose from relics of increasing rarity for a price."
  },
  "crossroad:Obtienes un objeto. Los objetos de rareza superior infligen Quemadura a tus héroes en el próximo combate.": {
   "name": "Obtienes un objeto. Los objetos de rareza superior infligen Quemadura a tus héroes en el próximo combate.",
   "ru": "Монстр в спячке",
-  "desc": "Obtienes un objeto. Los objetos de rareza superior infligen Quemadura a tus héroes en el próximo combate.",
+  "desc": "Получите предмет. Более редкие предметы накладывают ожог на героев в следующем бою.",
   "wiki": "https://guildrun.wiki/ru/world/events/1017/",
-  "extra": "Получите предмет. Более редкие предметы накладывают ожог на героев в следующем бою."
+  "enDesc": "Gain an item. Rarer items Burn your Heroes next combat."
  },
  "crossroad:Получите особый предмет или реликвию с атакующими свойствами.": {
   "name": "Получите особый предмет или реликвию с атакующими свойствами.",
-  "ru": "Path of Agression",
+  "ru": "Путь нападения",
   "desc": "Получите особый предмет или реликвию с атакующими свойствами.",
-  "wiki": "https://guildrun.wiki/ru/world/events/503/"
+  "wiki": "https://guildrun.wiki/ru/world/events/503/",
+  "enDesc": "Get a special item or relic with offensive properties."
  },
  "crossroad:기다렸다가 일반 유물을 얻거나, 대가를 치르고 더 희귀한 유물을 가져가세요.": {
   "name": "기다렸다가 일반 유물을 얻거나, 대가를 치르고 더 희귀한 유물을 가져가세요.",
   "ru": "Гнездо",
-  "desc": "기다렸다가 일반 유물을 얻거나, 대가를 치르고 더 희귀한 유물을 가져가세요.",
+  "desc": "Подождите обычную реликвию или заберите более редкую ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1018/",
-  "extra": "Подождите обычную реликвию или заберите более редкую ценой последствий."
+  "enDesc": "Wait for a common relic, or take a rarer one at a cost."
  },
  "crossroad:Erhalte später Splitter oder einen Gegenstand gegen einen Preis.": {
   "name": "Erhalte später Splitter oder einen Gegenstand gegen einen Preis.",
   "ru": "Щенок разлома",
-  "desc": "Erhalte später Splitter oder einen Gegenstand gegen einen Preis.",
+  "desc": "Получите кристаллы позже или предмет ценой последствий сейчас.",
   "wiki": "https://guildrun.wiki/ru/world/events/1026/",
-  "extra": "Получите кристаллы позже или предмет ценой последствий сейчас."
+  "enDesc": "Gain Shards in the future, or gain an item for a cost."
  },
  "crossroad:Obtenez un objet, ou un objet ou une relique épique moyennant un prix.": {
   "name": "Obtenez un objet, ou un objet ou une relique épique moyennant un prix.",
   "ru": "Ведьмин круг",
-  "desc": "Obtenez un objet, ou un objet ou une relique épique moyennant un prix.",
+  "desc": "Получите обычный предмет, эпический предмет или реликвию ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1028/",
-  "extra": "Получите обычный предмет, эпический предмет или реликвию ценой последствий."
+  "enDesc": "Gain an item, or gain an epic item or relic at a cost."
  },
  "crossroad:Retreine um Herói, ou fortaleça Heróis com o tempo.": {
   "name": "Retreine um Herói, ou fortaleça Heróis com o tempo.",
   "ru": "Хрустальная тюрьма",
-  "desc": "Retreine um Herói, ou fortaleça Heróis com o tempo.",
+  "desc": "Переучите одного героя или выберите постепенное усиление героев.",
   "wiki": "https://guildrun.wiki/ru/world/events/1014/",
-  "extra": "Переучите одного героя или выберите постепенное усиление героев."
+  "enDesc": "Retrain a Hero, or strengthen Heroes over time."
  },
  "crossroad:在后续游戏中获得遗物或物品。": {
   "name": "在后续游戏中获得遗物或物品。",
-  "ru": "The Cartograph",
-  "desc": "在后续游戏中获得遗物或物品。",
+  "ru": "Картограф",
+  "desc": "Получите реликвии или предметы позже.",
   "wiki": "https://guildrun.wiki/ru/world/events/1025/",
-  "extra": "Получите реликвии или предметы позже."
+  "enDesc": "Get relics or items in the future."
  },
  "crossroad:後でシャードを得るか、代償を払ってアイテムを得る。": {
   "name": "後でシャードを得るか、代償を払ってアイテムを得る。",
   "ru": "Щенок разлома",
-  "desc": "後でシャードを得るか、代償を払ってアイテムを得る。",
+  "desc": "Получите кристаллы позже или предмет ценой последствий сейчас.",
   "wiki": "https://guildrun.wiki/ru/world/events/1026/",
-  "extra": "Получите кристаллы позже или предмет ценой последствий сейчас."
+  "enDesc": "Gain Shards in the future, or gain an item for a cost."
  },
  "crossroad:일반 유물을 기다리거나, 대가를 치르고 더 희귀한 유물을 가져갑니다.": {
   "name": "일반 유물을 기다리거나, 대가를 치르고 더 희귀한 유물을 가져갑니다.",
   "ru": "Гнездо",
-  "desc": "일반 유물을 기다리거나, 대가를 치르고 더 희귀한 유물을 가져갑니다.",
+  "desc": "Подождите обычную реликвию или заберите более редкую ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1018/",
-  "extra": "Подождите обычную реликвию или заберите более редкую ценой последствий."
+  "enDesc": "Wait for a common relic, or take a rarer one at a cost."
  },
  "crossroad:Vuelve a entrenar a un héroe o haz a tus héroes más fuertes con el tiempo.": {
   "name": "Vuelve a entrenar a un héroe o haz a tus héroes más fuertes con el tiempo.",
   "ru": "Хрустальная тюрьма",
-  "desc": "Vuelve a entrenar a un héroe o haz a tus héroes más fuertes con el tiempo.",
+  "desc": "Переучите одного героя или выберите постепенное усиление героев.",
   "wiki": "https://guildrun.wiki/ru/world/events/1014/",
-  "extra": "Переучите одного героя или выберите постепенное усиление героев."
+  "enDesc": "Retrain a Hero, or strengthen Heroes over time."
  },
  "crossroad:Obtienes reliquias u objetos en el futuro.": {
   "name": "Obtienes reliquias u objetos en el futuro.",
-  "ru": "The Cartograph",
-  "desc": "Obtienes reliquias u objetos en el futuro.",
+  "ru": "Картограф",
+  "desc": "Получите реликвии или предметы позже.",
   "wiki": "https://guildrun.wiki/ru/world/events/1025/",
-  "extra": "Получите реликвии или предметы позже."
+  "enDesc": "Get relics or items in the future."
  },
  "crossroad:평화의 순간.": {
   "name": "평화의 순간.",
   "ru": "Привал",
-  "desc": "평화의 순간.",
+  "desc": "Минута покоя.",
   "wiki": "https://guildrun.wiki/ru/world/events/600/",
-  "extra": "Минута покоя. Текст встречается на обоих привалах.",
-  "source": "https://guildrun.wiki/ru/world/events/601/"
+  "extra": "Текст встречается на обоих привалах.",
+  "source": "https://guildrun.wiki/ru/world/events/601/",
+  "enDesc": "A moment of peace.",
+  "enExtra": "This text appears at both campfires."
  },
  "crossroad:アイテムを得る。レア度が高いほど、次の戦闘で味方が炎上する。": {
   "name": "アイテムを得る。レア度が高いほど、次の戦闘で味方が炎上する。",
   "ru": "Монстр в спячке",
-  "desc": "アイテムを得る。レア度が高いほど、次の戦闘で味方が炎上する。",
+  "desc": "Получите предмет. Более редкие предметы накладывают ожог на героев в следующем бою.",
   "wiki": "https://guildrun.wiki/ru/world/events/1017/",
-  "extra": "Получите предмет. Более редкие предметы накладывают ожог на героев в следующем бою."
+  "enDesc": "Gain an item. Rarer items Burn your Heroes next combat."
  },
  "crossroad:Ganhe relíquias e itens especiais para as classes que você mais joga.": {
   "name": "Ganhe relíquias e itens especiais para as classes que você mais joga.",
   "ru": "Зеркальный пруд",
-  "desc": "Ganhe relíquias e itens especiais para as classes que você mais joga.",
+  "desc": "Получите особые реликвии и предметы для самых используемых классов.",
   "wiki": "https://guildrun.wiki/ru/world/events/1022/",
-  "extra": "Получите особые реликвии и предметы для самых используемых классов."
+  "enDesc": "Gain special relics and items for your most-played classes."
  },
  "crossroad:獲得一個物品，或是付出代價獲得一個史詩物品或神器。": {
   "name": "獲得一個物品，或是付出代價獲得一個史詩物品或神器。",
   "ru": "Ведьмин круг",
-  "desc": "獲得一個物品，或是付出代價獲得一個史詩物品或神器。",
+  "desc": "Получите обычный предмет, эпический предмет или реликвию ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1028/",
-  "extra": "Получите обычный предмет, эпический предмет или реликвию ценой последствий."
+  "enDesc": "Gain an item, or gain an epic item or relic at a cost."
  },
  "crossroad:시간이 지난 뒤 유물이나 아이템을 얻으세요.": {
   "name": "시간이 지난 뒤 유물이나 아이템을 얻으세요.",
-  "ru": "The Cartograph",
-  "desc": "시간이 지난 뒤 유물이나 아이템을 얻으세요.",
+  "ru": "Картограф",
+  "desc": "Получите реликвии или предметы позже.",
   "wiki": "https://guildrun.wiki/ru/world/events/1025/",
-  "extra": "Получите реликвии или предметы позже."
+  "enDesc": "Get relics or items in the future."
  },
  "crossroad:Ganhe uma relíquia rara, por um preço.": {
   "name": "Ganhe uma relíquia rara, por um preço.",
   "ru": "Чудище Бездны",
-  "desc": "Ganhe uma relíquia rara, por um preço.",
+  "desc": "Получите редкую реликвию за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1001/",
-  "extra": "Получите редкую реликвию за определенную цену."
+  "enDesc": "Gain a rare relic for a price."
  },
  "crossroad:나중에 유물이나 아이템을 얻습니다.": {
   "name": "나중에 유물이나 아이템을 얻습니다.",
-  "ru": "The Cartograph",
-  "desc": "나중에 유물이나 아이템을 얻습니다.",
+  "ru": "Картограф",
+  "desc": "Получите реликвии или предметы позже.",
   "wiki": "https://guildrun.wiki/ru/world/events/1025/",
-  "extra": "Получите реликвии или предметы позже."
+  "enDesc": "Get relics or items in the future."
  },
  "crossroad:付出代價，獲得神器或物品。": {
   "name": "付出代價，獲得神器或物品。",
   "ru": "Проклятие поцелуя",
-  "desc": "付出代價，獲得神器或物品。",
+  "desc": "Получите реликвии или предметы за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1006/",
-  "extra": "Получите реликвии или предметы за определенную цену."
+  "enDesc": "Gain relics or items for a price."
  },
  "crossroad:Get a special item or relic with defensive properties.": {
   "name": "Get a special item or relic with defensive properties.",
-  "ru": "Path of Sanctuary",
-  "desc": "Get a special item or relic with defensive properties.",
+  "ru": "Путь защиты",
+  "desc": "Получите особый предмет или реликвию с защитными свойствами.",
   "wiki": "https://guildrun.wiki/ru/world/events/504/",
-  "extra": "Получите особый предмет или реликвию с защитными свойствами."
+  "enDesc": "Get a special item or relic with defensive properties."
  },
  "crossroad:获得一件带有防御属性的特殊物品或遗物。": {
   "name": "获得一件带有防御属性的特殊物品或遗物。",
-  "ru": "Path of Sanctuary",
-  "desc": "获得一件带有防御属性的特殊物品或遗物。",
+  "ru": "Путь защиты",
+  "desc": "Получите особый предмет или реликвию с защитными свойствами.",
   "wiki": "https://guildrun.wiki/ru/world/events/504/",
-  "extra": "Получите особый предмет или реликвию с защитными свойствами."
+  "enDesc": "Get a special item or relic with defensive properties."
  },
  "crossroad:賭けを重ね、より強力な報酬を狙う。": {
   "name": "賭けを重ね、より強力な報酬を狙う。",
   "ru": "Колодец искушений",
-  "desc": "賭けを重ね、より強力な報酬を狙う。",
+  "desc": "Испытайте удачу ради возрастающих по силе наград.",
   "wiki": "https://guildrun.wiki/ru/world/events/1029/",
-  "extra": "Испытайте удачу ради возрастающих по силе наград."
+  "enDesc": "Gamble for increasingly powerful rewards."
  },
  "crossroad:重新訓練一名英雄，或隨著時間增強英雄。": {
   "name": "重新訓練一名英雄，或隨著時間增強英雄。",
   "ru": "Хрустальная тюрьма",
-  "desc": "重新訓練一名英雄，或隨著時間增強英雄。",
+  "desc": "Переучите одного героя или выберите постепенное усиление героев.",
   "wiki": "https://guildrun.wiki/ru/world/events/1014/",
-  "extra": "Переучите одного героя или выберите постепенное усиление героев."
+  "enDesc": "Retrain a Hero, or strengthen Heroes over time."
  },
  "crossroad:Obtienes reliquias y objetos especiales para las clases con las que más juegues.": {
   "name": "Obtienes reliquias y objetos especiales para las clases con las que más juegues.",
   "ru": "Зеркальный пруд",
-  "desc": "Obtienes reliquias y objetos especiales para las clases con las que más juegues.",
+  "desc": "Получите особые реликвии и предметы для самых используемых классов.",
   "wiki": "https://guildrun.wiki/ru/world/events/1022/",
-  "extra": "Получите особые реликвии и предметы для самых используемых классов."
+  "enDesc": "Gain special relics and items for your most-played classes."
  },
  "crossroad:在未來獲得神器物品。": {
   "name": "在未來獲得神器物品。",
-  "ru": "The Cartograph",
-  "desc": "在未來獲得神器物品。",
+  "ru": "Картограф",
+  "desc": "Получите реликвии или предметы позже.",
   "wiki": "https://guildrun.wiki/ru/world/events/1025/",
-  "extra": "Получите реликвии или предметы позже."
+  "enDesc": "Get relics or items in the future."
  },
  "crossroad:영웅을 재훈련하거나, 시간이 지날수록 영웅들을 강하게 만듭니다.": {
   "name": "영웅을 재훈련하거나, 시간이 지날수록 영웅들을 강하게 만듭니다.",
   "ru": "Хрустальная тюрьма",
-  "desc": "영웅을 재훈련하거나, 시간이 지날수록 영웅들을 강하게 만듭니다.",
+  "desc": "Переучите одного героя или выберите постепенное усиление героев.",
   "wiki": "https://guildrun.wiki/ru/world/events/1014/",
-  "extra": "Переучите одного героя или выберите постепенное усиление героев."
+  "enDesc": "Retrain a Hero, or strengthen Heroes over time."
  },
  "crossroad:代償と引き換えにレリックまたはアイテムを得る。": {
   "name": "代償と引き換えにレリックまたはアイテムを得る。",
   "ru": "Проклятие поцелуя",
-  "desc": "代償と引き換えにレリックまたはアイテムを得る。",
+  "desc": "Получите реликвии или предметы за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1006/",
-  "extra": "Получите реликвии или предметы за определенную цену."
+  "enDesc": "Gain relics or items for a price."
  },
  "crossroad:Obtenez un objet ou une relique spéciale aux propriétés défensives.": {
   "name": "Obtenez un objet ou une relique spéciale aux propriétés défensives.",
-  "ru": "Path of Sanctuary",
-  "desc": "Obtenez un objet ou une relique spéciale aux propriétés défensives.",
+  "ru": "Путь защиты",
+  "desc": "Получите особый предмет или реликвию с защитными свойствами.",
   "wiki": "https://guildrun.wiki/ru/world/events/504/",
-  "extra": "Получите особый предмет или реликвию с защитными свойствами."
+  "enDesc": "Get a special item or relic with defensive properties."
  },
  "crossroad:대가를 치르고 희귀 유물을 얻습니다.": {
   "name": "대가를 치르고 희귀 유물을 얻습니다.",
   "ru": "Чудище Бездны",
-  "desc": "대가를 치르고 희귀 유물을 얻습니다.",
+  "desc": "Получите редкую реликвию за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1001/",
-  "extra": "Получите редкую реликвию за определенную цену."
+  "enDesc": "Gain a rare relic for a price."
  },
  "crossroad:Escolha entre ganhar atributos ou enfrentar inimigos mais fortes por recompensas futuras.": {
   "name": "Escolha entre ganhar atributos ou enfrentar inimigos mais fortes por recompensas futuras.",
   "ru": "Зубчатый раскол",
-  "desc": "Escolha entre ganhar atributos ou enfrentar inimigos mais fortes por recompensas futuras.",
+  "desc": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград.",
   "wiki": "https://guildrun.wiki/ru/world/events/1027/",
-  "extra": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград."
+  "enDesc": "Gain stats, or choose to fight stronger enemies for future rewards."
  },
  "crossroad:새로 결성된 길드를 위한 선물입니다.": {
   "name": "새로 결성된 길드를 위한 선물입니다.",
-  "ru": "Guild Master's Gift",
-  "desc": "새로 결성된 길드를 위한 선물입니다.",
+  "ru": "Дар главы гильдии",
+  "desc": "Подарок для новой гильдии.",
   "wiki": "https://guildrun.wiki/ru/world/events/506/",
-  "extra": "Подарок для новой гильдии."
+  "enDesc": "A gift for your newly-formed guild."
  },
  "crossroad:Ganhe um item.": {
   "name": "Ganhe um item.",
-  "ru": "Blessing of Hermes",
-  "desc": "Ganhe um item.",
+  "ru": "Благословение Гермеса",
+  "desc": "Получить предмет.",
   "wiki": "https://guildrun.wiki/ru/world/events/1023/",
-  "extra": "Получить предмет."
+  "enDesc": "Gain an item."
  },
  "crossroad:나중에 샤드를 얻거나, 대가를 치르고 아이템을 얻는다.": {
   "name": "나중에 샤드를 얻거나, 대가를 치르고 아이템을 얻는다.",
   "ru": "Щенок разлома",
-  "desc": "나중에 샤드를 얻거나, 대가를 치르고 아이템을 얻는다.",
+  "desc": "Получите кристаллы позже или предмет ценой последствий сейчас.",
   "wiki": "https://guildrun.wiki/ru/world/events/1026/",
-  "extra": "Получите кристаллы позже или предмет ценой последствий сейчас."
+  "enDesc": "Gain Shards in the future, or gain an item for a cost."
  },
  "crossroad:Gagnez des statistiques, ou choisissez d'affronter des ennemis plus forts pour de futures récompenses.": {
   "name": "Gagnez des statistiques, ou choisissez d'affronter des ennemis plus forts pour de futures récompenses.",
   "ru": "Зубчатый раскол",
-  "desc": "Gagnez des statistiques, ou choisissez d'affronter des ennemis plus forts pour de futures récompenses.",
+  "desc": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград.",
   "wiki": "https://guildrun.wiki/ru/world/events/1027/",
-  "extra": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград."
+  "enDesc": "Gain stats, or choose to fight stronger enemies for future rewards."
  },
  "crossroad:스탯을 얻거나, 강한 적과 싸워 나중에 보상을 얻는다.": {
   "name": "스탯을 얻거나, 강한 적과 싸워 나중에 보상을 얻는다.",
   "ru": "Зубчатый раскол",
-  "desc": "스탯을 얻거나, 강한 적과 싸워 나중에 보상을 얻는다.",
+  "desc": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград.",
   "wiki": "https://guildrun.wiki/ru/world/events/1027/",
-  "extra": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград."
+  "enDesc": "Gain stats, or choose to fight stronger enemies for future rewards."
  },
  "crossroad:Подарок для новой гильдии.": {
   "name": "Подарок для новой гильдии.",
-  "ru": "Guild Master's Gift",
+  "ru": "Дар главы гильдии",
   "desc": "Подарок для новой гильдии.",
-  "wiki": "https://guildrun.wiki/ru/world/events/506/"
+  "wiki": "https://guildrun.wiki/ru/world/events/506/",
+  "enDesc": "A gift for your newly-formed guild."
  },
  "crossroad:잠시 숨을 돌립니다.": {
   "name": "잠시 숨을 돌립니다.",
   "ru": "Привал",
-  "desc": "잠시 숨을 돌립니다.",
+  "desc": "Минута покоя.",
   "wiki": "https://guildrun.wiki/ru/world/events/600/",
-  "extra": "Минута покоя. Текст встречается на обоих привалах.",
-  "source": "https://guildrun.wiki/ru/world/events/601/"
+  "extra": "Текст встречается на обоих привалах.",
+  "source": "https://guildrun.wiki/ru/world/events/601/",
+  "enDesc": "A moment of peace.",
+  "enExtra": "This text appears at both campfires."
  },
  "crossroad:Ganhe relíquias ou itens no futuro.": {
   "name": "Ganhe relíquias ou itens no futuro.",
-  "ru": "The Cartograph",
-  "desc": "Ganhe relíquias ou itens no futuro.",
+  "ru": "Картограф",
+  "desc": "Получите реликвии или предметы позже.",
   "wiki": "https://guildrun.wiki/ru/world/events/1025/",
-  "extra": "Получите реликвии или предметы позже."
+  "enDesc": "Get relics or items in the future."
  },
  "crossroad:コモンレリックを待つか、代償を払ってより希少なものを奪う。": {
   "name": "コモンレリックを待つか、代償を払ってより希少なものを奪う。",
   "ru": "Гнездо",
-  "desc": "コモンレリックを待つか、代償を払ってより希少なものを奪う。",
+  "desc": "Подождите обычную реликвию или заберите более редкую ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1018/",
-  "extra": "Подождите обычную реликвию или заберите более редкую ценой последствий."
+  "enDesc": "Wait for a common relic, or take a rarer one at a cost."
  },
  "crossroad:A gift for your newly-formed guild.": {
   "name": "A gift for your newly-formed guild.",
-  "ru": "Guild Master's Gift",
-  "desc": "A gift for your newly-formed guild.",
+  "ru": "Дар главы гильдии",
+  "desc": "Подарок для новой гильдии.",
   "wiki": "https://guildrun.wiki/ru/world/events/506/",
-  "extra": "Подарок для новой гильдии."
+  "enDesc": "A gift for your newly-formed guild."
  },
  "crossroad:대가를 치르고 히어로를 랭크업하거나, 나중에 강화한다.": {
   "name": "대가를 치르고 히어로를 랭크업하거나, 나중에 강화한다.",
   "ru": "Звенящий водопад",
-  "desc": "대가를 치르고 히어로를 랭크업하거나, 나중에 강화한다.",
+  "desc": "Повысьте ранг героя ценой последствий или усильте героя позже.",
   "wiki": "https://guildrun.wiki/ru/world/events/1024/",
-  "extra": "Повысьте ранг героя ценой последствий или усильте героя позже."
+  "enDesc": "Rank up a Hero at a price, or strengthen one later."
  },
  "crossroad:Obtienes un objeto o reliquia especial con propiedades defensivas.": {
   "name": "Obtienes un objeto o reliquia especial con propiedades defensivas.",
-  "ru": "Path of Sanctuary",
-  "desc": "Obtienes un objeto o reliquia especial con propiedades defensivas.",
+  "ru": "Путь защиты",
+  "desc": "Получите особый предмет или реликвию с защитными свойствами.",
   "wiki": "https://guildrun.wiki/ru/world/events/504/",
-  "extra": "Получите особый предмет или реликвию с защитными свойствами."
+  "enDesc": "Get a special item or relic with defensive properties."
  },
  "crossroad:공격에 유리한 특별한 아이템이나 유물을 얻습니다.": {
   "name": "공격에 유리한 특별한 아이템이나 유물을 얻습니다.",
-  "ru": "Path of Agression",
-  "desc": "공격에 유리한 특별한 아이템이나 유물을 얻습니다.",
+  "ru": "Путь нападения",
+  "desc": "Получите особый предмет или реликвию с атакующими свойствами.",
   "wiki": "https://guildrun.wiki/ru/world/events/503/",
-  "extra": "Получите особый предмет или реликвию с атакующими свойствами."
+  "enDesc": "Get a special item or relic with offensive properties."
  },
  "crossroad:Get a special item or relic with offensive properties.": {
   "name": "Get a special item or relic with offensive properties.",
-  "ru": "Path of Agression",
-  "desc": "Get a special item or relic with offensive properties.",
+  "ru": "Путь нападения",
+  "desc": "Получите особый предмет или реликвию с атакующими свойствами.",
   "wiki": "https://guildrun.wiki/ru/world/events/503/",
-  "extra": "Получите особый предмет или реликвию с атакующими свойствами."
+  "enDesc": "Get a special item or relic with offensive properties."
  },
  "crossroad:アイテムを得るか、代償を払ってエピックアイテムまたはレリックを得る。": {
   "name": "アイテムを得るか、代償を払ってエピックアイテムまたはレリックを得る。",
   "ru": "Ведьмин круг",
-  "desc": "アイテムを得るか、代償を払ってエピックアイテムまたはレリックを得る。",
+  "desc": "Получите обычный предмет, эпический предмет или реликвию ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1028/",
-  "extra": "Получите обычный предмет, эпический предмет или реликвию ценой последствий."
+  "enDesc": "Gain an item, or gain an epic item or relic at a cost."
  },
  "crossroad:Ganhe poder imediato ou futuro, por um preço.": {
   "name": "Ganhe poder imediato ou futuro, por um preço.",
   "ru": "Странные плоды",
-  "desc": "Ganhe poder imediato ou futuro, por um preço.",
+  "desc": "Получите усиление сейчас или позже, но за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1019/",
-  "extra": "Получите усиление сейчас или позже, но за определенную цену."
+  "enDesc": "Gain immediate or future power, for a price."
  },
  "crossroad:Obtenez de la puissance immédiate ou future, moyennant un prix.": {
   "name": "Obtenez de la puissance immédiate ou future, moyennant un prix.",
   "ru": "Странные плоды",
-  "desc": "Obtenez de la puissance immédiate ou future, moyennant un prix.",
+  "desc": "Получите усиление сейчас или позже, но за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1019/",
-  "extra": "Получите усиление сейчас или позже, но за определенную цену."
+  "enDesc": "Gain immediate or future power, for a price."
  },
  "crossroad:Réentraînez un héros, ou renforcez vos héros au fil du temps.": {
   "name": "Réentraînez un héros, ou renforcez vos héros au fil du temps.",
   "ru": "Хрустальная тюрьма",
-  "desc": "Réentraînez un héros, ou renforcez vos héros au fil du temps.",
+  "desc": "Переучите одного героя или выберите постепенное усиление героев.",
   "wiki": "https://guildrun.wiki/ru/world/events/1014/",
-  "extra": "Переучите одного героя или выберите постепенное усиление героев."
+  "enDesc": "Retrain a Hero, or strengthen Heroes over time."
  },
  "crossroad:나중에 빛을 보는 특별한 아이템이나 유물을 얻습니다.": {
   "name": "나중에 빛을 보는 특별한 아이템이나 유물을 얻습니다.",
-  "ru": "Path of Growth",
-  "desc": "나중에 빛을 보는 특별한 아이템이나 유물을 얻습니다.",
+  "ru": "Путь роста",
+  "desc": "Получите особый предмет или реликвию, которые пригодятся в будущем.",
   "wiki": "https://guildrun.wiki/ru/world/events/505/",
-  "extra": "Получите особый предмет или реликвию, которые пригодятся в будущем."
+  "enDesc": "Get a special item or relic which pays off in the future."
  },
  "crossroad:Espere por uma relíquia comum, ou pague um preço para levar uma mais rara.": {
   "name": "Espere por uma relíquia comum, ou pague um preço para levar uma mais rara.",
   "ru": "Гнездо",
-  "desc": "Espere por uma relíquia comum, ou pague um preço para levar uma mais rara.",
+  "desc": "Подождите обычную реликвию или заберите более редкую ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1018/",
-  "extra": "Подождите обычную реликвию или заберите более редкую ценой последствий."
+  "enDesc": "Wait for a common relic, or take a rarer one at a cost."
  },
  "crossroad:获得一件带有攻击属性的特殊物品或遗物。": {
   "name": "获得一件带有攻击属性的特殊物品或遗物。",
-  "ru": "Path of Agression",
-  "desc": "获得一件带有攻击属性的特殊物品或遗物。",
+  "ru": "Путь нападения",
+  "desc": "Получите особый предмет или реликвию с атакующими свойствами.",
   "wiki": "https://guildrun.wiki/ru/world/events/503/",
-  "extra": "Получите особый предмет или реликвию с атакующими свойствами."
+  "enDesc": "Get a special item or relic with offensive properties."
  },
  "crossroad:等待以取得一個一般神器，或付出代價獲得一件更稀有的神器。": {
   "name": "等待以取得一個一般神器，或付出代價獲得一件更稀有的神器。",
   "ru": "Гнездо",
-  "desc": "等待以取得一個一般神器，或付出代價獲得一件更稀有的神器。",
+  "desc": "Подождите обычную реликвию или заберите более редкую ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1018/",
-  "extra": "Подождите обычную реликвию или заберите более редкую ценой последствий."
+  "enDesc": "Wait for a common relic, or take a rarer one at a cost."
  },
  "crossroad:片刻安宁。": {
   "name": "片刻安宁。",
   "ru": "Привал",
-  "desc": "片刻安宁。",
+  "desc": "Минута покоя.",
   "wiki": "https://guildrun.wiki/ru/world/events/600/",
-  "extra": "Минута покоя. Текст встречается на обоих привалах.",
-  "source": "https://guildrun.wiki/ru/world/events/601/"
+  "extra": "Текст встречается на обоих привалах.",
+  "source": "https://guildrun.wiki/ru/world/events/601/",
+  "enDesc": "A moment of peace.",
+  "enExtra": "This text appears at both campfires."
  },
  "crossroad:Choisissez parmi des reliques de rareté croissante, moyennant un prix.": {
   "name": "Choisissez parmi des reliques de rareté croissante, moyennant un prix.",
   "ru": "Должник",
-  "desc": "Choisissez parmi des reliques de rareté croissante, moyennant un prix.",
+  "desc": "Выбирайте из числа реликвий возрастающей редкости ценой последствий.",
   "wiki": "https://guildrun.wiki/ru/world/events/1030/",
-  "extra": "Выбирайте из числа реликвий возрастающей редкости ценой последствий."
+  "enDesc": "Choose from relics of increasing rarity for a price."
  },
  "crossroad:Beschaffe einen besonderen Gegenstand oder ein Relikt mit defensiven Eigenschaften.": {
   "name": "Beschaffe einen besonderen Gegenstand oder ein Relikt mit defensiven Eigenschaften.",
-  "ru": "Path of Sanctuary",
-  "desc": "Beschaffe einen besonderen Gegenstand oder ein Relikt mit defensiven Eigenschaften.",
+  "ru": "Путь защиты",
+  "desc": "Получите особый предмет или реликвию с защитными свойствами.",
   "wiki": "https://guildrun.wiki/ru/world/events/504/",
-  "extra": "Получите особый предмет или реликвию с защитными свойствами."
+  "enDesc": "Get a special item or relic with defensive properties."
  },
  "crossroad:ヒーローを鍛え直すか、時間をかけて強化する。": {
   "name": "ヒーローを鍛え直すか、時間をかけて強化する。",
   "ru": "Хрустальная тюрьма",
-  "desc": "ヒーローを鍛え直すか、時間をかけて強化する。",
+  "desc": "Переучите одного героя или выберите постепенное усиление героев.",
   "wiki": "https://guildrun.wiki/ru/world/events/1014/",
-  "extra": "Переучите одного героя или выберите постепенное усиление героев."
+  "enDesc": "Retrain a Hero, or strengthen Heroes over time."
  },
  "crossroad:Tentez votre chance pour des récompenses de plus en plus puissantes.": {
   "name": "Tentez votre chance pour des récompenses de plus en plus puissantes.",
   "ru": "Колодец искушений",
-  "desc": "Tentez votre chance pour des récompenses de plus en plus puissantes.",
+  "desc": "Испытайте удачу ради возрастающих по силе наград.",
   "wiki": "https://guildrun.wiki/ru/world/events/1029/",
-  "extra": "Испытайте удачу ради возрастающих по силе наград."
+  "enDesc": "Gamble for increasingly powerful rewards."
  },
  "crossroad:Un momento de tranquilidad.": {
   "name": "Un momento de tranquilidad.",
   "ru": "Привал",
-  "desc": "Un momento de tranquilidad.",
+  "desc": "Минута покоя.",
   "wiki": "https://guildrun.wiki/ru/world/events/600/",
-  "extra": "Минута покоя. Текст встречается на обоих привалах.",
-  "source": "https://guildrun.wiki/ru/world/events/601/"
+  "extra": "Текст встречается на обоих привалах.",
+  "source": "https://guildrun.wiki/ru/world/events/601/",
+  "enDesc": "A moment of peace.",
+  "enExtra": "This text appears at both campfires."
  },
  "crossroad:Sube de rango a un héroe por un módico precio o aumenta la fuerza de uno más adelante.": {
   "name": "Sube de rango a un héroe por un módico precio o aumenta la fuerza de uno más adelante.",
   "ru": "Звенящий водопад",
-  "desc": "Sube de rango a un héroe por un módico precio o aumenta la fuerza de uno más adelante.",
+  "desc": "Повысьте ранг героя ценой последствий или усильте героя позже.",
   "wiki": "https://guildrun.wiki/ru/world/events/1024/",
-  "extra": "Повысьте ранг героя ценой последствий или усильте героя позже."
+  "enDesc": "Rank up a Hero at a price, or strengthen one later."
  },
  "crossroad:Ein Geschenk für deine neu gegründete Gilde.": {
   "name": "Ein Geschenk für deine neu gegründete Gilde.",
-  "ru": "Guild Master's Gift",
-  "desc": "Ein Geschenk für deine neu gegründete Gilde.",
+  "ru": "Дар главы гильдии",
+  "desc": "Подарок для новой гильдии.",
   "wiki": "https://guildrun.wiki/ru/world/events/506/",
-  "extra": "Подарок для новой гильдии."
+  "enDesc": "A gift for your newly-formed guild."
  },
  "crossroad:在未來獲得碎片，或花費代價獲得一個物品。": {
   "name": "在未來獲得碎片，或花費代價獲得一個物品。",
   "ru": "Щенок разлома",
-  "desc": "在未來獲得碎片，或花費代價獲得一個物品。",
+  "desc": "Получите кристаллы позже или предмет ценой последствий сейчас.",
   "wiki": "https://guildrun.wiki/ru/world/events/1026/",
-  "extra": "Получите кристаллы позже или предмет ценой последствий сейчас."
+  "enDesc": "Gain Shards in the future, or gain an item for a cost."
  },
  "crossroad:잠깐의 평온.": {
   "name": "잠깐의 평온.",
   "ru": "Привал",
-  "desc": "잠깐의 평온.",
+  "desc": "Минута покоя.",
   "wiki": "https://guildrun.wiki/ru/world/events/600/",
-  "extra": "Минута покоя. Текст встречается на обоих привалах.",
-  "source": "https://guildrun.wiki/ru/world/events/601/"
+  "extra": "Текст встречается на обоих привалах.",
+  "source": "https://guildrun.wiki/ru/world/events/601/",
+  "enDesc": "A moment of peace.",
+  "enExtra": "This text appears at both campfires."
  },
  "crossroad:獲得屬性，或選擇與強大的敵人戰鬥並在未來獲得獎勵。": {
   "name": "獲得屬性，或選擇與強大的敵人戰鬥並在未來獲得獎勵。",
   "ru": "Зубчатый раскол",
-  "desc": "獲得屬性，或選擇與強大的敵人戰鬥並在未來獲得獎勵。",
+  "desc": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград.",
   "wiki": "https://guildrun.wiki/ru/world/events/1027/",
-  "extra": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград."
+  "enDesc": "Gain stats, or choose to fight stronger enemies for future rewards."
  },
  "crossroad:代償を払ってヒーローをランクアップするか、後で強化する。": {
   "name": "代償を払ってヒーローをランクアップするか、後で強化する。",
   "ru": "Звенящий водопад",
-  "desc": "代償を払ってヒーローをランクアップするか、後で強化する。",
+  "desc": "Повысьте ранг героя ценой последствий или усильте героя позже.",
   "wiki": "https://guildrun.wiki/ru/world/events/1024/",
-  "extra": "Повысьте ранг героя ценой последствий или усильте героя позже."
+  "enDesc": "Rank up a Hero at a price, or strengthen one later."
  },
  "crossroad:获取一件能带来长远收益的特殊物品或遗物。": {
   "name": "获取一件能带来长远收益的特殊物品或遗物。",
-  "ru": "Path of Growth",
-  "desc": "获取一件能带来长远收益的特殊物品或遗物。",
+  "ru": "Путь роста",
+  "desc": "Получите особый предмет или реликвию, которые пригодятся в будущем.",
   "wiki": "https://guildrun.wiki/ru/world/events/505/",
-  "extra": "Получите особый предмет или реликвию, которые пригодятся в будущем."
+  "enDesc": "Get a special item or relic which pays off in the future."
  },
  "crossroad:代償と引き換えにレアレリックを得る。": {
   "name": "代償と引き換えにレアレリックを得る。",
   "ru": "Чудище Бездны",
-  "desc": "代償と引き換えにレアレリックを得る。",
+  "desc": "Получите редкую реликвию за определенную цену.",
   "wiki": "https://guildrun.wiki/ru/world/events/1001/",
-  "extra": "Получите редкую реликвию за определенную цену."
+  "enDesc": "Gain a rare relic for a price."
  },
  "crossroad:Tente ganhar recompensas cada vez mais poderosas em apostas.": {
   "name": "Tente ganhar recompensas cada vez mais poderosas em apostas.",
   "ru": "Колодец искушений",
-  "desc": "Tente ganhar recompensas cada vez mais poderosas em apostas.",
+  "desc": "Испытайте удачу ради возрастающих по силе наград.",
   "wiki": "https://guildrun.wiki/ru/world/events/1029/",
-  "extra": "Испытайте удачу ради возрастающих по силе наград."
+  "enDesc": "Gamble for increasingly powerful rewards."
  },
  "crossroad:Obtenez un objet ou une relique spéciale qui sera rentable à l'avenir.": {
   "name": "Obtenez un objet ou une relique spéciale qui sera rentable à l'avenir.",
-  "ru": "Path of Growth",
-  "desc": "Obtenez un objet ou une relique spéciale qui sera rentable à l'avenir.",
+  "ru": "Путь роста",
+  "desc": "Получите особый предмет или реликвию, которые пригодятся в будущем.",
   "wiki": "https://guildrun.wiki/ru/world/events/505/",
-  "extra": "Получите особый предмет или реликвию, которые пригодятся в будущем."
+  "enDesc": "Get a special item or relic which pays off in the future."
  },
  "crossroad:ステータスを得るか、強敵と戦って後の報酬を得る。": {
   "name": "ステータスを得るか、強敵と戦って後の報酬を得る。",
   "ru": "Зубчатый раскол",
-  "desc": "ステータスを得るか、強敵と戦って後の報酬を得る。",
+  "desc": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград.",
   "wiki": "https://guildrun.wiki/ru/world/events/1027/",
-  "extra": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград."
+  "enDesc": "Gain stats, or choose to fight stronger enemies for future rewards."
  },
  "crossroad:대가를 치르고 영웅을 랭크업하거나, 나중에 영웅을 강화합니다.": {
   "name": "대가를 치르고 영웅을 랭크업하거나, 나중에 영웅을 강화합니다.",
   "ru": "Звенящий водопад",
-  "desc": "대가를 치르고 영웅을 랭크업하거나, 나중에 영웅을 강화합니다.",
+  "desc": "Повысьте ранг героя ценой последствий или усильте героя позже.",
   "wiki": "https://guildrun.wiki/ru/world/events/1024/",
-  "extra": "Повысьте ранг героя ценой последствий или усильте героя позже."
+  "enDesc": "Rank up a Hero at a price, or strengthen one later."
  },
  "crossroad:Obtienes atributos o elige luchar contra enemigos más fuertes para conseguir futuras recompensas.": {
   "name": "Obtienes atributos o elige luchar contra enemigos más fuertes para conseguir futuras recompensas.",
   "ru": "Зубчатый раскол",
-  "desc": "Obtienes atributos o elige luchar contra enemigos más fuertes para conseguir futuras recompensas.",
+  "desc": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград.",
   "wiki": "https://guildrun.wiki/ru/world/events/1027/",
-  "extra": "Получите характеристики или сразитесь с более сильными врагами ради будущих наград."
+  "enDesc": "Gain stats, or choose to fight stronger enemies for future rewards."
  },
  "crossroad:Suba o nível de um Herói por um preço, ou fortaleça um mais tarde.": {
   "name": "Suba o nível de um Herói por um preço, ou fortaleça um mais tarde.",
   "ru": "Звенящий водопад",
-  "desc": "Suba o nível de um Herói por um preço, ou fortaleça um mais tarde.",
+  "desc": "Повысьте ранг героя ценой последствий или усильте героя позже.",
   "wiki": "https://guildrun.wiki/ru/world/events/1024/",
-  "extra": "Повысьте ранг героя ценой последствий или усильте героя позже."
+  "enDesc": "Rank up a Hero at a price, or strengthen one later."
  },
  "crossroad:방어에 유리한 특별한 아이템이나 유물을 얻습니다.": {
   "name": "방어에 유리한 특별한 아이템이나 유물을 얻습니다.",
-  "ru": "Path of Sanctuary",
-  "desc": "방어에 유리한 특별한 아이템이나 유물을 얻습니다.",
+  "ru": "Путь защиты",
+  "desc": "Получите особый предмет или реликвию с защитными свойствами.",
   "wiki": "https://guildrun.wiki/ru/world/events/504/",
-  "extra": "Получите особый предмет или реликвию с защитными свойствами."
+  "enDesc": "Get a special item or relic with defensive properties."
  },
  "crossroad:将来レリックまたはアイテムを得る。": {
   "name": "将来レリックまたはアイテムを得る。",
-  "ru": "The Cartograph",
-  "desc": "将来レリックまたはアイテムを得る。",
+  "ru": "Картограф",
+  "desc": "Получите реликвии или предметы позже.",
   "wiki": "https://guildrun.wiki/ru/world/events/1025/",
-  "extra": "Получите реликвии или предметы позже."
+  "enDesc": "Get relics or items in the future."
  },
  "crossroad:Obtenha uma relíquia ou item especial que compensará no futuro.": {
   "name": "Obtenha uma relíquia ou item especial que compensará no futuro.",
-  "ru": "Path of Growth",
-  "desc": "Obtenha uma relíquia ou item especial que compensará no futuro.",
+  "ru": "Путь роста",
+  "desc": "Получите особый предмет или реликвию, которые пригодятся в будущем.",
   "wiki": "https://guildrun.wiki/ru/world/events/505/",
-  "extra": "Получите особый предмет или реликвию, которые пригодятся в будущем."
+  "enDesc": "Get a special item or relic which pays off in the future."
  },
  "crossroad:Beschaffe einen besonderen Gegenstand oder ein Relikt mit offensiven Eigenschaften.": {
   "name": "Beschaffe einen besonderen Gegenstand oder ein Relikt mit offensiven Eigenschaften.",
-  "ru": "Path of Agression",
-  "desc": "Beschaffe einen besonderen Gegenstand oder ein Relikt mit offensiven Eigenschaften.",
+  "ru": "Путь нападения",
+  "desc": "Получите особый предмет или реликвию с атакующими свойствами.",
   "wiki": "https://guildrun.wiki/ru/world/events/503/",
-  "extra": "Получите особый предмет или реликвию с атакующими свойствами."
+  "enDesc": "Get a special item or relic with offensive properties."
  },
  "crossroad:히어로를 재훈련하거나, 시간을 두고 아군을 강화한다.": {
   "name": "히어로를 재훈련하거나, 시간을 두고 아군을 강화한다.",
   "ru": "Хрустальная тюрьма",
-  "desc": "히어로를 재훈련하거나, 시간을 두고 아군을 강화한다.",
+  "desc": "Переучите одного героя или выберите постепенное усиление героев.",
   "wiki": "https://guildrun.wiki/ru/world/events/1014/",
-  "extra": "Переучите одного героя или выберите постепенное усиление героев."
+  "enDesc": "Retrain a Hero, or strengthen Heroes over time."
  },
  "crossroad:獲得具有攻擊特性的特殊物品或神器。": {
   "name": "獲得具有攻擊特性的特殊物品或神器。",
-  "ru": "Path of Agression",
-  "desc": "獲得具有攻擊特性的特殊物品或神器。",
+  "ru": "Путь нападения",
+  "desc": "Получите особый предмет или реликвию с атакующими свойствами.",
   "wiki": "https://guildrun.wiki/ru/world/events/503/",
-  "extra": "Получите особый предмет или реликвию с атакующими свойствами."
+  "enDesc": "Get a special item or relic with offensive properties."
  },
  "crossroad:Un moment de paix.": {
   "name": "Un moment de paix.",
   "ru": "Привал",
-  "desc": "Un moment de paix.",
+  "desc": "Минута покоя.",
   "wiki": "https://guildrun.wiki/ru/world/events/600/",
-  "extra": "Минута покоя. Текст встречается на обоих привалах.",
-  "source": "https://guildrun.wiki/ru/world/events/601/"
+  "extra": "Текст встречается на обоих привалах.",
+  "source": "https://guildrun.wiki/ru/world/events/601/",
+  "enDesc": "A moment of peace.",
+  "enExtra": "This text appears at both campfires."
  },
  "crossroad:アイテムを得る。": {
   "name": "アイテムを得る。",
-  "ru": "Blessing of Hermes",
-  "desc": "アイテムを得る。",
+  "ru": "Благословение Гермеса",
+  "desc": "Получить предмет.",
   "wiki": "https://guildrun.wiki/ru/world/events/1023/",
-  "extra": "Получить предмет."
+  "enDesc": "Gain an item."
  },
  "crossroad:赠予新晋战团的一份礼物。": {
   "name": "赠予新晋战团的一份礼物。",
-  "ru": "Guild Master's Gift",
-  "desc": "赠予新晋战团的一份礼物。",
+  "ru": "Дар главы гильдии",
+  "desc": "Подарок для новой гильдии.",
   "wiki": "https://guildrun.wiki/ru/world/events/506/",
-  "extra": "Подарок для новой гильдии."
+  "enDesc": "A gift for your newly-formed guild."
  },
  "crossroad:付出代价提升一名英雄的等级，或者留待稍后进行英雄强化。": {
   "name": "付出代价提升一名英雄的等级，或者留待稍后进行英雄强化。",
   "ru": "Звенящий водопад",
-  "desc": "付出代价提升一名英雄的等级，或者留待稍后进行英雄强化。",
+  "desc": "Повысьте ранг героя ценой последствий или усильте героя позже.",
   "wiki": "https://guildrun.wiki/ru/world/events/1024/",
-  "extra": "Повысьте ранг героя ценой последствий или усильте героя позже."
+  "enDesc": "Rank up a Hero at a price, or strengthen one later."
  },
  "crossroad:Obtienes un objeto o reliquia especial con propiedades ofensivas.": {
   "name": "Obtienes un objeto o reliquia especial con propiedades ofensivas.",
-  "ru": "Path of Agression",
-  "desc": "Obtienes un objeto o reliquia especial con propiedades ofensivas.",
+  "ru": "Путь нападения",
+  "desc": "Получите особый предмет или реликвию с атакующими свойствами.",
   "wiki": "https://guildrun.wiki/ru/world/events/503/",
-  "extra": "Получите особый предмет или реликвию с атакующими свойствами."
+  "enDesc": "Get a special item or relic with offensive properties."
  },
  "crossroad:Um momento de paz.": {
   "name": "Um momento de paz.",
   "ru": "Привал",
-  "desc": "Um momento de paz.",
+  "desc": "Минута покоя.",
   "wiki": "https://guildrun.wiki/ru/world/events/600/",
-  "extra": "Минута покоя. Текст встречается на обоих привалах.",
-  "source": "https://guildrun.wiki/ru/world/events/601/"
+  "extra": "Текст встречается на обоих привалах.",
+  "source": "https://guildrun.wiki/ru/world/events/601/",
+  "enDesc": "A moment of peace.",
+  "enExtra": "This text appears at both campfires."
  },
  "crossroad:片刻寧靜。": {
   "name": "片刻寧靜。",
   "ru": "Привал",
-  "desc": "片刻寧靜。",
+  "desc": "Минута покоя.",
   "wiki": "https://guildrun.wiki/ru/world/events/600/",
-  "extra": "Минута покоя. Текст встречается на обоих привалах.",
-  "source": "https://guildrun.wiki/ru/world/events/601/"
+  "extra": "Текст встречается на обоих привалах.",
+  "source": "https://guildrun.wiki/ru/world/events/601/",
+  "enDesc": "A moment of peace.",
+  "enExtra": "This text appears at both campfires."
  },
  "crossroad:花費代價讓一名英雄升級，或稍後強化一名英雄。": {
   "name": "花費代價讓一名英雄升級，或稍後強化一名英雄。",
   "ru": "Звенящий водопад",
-  "desc": "花費代價讓一名英雄升級，或稍後強化一名英雄。",
+  "desc": "Повысьте ранг героя ценой последствий или усильте героя позже.",
   "wiki": "https://guildrun.wiki/ru/world/events/1024/",
-  "extra": "Повысьте ранг героя ценой последствий или усильте героя позже."
+  "enDesc": "Rank up a Hero at a price, or strengthen one later."
  },
  "crossroad:Un regalo para tu gremio recién formado.": {
   "name": "Un regalo para tu gremio recién formado.",
-  "ru": "Guild Master's Gift",
-  "desc": "Un regalo para tu gremio recién formado.",
+  "ru": "Дар главы гильдии",
+  "desc": "Подарок для новой гильдии.",
   "wiki": "https://guildrun.wiki/ru/world/events/506/",
-  "extra": "Подарок для новой гильдии."
+  "enDesc": "A gift for your newly-formed guild."
  },
  "crossroad:새로 결성된 길드를 위한 선물.": {
   "name": "새로 결성된 길드를 위한 선물.",
-  "ru": "Guild Master's Gift",
-  "desc": "새로 결성된 길드를 위한 선물.",
+  "ru": "Дар главы гильдии",
+  "desc": "Подарок для новой гильдии.",
   "wiki": "https://guildrun.wiki/ru/world/events/506/",
-  "extra": "Подарок для новой гильдии."
+  "enDesc": "A gift for your newly-formed guild."
  },
  "crossroad:갓 결성된 길드를 위한 선물입니다.": {
   "name": "갓 결성된 길드를 위한 선물입니다.",
-  "ru": "Guild Master's Gift",
-  "desc": "갓 결성된 길드를 위한 선물입니다.",
+  "ru": "Дар главы гильдии",
+  "desc": "Подарок для новой гильдии.",
   "wiki": "https://guildrun.wiki/ru/world/events/506/",
-  "extra": "Подарок для новой гильдии."
+  "enDesc": "A gift for your newly-formed guild."
  },
  "crossroad:Obtenha uma relíquia ou item especial com propriedades ofensivas.": {
   "name": "Obtenha uma relíquia ou item especial com propriedades ofensivas.",
-  "ru": "Path of Agression",
-  "desc": "Obtenha uma relíquia ou item especial com propriedades ofensivas.",
+  "ru": "Путь нападения",
+  "desc": "Получите особый предмет или реликвию с атакующими свойствами.",
   "wiki": "https://guildrun.wiki/ru/world/events/503/",
-  "extra": "Получите особый предмет или реликвию с атакующими свойствами."
+  "enDesc": "Get a special item or relic with offensive properties."
  },
  "crossroad:つかの間の安らぎ。": {
   "name": "つかの間の安らぎ。",
   "ru": "Привал",
-  "desc": "つかの間の安らぎ。",
+  "desc": "Минута покоя.",
   "wiki": "https://guildrun.wiki/ru/world/events/600/",
-  "extra": "Минута покоя. Текст встречается на обоих привалах.",
-  "source": "https://guildrun.wiki/ru/world/events/601/"
+  "extra": "Текст встречается на обоих привалах.",
+  "source": "https://guildrun.wiki/ru/world/events/601/",
+  "enDesc": "A moment of peace.",
+  "enExtra": "This text appears at both campfires."
  },
  "crossroad:防御向けの特殊なアイテムまたはレリックを獲得する。": {
   "name": "防御向けの特殊なアイテムまたはレリックを獲得する。",
-  "ru": "Path of Sanctuary",
-  "desc": "防御向けの特殊なアイテムまたはレリックを獲得する。",
+  "ru": "Путь защиты",
+  "desc": "Получите особый предмет или реликвию с защитными свойствами.",
   "wiki": "https://guildrun.wiki/ru/world/events/504/",
-  "extra": "Получите особый предмет или реликвию с защитными свойствами."
+  "enDesc": "Get a special item or relic with defensive properties."
  },
  "crossroad:獲得具有防禦特性的特殊物品或神器。": {
   "name": "獲得具有防禦特性的特殊物品或神器。",
-  "ru": "Path of Sanctuary",
-  "desc": "獲得具有防禦特性的特殊物品或神器。",
+  "ru": "Путь защиты",
+  "desc": "Получите особый предмет или реликвию с защитными свойствами.",
   "wiki": "https://guildrun.wiki/ru/world/events/504/",
-  "extra": "Получите особый предмет или реликвию с защитными свойствами."
+  "enDesc": "Get a special item or relic with defensive properties."
  },
  "crossroad:Um presente para sua guilda recém-formada.": {
   "name": "Um presente para sua guilda recém-formada.",
-  "ru": "Guild Master's Gift",
-  "desc": "Um presente para sua guilda recém-formada.",
+  "ru": "Дар главы гильдии",
+  "desc": "Подарок для новой гильдии.",
   "wiki": "https://guildrun.wiki/ru/world/events/506/",
-  "extra": "Подарок для новой гильдии."
+  "enDesc": "A gift for your newly-formed guild."
  },
  "crossroad:방어 특화의 특별한 아이템 또는 유물을 얻는다.": {
   "name": "방어 특화의 특별한 아이템 또는 유물을 얻는다.",
-  "ru": "Path of Sanctuary",
-  "desc": "방어 특화의 특별한 아이템 또는 유물을 얻는다.",
+  "ru": "Путь защиты",
+  "desc": "Получите особый предмет или реликвию с защитными свойствами.",
   "wiki": "https://guildrun.wiki/ru/world/events/504/",
-  "extra": "Получите особый предмет или реликвию с защитными свойствами."
+  "enDesc": "Get a special item or relic with defensive properties."
  },
  "crossroad:나중에 도움이 될 특별한 아이템 또는 유물을 얻는다.": {
   "name": "나중에 도움이 될 특별한 아이템 또는 유물을 얻는다.",
-  "ru": "Path of Growth",
-  "desc": "나중에 도움이 될 특별한 아이템 또는 유물을 얻는다.",
+  "ru": "Путь роста",
+  "desc": "Получите особый предмет или реликвию, которые пригодятся в будущем.",
   "wiki": "https://guildrun.wiki/ru/world/events/505/",
-  "extra": "Получите особый предмет или реликвию, которые пригодятся в будущем."
+  "enDesc": "Get a special item or relic which pays off in the future."
  },
  "crossroad:後々役立つ特殊なアイテムまたはレリックを獲得する。": {
   "name": "後々役立つ特殊なアイテムまたはレリックを獲得する。",
-  "ru": "Path of Growth",
-  "desc": "後々役立つ特殊なアイテムまたはレリックを獲得する。",
+  "ru": "Путь роста",
+  "desc": "Получите особый предмет или реликвию, которые пригодятся в будущем.",
   "wiki": "https://guildrun.wiki/ru/world/events/505/",
-  "extra": "Получите особый предмет или реликвию, которые пригодятся в будущем."
+  "enDesc": "Get a special item or relic which pays off in the future."
  },
  "crossroad:Faites monter un héros en rang moyennant un prix, ou renforcez-en un plus tard.": {
   "name": "Faites monter un héros en rang moyennant un prix, ou renforcez-en un plus tard.",
   "ru": "Звенящий водопад",
-  "desc": "Faites monter un héros en rang moyennant un prix, ou renforcez-en un plus tard.",
+  "desc": "Повысьте ранг героя ценой последствий или усильте героя позже.",
   "wiki": "https://guildrun.wiki/ru/world/events/1024/",
-  "extra": "Повысьте ранг героя ценой последствий или усильте героя позже."
+  "enDesc": "Rank up a Hero at a price, or strengthen one later."
  },
  "crossroad:Get a special item or relic which pays off in the future.": {
   "name": "Get a special item or relic which pays off in the future.",
-  "ru": "Path of Growth",
-  "desc": "Get a special item or relic which pays off in the future.",
+  "ru": "Путь роста",
+  "desc": "Получите особый предмет или реликвию, которые пригодятся в будущем.",
   "wiki": "https://guildrun.wiki/ru/world/events/505/",
-  "extra": "Получите особый предмет или реликвию, которые пригодятся в будущем."
+  "enDesc": "Get a special item or relic which pays off in the future."
  },
  "crossroad:Un cadeau pour votre guilde fraîchement fondée.": {
   "name": "Un cadeau pour votre guilde fraîchement fondée.",
-  "ru": "Guild Master's Gift",
-  "desc": "Un cadeau pour votre guilde fraîchement fondée.",
+  "ru": "Дар главы гильдии",
+  "desc": "Подарок для новой гильдии.",
   "wiki": "https://guildrun.wiki/ru/world/events/506/",
-  "extra": "Подарок для новой гильдии."
+  "enDesc": "A gift for your newly-formed guild."
  },
  "crossroad:Obtenez un objet ou une relique spéciale aux propriétés offensives.": {
   "name": "Obtenez un objet ou une relique spéciale aux propriétés offensives.",
-  "ru": "Path of Agression",
-  "desc": "Obtenez un objet ou une relique spéciale aux propriétés offensives.",
+  "ru": "Путь нападения",
+  "desc": "Получите особый предмет или реликвию с атакующими свойствами.",
   "wiki": "https://guildrun.wiki/ru/world/events/503/",
-  "extra": "Получите особый предмет или реликвию с атакующими свойствами."
+  "enDesc": "Get a special item or relic with offensive properties."
  },
  "crossroad:攻撃向けの特殊なアイテムまたはレリックを獲得する。": {
   "name": "攻撃向けの特殊なアイテムまたはレリックを獲得する。",
-  "ru": "Path of Agression",
-  "desc": "攻撃向けの特殊なアイテムまたはレリックを獲得する。",
+  "ru": "Путь нападения",
+  "desc": "Получите особый предмет или реликвию с атакующими свойствами.",
   "wiki": "https://guildrun.wiki/ru/world/events/503/",
-  "extra": "Получите особый предмет или реликвию с атакующими свойствами."
+  "enDesc": "Get a special item or relic with offensive properties."
  },
  "crossroad:為你全新組成的公會提供的贈禮。": {
   "name": "為你全新組成的公會提供的贈禮。",
-  "ru": "Guild Master's Gift",
-  "desc": "為你全新組成的公會提供的贈禮。",
+  "ru": "Дар главы гильдии",
+  "desc": "Подарок для новой гильдии.",
   "wiki": "https://guildrun.wiki/ru/world/events/506/",
-  "extra": "Подарок для новой гильдии."
+  "enDesc": "A gift for your newly-formed guild."
  },
  "crossroad:獲得會在未來派上用場的特殊物品或神器。": {
   "name": "獲得會在未來派上用場的特殊物品或神器。",
-  "ru": "Path of Growth",
-  "desc": "獲得會在未來派上用場的特殊物品或神器。",
+  "ru": "Путь роста",
+  "desc": "Получите особый предмет или реликвию, которые пригодятся в будущем.",
   "wiki": "https://guildrun.wiki/ru/world/events/505/",
-  "extra": "Получите особый предмет или реликвию, которые пригодятся в будущем."
+  "enDesc": "Get a special item or relic which pays off in the future."
  },
  "crossroad:結成したばかりのギルドへの贈り物。": {
   "name": "結成したばかりのギルドへの贈り物。",
-  "ru": "Guild Master's Gift",
-  "desc": "結成したばかりのギルドへの贈り物。",
+  "ru": "Дар главы гильдии",
+  "desc": "Подарок для новой гильдии.",
   "wiki": "https://guildrun.wiki/ru/world/events/506/",
-  "extra": "Подарок для новой гильдии."
+  "enDesc": "A gift for your newly-formed guild."
  }
 };

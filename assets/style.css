@@ -1457,3 +1457,106 @@ dialog::backdrop {
     white-space: normal;
   }
 }
+
+.mast .tools,
+.languages {
+  display: flex;
+  align-items: center;
+}
+.mast .tools {
+  margin-left: auto;
+  gap: 12px;
+  flex: none;
+}
+.languages {
+  padding: 3px;
+  gap: 2px;
+  border: 1px solid #526a67;
+  border-radius: 10px;
+}
+.mast .languages button {
+  border: 0;
+  border-radius: 6px;
+  font-weight: 650;
+  letter-spacing: 0.03em;
+  min-height: 30px;
+  min-width: 35px;
+  font-size: 12px;
+  justify-content: center;
+  padding: 5px 7px;
+}
+.mast .languages [aria-pressed="true"],
+.mast .languages [aria-pressed="true"]:hover:not(:disabled) {
+  color: var(--ink);
+  background: var(--lime);
+}
+@media (min-width: 761px) and (max-width: 1000px) {
+  #games {
+    gap: 12px;
+    font-size: 13px;
+  }
+  .mast .wrap {
+    gap: 10px;
+  }
+  #share span {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  .mast .tools {
+    gap: 7px;
+  }
+}
+
+@media (max-width: 520px) {
+  .mast .tools {
+    position: absolute;
+    right: 0;
+    top: 5px;
+    gap: 6px;
+  }
+  .mast .languages {
+    padding: 2px;
+  }
+  .mast .languages button {
+    min-width: 31px;
+    min-height: 29px;
+    padding: 4px;
+  }
+  #share {
+    position: static;
+    min-height: 34px;
+    width: 34px;
+    padding: 6px;
+    justify-content: center;
+  }
+  #games {
+    display: grid;
+    grid-template-columns: repeat(30, 1fr);
+    gap: 0;
+    min-width: 0;
+    padding: 5px 0 2px;
+  }
+  #games a {
+    font-size: clamp(11px, 3.37vw, 14px);
+    grid-column: span 6;
+  }
+  #games a:nth-child(4) {
+    grid-column: 1 / 10;
+  }
+  #games a:nth-child(5) {
+    grid-column: 10 / 20;
+  }
+  #games a:nth-child(6) {
+    grid-column: 20 / -1;
+    justify-self: end;
+  }
+}
+@media (max-width: 345px) {
+  .mast .tools {
+    gap: 3px;
+  }
+  #games a {
+    font-size: 10.8px;
+  }
+}

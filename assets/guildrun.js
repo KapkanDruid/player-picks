@@ -9,19 +9,19 @@ const el = (id) => document.getElementById(id),
   min = el("minimum"),
   sort = el("sort");
 const titles = {
-  hero: "Герои",
-  spec: "Специализации",
-  upgrade: "Улучшения A / S",
-  relic: "Реликвии",
-  kit: "Стартовые наборы",
-  item: "Предметы",
-  wear: "Предметы героев",
-  class: "Классы",
-  comps: "Составы",
-  pairs: "Пары",
-  trios: "Тройки",
-  event: "События",
-  crossroad: "Развилки",
+  hero: L("Герои"),
+  spec: L("Специализации"),
+  upgrade: L("Улучшения A / S"),
+  relic: L("Реликвии"),
+  kit: L("Стартовые наборы"),
+  item: L("Предметы"),
+  wear: L("Предметы героев"),
+  class: L("Классы"),
+  comps: L("Составы"),
+  pairs: L("Пары"),
+  trios: L("Тройки"),
+  event: L("События"),
+  crossroad: L("Развилки"),
 };
 const opt = (key, label) =>
   '<option value="' + esc(key) + '">' + esc(label) + "</option>";
@@ -33,16 +33,18 @@ const esc = (x) =>
         c
       ],
   );
-const num = (x) => Number(x).toLocaleString("ru-RU");
+const num = (x) => Number(x).toLocaleString(Locale.format);
 const pct = (x) =>
   x == null
     ? "—"
     : x > 0 && x < 0.0005
-      ? "<0,1%"
-      : (x * 100).toFixed(1).replace(".", ",") + "%";
-const byName = (a, b) => a.localeCompare(b, "ru");
+      ? Locale.en
+        ? "<0.1%"
+        : "<0,1%"
+      : (x * 100).toFixed(1).replace(".", Locale.decimal) + "%";
+const byName = (a, b) => a.localeCompare(b, Locale.code);
 const getHero = (id) => data.M.hero[id][0];
-const HERO = "Специализации",
+const HERO = L("Специализации"),
   combo = ["comps", "pairs", "trios"];
 let k = "hero",
   rows = [],
@@ -77,13 +79,13 @@ function setup(reset = true, focus = "") {
   el("sample").innerHTML =
     "<strong>" +
     num(total) +
-    " забегов</strong> · " +
+    L(" забегов</strong> · ") +
     (red ? "26.12.2026" : "30.11.2026") +
     "<br>" +
     (mode.value === "all"
       ? pct(data[src.value].redRift.N / total) +
-        " выборки приходится на Red Rift"
-      : "Доля рассчитана по выбранной сложности");
+        L(" выборки приходится на Red Rift")
+      : L("Доля рассчитана по выбранной сложности"));
   Site.tabs(
     Object.fromEntries(
       Object.entries(titles).filter(([x]) => x in record || x === "kit"),
@@ -97,30 +99,50 @@ function setup(reset = true, focus = "") {
   el("title").textContent = titles[k];
   const notes = {
     hero:
-      "Нажмите на имя героя, чтобы увидеть его базовые способности и перейти к специализациям. Место Leyline дано по числу боёв за всё демо и не зависит от фильтров." +
+      L(
+        "Нажмите на имя героя, чтобы увидеть его базовые способности и перейти к специализациям. Место Leyline дано по числу боёв за всё демо и не зависит от фильтров.",
+      ) +
       (red
-        ? " Продажа означает, что к концу забега героя уже нет ни на поле, ни в резерве."
+        ? L(
+            " Продажа означает, что к концу забега героя уже нет ни на поле, ни в резерве.",
+          )
         : ""),
-    spec: "«У героя» — доля среди всех записей специализаций этого героя. «В забегах» — доля во всей выбранной выборке. Ограничение по числу забегов и поиск не меняют знаменатели.",
-    upgrade:
+    spec: L(
+      "«У героя» — доля среди всех записей специализаций этого героя. «В забегах» — доля во всей выбранной выборке. Ограничение по числу забегов и поиск не меняют знаменатели.",
+    ),
+    upgrade: L(
       "Улучшения рангов A и S сгруппированы по классам. Источник объединяет применения одного улучшения разными героями. Можно отобрать доступные герою улучшения, включая классы от специализаций. Число забегов по-прежнему общее для всех героев.",
-    relic:
+    ),
+    relic: L(
       "Стартовые наборы вынесены отдельно. Метка режима The Red Rift исключена. Выберите редкость, чтобы сравнить реликвии одной категории.",
-    kit: "Здесь только записи Starter Kit. Доля рассчитана от всех забегов выбранной сложности.",
-    item: "Сравнивайте предметы одной редкости. Для просмотра частых сочетаний конкретного героя с предметами выберите Redrift → Предметы героев.",
-    wear: "До шести частых сочетаний для каждого героя по версии Redrift. Процент рассчитан от всех забегов выбранной сложности.",
-    class:
+    ),
+    kit: L(
+      "Здесь только записи Starter Kit. Доля рассчитана от всех забегов выбранной сложности.",
+    ),
+    item: L(
+      "Сравнивайте предметы одной редкости. Для просмотра частых сочетаний конкретного героя с предметами выберите Redrift → Предметы героев.",
+    ),
+    wear: L(
+      "До шести частых сочетаний для каждого героя по версии Redrift. Процент рассчитан от всех забегов выбранной сложности.",
+    ),
+    class: L(
       "Забег с несколькими классами учитывается в каждой соответствующей строке.",
-    comps:
+    ),
+    comps: L(
       "40 самых частых составов в таблице Redrift. Введите имя героя, чтобы оставить составы с ним.",
-    pairs:
+    ),
+    pairs: L(
       "40 частых пар в таблице Redrift. В одной команде может быть несколько таких пар.",
-    trios:
+    ),
+    trios: L(
       "40 частых троек в таблице Redrift. Тройка может входить в более крупный состав.",
-    event:
+    ),
+    event: L(
       "Здесь учитывается встреча события в забеге. В этот счётчик попадают и обязательные события.",
-    crossroad:
+    ),
+    crossroad: L(
       "Тексты развилок из журнала. Переводы одного текста учитываются раздельно. Для удобства язык определён приблизительно по алфавиту.",
+    ),
   };
   el("note").textContent = notes[k];
   const sums = {},
@@ -147,7 +169,7 @@ function setup(reset = true, focus = "") {
     }
     if (combo.includes(k)) name = id.split("_").map(getHero).join(" + ");
     if (k === "spec") sums[cat] = (sums[cat] || 0) + v[0];
-    if (k === "upgrade" && !cat) cat = "Без класса в данных";
+    if (k === "upgrade" && !cat) cat = L("Без класса в данных");
     if (cat) cat.split(", ").forEach((c) => groups.add(c));
     const link = url
       ? /^https:\/\/redrift\.gg\//.test(url)
@@ -176,43 +198,43 @@ function setup(reset = true, focus = "") {
       r.part = r.games / r.denom;
     }
   const label = {
-    spec: "Все герои",
-    wear: "Все герои",
-    hero: "Все классы",
-    upgrade: "Все классы",
-    item: "Все редкости",
-    relic: "Все редкости",
-    crossroad: "Все языки",
+    spec: L("Все герои"),
+    wear: L("Все герои"),
+    hero: L("Все классы"),
+    upgrade: L("Все классы"),
+    item: L("Все редкости"),
+    relic: L("Все редкости"),
+    crossroad: L("Все языки"),
   };
   group.hidden = !groups.size;
   group.innerHTML =
-    opt("", label[k] || "Все группы") +
+    opt("", label[k] || L("Все группы")) +
     [...groups]
       .sort(byName)
-      .map((t) => opt(t, t))
+      .map((t) => opt(t, L(t)))
       .join("");
   if (k === "upgrade") {
     const heroList = Object.values(data.M.hero)
       .map((h) => h[0])
       .sort(byName);
     group.innerHTML +=
-      '<optgroup label="Доступно герою">' +
-      heroList.map((h) => opt("@" + h, "Герой · " + h)).join("") +
+      L('<optgroup label="Доступно герою">') +
+      heroList.map((h) => opt("@" + h, L("Герой · ") + h)).join("") +
       "</optgroup>";
     heroList.forEach((h) => groups.add("@" + h));
   }
   group.value = groups.has(prev) ? prev : "";
   cols = [
-    ["name", k === "hero" ? "Герой" : "Название", ""],
-    ["games", "Забеги", "num"],
-    ["rate", "В забегах", ""],
+    ["name", k === "hero" ? L("Герой") : L("Название"), ""],
+    ["games", L("Забеги"), "num"],
+    ["rate", L("В забегах"), ""],
   ];
-  if (k === "spec") cols.push(["part", "У героя", ""]);
-  cols.push(["win", red && k === "hero" ? "Акт 2" : "Победы", ""]);
+  if (k === "spec") cols.push(["part", L("У героя"), ""]);
+  cols.push(["win", red && k === "hero" ? L("Акт 2") : L("Победы"), ""]);
   if (k === "hero") {
-    cols.push(["official", "Место Leyline", "extra"]);
-    if (red) cols.push(["sold", "Продан", "extra"]);
-    cols.push(["reserve", "Резерв", "extra"]);
+    cols.push(["official", L("Место Leyline"), "extra"]);
+    if (red) cols.push(["sold", L("Продан"), "extra"]);
+    cols.push(["reserve", L("Резерв"), "extra"]);
   }
   sort.innerHTML = cols
     .filter((c) => c[0] !== "rate")
@@ -220,11 +242,11 @@ function setup(reset = true, focus = "") {
       opt(
         id,
         id === "games"
-          ? "По популярности"
+          ? L("По популярности")
           : id === "name"
-            ? "По названию"
+            ? L("По названию")
             : id === "part"
-              ? "Доля у героя"
+              ? L("Доля у героя")
               : t,
       ),
     )
@@ -280,7 +302,7 @@ function render() {
       byName(a.name, b.name)
     );
   });
-  el("count").textContent = shown.length + " из " + rows.length;
+  el("count").textContent = shown.length + L(" из ") + rows.length;
 
   el("export").disabled = shown.length === 0;
   let chips = "";
@@ -289,8 +311,9 @@ function render() {
       .map((h) => '<button data-who="' + h + '">' + h + "</button>")
       .join("");
   if (k === "hero")
-    chips =
-      '<button data-who="Rowan">Три специализации Rowan →</button><button data-key="official">Рейтинг Leyline</button>';
+    chips = L(
+      '<button data-who="Rowan">Три специализации Rowan →</button><button data-key="official">Рейтинг Leyline</button>',
+    );
   let tags = [...new Set(rows.flatMap((r) => r.tags))];
   if (tags.length)
     chips += tags
@@ -302,19 +325,21 @@ function render() {
           '" ' +
           (tag === t ? 'aria-pressed="true"' : "") +
           ">" +
-          esc(t) +
+          esc(L(t)) +
           "</button>",
       )
       .join("");
   if (f || tag || search || min.value !== "1" || key !== "games" || ascending)
-    chips += '<button data-reset="1">Сбросить</button>';
+    chips += L('<button data-reset="1">Сбросить</button>');
   el("mini").innerHTML = chips;
   let msg = "";
   if (k === "upgrade" && f.startsWith("@"))
     msg =
       "<b>" +
       esc(f.slice(1)) +
-      "</b> · Эти варианты встречаются в списке улучшений героя на Redrift. Частоты рассчитаны по всем героям.";
+      L(
+        "</b> · Эти варианты встречаются в списке улучшений героя на Redrift. Частоты рассчитаны по всем героям.",
+      );
   if (k === "spec" && f) {
     const h = rows.filter((r) => r.cat === f).sort((a, b) => b.games - a.games);
     if (h.length)
@@ -323,25 +348,31 @@ function render() {
         esc(f) +
         "</b> · " +
         num(h[0].denom) +
-        " записей · " +
+        L(" записей · ") +
         h
           .map((r) => esc(r.name) + " <b>" + esc(pct(r.part)) + "</b>")
           .join(" · ") +
-        (h.length < 3 ? " · В данных есть не все специализации." : "");
+        (h.length < 3 ? L(" · В данных есть не все специализации.") : "");
   }
   if (tag)
     msg +=
       (msg ? "<br>" : "") +
-      "Метка «" +
-      esc(tag) +
-      "» отмечает упоминание механики в описании эффекта. Подробности доступны по ссылке в строке.";
+      L("Метка «") +
+      esc(L(tag)) +
+      L(
+        "» отмечает упоминание механики в описании эффекта. Подробности доступны по ссылке в строке.",
+      );
   el("summary").innerHTML = msg ? '<div class="tip">' + msg + "</div>" : "";
 
   const shownRows = shown.map((r) => {
     const desc = BOOK[r.refs[0]];
     const sub = [
-      r.cat,
-      !combo.includes(k) && k !== "wear" && desc.ru && desc.ru !== r.name
+      L(r.cat),
+      !Locale.en &&
+      !combo.includes(k) &&
+      k !== "wear" &&
+      desc.ru &&
+      desc.ru !== r.name
         ? desc.ru
         : "",
     ]
@@ -351,7 +382,7 @@ function render() {
       k === "hero"
         ? '<button class="next" data-who="' +
           esc(r.name) +
-          '">Специализации ' +
+          L('">Специализации ') +
           esc(r.name) +
           " →</button>"
         : "";
@@ -403,16 +434,18 @@ function render() {
       }),
   });
   el("foot").textContent =
-    "Строк в таблице — " +
+    L("Строк в таблице — ") +
     shown.length +
-    " из " +
+    L(" из ") +
     rows.length +
-    ". Выборка — " +
+    L(". Выборка — ") +
     num(total) +
-    " забегов. " +
-    (k === "spec" ? "Доля у героя рассчитана до применения фильтров. " : "") +
+    L(" забегов. ") +
+    (k === "spec"
+      ? L("Доля у героя рассчитана до применения фильтров. ")
+      : "") +
     (red && k !== "hero"
-      ? "Процент побед учитывает только известные исходы. "
+      ? L("Процент побед учитывает только известные исходы. ")
       : "");
 }
 function download() {
@@ -421,29 +454,30 @@ function download() {
     if (/^\s*[=+@-]/.test(a)) a = "'" + a;
     return '"' + a.replace(/"/g, '""') + '"';
   };
-  const part = (x) => (x == null ? "" : (100 * x).toFixed(3).replace(".", ","));
+  const part = (x) =>
+    x == null ? "" : (100 * x).toFixed(3).replace(".", Locale.decimal);
   const contents = [
     [
       "№",
-      "Источник",
-      "Версия",
-      "Сложность",
-      "База",
-      "Категория",
+      L("Источник"),
+      L("Версия"),
+      L("Сложность"),
+      L("База"),
+      L("Категория"),
       "ID",
-      "Название",
-      "Группа",
-      "Забеги",
-      "Доля забегов, %",
-      "Записи специализаций героя",
-      "Доля у героя, %",
-      red && k === "hero" ? "Прошли акт 2, %" : "Победы, %",
-      "Известные исходы Redrift",
-      "Место Leyline",
-      "Продан, %",
-      "Резерв, %",
-      "Метки",
-      "Ссылка",
+      L("Название"),
+      L("Группа"),
+      L("Забеги"),
+      L("Доля забегов, %"),
+      L("Записи специализаций героя"),
+      L("Доля у героя, %"),
+      red && k === "hero" ? L("Прошли акт 2, %") : L("Победы, %"),
+      L("Известные исходы Redrift"),
+      L("Место Leyline"),
+      L("Продан, %"),
+      L("Резерв, %"),
+      L("Метки"),
+      L("Ссылка"),
     ],
     ...shown.map((r, i) => [
       i + 1,
@@ -454,7 +488,7 @@ function download() {
       titles[k],
       r.id,
       r.name,
-      r.cat,
+      L(r.cat),
       r.games,
       part(r.rate),
       r.denom,
@@ -464,7 +498,7 @@ function download() {
       r.official,
       part(r.sold),
       part(r.reserve),
-      r.tags.join(", "),
+      r.tags.map(L).join(", "),
       r.link,
     ]),
   ];

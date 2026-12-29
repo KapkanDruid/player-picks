@@ -3,9925 +3,12646 @@ const BOOK = {
  "cards:ABRASIVE": {
   "name": "Abrasive",
   "ru": "Дикобраз",
-  "wiki": "https://sts2.gg/ru/cards/abrasive-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Abrasive",
+  "otherWiki": "https://sts2.gg/ru/cards/abrasive-silent",
   "source": "https://spire-codex.com/rus/cards/abrasive",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 1 ловкости. Дает 4 шипов.",
-  "extra": "Коварная"
+  "extra": "Коварная",
+  "enDesc": "Gain 1 Dexterity. Gain 4 Thorns.",
+  "enExtra": "Sly"
  },
  "cards:ACCELERANT": {
   "name": "Accelerant",
   "ru": "Катализатор",
-  "wiki": "https://sts2.gg/ru/cards/accelerant-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Accelerant",
+  "otherWiki": "https://sts2.gg/ru/cards/accelerant-silent",
   "source": "https://spire-codex.com/rus/cards/accelerant",
   "sourceLabel": "Spire Codex",
-  "desc": "Яд срабатывает еще 1 раз."
+  "desc": "Яд срабатывает еще 1 раз.",
+  "enDesc": "Poison is triggered 1 additional time."
  },
  "cards:ACCURACY": {
   "name": "Accuracy",
   "ru": "Меткость",
-  "wiki": "https://sts2.gg/ru/cards/accuracy-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Accuracy",
+  "otherWiki": "https://sts2.gg/ru/cards/accuracy-silent",
   "source": "https://spire-codex.com/rus/cards/accuracy",
   "sourceLabel": "Spire Codex",
-  "desc": "«Заточки» наносят на 4 урона больше."
+  "desc": "«Заточки» наносят на 4 урона больше.",
+  "enDesc": "Shivs deal 4 additional damage."
  },
  "cards:ACROBATICS": {
   "name": "Acrobatics",
   "ru": "Акробатика",
-  "wiki": "https://sts2.gg/ru/cards/acrobatics-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Acrobatics",
+  "otherWiki": "https://sts2.gg/ru/cards/acrobatics-silent",
   "source": "https://spire-codex.com/rus/cards/acrobatics",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете 3 карты, затем сбрасываете 1 карту."
+  "desc": "Вы добираете 3 карты, затем сбрасываете 1 карту.",
+  "enDesc": "Draw 3 cards. Discard 1 card."
  },
  "cards:ADAPTIVE_STRIKE": {
   "name": "Adaptive Strike",
   "ru": "Адаптивный удар",
-  "wiki": "https://sts2.gg/ru/cards/adaptive-strike-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Adaptive_Strike",
+  "otherWiki": "https://sts2.gg/ru/cards/adaptive-strike-defect",
   "source": "https://spire-codex.com/rus/cards/adaptive_strike",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 18 урона. Добавляет копию стоимостью 0 1 ед. энергии в стопку сброса."
+  "desc": "Наносит 18 урона. Добавляет копию стоимостью 0 ед. энергии в стопку сброса.",
+  "enDesc": "Deal 18 damage. Add a 0 Energy copy of this card into your Discard Pile."
  },
  "cards:ADRENALINE": {
   "name": "Adrenaline",
   "ru": "Адреналин",
-  "wiki": "https://sts2.gg/ru/cards/adrenaline-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Adrenaline",
+  "otherWiki": "https://sts2.gg/ru/cards/adrenaline-silent",
   "source": "https://spire-codex.com/rus/cards/adrenaline",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 1 ед. энергии. Вы добираете 2 карты.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Gain 1 Energy. Draw 2 cards.",
+  "enExtra": "Exhaust"
  },
  "cards:AFTERIMAGE": {
   "name": "Afterimage",
   "ru": "След в воздухе",
-  "wiki": "https://sts2.gg/ru/cards/afterimage-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Afterimage",
+  "otherWiki": "https://sts2.gg/ru/cards/afterimage-silent",
   "source": "https://spire-codex.com/rus/cards/afterimage",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 защиты, когда вы разыгрываете карту."
+  "desc": "Дает 1 защиты, когда вы разыгрываете карту.",
+  "enDesc": "Whenever you play a card, gain 1 Block."
  },
  "cards:AFTERLIFE": {
   "name": "Afterlife",
   "ru": "Загробная жизнь",
-  "wiki": "https://sts2.gg/ru/cards/afterlife-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Afterlife",
+  "otherWiki": "https://sts2.gg/ru/cards/afterlife-necrobinder",
   "source": "https://spire-codex.com/rus/cards/afterlife",
   "sourceLabel": "Spire Codex",
   "desc": "Призывает 6.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Summon 6.",
+  "enExtra": "Exhaust"
  },
  "cards:AGGRESSION": {
   "name": "Aggression",
   "ru": "Агрессия",
-  "wiki": "https://sts2.gg/ru/cards/aggression-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Aggression",
+  "otherWiki": "https://sts2.gg/ru/cards/aggression-ironclad",
   "source": "https://spire-codex.com/rus/cards/aggression",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы берете и улучшаете случайную Атаку из стопки сброса в начале хода."
+  "desc": "Вы берете и улучшаете случайную Атаку из стопки сброса в начале хода.",
+  "enDesc": "At the start of your turn, put a random Attack from your Discard Pile into your Hand and Upgrade it."
  },
  "cards:ALCHEMIZE": {
   "name": "Alchemize",
   "ru": "Алхимия",
-  "wiki": "https://sts2.gg/ru/cards/alchemize-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Alchemize",
+  "otherWiki": "https://sts2.gg/ru/cards/alchemize-colorless",
   "source": "https://spire-codex.com/rus/cards/alchemize",
   "sourceLabel": "Spire Codex",
   "desc": "Дает случайное зелье.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Procure a random potion.",
+  "enExtra": "Exhaust"
  },
  "cards:ALIGNMENT": {
   "name": "Alignment",
   "ru": "Парад планет",
-  "wiki": "https://sts2.gg/ru/cards/alignment-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Alignment",
+  "otherWiki": "https://sts2.gg/ru/cards/alignment-the-regent",
   "source": "https://spire-codex.com/rus/cards/alignment",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 ед. энергии."
+  "desc": "Дает 2 ед. энергии.",
+  "enDesc": "Gain 2 Energy."
  },
  "cards:ALL_IS_WELL": {
   "name": "All Is Well",
   "ru": "Благополучие",
-  "wiki": "https://spire-codex.com/rus/cards/all_is_well?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:All_Is_Well",
+  "otherWiki": "https://spire-codex.com/rus/cards/all_is_well?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 4 защиты, когда создается «Печаль».",
-  "extraLink": "https://spire-codex.com/api/cards/ALL_IS_WELL?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/ALL_IS_WELL?channel=beta&lang=rus",
+  "enDesc": "Whenever you create a Sadness, gain 4 Block."
  },
  "cards:ALL_FOR_ONE": {
   "name": "All for One",
   "ru": "Все за одного",
-  "wiki": "https://sts2.gg/ru/cards/all-for-one-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:All_for_One",
+  "otherWiki": "https://sts2.gg/ru/cards/all-for-one-defect",
   "source": "https://spire-codex.com/rus/cards/all_for_one",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 10 урона. Вы берете ВСЕ карты стоимостью 0 1 ед. энергии из стопки сброса."
+  "desc": "Наносит 10 урона. Вы берете ВСЕ карты стоимостью 0 ед. энергии из стопки сброса.",
+  "enDesc": "Deal 10 damage. Put ALL 0 Energy cards from your Discard Pile into your Hand."
  },
  "cards:ANGER": {
   "name": "Anger",
   "ru": "Злоба",
-  "wiki": "https://sts2.gg/ru/cards/anger-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Anger",
+  "otherWiki": "https://sts2.gg/ru/cards/anger-ironclad",
   "source": "https://spire-codex.com/rus/cards/anger",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 6 урона. Добавляет копию в стопку сброса."
+  "desc": "Наносит 6 урона. Добавляет копию в стопку сброса.",
+  "enDesc": "Deal 6 damage. Add a copy of this card into your Discard Pile."
  },
  "cards:ANGUISH": {
   "name": "Anguish",
   "ru": "Тоска",
-  "wiki": "https://spire-codex.com/rus/cards/anguish?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Anguish",
+  "otherWiki": "https://spire-codex.com/rus/cards/anguish?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 6 урона. Наносит на 6 урона больше за каждую «Печаль», созданную в этом бою.",
-  "extraLink": "https://spire-codex.com/api/cards/ANGUISH?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/ANGUISH?channel=beta&lang=rus",
+  "enDesc": "Deal 6 damage. Deals 6 additional damage for each Sadness you have created this combat."
  },
  "cards:ANOINTED": {
   "name": "Anointed",
   "ru": "Избрание",
-  "wiki": "https://sts2.gg/ru/cards/anointed-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Anointed",
+  "otherWiki": "https://sts2.gg/ru/cards/anointed-colorless",
   "source": "https://spire-codex.com/rus/cards/anointed",
   "sourceLabel": "Spire Codex",
   "desc": "Вы берете все редкие карты из стопки добора.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Put every Rare card from your Draw Pile into your Hand.",
+  "enExtra": "Exhaust"
  },
  "cards:ANTICIPATE": {
   "name": "Anticipate",
   "ru": "Шестое чувство",
-  "wiki": "https://sts2.gg/ru/cards/anticipate-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Anticipate",
+  "otherWiki": "https://sts2.gg/ru/cards/anticipate-silent",
   "source": "https://spire-codex.com/rus/cards/anticipate",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 ловкости на этот ход."
+  "desc": "Дает 2 ловкости на этот ход.",
+  "enDesc": "Gain 2 Dexterity this turn."
  },
  "cards:ARCHERY": {
   "name": "Archery",
   "ru": "Лучник",
-  "wiki": "https://spire-codex.com/rus/cards/archery?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Archery",
+  "otherWiki": "https://spire-codex.com/rus/cards/archery?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 6 тяги в начале вашего хода.",
-  "extraLink": "https://spire-codex.com/api/cards/ARCHERY?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/ARCHERY?channel=beta&lang=rus",
+  "enDesc": "At the start of your turn, gain 6 Aim."
  },
  "cards:ARMAMENTS": {
   "name": "Armaments",
   "ru": "Снаряжение",
-  "wiki": "https://sts2.gg/ru/cards/armaments-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Armaments",
+  "otherWiki": "https://sts2.gg/ru/cards/armaments-ironclad",
   "source": "https://spire-codex.com/rus/cards/armaments",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 5 защиты. Улучшает выбранную в руке карту."
+  "desc": "Дает 5 защиты. Улучшает выбранную в руке карту.",
+  "enDesc": "Gain 5 Block. Upgrade a card in your Hand."
  },
  "cards:ARROW_STAB": {
   "name": "Arrow Stab",
   "ru": "Вонзенная стрела",
-  "wiki": "https://spire-codex.com/rus/cards/arrow_stab?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Arrow_Stab",
+  "otherWiki": "https://spire-codex.com/rus/cards/arrow_stab?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 14 урона. Дает 6 тяги.",
-  "extraLink": "https://spire-codex.com/api/cards/ARROW_STAB?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/ARROW_STAB?channel=beta&lang=rus",
+  "enDesc": "Deal 14 damage. Gain 6 Aim."
  },
  "cards:ARSENAL": {
   "name": "Arsenal",
   "ru": "Арсенал",
-  "wiki": "https://sts2.gg/ru/cards/arsenal-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Arsenal",
+  "otherWiki": "https://sts2.gg/ru/cards/arsenal-the-regent",
   "source": "https://spire-codex.com/rus/cards/arsenal",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 силы, когда создается карта."
+  "desc": "Дает 1 силы, когда создается карта.",
+  "enDesc": "Whenever you create a card, gain 1 Strength."
  },
  "cards:ASHEN_STRIKE": {
   "name": "Ashen Strike",
   "ru": "Пепельный удар",
-  "wiki": "https://sts2.gg/ru/cards/ashen-strike-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ashen_Strike",
+  "otherWiki": "https://sts2.gg/ru/cards/ashen-strike-ironclad",
   "source": "https://spire-codex.com/rus/cards/ashen_strike",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 6 урона. Наносит на 3 урона больше за каждую карту в стопке пепла."
+  "desc": "Наносит 6 урона. Наносит на 3 урона больше за каждую карту в стопке пепла.",
+  "enDesc": "Deal 6 damage. Deals 3 additional damage for each card in your Exhaust Pile."
  },
  "cards:ASSASSINATE": {
   "name": "Assassinate",
   "ru": "Убийство",
-  "wiki": "https://sts2.gg/ru/cards/assassinate-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Assassinate",
+  "otherWiki": "https://sts2.gg/ru/cards/assassinate-silent",
   "source": "https://spire-codex.com/rus/cards/assassinate",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 10 урона. Накладывает 1 уязвимости.",
-  "extra": "Сжигается · Начальная"
+  "extra": "Сжигается · Начальная",
+  "enDesc": "Deal 10 damage. Apply 1 Vulnerable.",
+  "enExtra": "Exhaust · Innate"
  },
  "cards:ASTRAL_PULSE": {
   "name": "Astral Pulse",
   "ru": "Астральный всплеск",
-  "wiki": "https://sts2.gg/ru/cards/astral-pulse-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Astral_Pulse",
+  "otherWiki": "https://sts2.gg/ru/cards/astral-pulse-the-regent",
   "source": "https://spire-codex.com/rus/cards/astral_pulse",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 6 урона ВСЕМ врагам 2 раза."
+  "desc": "Наносит 6 урона ВСЕМ врагам 2 раза.",
+  "enDesc": "Deal 6 damage to ALL enemies twice."
  },
  "cards:AUTOMATION": {
   "name": "Automation",
   "ru": "Автоматизация",
-  "wiki": "https://sts2.gg/ru/cards/automation-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Automation",
+  "otherWiki": "https://sts2.gg/ru/cards/automation-colorless",
   "source": "https://spire-codex.com/rus/cards/automation",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ед. энергии за каждые 10 добираемых карт."
+  "desc": "Дает 1 ед. энергии за каждые 10 добираемых карт.",
+  "enDesc": "Every 10 cards you draw, gain 1 Energy."
  },
  "cards:BEGONE": {
   "name": "BEGONE!",
   "ru": "ПРОЧЬ!",
-  "wiki": "https://sts2.gg/ru/cards/begone-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:BEGONE!",
+  "otherWiki": "https://sts2.gg/ru/cards/begone-the-regent",
   "source": "https://spire-codex.com/rus/cards/begone",
   "sourceLabel": "Spire Codex",
-  "desc": "Преобразует выбранную в руке карту в «Удар слуги»."
+  "desc": "Преобразует выбранную в руке карту в «Удар слуги».",
+  "enDesc": "Choose a card in your Hand to Transform into Minion Strike."
  },
  "cards:BACKFLIP": {
   "name": "Backflip",
   "ru": "Сальто назад",
-  "wiki": "https://sts2.gg/ru/cards/backflip-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Backflip",
+  "otherWiki": "https://sts2.gg/ru/cards/backflip-silent",
   "source": "https://spire-codex.com/rus/cards/backflip",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 5 защиты. Вы добираете 2 карты."
+  "desc": "Дает 5 защиты. Вы добираете 2 карты.",
+  "enDesc": "Gain 5 Block. Draw 2 cards."
  },
  "cards:BACKSTAB": {
   "name": "Backstab",
   "ru": "Нож в спину",
-  "wiki": "https://sts2.gg/ru/cards/backstab-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Backstab",
+  "otherWiki": "https://sts2.gg/ru/cards/backstab-silent",
   "source": "https://spire-codex.com/rus/cards/backstab",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 11 урона.",
-  "extra": "Сжигается · Начальная"
+  "extra": "Сжигается · Начальная",
+  "enDesc": "Deal 11 damage.",
+  "enExtra": "Exhaust · Innate"
  },
  "cards:BALL_LIGHTNING": {
   "name": "Ball Lightning",
   "ru": "Шаровая молния",
-  "wiki": "https://sts2.gg/ru/cards/ball-lightning-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ball_Lightning",
+  "otherWiki": "https://sts2.gg/ru/cards/ball-lightning-defect",
   "source": "https://spire-codex.com/rus/cards/ball_lightning",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 7 урона. Заряжает 1 сферу молнии."
+  "desc": "Наносит 7 урона. Заряжает 1 сферу молнии.",
+  "enDesc": "Deal 7 damage. Channel 1 Lightning."
  },
  "cards:BANSHEES_CRY": {
   "name": "Banshee's Cry",
   "ru": "Вопль баньши",
-  "wiki": "https://sts2.gg/ru/cards/banshees-cry-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Banshee%27s_Cry",
+  "otherWiki": "https://sts2.gg/ru/cards/banshees-cry-necrobinder",
   "source": "https://spire-codex.com/rus/cards/banshees_cry",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 33 урона ВСЕМ врагам. Стоит на 2 ед. энергии меньше за каждую разыгранную в этом бою эфирную карту."
+  "desc": "Наносит 33 урона ВСЕМ врагам. Стоит на 2 ед. энергии меньше за каждую разыгранную в этом бою эфирную карту.",
+  "enDesc": "Deal 33 damage to ALL enemies. Costs 2 Energy less for each Ethereal card played this combat."
  },
  "cards:BARRAGE": {
   "name": "Barrage",
   "ru": "Обстрел",
-  "wiki": "https://sts2.gg/ru/cards/barrage-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Barrage",
+  "otherWiki": "https://sts2.gg/ru/cards/barrage-defect",
   "source": "https://spire-codex.com/rus/cards/barrage",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит по 5 урона за каждую заряженную сферу."
+  "desc": "Наносит по 5 урона за каждую заряженную сферу.",
+  "enDesc": "Deal 5 damage for each Channeled Orb."
  },
  "cards:BARRICADE": {
   "name": "Barricade",
   "ru": "Баррикада",
-  "wiki": "https://sts2.gg/ru/cards/barricade-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Barricade",
+  "otherWiki": "https://sts2.gg/ru/cards/barricade-ironclad",
   "source": "https://spire-codex.com/rus/cards/barricade",
   "sourceLabel": "Spire Codex",
-  "desc": "Защита не пропадает в начале хода."
+  "desc": "Защита не пропадает в начале хода.",
+  "enDesc": "Block is not removed at the start of your turn."
  },
  "cards:BATTLE_TRANCE": {
   "name": "Battle Trance",
   "ru": "Боевой транс",
-  "wiki": "https://sts2.gg/ru/cards/battle-trance-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Battle_Trance",
+  "otherWiki": "https://sts2.gg/ru/cards/battle-trance-ironclad",
   "source": "https://spire-codex.com/rus/cards/battle_trance",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете 3 карты, после чего не сможете добирать карты до конца хода."
+  "desc": "Вы добираете 3 карты, после чего не сможете добирать карты до конца хода.",
+  "enDesc": "Draw 3 cards. You cannot draw additional cards this turn."
  },
  "cards:BEACON_OF_HOPE": {
   "name": "Beacon of Hope",
   "ru": "Луч надежды",
-  "wiki": "https://sts2.gg/ru/cards/beacon-of-hope-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Beacon_of_Hope",
+  "otherWiki": "https://sts2.gg/ru/cards/beacon-of-hope-colorless",
   "source": "https://spire-codex.com/rus/cards/beacon_of_hope",
   "sourceLabel": "Spire Codex",
-  "desc": "Когда вы получаете защиту в свой ход, другие игроки получают половину этого количества."
+  "desc": "Когда вы получаете защиту в свой ход, другие игроки получают половину этого количества.",
+  "enDesc": "Whenever you gain Block on your turn, other players gain half that much Block."
  },
  "cards:BEAM_CELL": {
   "name": "Beam Cell",
   "ru": "Лучевая ячейка",
-  "wiki": "https://sts2.gg/ru/cards/beam-cell-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Beam_Cell",
+  "otherWiki": "https://sts2.gg/ru/cards/beam-cell-defect",
   "source": "https://spire-codex.com/rus/cards/beam_cell",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 3 урона. Накладывает 1 уязвимости."
+  "desc": "Наносит 3 урона. Накладывает 1 уязвимости.",
+  "enDesc": "Deal 3 damage. Apply 1 Vulnerable."
  },
  "cards:BEAT_DOWN": {
   "name": "Beat Down",
   "ru": "Избиение",
-  "wiki": "https://sts2.gg/ru/cards/beat-down-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Beat_Down",
+  "otherWiki": "https://sts2.gg/ru/cards/beat-down-colorless",
   "source": "https://spire-codex.com/rus/cards/beat_down",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы разыгрываете 3 случайные Атаки из стопки сброса."
+  "desc": "Вы разыгрываете 3 случайные Атаки из стопки сброса.",
+  "enDesc": "Play 3 random Attacks from your Discard Pile."
  },
  "cards:BEAT_INTO_SHAPE": {
   "name": "Beat into Shape",
   "ru": "Молот и наковальня",
-  "wiki": "https://sts2.gg/ru/cards/beat-into-shape-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Beat_into_Shape",
+  "otherWiki": "https://sts2.gg/ru/cards/beat-into-shape-the-regent",
   "source": "https://spire-codex.com/rus/cards/beat_into_shape",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 5 урона. Закаляет 5. Закаляет на 5 больше за каждый второй ваш удар по врагу в этом ходу."
+  "desc": "Наносит 5 урона. Закаляет 5. Закаляет на 5 больше за каждый второй ваш удар по врагу в этом ходу.",
+  "enDesc": "Deal 5 damage. Forge 5. Forges an additional 5 for every other time you've hit the enemy this turn."
  },
  "cards:BELIEVE_IN_YOU": {
   "name": "Believe in You",
   "ru": "Верю в тебя",
-  "wiki": "https://sts2.gg/ru/cards/believe-in-you-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Believe_in_You",
+  "otherWiki": "https://sts2.gg/ru/cards/believe-in-you-colorless",
   "source": "https://spire-codex.com/rus/cards/believe_in_you",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 ед. энергии другому игроку."
+  "desc": "Дает 2 ед. энергии другому игроку.",
+  "enDesc": "Another player gains 2 Energy."
  },
  "cards:BIG_BANG": {
   "name": "Big Bang",
   "ru": "Большой взрыв",
-  "wiki": "https://sts2.gg/ru/cards/big-bang-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Big_Bang",
+  "otherWiki": "https://sts2.gg/ru/cards/big-bang-the-regent",
   "source": "https://spire-codex.com/rus/cards/big_bang",
   "sourceLabel": "Spire Codex",
   "desc": "Вы добираете 1 карту. Дает 1 ед. энергии. Дает 1 звезду. Закаляет 5.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Draw 1 card. Gain 1 Energy. Gain 1 Star. Forge 5.",
+  "enExtra": "Exhaust"
  },
  "cards:BLACK_HOLE": {
   "name": "Black Hole",
   "ru": "Черная дыра",
-  "wiki": "https://sts2.gg/ru/cards/black-hole-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Black_Hole",
+  "otherWiki": "https://sts2.gg/ru/cards/black-hole-the-regent",
   "source": "https://spire-codex.com/rus/cards/black_hole",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 3 урона ВСЕМ врагам, когда вы получаете или тратите 1 звезду."
+  "desc": "Наносит 3 урона ВСЕМ врагам, когда вы получаете или тратите 1 звезду.",
+  "enDesc": "Whenever you spend or gain 1 Star, deal 3 damage to ALL enemies."
  },
  "cards:BLADE_DANCE": {
   "name": "Blade Dance",
   "ru": "Танец клинков",
-  "wiki": "https://sts2.gg/ru/cards/blade-dance-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Blade_Dance",
+  "otherWiki": "https://sts2.gg/ru/cards/blade-dance-silent",
   "source": "https://spire-codex.com/rus/cards/blade_dance",
   "sourceLabel": "Spire Codex",
   "desc": "Добавляет в руку 3 «Заточки».",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Add 3 Shivs into your Hand.",
+  "enExtra": "Exhaust"
  },
  "cards:BLADE_SYMPHONY": {
   "name": "Blade Symphony",
   "ru": "Песнь клинков",
-  "wiki": "https://sts2.gg/ru/cards/blade-symphony-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Blade_Symphony",
+  "otherWiki": "https://sts2.gg/ru/cards/blade-symphony-silent",
   "source": "https://spire-codex.com/rus/cards/blade_symphony",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку ВСЕХ игроков 2 «Заточки»."
+  "desc": "Добавляет в руку ВСЕХ игроков 2 «Заточки».",
+  "enDesc": "Add 2 Shivs to ALL players' Hands."
  },
  "cards:BLADE_OF_INK": {
   "name": "Blade of Ink",
   "ru": "Чернильный клинок",
-  "wiki": "https://sts2.gg/ru/cards/blade-of-ink-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Blade_of_Ink",
+  "otherWiki": "https://sts2.gg/ru/cards/blade-of-ink-silent",
   "source": "https://spire-codex.com/rus/cards/blade_of_ink",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку 2 чернильных «Заточки»."
+  "desc": "Добавляет в руку 2 чернильных «Заточки».",
+  "enDesc": "Add 2 Inky Shivs into your Hand."
  },
  "cards:BLAZE": {
   "name": "Blaze",
   "ru": "Всполох",
-  "wiki": "https://sts2.gg/ru/cards/blaze-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Blaze",
+  "otherWiki": "https://sts2.gg/ru/cards/blaze-ironclad",
   "source": "https://spire-codex.com/rus/cards/blaze",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 5 силы другому игроку."
+  "desc": "Дает 5 силы другому игроку.",
+  "enDesc": "Give another player 5 Strength."
  },
  "cards:BLIGHT_STRIKE": {
   "name": "Blight Strike",
   "ru": "Роковой удар",
-  "wiki": "https://sts2.gg/ru/cards/blight-strike-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Blight_Strike",
+  "otherWiki": "https://sts2.gg/ru/cards/blight-strike-necrobinder",
   "source": "https://spire-codex.com/rus/cards/blight_strike",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 8 урона. Накладывает злой рок, равный нанесенному урону."
+  "desc": "Наносит 8 урона. Накладывает злой рок, равный нанесенному урону.",
+  "enDesc": "Deal 8 damage. Apply Doom equal to damage dealt."
  },
  "cards:BLOOD_WALL": {
   "name": "Blood Wall",
   "ru": "Стена крови",
-  "wiki": "https://sts2.gg/ru/cards/blood-wall-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Blood_Wall",
+  "otherWiki": "https://sts2.gg/ru/cards/blood-wall-ironclad",
   "source": "https://spire-codex.com/rus/cards/blood_wall",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы теряете 2 ОЗ. Дает 16 защиты."
+  "desc": "Вы теряете 2 ОЗ. Дает 16 защиты.",
+  "enDesc": "Lose 2 HP. Gain 16 Block."
  },
  "cards:BLOODLETTING": {
   "name": "Bloodletting",
   "ru": "Кровопускание",
-  "wiki": "https://sts2.gg/ru/cards/bloodletting-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bloodletting",
+  "otherWiki": "https://sts2.gg/ru/cards/bloodletting-ironclad",
   "source": "https://spire-codex.com/rus/cards/bloodletting",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы теряете 3 ОЗ. Дает 2 ед. энергии."
+  "desc": "Вы теряете 3 ОЗ. Дает 2 ед. энергии.",
+  "enDesc": "Lose 3 HP. Gain 2 Energy."
  },
  "cards:BLOSSOM_SHOT": {
   "name": "Blossom Shot",
   "ru": "Цветущий выстрел",
-  "wiki": "https://spire-codex.com/rus/cards/blossom_shot?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Blossom_Shot",
+  "otherWiki": "https://spire-codex.com/rus/cards/blossom_shot?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Пронзает врага стрелой и наносит 14 урона. Дает растяжку, равную нанесенному урону.",
-  "extraLink": "https://spire-codex.com/api/cards/BLOSSOM_SHOT?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/BLOSSOM_SHOT?channel=beta&lang=rus",
+  "enDesc": "Shoot an Arrow to deal 14 damage and gain Stretch equal to the damage dealt."
  },
  "cards:BLOT_OUT_THE_SKY": {
   "name": "Blot out the Sky",
   "ru": "Темный небосвод",
-  "wiki": "https://spire-codex.com/rus/cards/blot_out_the_sky?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Blot_out_the_Sky",
+  "otherWiki": "https://spire-codex.com/rus/cards/blot_out_the_sky?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Добавляет в руку случайную карту, позволяющую пронзить врага стрелой. В этом ходу она бесплатная.",
   "extra": "Сжигается",
-  "extraLink": "https://spire-codex.com/api/cards/BLOT_OUT_THE_SKY?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/BLOT_OUT_THE_SKY?channel=beta&lang=rus",
+  "enDesc": "Add a random card that can Shoot into your Hand. It's free to play this turn.",
+  "enExtra": "Exhaust"
  },
  "cards:BLUDGEON": {
   "name": "Bludgeon",
   "ru": "Костолом",
-  "wiki": "https://sts2.gg/ru/cards/bludgeon-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bludgeon",
+  "otherWiki": "https://sts2.gg/ru/cards/bludgeon-ironclad",
   "source": "https://spire-codex.com/rus/cards/bludgeon",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 32 урона."
+  "desc": "Наносит 32 урона.",
+  "enDesc": "Deal 32 damage."
  },
  "cards:BLUR": {
   "name": "Blur",
   "ru": "Неуловимость",
-  "wiki": "https://sts2.gg/ru/cards/blur-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Blur",
+  "otherWiki": "https://sts2.gg/ru/cards/blur-silent",
   "source": "https://spire-codex.com/rus/cards/blur",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 5 защиты. Защита не пропадет в начале следующего хода."
+  "desc": "Дает 5 защиты. Защита не пропадет в начале следующего хода.",
+  "enDesc": "Gain 5 Block. Block is not removed at the start of your next turn."
  },
  "cards:BODY_SLAM": {
   "name": "Body Slam",
   "ru": "Толчок корпусом",
-  "wiki": "https://sts2.gg/ru/cards/body-slam-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Body_Slam",
+  "otherWiki": "https://sts2.gg/ru/cards/body-slam-ironclad",
   "source": "https://spire-codex.com/rus/cards/body_slam",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит урон, равный вашей защите."
+  "desc": "Наносит урон, равный вашей защите.",
+  "enDesc": "Deal damage equal to your Block."
  },
  "cards:BOLAS": {
   "name": "Bolas",
   "ru": "Болас",
-  "wiki": "https://sts2.gg/ru/cards/bolas-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bolas",
+  "otherWiki": "https://sts2.gg/ru/cards/bolas-colorless",
   "source": "https://spire-codex.com/rus/cards/bolas",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 3 урона. Возвращается в руку в начале следующего хода."
+  "desc": "Наносит 3 урона. Возвращается в руку в начале следующего хода.",
+  "enDesc": "Deal 3 damage. At the start of your next turn, return this to your Hand."
  },
  "cards:BOMBARDMENT": {
   "name": "Bombardment",
   "ru": "Бомбардировка",
-  "wiki": "https://sts2.gg/ru/cards/bombardment-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bombardment",
+  "otherWiki": "https://sts2.gg/ru/cards/bombardment-the-regent",
   "source": "https://spire-codex.com/rus/cards/bombardment",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 18 урона. Разыгрывается в начале хода, если находится в стопке пепла.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Deal 18 damage. At the start of your turn, if this is in your Exhaust Pile, play it.",
+  "enExtra": "Exhaust"
  },
  "cards:BONE_SHARDS": {
   "name": "Bone Shards",
   "ru": "Костяные осколки",
-  "wiki": "https://sts2.gg/ru/cards/bone-shards-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bone_Shards",
+  "otherWiki": "https://sts2.gg/ru/cards/bone-shards-necrobinder",
   "source": "https://spire-codex.com/rus/cards/bone_shards",
   "sourceLabel": "Spire Codex",
-  "desc": "Если Костя призван, он наносит 9 урона ВСЕМ врагам, вы получаете 9 защиты, затем Костя погибает."
+  "desc": "Если Костя призван, он наносит 9 урона ВСЕМ врагам, вы получаете 9 защиты, затем Костя погибает.",
+  "enDesc": "If Osty is alive, he deals 9 damage to ALL enemies and you gain 9 Block. Osty dies."
  },
  "cards:BOOST_AWAY": {
   "name": "Boost Away",
   "ru": "Отступление",
-  "wiki": "https://sts2.gg/ru/cards/boost-away-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Boost_Away",
+  "otherWiki": "https://sts2.gg/ru/cards/boost-away-defect",
   "source": "https://spire-codex.com/rus/cards/boost_away",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 6 защиты. Добавляет «Головокружение» в стопку сброса."
+  "desc": "Дает 6 защиты. Добавляет «Головокружение» в стопку сброса.",
+  "enDesc": "Gain 6 Block. Add a Dazed into your Discard Pile."
  },
  "cards:BOOT_SEQUENCE": {
   "name": "Boot Sequence",
   "ru": "Инициализация",
-  "wiki": "https://sts2.gg/ru/cards/boot-sequence-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Boot_Sequence",
+  "otherWiki": "https://sts2.gg/ru/cards/boot-sequence-defect",
   "source": "https://spire-codex.com/rus/cards/boot_sequence",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 10 защиты.",
-  "extra": "Сжигается · Начальная"
+  "extra": "Сжигается · Начальная",
+  "enDesc": "Gain 10 Block.",
+  "enExtra": "Exhaust · Innate"
  },
  "cards:BORROWED_TIME": {
   "name": "Borrowed Time",
   "ru": "Сверхурочные",
-  "wiki": "https://sts2.gg/ru/cards/borrowed-time-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Borrowed_Time",
+  "otherWiki": "https://sts2.gg/ru/cards/borrowed-time-necrobinder",
   "source": "https://spire-codex.com/rus/cards/borrowed_time",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 4 ед. энергии. Карты стоят на 1 ед. энергии больше в этом ходу."
+  "desc": "Дает 4 ед. энергии. Карты стоят на 1 ед. энергии больше в этом ходу.",
+  "enDesc": "Gain 4 Energy. Cards cost an additional 1 Energy this turn."
  },
  "cards:BOUNCE": {
   "name": "Bounce",
   "ru": "Скачок",
-  "wiki": "https://spire-codex.com/rus/cards/bounce?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bounce",
+  "otherWiki": "https://spire-codex.com/rus/cards/bounce?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 8 растяжки. Возвращается в руку в начале следующего хода.",
-  "extraLink": "https://spire-codex.com/api/cards/BOUNCE?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/BOUNCE?channel=beta&lang=rus",
+  "enDesc": "Gain 8 Stretch. At the start of your next turn, return this to your Hand."
  },
  "cards:BOUNCING_FLASK": {
   "name": "Bouncing Flask",
   "ru": "Скачущая фляга",
-  "wiki": "https://sts2.gg/ru/cards/bouncing-flask-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bouncing_Flask",
+  "otherWiki": "https://sts2.gg/ru/cards/bouncing-flask-silent",
   "source": "https://spire-codex.com/rus/cards/bouncing_flask",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает 3 яда на случайного врага 3 раза."
+  "desc": "Накладывает 3 яда на случайного врага 3 раза.",
+  "enDesc": "Apply 3 Poison to a random enemy 3 times."
  },
  "cards:BOW_SMACK": {
   "name": "Bow Smack",
   "ru": "Хлест луком",
-  "wiki": "https://spire-codex.com/rus/cards/bow_smack?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bow_Smack",
+  "otherWiki": "https://spire-codex.com/rus/cards/bow_smack?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 8 урона. Дает 1 ед. энергии, если враг пронзен.",
-  "extraLink": "https://spire-codex.com/api/cards/BOW_SMACK?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/BOW_SMACK?channel=beta&lang=rus",
+  "enDesc": "Deal 8 damage. If the enemy is Impaled, gain 1 Energy."
  },
  "cards:BRACE": {
   "name": "Brace",
   "ru": "Стойка",
-  "wiki": "https://spire-codex.com/rus/cards/brace?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Brace",
+  "otherWiki": "https://spire-codex.com/rus/cards/brace?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 8 тяги X раз.",
-  "extraLink": "https://spire-codex.com/api/cards/BRACE?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/BRACE?channel=beta&lang=rus",
+  "enDesc": "Gain 8 Aim X times."
  },
  "cards:BRAND": {
   "name": "Brand",
   "ru": "Клеймо",
-  "wiki": "https://sts2.gg/ru/cards/brand-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Brand",
+  "otherWiki": "https://sts2.gg/ru/cards/brand-ironclad",
   "source": "https://spire-codex.com/rus/cards/brand",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы теряете 1 ОЗ. Сжигает 1 карту. Дает 1 силы."
+  "desc": "Вы теряете 1 ОЗ. Сжигает 1 карту. Дает 1 силы.",
+  "enDesc": "Lose 1 HP. Exhaust 1 card. Gain 1 Strength."
  },
  "cards:BREAKTHROUGH": {
   "name": "Breakthrough",
   "ru": "Прорыв",
-  "wiki": "https://sts2.gg/ru/cards/breakthrough-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Breakthrough",
+  "otherWiki": "https://sts2.gg/ru/cards/breakthrough-ironclad",
   "source": "https://spire-codex.com/rus/cards/breakthrough",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы теряете 1 ОЗ. Наносит 9 урона ВСЕМ врагам."
+  "desc": "Вы теряете 1 ОЗ. Наносит 9 урона ВСЕМ врагам.",
+  "enDesc": "Lose 1 HP. Deal 9 damage to ALL enemies."
  },
  "cards:BRIGHTEN_UP": {
   "name": "Brighten Up",
   "ru": "Беспечность",
-  "wiki": "https://spire-codex.com/rus/cards/brighten_up?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Brighten_Up",
+  "otherWiki": "https://spire-codex.com/rus/cards/brighten_up?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Добавляет в руку 2 «Печали». Добавляет в руку 2 «Радости».",
   "extra": "Сжигается",
-  "extraLink": "https://spire-codex.com/api/cards/BRIGHTEN_UP?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/BRIGHTEN_UP?channel=beta&lang=rus",
+  "enDesc": "Add 2 Sadness to your Hand. Add 2 Joy to your Hand.",
+  "enExtra": "Exhaust"
  },
  "cards:BUBBLE_BUBBLE": {
   "name": "Bubble Bubble",
   "ru": "Точка кипения",
-  "wiki": "https://sts2.gg/ru/cards/bubble-bubble-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bubble_Bubble",
+  "otherWiki": "https://sts2.gg/ru/cards/bubble-bubble-silent",
   "source": "https://spire-codex.com/rus/cards/bubble_bubble",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает 9 яда, если на врага уже наложен яд."
+  "desc": "Накладывает 9 яда, если на врага уже наложен яд.",
+  "enDesc": "If the enemy has Poison, apply 9 Poison."
  },
  "cards:BUFFER": {
   "name": "Buffer",
   "ru": "Буфер",
-  "wiki": "https://sts2.gg/ru/cards/buffer-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Buffer",
+  "otherWiki": "https://sts2.gg/ru/cards/buffer-defect",
   "source": "https://spire-codex.com/rus/cards/buffer",
   "sourceLabel": "Spire Codex",
-  "desc": "Предотвращает потерю ОЗ 1 раз."
+  "desc": "Предотвращает потерю ОЗ 1 раз.",
+  "enDesc": "Prevent the next time you would lose HP."
  },
  "cards:BULK_UP": {
   "name": "Bulk Up",
   "ru": "Ужесточение",
-  "wiki": "https://sts2.gg/ru/cards/bulk-up-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bulk_Up",
+  "otherWiki": "https://sts2.gg/ru/cards/bulk-up-defect",
   "source": "https://spire-codex.com/rus/cards/bulk_up",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы теряете 1 слот. Дает 2 силы. Дает 2 ловкости."
+  "desc": "Вы теряете 1 слот. Дает 2 силы. Дает 2 ловкости.",
+  "enDesc": "Lose 1 Orb Slot. Gain 2 Strength. Gain 2 Dexterity."
  },
  "cards:BULLET_TIME": {
   "name": "Bullet Time",
   "ru": "Замедление",
-  "wiki": "https://sts2.gg/ru/cards/bullet-time-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bullet_Time",
+  "otherWiki": "https://sts2.gg/ru/cards/bullet-time-silent",
   "source": "https://spire-codex.com/rus/cards/bullet_time",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы не сможете добирать карты в этом ходу. ВСЕ карты в руке становятся бесплатными до конца хода."
+  "desc": "Вы не сможете добирать карты в этом ходу. ВСЕ карты в руке становятся бесплатными до конца хода.",
+  "enDesc": "You cannot draw additional cards this turn. ALL cards in your Hand are free to play this turn."
  },
  "cards:BULLY": {
   "name": "Bully",
   "ru": "Живодер",
-  "wiki": "https://sts2.gg/ru/cards/bully-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bully",
+  "otherWiki": "https://sts2.gg/ru/cards/bully-ironclad",
   "source": "https://spire-codex.com/rus/cards/bully",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 4 урона. Наносит на 2 урона больше за каждую уязвимость врага."
+  "desc": "Наносит 4 урона. Наносит на 2 урона больше за каждую уязвимость врага.",
+  "enDesc": "Deal 4 damage. Deals 2 additional damage for each Vulnerable on the enemy."
  },
  "cards:BULWARK": {
   "name": "Bulwark",
   "ru": "Бастион",
-  "wiki": "https://sts2.gg/ru/cards/bulwark-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bulwark",
+  "otherWiki": "https://sts2.gg/ru/cards/bulwark-the-regent",
   "source": "https://spire-codex.com/rus/cards/bulwark",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 12 защиты. Закаляет 10."
+  "desc": "Дает 12 защиты. Закаляет 10.",
+  "enDesc": "Gain 12 Block. Forge 10."
  },
  "cards:BUNDLE_OF_JOY": {
   "name": "Bundle of Joy",
   "ru": "Любимец",
-  "wiki": "https://sts2.gg/ru/cards/bundle-of-joy-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bundle_of_Joy",
+  "otherWiki": "https://sts2.gg/ru/cards/bundle-of-joy-the-regent",
   "source": "https://spire-codex.com/rus/cards/bundle_of_joy",
   "sourceLabel": "Spire Codex",
   "desc": "Добавляет в руку 3 случайные бесцветные карты.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Add 3 random Colorless cards into your Hand.",
+  "enExtra": "Exhaust"
  },
  "cards:BURNING_PACT": {
   "name": "Burning Pact",
   "ru": "Огненный пакт",
-  "wiki": "https://sts2.gg/ru/cards/burning-pact-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Burning_Pact",
+  "otherWiki": "https://sts2.gg/ru/cards/burning-pact-ironclad",
   "source": "https://spire-codex.com/rus/cards/burning_pact",
   "sourceLabel": "Spire Codex",
-  "desc": "Сжигает 1 карту. Вы добираете 2 карты."
+  "desc": "Сжигает 1 карту. Вы добираете 2 карты.",
+  "enDesc": "Exhaust 1 card. Draw 2 cards."
  },
  "cards:BURST": {
   "name": "Burst",
   "ru": "Прилив сил",
-  "wiki": "https://sts2.gg/ru/cards/burst-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Burst",
+  "otherWiki": "https://sts2.gg/ru/cards/burst-silent",
   "source": "https://spire-codex.com/rus/cards/burst",
   "sourceLabel": "Spire Codex",
-  "desc": "В этом ходу следующий Навык разыгрывается еще 1 раз."
+  "desc": "В этом ходу следующий Навык разыгрывается еще 1 раз.",
+  "enDesc": "This turn, your next Skill is played an extra time."
  },
  "cards:BURY": {
   "name": "Bury",
   "ru": "Погребение",
-  "wiki": "https://sts2.gg/ru/cards/bury-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bury",
+  "otherWiki": "https://sts2.gg/ru/cards/bury-necrobinder",
   "source": "https://spire-codex.com/rus/cards/bury",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 52 урона."
+  "desc": "Наносит 52 урона.",
+  "enDesc": "Deal 52 damage."
  },
  "cards:CHARGE": {
   "name": "CHARGE!!",
   "ru": "В АТАКУ!!",
-  "wiki": "https://sts2.gg/ru/cards/charge-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:CHARGE!!",
+  "otherWiki": "https://sts2.gg/ru/cards/charge-the-regent",
   "source": "https://spire-codex.com/rus/cards/charge",
   "sourceLabel": "Spire Codex",
-  "desc": "Преобразует 2 карты в стопке добора в «Слугу-бомбочку»."
+  "desc": "Преобразует 2 карты в стопке добора в «Слугу-бомбочку».",
+  "enDesc": "Choose 2 cards in your Draw Pile to Transform into Minion Dive Bombs."
  },
  "cards:CACOPHONY": {
   "name": "Cacophony",
   "ru": "Какофония",
-  "wiki": "https://sts2.gg/ru/cards/cacophony-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Cacophony",
+  "otherWiki": "https://sts2.gg/ru/cards/cacophony-necrobinder",
   "source": "https://spire-codex.com/rus/cards/cacophony",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 66 урона случайному врагу, за каждые 33 карты, взятые ВСЕМИ игроками."
+  "desc": "Наносит 66 урона случайному врагу, за каждые 33 карты, взятые ВСЕМИ игроками.",
+  "enDesc": "Every 33 cards drawn by ALL players, deal 66 damage to a random enemy."
  },
  "cards:CALAMITY": {
   "name": "Calamity",
   "ru": "Смерч",
-  "wiki": "https://sts2.gg/ru/cards/calamity-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Calamity",
+  "otherWiki": "https://sts2.gg/ru/cards/calamity-colorless",
   "source": "https://spire-codex.com/rus/cards/calamity",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку случайную Атаку, когда вы разыгрываете Атаку."
+  "desc": "Добавляет в руку случайную Атаку, когда вы разыгрываете Атаку.",
+  "enDesc": "Whenever you play an Attack, add a random Attack into your Hand."
  },
  "cards:CALCIFY": {
   "name": "Calcify",
   "ru": "Окостенение",
-  "wiki": "https://sts2.gg/ru/cards/calcify-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Calcify",
+  "otherWiki": "https://sts2.gg/ru/cards/calcify-necrobinder",
   "source": "https://spire-codex.com/rus/cards/calcify",
   "sourceLabel": "Spire Codex",
-  "desc": "Атаки Кости наносят на 4 урона больше."
+  "desc": "Атаки Кости наносят на 4 урона больше.",
+  "enDesc": "Osty's attacks deal 4 additional damage."
  },
  "cards:CALCULATED_GAMBLE": {
   "name": "Calculated Gamble",
   "ru": "Просчитанный риск",
-  "wiki": "https://sts2.gg/ru/cards/calculated-gamble-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Calculated_Gamble",
+  "otherWiki": "https://sts2.gg/ru/cards/calculated-gamble-silent",
   "source": "https://spire-codex.com/rus/cards/calculated_gamble",
   "sourceLabel": "Spire Codex",
   "desc": "Вы сбрасываете все карты, затем добираете столько же.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Discard your Hand, then draw that many cards.",
+  "enExtra": "Exhaust"
  },
  "cards:CALL_OF_THE_VOID": {
   "name": "Call of the Void",
   "ru": "Зов бездны",
-  "wiki": "https://sts2.gg/ru/cards/call-of-the-void-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Call_of_the_Void",
+  "otherWiki": "https://sts2.gg/ru/cards/call-of-the-void-necrobinder",
   "source": "https://spire-codex.com/rus/cards/call_of_the_void",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку 1 случайную карту в начале хода. Эта карта становится эфирной."
+  "desc": "Добавляет в руку 1 случайную карту в начале хода. Эта карта становится эфирной.",
+  "enDesc": "At the start of your turn, add 1 random card into your Hand. It gains Ethereal."
  },
  "cards:CAPACITOR": {
   "name": "Capacitor",
   "ru": "Конденсатор",
-  "wiki": "https://sts2.gg/ru/cards/capacitor-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Capacitor",
+  "otherWiki": "https://sts2.gg/ru/cards/capacitor-defect",
   "source": "https://spire-codex.com/rus/cards/capacitor",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 слота."
+  "desc": "Дает 2 слота.",
+  "enDesc": "Gain 2 Orb Slots."
  },
  "cards:CAPTURE_SPIRIT": {
   "name": "Capture Spirit",
   "ru": "Ловец душ",
-  "wiki": "https://sts2.gg/ru/cards/capture-spirit-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Capture_Spirit",
+  "otherWiki": "https://sts2.gg/ru/cards/capture-spirit-necrobinder",
   "source": "https://spire-codex.com/rus/cards/capture_spirit",
   "sourceLabel": "Spire Codex",
-  "desc": "Отнимает у врага 3 ОЗ. Добавляет 3 «Души» в стопку добора."
+  "desc": "Отнимает у врага 3 ОЗ. Добавляет 3 «Души» в стопку добора.",
+  "enDesc": "Enemy loses 3 HP. Add 3 Souls into your Draw Pile."
  },
  "cards:CASCADE": {
   "name": "Cascade",
   "ru": "Каскад",
-  "wiki": "https://sts2.gg/ru/cards/cascade-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Cascade",
+  "otherWiki": "https://sts2.gg/ru/cards/cascade-ironclad",
   "source": "https://spire-codex.com/rus/cards/cascade",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы разыгрываете X карт с верха стопки добора."
+  "desc": "Вы разыгрываете X карт с верха стопки добора.",
+  "enDesc": "Play the top X cards of your Draw Pile."
  },
  "cards:CATASTROPHE": {
   "name": "Catastrophe",
   "ru": "Катастрофа",
-  "wiki": "https://sts2.gg/ru/cards/catastrophe-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Catastrophe",
+  "otherWiki": "https://sts2.gg/ru/cards/catastrophe-colorless",
   "source": "https://spire-codex.com/rus/cards/catastrophe",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы разыгрываете 2 случайные карты из стопки добора."
+  "desc": "Вы разыгрываете 2 случайные карты из стопки добора.",
+  "enDesc": "Play 2 random cards from your Draw Pile."
  },
  "cards:CELESTIAL_MIGHT": {
   "name": "Celestial Might",
   "ru": "Небесный гнев",
-  "wiki": "https://sts2.gg/ru/cards/celestial-might-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Celestial_Might",
+  "otherWiki": "https://sts2.gg/ru/cards/celestial-might-the-regent",
   "source": "https://spire-codex.com/rus/cards/celestial_might",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 6 урона 3 раза."
+  "desc": "Наносит 6 урона 3 раза.",
+  "enDesc": "Deal 6 damage 3 times."
  },
  "cards:CHAOS": {
   "name": "Chaos",
   "ru": "Хаос",
-  "wiki": "https://sts2.gg/ru/cards/chaos-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Chaos",
+  "otherWiki": "https://sts2.gg/ru/cards/chaos-defect",
   "source": "https://spire-codex.com/rus/cards/chaos",
   "sourceLabel": "Spire Codex",
-  "desc": "Заряжает 1 случайную сферу."
+  "desc": "Заряжает 1 случайную сферу.",
+  "enDesc": "Channel 1 random Orb."
  },
  "cards:CHARGE_BATTERY": {
   "name": "Charge Battery",
   "ru": "Аккумулятор",
-  "wiki": "https://sts2.gg/ru/cards/charge-battery-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Charge_Battery",
+  "otherWiki": "https://sts2.gg/ru/cards/charge-battery-defect",
   "source": "https://spire-codex.com/rus/cards/charge_battery",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 7 защиты. Даст 1 ед. энергии в начале следующего хода."
+  "desc": "Дает 7 защиты. Даст 1 ед. энергии в начале следующего хода.",
+  "enDesc": "Gain 7 Block. Next turn, gain 1 Energy."
  },
  "cards:CHILD_OF_THE_STARS": {
   "name": "Child of the Stars",
   "ru": "Дитя звезд",
-  "wiki": "https://sts2.gg/ru/cards/child-of-the-stars-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Child_of_the_Stars",
+  "otherWiki": "https://sts2.gg/ru/cards/child-of-the-stars-the-regent",
   "source": "https://spire-codex.com/rus/cards/child_of_the_stars",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 защиты за каждую потраченную 1 звезду, когда вы тратите 1 звезду."
+  "desc": "Дает 2 защиты за каждую потраченную 1 звезду, когда вы тратите 1 звезду.",
+  "enDesc": "Whenever you spend 1 Star, gain 2 Block for each 1 Star spent."
  },
  "cards:CHILL": {
   "name": "Chill",
   "ru": "Холод",
-  "wiki": "https://sts2.gg/ru/cards/chill-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Chill",
+  "otherWiki": "https://sts2.gg/ru/cards/chill-defect",
   "source": "https://spire-codex.com/rus/cards/chill",
   "sourceLabel": "Spire Codex",
   "desc": "Заряжает 1 сферу льда за каждого врага в бою.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Channel 1 Frost for each enemy.",
+  "enExtra": "Exhaust"
  },
  "cards:CHO_BARBS": {
   "name": "Cho Barbs",
   "ru": "Чу. Колючки",
-  "wiki": "https://spire-codex.com/rus/cards/cho_barbs?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Cho_Barbs",
+  "otherWiki": "https://spire-codex.com/rus/cards/cho_barbs?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 8 защиты. Дает 2 шипов на этот ход.",
-  "extraLink": "https://spire-codex.com/api/cards/CHO_BARBS?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/CHO_BARBS?channel=beta&lang=rus",
+  "enDesc": "Gain 8 Block. Gain 2 Thorns this turn."
  },
  "cards:CHO_CHORUS": {
   "name": "Cho Chorus",
   "ru": "Чу. Припев",
-  "wiki": "https://spire-codex.com/rus/cards/cho_chorus?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Cho_Chorus",
+  "otherWiki": "https://spire-codex.com/rus/cards/cho_chorus?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 10 защиты. Вы разыгрываете ВСЕ карты «Ва» и «Ки» в руке.",
-  "extraLink": "https://spire-codex.com/api/cards/CHO_CHORUS?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/CHO_CHORUS?channel=beta&lang=rus",
+  "enDesc": "Gain 10 Block. Play ALL “Wah” and “Ki” cards in your Hand."
  },
  "cards:CHO_FIRM": {
   "name": "Cho Firm",
   "ru": "Чу. Стойкость",
-  "wiki": "https://spire-codex.com/rus/cards/cho_firm?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Cho_Firm",
+  "otherWiki": "https://spire-codex.com/rus/cards/cho_firm?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 5 защиты. Дает защиту еще раз, если у вас есть стрела.",
-  "extraLink": "https://spire-codex.com/api/cards/CHO_FIRM?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/CHO_FIRM?channel=beta&lang=rus",
+  "enDesc": "Gain 5 Block. If you have an Arrow, gain Block an additional time."
  },
  "cards:CHO_KI": {
   "name": "Cho Ki",
   "ru": "Чу Ки",
-  "wiki": "https://spire-codex.com/rus/cards/cho_ki?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Cho_Ki",
+  "otherWiki": "https://spire-codex.com/rus/cards/cho_ki?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 8 защиты. Восполняет потраченную растяжку.",
-  "extraLink": "https://spire-codex.com/api/cards/CHO_KI?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/CHO_KI?channel=beta&lang=rus",
+  "enDesc": "Gain 8 Block. Regain any spent Stretch."
  },
  "cards:CHO_LIMBS": {
   "name": "Cho Limbs",
   "ru": "Чу. Руки",
-  "wiki": "https://spire-codex.com/rus/cards/cho_limbs?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Cho_Limbs",
+  "otherWiki": "https://spire-codex.com/rus/cards/cho_limbs?channel=beta",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 5 защиты два раза. Стоит на 2 1 ед. энергии меньше, если у вас есть мелодия «Ва» или «Ки».",
-  "extraLink": "https://spire-codex.com/api/cards/CHO_LIMBS?channel=beta&lang=rus"
+  "desc": "Дает 5 защиты два раза. Стоит на 2 ед. энергии меньше, если у вас есть мелодия «Ва» или «Ки».",
+  "extraLink": "https://spire-codex.com/api/cards/CHO_LIMBS?channel=beta&lang=rus",
+  "enDesc": "Gain 5 Block twice. Costs 2 less Energy if you have a “Wah” or “Ki” Melody."
  },
  "cards:CHO_READY": {
   "name": "Cho Ready",
   "ru": "Чу. Готовность",
-  "wiki": "https://spire-codex.com/rus/cards/cho_ready?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Cho_Ready",
+  "otherWiki": "https://spire-codex.com/rus/cards/cho_ready?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 7 защиты. Дает 3 тяги.",
-  "extraLink": "https://spire-codex.com/api/cards/CHO_READY?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/CHO_READY?channel=beta&lang=rus",
+  "enDesc": "Gain 7 Block. Gain 3 Aim."
  },
  "cards:CINDER": {
   "name": "Cinder",
   "ru": "Пепелище",
-  "wiki": "https://sts2.gg/ru/cards/cinder-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Cinder",
+  "otherWiki": "https://sts2.gg/ru/cards/cinder-ironclad",
   "source": "https://spire-codex.com/rus/cards/cinder",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 18 урона. Сжигает случайную карту."
+  "desc": "Наносит 18 урона. Сжигает случайную карту.",
+  "enDesc": "Deal 18 damage. Exhaust 1 card at random."
  },
  "cards:CLAW": {
   "name": "Claw",
   "ru": "Коготь",
-  "wiki": "https://sts2.gg/ru/cards/claw-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Claw",
+  "otherWiki": "https://sts2.gg/ru/cards/claw-defect",
   "source": "https://spire-codex.com/rus/cards/claw",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 3 урона. Повышает урон ВСЕХ «Когтей» на 2 на этот бой."
+  "desc": "Наносит 3 урона. Повышает урон ВСЕХ «Когтей» на 2 на этот бой.",
+  "enDesc": "Deal 3 damage. Increase the damage of ALL Claw cards by 2 this combat."
  },
  "cards:CLEANSE": {
   "name": "Cleanse",
   "ru": "Очищение",
-  "wiki": "https://sts2.gg/ru/cards/cleanse-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Cleanse",
+  "otherWiki": "https://sts2.gg/ru/cards/cleanse-necrobinder",
   "source": "https://spire-codex.com/rus/cards/cleanse",
   "sourceLabel": "Spire Codex",
-  "desc": "Призывает 3. Сжигает 1 выбранную карту в стопке добора."
+  "desc": "Призывает 3. Сжигает 1 выбранную карту в стопке добора.",
+  "enDesc": "Summon 3. Exhaust 1 card from your Draw Pile."
  },
  "cards:CLOAK_AND_DAGGER": {
   "name": "Cloak and Dagger",
   "ru": "Плащ и кинжал",
-  "wiki": "https://sts2.gg/ru/cards/cloak-and-dagger-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Cloak_and_Dagger",
+  "otherWiki": "https://sts2.gg/ru/cards/cloak-and-dagger-silent",
   "source": "https://spire-codex.com/rus/cards/cloak_and_dagger",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 6 защиты. Добавляет в руку 1 «Заточку»."
+  "desc": "Дает 6 защиты. Добавляет в руку 1 «Заточку».",
+  "enDesc": "Gain 6 Block. Add 1 Shiv into your Hand."
  },
  "cards:CLOAK_OF_STARS": {
   "name": "Cloak of Stars",
   "ru": "Звездный плащ",
-  "wiki": "https://sts2.gg/ru/cards/cloak-of-stars-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Cloak_of_Stars",
+  "otherWiki": "https://sts2.gg/ru/cards/cloak-of-stars-the-regent",
   "source": "https://spire-codex.com/rus/cards/cloak_of_stars",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 7 защиты."
+  "desc": "Дает 7 защиты.",
+  "enDesc": "Gain 7 Block."
  },
  "cards:CODA": {
   "name": "Coda",
   "ru": "Кода",
-  "wiki": "https://spire-codex.com/rus/cards/coda?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Coda",
+  "otherWiki": "https://spire-codex.com/rus/cards/coda?channel=beta",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 45 урона. Стоит на 2 1 ед. энергии меньше за каждую вашу мелодию.",
-  "extraLink": "https://spire-codex.com/api/cards/CODA?channel=beta&lang=rus"
+  "desc": "Наносит 45 урона. Стоит на 2 ед. энергии меньше за каждую вашу мелодию.",
+  "extraLink": "https://spire-codex.com/api/cards/CODA?channel=beta&lang=rus",
+  "enDesc": "Deal 45 damage. Costs 2 less Energy for each Melody you have."
  },
  "cards:COLD_SNAP": {
   "name": "Cold Snap",
   "ru": "Стужа",
-  "wiki": "https://sts2.gg/ru/cards/cold-snap-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Cold_Snap",
+  "otherWiki": "https://sts2.gg/ru/cards/cold-snap-defect",
   "source": "https://spire-codex.com/rus/cards/cold_snap",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 6 урона. Заряжает 1 сферу льда."
+  "desc": "Наносит 6 урона. Заряжает 1 сферу льда.",
+  "enDesc": "Deal 6 damage. Channel 1 Frost."
  },
  "cards:COLLISION_COURSE": {
   "name": "Collision Course",
   "ru": "Столкновение",
-  "wiki": "https://sts2.gg/ru/cards/collision-course-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Collision_Course",
+  "otherWiki": "https://sts2.gg/ru/cards/collision-course-the-regent",
   "source": "https://spire-codex.com/rus/cards/collision_course",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 10 урона. Добавляет в руку «Обломок»."
+  "desc": "Наносит 10 урона. Добавляет в руку «Обломок».",
+  "enDesc": "Deal 10 damage. Add a Debris into your Hand."
  },
  "cards:COLOSSUS": {
   "name": "Colossus",
   "ru": "Колосс",
-  "wiki": "https://sts2.gg/ru/cards/colossus-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Colossus",
+  "otherWiki": "https://sts2.gg/ru/cards/colossus-ironclad",
   "source": "https://spire-codex.com/rus/cards/colossus",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 4 защиты. В этом ходу вы получаете на 50% меньше урона от уязвимых врагов."
+  "desc": "Дает 4 защиты. В этом ходу вы получаете на 50% меньше урона от уязвимых врагов.",
+  "enDesc": "Gain 4 Block. You receive 50% less damage from Vulnerable enemies this turn."
  },
  "cards:COMET": {
   "name": "Comet",
   "ru": "Комета",
-  "wiki": "https://sts2.gg/ru/cards/comet-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Comet",
+  "otherWiki": "https://sts2.gg/ru/cards/comet-the-regent",
   "source": "https://spire-codex.com/rus/cards/comet",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 33 урона. Накладывает 3 слабости. Накладывает 3 уязвимости."
+  "desc": "Наносит 33 урона. Накладывает 3 слабости. Накладывает 3 уязвимости.",
+  "enDesc": "Deal 33 damage. Apply 3 Weak. Apply 3 Vulnerable."
  },
  "cards:COMPACT": {
   "name": "Compact",
   "ru": "Утрамбовка",
-  "wiki": "https://sts2.gg/ru/cards/compact-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Compact",
+  "otherWiki": "https://sts2.gg/ru/cards/compact-defect",
   "source": "https://spire-codex.com/rus/cards/compact",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 6 защиты. Преобразует каждый Статус в руке в «Топливо»."
+  "desc": "Дает 6 защиты. Преобразует каждый Статус в руке в «Топливо».",
+  "enDesc": "Gain 6 Block. Transform all Status cards in your Hand into Fuel."
  },
  "cards:COMPILE_DRIVER": {
   "name": "Compile Driver",
   "ru": "Компиляция",
-  "wiki": "https://sts2.gg/ru/cards/compile-driver-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Compile_Driver",
+  "otherWiki": "https://sts2.gg/ru/cards/compile-driver-defect",
   "source": "https://spire-codex.com/rus/cards/compile_driver",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 7 урона. Вы добираете по 1 карте за каждую уникальную заряженную сферу."
+  "desc": "Наносит 7 урона. Вы добираете по 1 карте за каждую уникальную заряженную сферу.",
+  "enDesc": "Deal 7 damage. Draw 1 card for each unique Orb you have."
  },
  "cards:COMPOST": {
   "name": "Compost",
   "ru": "Компост",
-  "wiki": "https://spire-codex.com/rus/cards/compost?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Compost",
+  "otherWiki": "https://spire-codex.com/rus/cards/compost?channel=beta",
   "sourceLabel": "Spire Codex",
-  "desc": "Whenever ANYONE dies, ALL players gain 1 ед. энергии.",
-  "extraLink": "https://spire-codex.com/api/cards/COMPOST?channel=beta&lang=rus"
+  "desc": "Когда кто-либо погибает, все игроки получают 1 ед. энергии.",
+  "extraLink": "https://spire-codex.com/api/cards/COMPOST?channel=beta&lang=rus",
+  "enDesc": "Whenever ANYONE dies, ALL players gain 1 Energy."
  },
  "cards:CONCOCT": {
   "name": "Concoct",
   "ru": "Варево",
-  "wiki": "https://sts2.gg/ru/cards/concoct-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Concoct",
+  "otherWiki": "https://sts2.gg/ru/cards/concoct-silent",
   "source": "https://spire-codex.com/rus/cards/concoct",
   "sourceLabel": "Spire Codex",
-  "desc": "Выберите другого игрока. В этом ходу его атаки накладывают на врага 3 яда, если они наносят урон по ОЗ."
+  "desc": "Выберите другого игрока. В этом ходу его атаки накладывают на врага 3 яда, если они наносят урон по ОЗ.",
+  "enDesc": "Choose another player. Whenever their Attacks deal unblocked damage this turn, they apply 3 Poison."
  },
  "cards:CONFLAGRATION": {
   "name": "Conflagration",
   "ru": "Пожар",
-  "wiki": "https://sts2.gg/ru/cards/conflagration-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Conflagration",
+  "otherWiki": "https://sts2.gg/ru/cards/conflagration-ironclad",
   "source": "https://spire-codex.com/rus/cards/conflagration",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 2 урона ВСЕМ врагам 4 раза."
+  "desc": "Наносит 2 урона ВСЕМ врагам 4 раза.",
+  "enDesc": "Deal 2 damage to ALL enemies 4 times."
  },
  "cards:CONQUEROR": {
   "name": "Conqueror",
   "ru": "Завоеватель",
-  "wiki": "https://sts2.gg/ru/cards/conqueror-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Conqueror",
+  "otherWiki": "https://sts2.gg/ru/cards/conqueror-the-regent",
   "source": "https://spire-codex.com/rus/cards/conqueror",
   "sourceLabel": "Spire Codex",
-  "desc": "Закаляет 3. В этом ходу Клинок монарха наносит врагу двойной урон."
+  "desc": "Закаляет 3. В этом ходу Клинок монарха наносит врагу двойной урон.",
+  "enDesc": "Forge 3. Sovereign Blade deals double damage to the enemy this turn."
  },
  "cards:CONSTELLATION": {
   "name": "Constellation",
   "ru": "Созвездие",
-  "wiki": "https://sts2.gg/ru/cards/constellation-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Constellation",
+  "otherWiki": "https://sts2.gg/ru/cards/constellation-the-regent",
   "source": "https://spire-codex.com/rus/cards/constellation",
   "sourceLabel": "Spire Codex",
-  "desc": "Другой игрок добирает 1 карту, а также получает 1 ед. энергии и 9 защиты"
+  "desc": "Другой игрок добирает 1 карту, а также получает 1 ед. энергии и 9 защиты",
+  "enDesc": "Another player draws 1 card, gains 1 Energy, and gains 9 Block."
  },
  "cards:CONSUMING_SHADOW": {
   "name": "Consuming Shadow",
   "ru": "Ненасытная тень",
-  "wiki": "https://sts2.gg/ru/cards/consuming-shadow-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Consuming_Shadow",
+  "otherWiki": "https://sts2.gg/ru/cards/consuming-shadow-defect",
   "source": "https://spire-codex.com/rus/cards/consuming_shadow",
   "sourceLabel": "Spire Codex",
-  "desc": "Заряжает 2 сферы тьмы. Разряжает левую сферу в конце хода."
+  "desc": "Заряжает 2 сферы тьмы. Разряжает левую сферу в конце хода.",
+  "enDesc": "Channel 2 Dark. At the end of your turn, Evoke your leftmost Orb."
  },
  "cards:CONVERGENCE": {
   "name": "Convergence",
   "ru": "Единение",
-  "wiki": "https://sts2.gg/ru/cards/convergence-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Convergence",
+  "otherWiki": "https://sts2.gg/ru/cards/convergence-the-regent",
   "source": "https://spire-codex.com/rus/cards/convergence",
   "sourceLabel": "Spire Codex",
-  "desc": "Даст 1 ед. энергии и 1 звезду в следующем ходу. В этом ходу вы оставляете карты в руке."
+  "desc": "Даст 1 ед. энергии и 1 звезду в следующем ходу. В этом ходу вы оставляете карты в руке.",
+  "enDesc": "Next turn, gain 1 Energy and 1 Star. Retain your Hand this turn."
  },
  "cards:COOLANT": {
   "name": "Coolant",
   "ru": "Охлаждение",
-  "wiki": "https://sts2.gg/ru/cards/coolant-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Coolant",
+  "otherWiki": "https://sts2.gg/ru/cards/coolant-defect",
   "source": "https://spire-codex.com/rus/cards/coolant",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 защиты в начале хода за каждую уникальную заряженную сферу."
+  "desc": "Дает 2 защиты в начале хода за каждую уникальную заряженную сферу.",
+  "enDesc": "At the start of your turn, gain 2 Block for each unique Orb you have."
  },
  "cards:COOLHEADED": {
   "name": "Coolheaded",
   "ru": "Холодный расчет",
-  "wiki": "https://sts2.gg/ru/cards/coolheaded-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Coolheaded",
+  "otherWiki": "https://sts2.gg/ru/cards/coolheaded-defect",
   "source": "https://spire-codex.com/rus/cards/coolheaded",
   "sourceLabel": "Spire Codex",
-  "desc": "Заряжает 1 сферу льда. Вы добираете 1 карту."
+  "desc": "Заряжает 1 сферу льда. Вы добираете 1 карту.",
+  "enDesc": "Channel 1 Frost. Draw 1 card."
  },
  "cards:COORDINATE": {
   "name": "Coordinate",
   "ru": "Слаженность",
-  "wiki": "https://sts2.gg/ru/cards/coordinate-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Coordinate",
+  "otherWiki": "https://sts2.gg/ru/cards/coordinate-colorless",
   "source": "https://spire-codex.com/rus/cards/coordinate",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает другому игроку 5 силы на этот ход."
+  "desc": "Дает другому игроку 5 силы на этот ход.",
+  "enDesc": "Give another player 5 Strength this turn."
  },
  "cards:CORROSIVE_WAVE": {
   "name": "Corrosive Wave",
   "ru": "Коррозия",
-  "wiki": "https://sts2.gg/ru/cards/corrosive-wave-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Corrosive_Wave",
+  "otherWiki": "https://sts2.gg/ru/cards/corrosive-wave-silent",
   "source": "https://spire-codex.com/rus/cards/corrosive_wave",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает 2 яда на ВСЕХ врагов за каждую добираемую в этом ходу карту."
+  "desc": "Накладывает 2 яда на ВСЕХ врагов за каждую добираемую в этом ходу карту.",
+  "enDesc": "Whenever you draw a card this turn, apply 2 Poison to ALL enemies."
  },
  "cards:COSMIC_INDIFFERENCE": {
   "name": "Cosmic Indifference",
   "ru": "Холодный космос",
-  "wiki": "https://sts2.gg/ru/cards/cosmic-indifference-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Cosmic_Indifference",
+  "otherWiki": "https://sts2.gg/ru/cards/cosmic-indifference-the-regent",
   "source": "https://spire-codex.com/rus/cards/cosmic_indifference",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 6 защиты. Вы перекладываете выбранную из стопки сброса карту на верх стопки добора."
+  "desc": "Дает 6 защиты. Вы перекладываете выбранную из стопки сброса карту на верх стопки добора.",
+  "enDesc": "Gain 6 Block. Put a card from your Discard Pile on top of your Draw Pile."
  },
  "cards:COUNTDOWN": {
   "name": "Countdown",
   "ru": "Обратный отсчет",
-  "wiki": "https://sts2.gg/ru/cards/countdown-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Countdown",
+  "otherWiki": "https://sts2.gg/ru/cards/countdown-necrobinder",
   "source": "https://spire-codex.com/rus/cards/countdown",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает 6 злого рока на случайного врага в начале хода."
+  "desc": "Накладывает 6 злого рока на случайного врага в начале хода.",
+  "enDesc": "At the start of your turn, apply 6 Doom to a random enemy."
  },
  "cards:COVERING_FIRE": {
   "name": "Covering Fire",
   "ru": "Огонь на подавление",
-  "wiki": "https://spire-codex.com/rus/cards/covering_fire?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Covering_Fire",
+  "otherWiki": "https://spire-codex.com/rus/cards/covering_fire?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 8 защиты другим игрокам, когда вы пронзаете врага стрелой.",
-  "extraLink": "https://spire-codex.com/api/cards/COVERING_FIRE?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/COVERING_FIRE?channel=beta&lang=rus",
+  "enDesc": "Whenever you Shoot, allies gain 8 Block."
  },
  "cards:CRASH_LANDING": {
   "name": "Crash Landing",
   "ru": "Жесткая посадка",
-  "wiki": "https://sts2.gg/ru/cards/crash-landing-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Crash_Landing",
+  "otherWiki": "https://sts2.gg/ru/cards/crash-landing-the-regent",
   "source": "https://spire-codex.com/rus/cards/crash_landing",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 21 урона ВСЕМ врагам. Заполняет руку «Обломками»."
+  "desc": "Наносит 21 урона ВСЕМ врагам. Заполняет руку «Обломками».",
+  "enDesc": "Deal 21 damage to ALL enemies. Fill your Hand with Debris."
  },
  "cards:CREATIVE_AI": {
   "name": "Creative AI",
   "ru": "Находчивый ИИ",
-  "wiki": "https://sts2.gg/ru/cards/creative-ai-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Creative_AI",
+  "otherWiki": "https://sts2.gg/ru/cards/creative-ai-defect",
   "source": "https://spire-codex.com/rus/cards/creative_ai",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку случайный Талант в начале хода."
+  "desc": "Добавляет в руку случайный Талант в начале хода.",
+  "enDesc": "At the start of your turn, add a random Power into your Hand."
  },
  "cards:CRESCENT_SPEAR": {
   "name": "Crescent Spear",
   "ru": "Лунное копье",
-  "wiki": "https://sts2.gg/ru/cards/crescent-spear-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Crescent_Spear",
+  "otherWiki": "https://sts2.gg/ru/cards/crescent-spear-the-regent",
   "source": "https://spire-codex.com/rus/cards/crescent_spear",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 8 урона. Наносит на 2 урона больше за КАЖДУЮ вашу карту, требующую 1 звезду."
+  "desc": "Наносит 8 урона. Наносит на 2 урона больше за КАЖДУЮ вашу карту, требующую 1 звезду.",
+  "enDesc": "Deal 8 damage. Deals 2 additional damage for ALL your cards that have a 1 Star cost."
  },
  "cards:CRIMSON_MANTLE": {
   "name": "Crimson Mantle",
   "ru": "Алая мантия",
-  "wiki": "https://sts2.gg/ru/cards/crimson-mantle-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Crimson_Mantle",
+  "otherWiki": "https://sts2.gg/ru/cards/crimson-mantle-ironclad",
   "source": "https://spire-codex.com/rus/cards/crimson_mantle",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы теряете 1 ОЗ и получаете 7 защиты в начале хода."
+  "desc": "Вы теряете 1 ОЗ и получаете 7 защиты в начале хода.",
+  "enDesc": "At the start of your turn, lose 1 HP and gain 7 Block."
  },
  "cards:CRUELTY": {
   "name": "Cruelty",
   "ru": "Жестокость",
-  "wiki": "https://sts2.gg/ru/cards/cruelty-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Cruelty",
+  "otherWiki": "https://sts2.gg/ru/cards/cruelty-ironclad",
   "source": "https://spire-codex.com/rus/cards/cruelty",
   "sourceLabel": "Spire Codex",
-  "desc": "Уязвимые враги получают на 25% больше урона."
+  "desc": "Уязвимые враги получают на 25% больше урона.",
+  "enDesc": "Vulnerable enemies take an additional 25% damage."
  },
  "cards:CRUSH_UNDER": {
   "name": "Crush Under",
   "ru": "Надменность",
-  "wiki": "https://sts2.gg/ru/cards/crush-under-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Crush_Under",
+  "otherWiki": "https://sts2.gg/ru/cards/crush-under-the-regent",
   "source": "https://spire-codex.com/rus/cards/crush_under",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 8 урона ВСЕМ врагам. Отнимает у ВСЕХ врагов 1 силы на этот ход."
+  "desc": "Наносит 8 урона ВСЕМ врагам. Отнимает у ВСЕХ врагов 1 силы на этот ход.",
+  "enDesc": "Deal 8 damage to ALL enemies. All enemies lose 1 Strength this turn."
  },
  "cards:DAGGER_SPRAY": {
   "name": "Dagger Spray",
   "ru": "Шквал кинжалов",
-  "wiki": "https://sts2.gg/ru/cards/dagger-spray-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dagger_Spray",
+  "otherWiki": "https://sts2.gg/ru/cards/dagger-spray-silent",
   "source": "https://spire-codex.com/rus/cards/dagger_spray",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 4 урона ВСЕМ врагам 2 раза."
+  "desc": "Наносит 4 урона ВСЕМ врагам 2 раза.",
+  "enDesc": "Deal 4 damage to ALL enemies twice."
  },
  "cards:DAGGER_THROW": {
   "name": "Dagger Throw",
   "ru": "Летящий кинжал",
-  "wiki": "https://sts2.gg/ru/cards/dagger-throw-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dagger_Throw",
+  "otherWiki": "https://sts2.gg/ru/cards/dagger-throw-silent",
   "source": "https://spire-codex.com/rus/cards/dagger_throw",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 9 урона. Вы добираете 1 карту и сбрасываете 1 карту."
+  "desc": "Наносит 9 урона. Вы добираете 1 карту и сбрасываете 1 карту.",
+  "enDesc": "Deal 9 damage. Draw 1 card. Discard 1 card."
  },
  "cards:DANSE_MACABRE": {
   "name": "Danse Macabre",
   "ru": "Пляска смерти",
-  "wiki": "https://sts2.gg/ru/cards/danse-macabre-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Danse_Macabre",
+  "otherWiki": "https://sts2.gg/ru/cards/danse-macabre-necrobinder",
   "source": "https://spire-codex.com/rus/cards/danse_macabre",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 4 защиты, когда вы разыгрываете карту стоимостью не ниже 2 ед. энергии."
+  "desc": "Дает 4 защиты, когда вы разыгрываете карту стоимостью не ниже 2 ед. энергии.",
+  "enDesc": "Whenever you play a card that costs 2 Energy or more, gain 4 Block."
  },
  "cards:DARK_EMBRACE": {
   "name": "Dark Embrace",
   "ru": "Объятия тьмы",
-  "wiki": "https://sts2.gg/ru/cards/dark-embrace-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dark_Embrace",
+  "otherWiki": "https://sts2.gg/ru/cards/dark-embrace-ironclad",
   "source": "https://spire-codex.com/rus/cards/dark_embrace",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете 1 карту, когда сжигается карта."
+  "desc": "Вы добираете 1 карту, когда сжигается карта.",
+  "enDesc": "Whenever a card is Exhausted, draw 1 card."
  },
  "cards:DARK_SHACKLES": {
   "name": "Dark Shackles",
   "ru": "Оковы тьмы",
-  "wiki": "https://sts2.gg/ru/cards/dark-shackles-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dark_Shackles",
+  "otherWiki": "https://sts2.gg/ru/cards/dark-shackles-colorless",
   "source": "https://spire-codex.com/rus/cards/dark_shackles",
   "sourceLabel": "Spire Codex",
   "desc": "Отнимает у врага 9 силы на этот ход.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Enemy loses 9 Strength this turn.",
+  "enExtra": "Exhaust"
  },
  "cards:DARKNESS": {
   "name": "Darkness",
   "ru": "Непроглядная тьма",
-  "wiki": "https://sts2.gg/ru/cards/darkness-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Darkness",
+  "otherWiki": "https://sts2.gg/ru/cards/darkness-defect",
   "source": "https://spire-codex.com/rus/cards/darkness",
   "sourceLabel": "Spire Codex",
-  "desc": "Заряжает 1 сферу тьмы. Активирует пассивный эффект всех сфер тьмы."
+  "desc": "Заряжает 1 сферу тьмы. Активирует пассивный эффект всех сфер тьмы.",
+  "enDesc": "Channel 1 Dark. Trigger the passive ability of all Dark Orbs."
  },
  "cards:DASH": {
   "name": "Dash",
   "ru": "Рывок",
-  "wiki": "https://sts2.gg/ru/cards/dash-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dash",
+  "otherWiki": "https://sts2.gg/ru/cards/dash-silent",
   "source": "https://spire-codex.com/rus/cards/dash",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 10 защиты. Наносит 10 урона."
+  "desc": "Дает 10 защиты. Наносит 10 урона.",
+  "enDesc": "Gain 10 Block. Deal 10 damage."
  },
  "cards:DEADLY_POISON": {
   "name": "Deadly Poison",
   "ru": "Смертельный яд",
-  "wiki": "https://sts2.gg/ru/cards/deadly-poison-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Deadly_Poison",
+  "otherWiki": "https://sts2.gg/ru/cards/deadly-poison-silent",
   "source": "https://spire-codex.com/rus/cards/deadly_poison",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает 5 яда."
+  "desc": "Накладывает 5 яда.",
+  "enDesc": "Apply 5 Poison."
  },
  "cards:DEATH_MARCH": {
   "name": "Death March",
   "ru": "Похоронный марш",
-  "wiki": "https://sts2.gg/ru/cards/death-march-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Death_March",
+  "otherWiki": "https://sts2.gg/ru/cards/death-march-necrobinder",
   "source": "https://spire-codex.com/rus/cards/death_march",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 8 урона. Наносит на 4 урона больше за каждую карту, которую вы добирали в этом ходу."
+  "desc": "Наносит 8 урона. Наносит на 4 урона больше за каждую карту, которую вы добирали в этом ходу.",
+  "enDesc": "Deal 8 damage. Deals 4 additional damage for each card drawn during your turn."
  },
  "cards:DEATHS_DOOR": {
   "name": "Death's Door",
   "ru": "Порог смерти",
-  "wiki": "https://sts2.gg/ru/cards/deaths-door-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Death%27s_Door",
+  "otherWiki": "https://sts2.gg/ru/cards/deaths-door-necrobinder",
   "source": "https://spire-codex.com/rus/cards/deaths_door",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 6 защиты. Дает еще 6 защиты 2 раза, если вы накладывали злой рок в этом ходу."
+  "desc": "Дает 6 защиты. Дает еще 6 защиты 2 раза, если вы накладывали злой рок в этом ходу.",
+  "enDesc": "Gain 6 Block. If you applied Doom this turn, gain Block 2 additional times."
  },
  "cards:DEATHBRINGER": {
   "name": "Deathbringer",
   "ru": "Вестница смерти",
-  "wiki": "https://sts2.gg/ru/cards/deathbringer-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Deathbringer",
+  "otherWiki": "https://sts2.gg/ru/cards/deathbringer-necrobinder",
   "source": "https://spire-codex.com/rus/cards/deathbringer",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает 21 злого рока и 1 слабости на ВСЕХ врагов."
+  "desc": "Накладывает 21 злого рока и 1 слабости на ВСЕХ врагов.",
+  "enDesc": "Apply 21 Doom and 1 Weak to ALL enemies."
  },
  "cards:DEBILITATE": {
   "name": "Debilitate",
   "ru": "Изнурение",
-  "wiki": "https://sts2.gg/ru/cards/debilitate-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Debilitate",
+  "otherWiki": "https://sts2.gg/ru/cards/debilitate-necrobinder",
   "source": "https://spire-codex.com/rus/cards/debilitate",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 10 урона. Уязвимость и слабость в 2 раза эффективнее против врага на 2 хода."
+  "desc": "Наносит 10 урона. Уязвимость и слабость в 2 раза эффективнее против врага на 2 хода.",
+  "enDesc": "Deal 10 damage. Vulnerable and Weak are twice as effective against the enemy for the next 2 turns."
  },
  "cards:DECISIONS_DECISIONS": {
   "name": "Decisions, Decisions",
   "ru": "Сложный выбор",
-  "wiki": "https://sts2.gg/ru/cards/decisions-decisions-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Decisions,_Decisions",
+  "otherWiki": "https://sts2.gg/ru/cards/decisions-decisions-the-regent",
   "source": "https://spire-codex.com/rus/cards/decisions_decisions",
   "sourceLabel": "Spire Codex",
   "desc": "Вы добираете 3 карты. Вы разыгрываете выбранный в руке Навык 3 раза.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Draw 3 cards. Choose a Skill in your Hand and play it 3 times.",
+  "enExtra": "Exhaust"
  },
  "cards:DEEP_STRETCH": {
   "name": "Deep Stretch",
   "ru": "Глубокая растяжка",
-  "wiki": "https://spire-codex.com/rus/cards/deep_stretch?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Deep_Stretch",
+  "otherWiki": "https://spire-codex.com/rus/cards/deep_stretch?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 7 растяжки. Вы добираете 1 карту.",
-  "extraLink": "https://spire-codex.com/api/cards/DEEP_STRETCH?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/DEEP_STRETCH?channel=beta&lang=rus",
+  "enDesc": "Gain 7 Stretch. Draw 1 card."
  },
  "cards:DEFILE": {
   "name": "Defile",
   "ru": "Скверна",
-  "wiki": "https://sts2.gg/ru/cards/defile-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Defile",
+  "otherWiki": "https://sts2.gg/ru/cards/defile-necrobinder",
   "source": "https://spire-codex.com/rus/cards/defile",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 13 урона.",
-  "extra": "Эфирная"
+  "extra": "Эфирная",
+  "enDesc": "Deal 13 damage.",
+  "enExtra": "Ethereal"
  },
  "cards:DEFLECT": {
   "name": "Deflect",
   "ru": "Уклонение",
-  "wiki": "https://sts2.gg/ru/cards/deflect-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Deflect",
+  "otherWiki": "https://sts2.gg/ru/cards/deflect-silent",
   "source": "https://spire-codex.com/rus/cards/deflect",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 4 защиты."
+  "desc": "Дает 4 защиты.",
+  "enDesc": "Gain 4 Block."
  },
  "cards:DEFRAGMENT": {
   "name": "Defragment",
   "ru": "Дефрагментация",
-  "wiki": "https://sts2.gg/ru/cards/defragment-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Defragment",
+  "otherWiki": "https://sts2.gg/ru/cards/defragment-defect",
   "source": "https://spire-codex.com/rus/cards/defragment",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 фокуса."
+  "desc": "Дает 1 фокуса.",
+  "enDesc": "Gain 1 Focus."
  },
  "cards:DEFY": {
   "name": "Defy",
   "ru": "Непокорность",
-  "wiki": "https://sts2.gg/ru/cards/defy-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Defy",
+  "otherWiki": "https://sts2.gg/ru/cards/defy-necrobinder",
   "source": "https://spire-codex.com/rus/cards/defy",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 6 защиты. Накладывает 1 слабости.",
-  "extra": "Эфирная"
+  "extra": "Эфирная",
+  "enDesc": "Gain 6 Block. Apply 1 Weak.",
+  "enExtra": "Ethereal"
  },
  "cards:DELAY": {
   "name": "Delay",
   "ru": "Задержка",
-  "wiki": "https://sts2.gg/ru/cards/delay-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Delay",
+  "otherWiki": "https://sts2.gg/ru/cards/delay-necrobinder",
   "source": "https://spire-codex.com/rus/cards/delay",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 11 защиты. Даст 1 ед. энергии в следующем ходу."
+  "desc": "Дает 11 защиты. Даст 1 ед. энергии в следующем ходу.",
+  "enDesc": "Gain 11 Block. Next turn, gain 1 Energy."
  },
  "cards:DEMESNE": {
   "name": "Demesne",
   "ru": "Обитель",
-  "wiki": "https://sts2.gg/ru/cards/demesne-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Demesne",
+  "otherWiki": "https://sts2.gg/ru/cards/demesne-necrobinder",
   "source": "https://spire-codex.com/rus/cards/demesne",
   "sourceLabel": "Spire Codex",
   "desc": "Вы получаете 1 ед. энергии и добираете еще 1 карту в начале хода.",
-  "extra": "Эфирная"
+  "extra": "Эфирная",
+  "enDesc": "At the start of your turn, gain 1 Energy and draw 1 additional card.",
+  "enExtra": "Ethereal"
  },
  "cards:DEMON_FORM": {
   "name": "Demon Form",
   "ru": "Облик демона",
-  "wiki": "https://sts2.gg/ru/cards/demon-form-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Demon_Form",
+  "otherWiki": "https://sts2.gg/ru/cards/demon-form-ironclad",
   "source": "https://spire-codex.com/rus/cards/demon_form",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 3 силы в начале хода."
+  "desc": "Дает 3 силы в начале хода.",
+  "enDesc": "At the start of your turn, gain 3 Strength."
  },
  "cards:DEMONIC_SHIELD": {
   "name": "Demonic Shield",
   "ru": "Демонический щит",
-  "wiki": "https://sts2.gg/ru/cards/demonic-shield-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Demonic_Shield",
+  "otherWiki": "https://sts2.gg/ru/cards/demonic-shield-ironclad",
   "source": "https://spire-codex.com/rus/cards/demonic_shield",
   "sourceLabel": "Spire Codex",
   "desc": "Вы теряете 1 ОЗ. Дает другому игроку защиту, равную вашей защите.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Lose 1 HP. Give another player Block equal to your Block.",
+  "enExtra": "Exhaust"
  },
  "cards:DEVASTATE": {
   "name": "Devastate",
   "ru": "Пустое место",
-  "wiki": "https://sts2.gg/ru/cards/devastate-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Devastate",
+  "otherWiki": "https://sts2.gg/ru/cards/devastate-the-regent",
   "source": "https://spire-codex.com/rus/cards/devastate",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 35 урона."
+  "desc": "Наносит 35 урона.",
+  "enDesc": "Deal 35 damage."
  },
  "cards:DEVOUR_LIFE": {
   "name": "Devour Life",
   "ru": "Пожиратель жизни",
-  "wiki": "https://sts2.gg/ru/cards/devour-life-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Devour_Life",
+  "otherWiki": "https://sts2.gg/ru/cards/devour-life-necrobinder",
   "source": "https://spire-codex.com/rus/cards/devour_life",
   "sourceLabel": "Spire Codex",
-  "desc": "Призывает 1, когда вы разыгрываете «Душу»."
+  "desc": "Призывает 1, когда вы разыгрываете «Душу».",
+  "enDesc": "Whenever you play a Soul, Summon 1."
  },
  "cards:DIRGE": {
   "name": "Dirge",
   "ru": "Лития",
-  "wiki": "https://sts2.gg/ru/cards/dirge-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dirge",
+  "otherWiki": "https://sts2.gg/ru/cards/dirge-necrobinder",
   "source": "https://spire-codex.com/rus/cards/dirge",
   "sourceLabel": "Spire Codex",
   "desc": "Призывает 3 X раз. Добавляет X «Душ» в стопку добора.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Summon 3 X times. Add X Souls into your Draw Pile.",
+  "enExtra": "Exhaust"
  },
  "cards:DISCOVERY": {
   "name": "Discovery",
   "ru": "Находка",
-  "wiki": "https://sts2.gg/ru/cards/discovery-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Discovery",
+  "otherWiki": "https://sts2.gg/ru/cards/discovery-colorless",
   "source": "https://spire-codex.com/rus/cards/discovery",
   "sourceLabel": "Spire Codex",
   "desc": "Добавляет в руку 1 из 3 случайных карт на выбор. В этом ходу она бесплатная.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Choose 1 of 3 random cards to add into your Hand. It's free to play this turn.",
+  "enExtra": "Exhaust"
  },
  "cards:DISLIKE_YOU": {
   "name": "Dislike You",
   "ru": "Злопамятность",
-  "wiki": "https://spire-codex.com/rus/cards/dislike_you?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dislike_You",
+  "otherWiki": "https://spire-codex.com/rus/cards/dislike_you?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 8 урона. Враг получает на 50% больше урона от следующей стрелы стрел.",
-  "extraLink": "https://spire-codex.com/api/cards/DISLIKE_YOU?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/DISLIKE_YOU?channel=beta&lang=rus",
+  "enDesc": "Deal 8 damage. The enemy takes 50% additional damage from the next Shot."
  },
  "cards:DISMANTLE": {
   "name": "Dismantle",
   "ru": "Разнос",
-  "wiki": "https://sts2.gg/ru/cards/dismantle-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dismantle",
+  "otherWiki": "https://sts2.gg/ru/cards/dismantle-ironclad",
   "source": "https://spire-codex.com/rus/cards/dismantle",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 8 урона. Наносит урон еще раз, если враг уязвим."
+  "desc": "Наносит 8 урона. Наносит урон еще раз, если враг уязвим.",
+  "enDesc": "Deal 8 damage. If the enemy is Vulnerable, hits twice."
  },
  "cards:DODGE_AND_ROLL": {
   "name": "Dodge and Roll",
   "ru": "Уворот и перекат",
-  "wiki": "https://sts2.gg/ru/cards/dodge-and-roll-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dodge_and_Roll",
+  "otherWiki": "https://sts2.gg/ru/cards/dodge-and-roll-silent",
   "source": "https://spire-codex.com/rus/cards/dodge_and_roll",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 4 защиты. Даст 4 защиты в следующем ходу."
+  "desc": "Дает 4 защиты. Даст 4 защиты в следующем ходу.",
+  "enDesc": "Gain 4 Block. Next turn, gain 4 Block."
  },
  "cards:DOMINATE": {
   "name": "Dominate",
   "ru": "Превосходство",
-  "wiki": "https://sts2.gg/ru/cards/dominate-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dominate",
+  "otherWiki": "https://sts2.gg/ru/cards/dominate-ironclad",
   "source": "https://spire-codex.com/rus/cards/dominate",
   "sourceLabel": "Spire Codex",
   "desc": "Накладывает 1 уязвимости. Дает 1 силы за каждую уязвимость врага.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Apply 1 Vulnerable. Gain 1 Strength for each Vulnerable on the enemy.",
+  "enExtra": "Exhaust"
  },
  "cards:DOUBLE_ENERGY": {
   "name": "Double Energy",
   "ru": "Двойная энергия",
-  "wiki": "https://sts2.gg/ru/cards/double-energy-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Double_Energy",
+  "otherWiki": "https://sts2.gg/ru/cards/double-energy-defect",
   "source": "https://spire-codex.com/rus/cards/double_energy",
   "sourceLabel": "Spire Codex",
   "desc": "Удваивает энергию.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Double your Energy.",
+  "enExtra": "Exhaust"
  },
  "cards:DRAIN_POWER": {
   "name": "Drain Power",
   "ru": "Изнеможение",
-  "wiki": "https://sts2.gg/ru/cards/drain-power-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Drain_Power",
+  "otherWiki": "https://sts2.gg/ru/cards/drain-power-necrobinder",
   "source": "https://spire-codex.com/rus/cards/drain_power",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 10 урона. Улучшает 2 случайные карты в стопке сброса."
+  "desc": "Наносит 10 урона. Улучшает 2 случайные карты в стопке сброса.",
+  "enDesc": "Deal 10 damage. Upgrade 2 random cards in your Discard Pile."
  },
  "cards:DRAMATIC_ENTRANCE": {
   "name": "Dramatic Entrance",
   "ru": "Драматичный дебют",
-  "wiki": "https://sts2.gg/ru/cards/dramatic-entrance-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dramatic_Entrance",
+  "otherWiki": "https://sts2.gg/ru/cards/dramatic-entrance-colorless",
   "source": "https://spire-codex.com/rus/cards/dramatic_entrance",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 11 урона ВСЕМ врагам.",
-  "extra": "Сжигается · Начальная"
+  "extra": "Сжигается · Начальная",
+  "enDesc": "Deal 11 damage to ALL enemies.",
+  "enExtra": "Exhaust · Innate"
  },
  "cards:DREDGE": {
   "name": "Dredge",
   "ru": "Эксгумация",
-  "wiki": "https://sts2.gg/ru/cards/dredge-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dredge",
+  "otherWiki": "https://sts2.gg/ru/cards/dredge-necrobinder",
   "source": "https://spire-codex.com/rus/cards/dredge",
   "sourceLabel": "Spire Codex",
   "desc": "Вы берете 3 выбранные карты из стопки сброса.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Put 3 cards from your Discard Pile into your Hand.",
+  "enExtra": "Exhaust"
  },
  "cards:DRUM_OF_BATTLE": {
   "name": "Drum of Battle",
   "ru": "Ритм битвы",
-  "wiki": "https://sts2.gg/ru/cards/drum-of-battle-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Drum_of_Battle",
+  "otherWiki": "https://sts2.gg/ru/cards/drum-of-battle-ironclad",
   "source": "https://spire-codex.com/rus/cards/drum_of_battle",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете 2 карты. Дает 2 ед. энергии, когда сжигается."
+  "desc": "Вы добираете 2 карты. Дает 2 ед. энергии, когда сжигается.",
+  "enDesc": "Draw 2 cards. When this card is Exhausted, gain 2 Energy."
  },
  "cards:DYING_STAR": {
   "name": "Dying Star",
   "ru": "Умирающая звезда",
-  "wiki": "https://sts2.gg/ru/cards/dying-star-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dying_Star",
+  "otherWiki": "https://sts2.gg/ru/cards/dying-star-the-regent",
   "source": "https://spire-codex.com/rus/cards/dying_star",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 9 урона ВСЕМ врагам. Отнимает у ВСЕХ врагов 9 силы на этот ход.",
-  "extra": "Эфирная"
+  "extra": "Эфирная",
+  "enDesc": "Deal 9 damage to ALL enemies. ALL enemies lose 9 Strength this turn.",
+  "enExtra": "Ethereal"
  },
  "cards:ECHO_FORM": {
   "name": "Echo Form",
   "ru": "Облик эхо",
-  "wiki": "https://sts2.gg/ru/cards/echo-form-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Echo_Form",
+  "otherWiki": "https://sts2.gg/ru/cards/echo-form-defect",
   "source": "https://spire-codex.com/rus/cards/echo_form",
   "sourceLabel": "Spire Codex",
   "desc": "Первая карта за ход разыгрывается еще раз.",
-  "extra": "Эфирная"
+  "extra": "Эфирная",
+  "enDesc": "The first card you play each turn is played an extra time.",
+  "enExtra": "Ethereal"
  },
  "cards:ECHOING_SLASH": {
   "name": "Echoing Slash",
   "ru": "Рассечение",
-  "wiki": "https://sts2.gg/ru/cards/echoing-slash-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Echoing_Slash",
+  "otherWiki": "https://sts2.gg/ru/cards/echoing-slash-silent",
   "source": "https://spire-codex.com/rus/cards/echoing_slash",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 10 урона ВСЕМ врагам. Наносит урон еще раз за каждого убитого врага."
+  "desc": "Наносит 10 урона ВСЕМ врагам. Наносит урон еще раз за каждого убитого врага.",
+  "enDesc": "Deal 10 damage to ALL enemies. Repeat this effect for each enemy killed."
  },
  "cards:ECSTASY": {
   "name": "Ecstasy",
   "ru": "Экстаз",
-  "wiki": "https://spire-codex.com/rus/cards/ecstasy?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ecstasy",
+  "otherWiki": "https://spire-codex.com/rus/cards/ecstasy?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Преобразует 1 случайную «Печаль» в руке в «Радость» в начале хода.",
-  "extraLink": "https://spire-codex.com/api/cards/ECSTASY?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/ECSTASY?channel=beta&lang=rus",
+  "enDesc": "At the start of your turn, Transform 1 random Sadness in your Hand into Joy."
  },
  "cards:EIDOLON": {
   "name": "Eidolon",
   "ru": "Фантом",
-  "wiki": "https://sts2.gg/ru/cards/eidolon-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Eidolon",
+  "otherWiki": "https://sts2.gg/ru/cards/eidolon-necrobinder",
   "source": "https://spire-codex.com/rus/cards/eidolon",
   "sourceLabel": "Spire Codex",
   "desc": "Разыгрывает ВСЕ эфирные карты из вашей стопки пепла.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Play ALL Ethereal cards in your Exhaust Pile.",
+  "enExtra": "Exhaust"
  },
  "cards:ENCORE": {
   "name": "Encore",
   "ru": "Бис",
-  "wiki": "https://spire-codex.com/rus/cards/encore?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Encore",
+  "otherWiki": "https://spire-codex.com/rus/cards/encore?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 1 ед. энергии. Вы добираете 2 карты. Вы сможете разыграть только еще 1 карту в этом ходу.",
-  "extraLink": "https://spire-codex.com/api/cards/ENCORE?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/ENCORE?channel=beta&lang=rus",
+  "enDesc": "Gain 1 Energy. Draw 2 cards. You can only play 1 more card this turn."
  },
  "cards:END_OF_DAYS": {
   "name": "End of Days",
   "ru": "Конец света",
-  "wiki": "https://sts2.gg/ru/cards/end-of-days-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:End_of_Days",
+  "otherWiki": "https://sts2.gg/ru/cards/end-of-days-necrobinder",
   "source": "https://spire-codex.com/rus/cards/end_of_days",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает 29 злого рока на ВСЕХ врагов. Убивает врагов, чей злой рок не ниже их ОЗ."
+  "desc": "Накладывает 29 злого рока на ВСЕХ врагов. Убивает врагов, чей злой рок не ниже их ОЗ.",
+  "enDesc": "Apply 29 Doom to ALL enemies. Kill enemies with at least as much Doom as HP."
  },
  "cards:ENERGY_SURGE": {
   "name": "Energy Surge",
   "ru": "Всплеск энергии",
-  "wiki": "https://sts2.gg/ru/cards/energy-surge-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Energy_Surge",
+  "otherWiki": "https://sts2.gg/ru/cards/energy-surge-defect",
   "source": "https://spire-codex.com/rus/cards/energy_surge",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 2 ед. энергии ВСЕМ игрокам.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "ALL players gain 2 Energy.",
+  "enExtra": "Exhaust"
  },
  "cards:ENFEEBLING_TOUCH": {
   "name": "Enfeebling Touch",
   "ru": "Истощающее касание",
-  "wiki": "https://sts2.gg/ru/cards/enfeebling-touch-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Enfeebling_Touch",
+  "otherWiki": "https://sts2.gg/ru/cards/enfeebling-touch-necrobinder",
   "source": "https://spire-codex.com/rus/cards/enfeebling_touch",
   "sourceLabel": "Spire Codex",
   "desc": "Отнимает у врага 8 силы на этот ход.",
-  "extra": "Эфирная"
+  "extra": "Эфирная",
+  "enDesc": "Enemy loses 8 Strength this turn.",
+  "enExtra": "Ethereal"
  },
  "cards:ENNUI": {
   "name": "Ennui",
   "ru": "Хандра",
-  "wiki": "https://spire-codex.com/rus/cards/ennui?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ennui",
+  "otherWiki": "https://spire-codex.com/rus/cards/ennui?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Вы добираете еще 2 карты в начале хода. Добавляет в руку 1 «Печаль» в начале хода.",
-  "extraLink": "https://spire-codex.com/api/cards/ENNUI?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/ENNUI?channel=beta&lang=rus",
+  "enDesc": "At the start of your turn, add 1 Sadness to your Hand and draw 2 additional cards."
  },
  "cards:ENRAPTURE": {
   "name": "Enrapture",
   "ru": "Заворожение",
-  "wiki": "https://spire-codex.com/rus/cards/enrapture?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Enrapture",
+  "otherWiki": "https://spire-codex.com/rus/cards/enrapture?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает другому игроку 6 бодрости и 6 растяжки.",
-  "extraLink": "https://spire-codex.com/api/cards/ENRAPTURE?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/ENRAPTURE?channel=beta&lang=rus",
+  "enDesc": "Give another player 6 Vigor and 6 Stretch."
  },
  "cards:ENSEMBLE": {
   "name": "Ensemble",
   "ru": "Ансамбль",
-  "wiki": "https://spire-codex.com/rus/cards/ensemble?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ensemble",
+  "otherWiki": "https://spire-codex.com/rus/cards/ensemble?channel=beta",
   "sourceLabel": "Spire Codex",
-  "desc": "Следующие 4 карты, разыгранные другими игроками, стоят 0 1 ед. энергии.",
+  "desc": "Следующие 4 карты, разыгранные другими игроками, стоят 0 ед. энергии.",
   "extra": "Сжигается",
-  "extraLink": "https://spire-codex.com/api/cards/ENSEMBLE?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/ENSEMBLE?channel=beta&lang=rus",
+  "enDesc": "The next 4 cards played by other players cost 0 Energy.",
+  "enExtra": "Exhaust"
  },
  "cards:ENTROPY": {
   "name": "Entropy",
   "ru": "Энтропия",
-  "wiki": "https://sts2.gg/ru/cards/entropy-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Entropy",
+  "otherWiki": "https://sts2.gg/ru/cards/entropy-colorless",
   "source": "https://spire-codex.com/rus/cards/entropy",
   "sourceLabel": "Spire Codex",
-  "desc": "Преобразует 1 карту в руке в начале хода."
+  "desc": "Преобразует 1 карту в руке в начале хода.",
+  "enDesc": "At the start of your turn, Transform 1 card in your Hand."
  },
  "cards:ENVENOM": {
   "name": "Envenom",
   "ru": "Отравление",
-  "wiki": "https://sts2.gg/ru/cards/envenom-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Envenom",
+  "otherWiki": "https://sts2.gg/ru/cards/envenom-silent",
   "source": "https://spire-codex.com/rus/cards/envenom",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает на врага 1 яда, когда Атака наносит урон по его ОЗ."
+  "desc": "Накладывает на врага 1 яда, когда Атака наносит урон по его ОЗ.",
+  "enDesc": "Whenever an Attack deals unblocked damage, apply 1 Poison."
  },
  "cards:EPIC_RETRIEVAL": {
   "name": "Epic Retrieval",
   "ru": "Эпичный подхват",
-  "wiki": "https://spire-codex.com/rus/cards/epic_retrieval?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Epic_Retrieval",
+  "otherWiki": "https://spire-codex.com/rus/cards/epic_retrieval?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 16 урона. Дает 3 ед. энергии, если извлекает стрелу.",
-  "extraLink": "https://spire-codex.com/api/cards/EPIC_RETRIEVAL?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/EPIC_RETRIEVAL?channel=beta&lang=rus",
+  "enDesc": "Deal 16 damage. If this Dislodges an Arrow, gain 3 Energy."
  },
  "cards:EQUILIBRIUM": {
   "name": "Equilibrium",
   "ru": "Эквилибриум",
-  "wiki": "https://sts2.gg/ru/cards/equilibrium-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Equilibrium",
+  "otherWiki": "https://sts2.gg/ru/cards/equilibrium-colorless",
   "source": "https://spire-codex.com/rus/cards/equilibrium",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 13 защиты. В этом ходу вы оставляете карты в руке."
+  "desc": "Дает 13 защиты. В этом ходу вы оставляете карты в руке.",
+  "enDesc": "Gain 13 Block. Retain your Hand this turn."
  },
  "cards:ERADICATE": {
   "name": "Eradicate",
   "ru": "Прах к праху",
-  "wiki": "https://sts2.gg/ru/cards/eradicate-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Eradicate",
+  "otherWiki": "https://sts2.gg/ru/cards/eradicate-necrobinder",
   "source": "https://spire-codex.com/rus/cards/eradicate",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 11 урона X раз.",
-  "extra": "Оставляется"
+  "extra": "Оставляется",
+  "enDesc": "Deal 11 damage X times.",
+  "enExtra": "Retain"
  },
  "cards:ESCAPE_PLAN": {
   "name": "Escape Plan",
   "ru": "План побега",
-  "wiki": "https://sts2.gg/ru/cards/escape-plan-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Escape_Plan",
+  "otherWiki": "https://sts2.gg/ru/cards/escape-plan-silent",
   "source": "https://spire-codex.com/rus/cards/escape_plan",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете 1 карту. Дает 3 защиты, если вы добрали Навык."
+  "desc": "Вы добираете 1 карту. Дает 3 защиты, если вы добрали Навык.",
+  "enDesc": "Draw 1 card. If you draw a Skill, gain 3 Block."
  },
  "cards:ETERNAL_ARMOR": {
   "name": "Eternal Armor",
   "ru": "Нерушимые латы",
-  "wiki": "https://sts2.gg/ru/cards/eternal-armor-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Eternal_Armor",
+  "otherWiki": "https://sts2.gg/ru/cards/eternal-armor-colorless",
   "source": "https://spire-codex.com/rus/cards/eternal_armor",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 9 панциря."
+  "desc": "Дает 9 панциря.",
+  "enDesc": "Gain 9 Plating."
  },
  "cards:EVIL_EYE": {
   "name": "Evil Eye",
   "ru": "Сглаз",
-  "wiki": "https://sts2.gg/ru/cards/evil-eye-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Evil_Eye",
+  "otherWiki": "https://sts2.gg/ru/cards/evil-eye-ironclad",
   "source": "https://spire-codex.com/rus/cards/evil_eye",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 8 защиты. Дает еще 8 защиты, если вы сжигали карты в этом ходу."
+  "desc": "Дает 8 защиты. Дает еще 8 защиты, если вы сжигали карты в этом ходу.",
+  "enDesc": "Gain 8 Block. Gain another 8 Block if you have Exhausted a card this turn."
  },
  "cards:EXPECT_A_FIGHT": {
   "name": "Expect a Fight",
   "ru": "Неизбежная схватка",
-  "wiki": "https://sts2.gg/ru/cards/expect-a-fight-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Expect_a_Fight",
+  "otherWiki": "https://sts2.gg/ru/cards/expect-a-fight-ironclad",
   "source": "https://spire-codex.com/rus/cards/expect_a_fight",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 15 защиты. Полученная защита увеличивается на 5 за каждую силу на вас."
+  "desc": "Дает 15 защиты. Полученная защита увеличивается на 5 за каждую силу на вас.",
+  "enDesc": "Gain 15 Block. Gains 5 additional Block for each Strength you have."
  },
  "cards:EXPERTISE": {
   "name": "Expertise",
   "ru": "Мастерство",
-  "wiki": "https://sts2.gg/ru/cards/expertise-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Expertise",
+  "otherWiki": "https://sts2.gg/ru/cards/expertise-silent",
   "source": "https://spire-codex.com/rus/cards/expertise",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете 2 карты. Эти карты оставляются в этом ходу."
+  "desc": "Вы добираете 2 карты. Эти карты оставляются в этом ходу.",
+  "enDesc": "Draw 2 cards. They gain Retain this turn."
  },
  "cards:EXPLOSIVE_ARROWS": {
   "name": "Explosive Arrows",
   "ru": "Взрывные стрелы",
-  "wiki": "https://spire-codex.com/rus/cards/explosive_arrows?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Explosive_Arrows",
+  "otherWiki": "https://spire-codex.com/rus/cards/explosive_arrows?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 8 урона ВСЕМ врагам, когда вы пронзаете врага стрелой.",
-  "extraLink": "https://spire-codex.com/api/cards/EXPLOSIVE_ARROWS?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/EXPLOSIVE_ARROWS?channel=beta&lang=rus",
+  "enDesc": "Whenever you Impale an enemy, deal 8 damage to ALL enemies."
  },
  "cards:EXPOSE": {
   "name": "Expose",
   "ru": "Слабое место",
-  "wiki": "https://sts2.gg/ru/cards/expose-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Expose",
+  "otherWiki": "https://sts2.gg/ru/cards/expose-silent",
   "source": "https://spire-codex.com/rus/cards/expose",
   "sourceLabel": "Spire Codex",
   "desc": "Снимает все артефакты и защиту. Накладывает 2 уязвимости.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Remove all Artifact and Block from the enemy. Apply 2 Vulnerable.",
+  "enExtra": "Exhaust"
  },
  "cards:FTL": {
   "name": "FTL",
   "ru": "Скорость света",
-  "wiki": "https://sts2.gg/ru/cards/ftl-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:FTL",
+  "otherWiki": "https://sts2.gg/ru/cards/ftl-defect",
   "source": "https://spire-codex.com/rus/cards/ftl",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 5 урона. Вы добираете 1 карту, если разыграли меньше 3 карт в этом ходу."
+  "desc": "Наносит 5 урона. Вы добираете 1 карту, если разыграли меньше 3 карт в этом ходу.",
+  "enDesc": "Deal 5 damage. If you have played fewer than 3 cards this turn, draw 1 card."
  },
  "cards:FADE": {
   "name": "Fade",
   "ru": "Уход в тень",
-  "wiki": "https://sts2.gg/ru/cards/fade-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Fade",
+  "otherWiki": "https://sts2.gg/ru/cards/fade-silent",
   "source": "https://spire-codex.com/rus/cards/fade",
   "sourceLabel": "Spire Codex",
   "desc": "В этом ходу дает 6 ловкости другому игроку.",
-  "extra": "Оставляется"
+  "extra": "Оставляется",
+  "enDesc": "Another player gains 6 Dexterity this turn.",
+  "enExtra": "Retain"
  },
  "cards:FAN_OF_KNIVES": {
   "name": "Fan of Knives",
   "ru": "Веер из ножей",
-  "wiki": "https://sts2.gg/ru/cards/fan-of-knives-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Fan_of_Knives",
+  "otherWiki": "https://sts2.gg/ru/cards/fan-of-knives-silent",
   "source": "https://spire-codex.com/rus/cards/fan_of_knives",
   "sourceLabel": "Spire Codex",
-  "desc": "«Заточки» наносят урон ВСЕМ врагам. Добавляет в руку 4 «Заточки»."
+  "desc": "«Заточки» наносят урон ВСЕМ врагам. Добавляет в руку 4 «Заточки».",
+  "enDesc": "Shivs now hit ALL enemies. Add 4 Shivs into your Hand."
  },
  "cards:FASTEN": {
   "name": "Fasten",
   "ru": "Предосторожность",
-  "wiki": "https://sts2.gg/ru/cards/fasten-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Fasten",
+  "otherWiki": "https://sts2.gg/ru/cards/fasten-colorless",
   "source": "https://spire-codex.com/rus/cards/fasten",
   "sourceLabel": "Spire Codex",
-  "desc": "Повышает защиту от «Оборон» на 4."
+  "desc": "Повышает защиту от «Оборон» на 4.",
+  "enDesc": "Gain an additional 4 Block from Defend cards."
  },
  "cards:FEAR": {
   "name": "Fear",
   "ru": "Страх",
-  "wiki": "https://sts2.gg/ru/cards/fear-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Fear",
+  "otherWiki": "https://sts2.gg/ru/cards/fear-necrobinder",
   "source": "https://spire-codex.com/rus/cards/fear",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 7 урона. Накладывает 1 уязвимости.",
-  "extra": "Эфирная"
+  "extra": "Эфирная",
+  "enDesc": "Deal 7 damage. Apply 1 Vulnerable.",
+  "enExtra": "Ethereal"
  },
  "cards:FEED": {
   "name": "Feed",
   "ru": "Пожирание",
-  "wiki": "https://sts2.gg/ru/cards/feed-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Feed",
+  "otherWiki": "https://sts2.gg/ru/cards/feed-ironclad",
   "source": "https://spire-codex.com/rus/cards/feed",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 10 урона. Повышает максимальные ОЗ на 3, если казнит врага.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Deal 10 damage. If Fatal, raise your Max HP by 3.",
+  "enExtra": "Exhaust"
  },
  "cards:FEEL_NO_PAIN": {
   "name": "Feel No Pain",
   "ru": "Обезболивание",
-  "wiki": "https://sts2.gg/ru/cards/feel-no-pain-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Feel_No_Pain",
+  "otherWiki": "https://sts2.gg/ru/cards/feel-no-pain-ironclad",
   "source": "https://spire-codex.com/rus/cards/feel_no_pain",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 3 защиты, когда сжигается карта."
+  "desc": "Дает 3 защиты, когда сжигается карта.",
+  "enDesc": "Whenever a card is Exhausted, gain 3 Block."
  },
  "cards:FERAL": {
   "name": "Feral",
   "ru": "Дикость",
-  "wiki": "https://sts2.gg/ru/cards/feral-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Feral",
+  "otherWiki": "https://sts2.gg/ru/cards/feral-defect",
   "source": "https://spire-codex.com/rus/cards/feral",
   "sourceLabel": "Spire Codex",
-  "desc": "Первая Атака за ход стоимостью 0 1 ед. энергии возвращается в руку."
+  "desc": "Первая Атака за ход стоимостью 0 ед. энергии возвращается в руку.",
+  "enDesc": "The first time you play a 0 Energy Attack each turn, return it to your Hand."
  },
  "cards:FETCH": {
   "name": "Fetch",
   "ru": "Хвать!",
-  "wiki": "https://sts2.gg/ru/cards/fetch-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Fetch",
+  "otherWiki": "https://sts2.gg/ru/cards/fetch-necrobinder",
   "source": "https://spire-codex.com/rus/cards/fetch",
   "sourceLabel": "Spire Codex",
-  "desc": "Костя наносит 3 урона. Вы добираете 1 карту, если разыгрываете эту карту первой за ход."
+  "desc": "Костя наносит 3 урона. Вы добираете 1 карту, если разыгрываете эту карту первой за ход.",
+  "enDesc": "Osty deals 3 damage. If this is the first time this card has been played this turn, draw 1 card."
  },
  "cards:FIEND_FIRE": {
   "name": "Fiend Fire",
   "ru": "Адское пламя",
-  "wiki": "https://sts2.gg/ru/cards/fiend-fire-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Fiend_Fire",
+  "otherWiki": "https://sts2.gg/ru/cards/fiend-fire-ironclad",
   "source": "https://spire-codex.com/rus/cards/fiend_fire",
   "sourceLabel": "Spire Codex",
   "desc": "Сжигает все карты в руке. Наносит по 7 урона за каждую.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Exhaust your Hand. Deal 7 damage for each card Exhausted.",
+  "enExtra": "Exhaust"
  },
  "cards:FIGHT_ME": {
   "name": "Fight Me!",
   "ru": "Вызов на дуэль",
-  "wiki": "https://sts2.gg/ru/cards/fight-me-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Fight_Me!",
+  "otherWiki": "https://sts2.gg/ru/cards/fight-me-ironclad",
   "source": "https://spire-codex.com/rus/cards/fight_me",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 5 урона 2 раза. Дает 3 силы. Враг получает 1 силы."
+  "desc": "Наносит 5 урона 2 раза. Дает 3 силы. Враг получает 1 силы.",
+  "enDesc": "Deal 5 damage twice. Gain 3 Strength. The enemy gains 1 Strength."
  },
  "cards:FIGHT_THROUGH": {
   "name": "Fight Through",
   "ru": "Превозмогание",
-  "wiki": "https://sts2.gg/ru/cards/fight-through-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Fight_Through",
+  "otherWiki": "https://sts2.gg/ru/cards/fight-through-defect",
   "source": "https://spire-codex.com/rus/cards/fight_through",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 13 защиты. Добавляет 2 «Раны» в стопку сброса."
+  "desc": "Дает 13 защиты. Добавляет 2 «Раны» в стопку сброса.",
+  "enDesc": "Gain 13 Block. Add 2 Wounds into your Discard Pile."
  },
  "cards:FINESSE": {
   "name": "Finesse",
   "ru": "Изящность",
-  "wiki": "https://sts2.gg/ru/cards/finesse-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Finesse",
+  "otherWiki": "https://sts2.gg/ru/cards/finesse-colorless",
   "source": "https://spire-codex.com/rus/cards/finesse",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 4 защиты. Вы добираете 1 карту."
+  "desc": "Дает 4 защиты. Вы добираете 1 карту.",
+  "enDesc": "Gain 4 Block. Draw 1 card."
  },
  "cards:FINISHER": {
   "name": "Finisher",
   "ru": "Добивание",
-  "wiki": "https://sts2.gg/ru/cards/finisher-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Finisher",
+  "otherWiki": "https://sts2.gg/ru/cards/finisher-silent",
   "source": "https://spire-codex.com/rus/cards/finisher",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит по 6 урона за каждую разыгранную в этом ходу Атаку."
+  "desc": "Наносит по 6 урона за каждую разыгранную в этом ходу Атаку.",
+  "enDesc": "Deal 6 damage for each Attack already played this turn."
  },
  "cards:FISTICUFFS": {
   "name": "Fisticuffs",
   "ru": "Потасовка",
-  "wiki": "https://sts2.gg/ru/cards/fisticuffs-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Fisticuffs",
+  "otherWiki": "https://sts2.gg/ru/cards/fisticuffs-colorless",
   "source": "https://spire-codex.com/rus/cards/fisticuffs",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 7 урона. Дает защиту, равную нанесенному урону."
+  "desc": "Наносит 7 урона. Дает защиту, равную нанесенному урону.",
+  "enDesc": "Deal 7 damage. Gain Block equal to damage dealt."
  },
  "cards:FLAK_CANNON": {
   "name": "Flak Cannon",
   "ru": "Зенитная пушка",
-  "wiki": "https://sts2.gg/ru/cards/flak-cannon-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Flak_Cannon",
+  "otherWiki": "https://sts2.gg/ru/cards/flak-cannon-defect",
   "source": "https://spire-codex.com/rus/cards/flak_cannon",
   "sourceLabel": "Spire Codex",
-  "desc": "Сжигает ВСЕ Статусы. Наносит по 8 урона случайному врагу за каждый."
+  "desc": "Сжигает ВСЕ Статусы. Наносит по 8 урона случайному врагу за каждый.",
+  "enDesc": "Exhaust ALL your Status cards. Deal 8 damage to a random enemy for each card Exhausted."
  },
  "cards:FLAME_BARRIER": {
   "name": "Flame Barrier",
   "ru": "Огненный барьер",
-  "wiki": "https://sts2.gg/ru/cards/flame-barrier-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Flame_Barrier",
+  "otherWiki": "https://sts2.gg/ru/cards/flame-barrier-ironclad",
   "source": "https://spire-codex.com/rus/cards/flame_barrier",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 12 защиты. Наносит 4 урона в ответ на каждую атаку до следующего хода."
+  "desc": "Дает 12 защиты. Наносит 4 урона в ответ на каждую атаку до следующего хода.",
+  "enDesc": "Gain 12 Block. Whenever you are attacked this turn, deal 4 damage back."
  },
  "cards:FLANKING": {
   "name": "Flanking",
   "ru": "Заход с фланга",
-  "wiki": "https://sts2.gg/ru/cards/flanking-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Flanking",
+  "otherWiki": "https://sts2.gg/ru/cards/flanking-silent",
   "source": "https://spire-codex.com/rus/cards/flanking",
   "sourceLabel": "Spire Codex",
-  "desc": "В этом ходу враг получает в 2 раза больше урона от атак других игроков."
+  "desc": "В этом ходу враг получает в 2 раза больше урона от атак других игроков.",
+  "enDesc": "The enemy takes double attack damage from other players this turn."
  },
  "cards:FLASH_OF_STEEL": {
   "name": "Flash of Steel",
   "ru": "Отблеск стали",
-  "wiki": "https://sts2.gg/ru/cards/flash-of-steel-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Flash_of_Steel",
+  "otherWiki": "https://sts2.gg/ru/cards/flash-of-steel-colorless",
   "source": "https://spire-codex.com/rus/cards/flash_of_steel",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 5 урона. Вы добираете 1 карту."
+  "desc": "Наносит 5 урона. Вы добираете 1 карту.",
+  "enDesc": "Deal 5 damage. Draw 1 card."
  },
  "cards:FLATTEN": {
   "name": "Flatten",
   "ru": "В лепешку",
-  "wiki": "https://sts2.gg/ru/cards/flatten-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Flatten",
+  "otherWiki": "https://sts2.gg/ru/cards/flatten-necrobinder",
   "source": "https://spire-codex.com/rus/cards/flatten",
   "sourceLabel": "Spire Codex",
-  "desc": "Костя наносит 12 урона. Стоит 0 1 ед. энергии, если Костя атаковал в этом ходу."
+  "desc": "Костя наносит 12 урона. Стоит 0 ед. энергии, если Костя атаковал в этом ходу.",
+  "enDesc": "Osty deals 12 damage. This card costs 0 Energy if Osty has attacked this turn."
  },
  "cards:FLECHETTES": {
   "name": "Flechettes",
   "ru": "Дротики",
-  "wiki": "https://sts2.gg/ru/cards/flechettes-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Flechettes",
+  "otherWiki": "https://sts2.gg/ru/cards/flechettes-silent",
   "source": "https://spire-codex.com/rus/cards/flechettes",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит по 5 урона за каждый Навык в руке."
+  "desc": "Наносит по 5 урона за каждый Навык в руке.",
+  "enDesc": "Deal 5 damage for each Skill in your Hand."
  },
  "cards:FLICK_FLACK": {
   "name": "Flick-Flack",
   "ru": "Кульбит",
-  "wiki": "https://sts2.gg/ru/cards/flick-flack-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Flick-Flack",
+  "otherWiki": "https://sts2.gg/ru/cards/flick-flack-silent",
   "source": "https://spire-codex.com/rus/cards/flick_flack",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 7 урона ВСЕМ врагам.",
-  "extra": "Коварная"
+  "extra": "Коварная",
+  "enDesc": "Deal 7 damage to ALL enemies.",
+  "enExtra": "Sly"
  },
  "cards:FLORESCENCE": {
   "name": "Florescence",
   "ru": "Расцвет",
-  "wiki": "https://spire-codex.com/rus/cards/florescence?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Florescence",
+  "otherWiki": "https://spire-codex.com/rus/cards/florescence?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Преобразует выбранную в руке карту в «Выстрел».",
-  "extraLink": "https://spire-codex.com/api/cards/FLORESCENCE?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/FLORESCENCE?channel=beta&lang=rus",
+  "enDesc": "Choose a card in your Hand to Transform into The Shot."
  },
  "cards:FOCUSED_STRIKE": {
   "name": "Focused Strike",
   "ru": "Фокусирующий удар",
-  "wiki": "https://sts2.gg/ru/cards/focused-strike-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Focused_Strike",
+  "otherWiki": "https://sts2.gg/ru/cards/focused-strike-defect",
   "source": "https://spire-codex.com/rus/cards/focused_strike",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 9 урона. Дает 1 фокуса на этот ход."
+  "desc": "Наносит 9 урона. Дает 1 фокуса на этот ход.",
+  "enDesc": "Deal 9 damage. Gain 1 Focus this turn."
  },
  "cards:FOOTWORK": {
   "name": "Footwork",
   "ru": "Грация",
-  "wiki": "https://sts2.gg/ru/cards/footwork-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Footwork",
+  "otherWiki": "https://sts2.gg/ru/cards/footwork-silent",
   "source": "https://spire-codex.com/rus/cards/footwork",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 ловкости."
+  "desc": "Дает 2 ловкости.",
+  "enDesc": "Gain 2 Dexterity."
  },
  "cards:FOREGONE_CONCLUSION": {
   "name": "Foregone Conclusion",
   "ru": "Предрешенный исход",
-  "wiki": "https://sts2.gg/ru/cards/foregone-conclusion-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Foregone_Conclusion",
+  "otherWiki": "https://sts2.gg/ru/cards/foregone-conclusion-the-regent",
   "source": "https://spire-codex.com/rus/cards/foregone_conclusion",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы возьмете 2 карты из стопки добора в начале следующего хода."
+  "desc": "Вы возьмете 2 карты из стопки добора в начале следующего хода.",
+  "enDesc": "Next turn, put 2 cards from your Draw Pile into your Hand."
  },
  "cards:FORGOTTEN_RITUAL": {
   "name": "Forgotten Ritual",
   "ru": "Забытый ритуал",
-  "wiki": "https://sts2.gg/ru/cards/forgotten-ritual-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Forgotten_Ritual",
+  "otherWiki": "https://sts2.gg/ru/cards/forgotten-ritual-ironclad",
   "source": "https://spire-codex.com/rus/cards/forgotten_ritual",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 3 ед. энергии.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Gain 3 Energy.",
+  "enExtra": "Exhaust"
  },
  "cards:FRIENDSHIP": {
   "name": "Friendship",
   "ru": "Вечная дружба",
-  "wiki": "https://sts2.gg/ru/cards/friendship-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Friendship",
+  "otherWiki": "https://sts2.gg/ru/cards/friendship-necrobinder",
   "source": "https://spire-codex.com/rus/cards/friendship",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы теряете 2 силы. Дает 1 ед. энергии в начале хода."
+  "desc": "Вы теряете 2 силы. Дает 1 ед. энергии в начале хода.",
+  "enDesc": "Lose 2 Strength. Gain 1 Energy at the start of each turn."
  },
  "cards:FURNACE": {
   "name": "Furnace",
   "ru": "Печь",
-  "wiki": "https://sts2.gg/ru/cards/furnace-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Furnace",
+  "otherWiki": "https://sts2.gg/ru/cards/furnace-the-regent",
   "source": "https://spire-codex.com/rus/cards/furnace",
   "sourceLabel": "Spire Codex",
-  "desc": "Закаляет 5 в начале хода."
+  "desc": "Закаляет 5 в начале хода.",
+  "enDesc": "At the start of your turn, Forge 5."
  },
  "cards:FUSION": {
   "name": "Fusion",
   "ru": "Слияние",
-  "wiki": "https://sts2.gg/ru/cards/fusion-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Fusion",
+  "otherWiki": "https://sts2.gg/ru/cards/fusion-defect",
   "source": "https://spire-codex.com/rus/cards/fusion",
   "sourceLabel": "Spire Codex",
   "desc": "Заряжает 1 сферу плазмы.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Channel 1 Plasma.",
+  "enExtra": "Exhaust"
  },
  "cards:GUARDS": {
   "name": "GUARDS!!!",
   "ru": "СТРАЖА!!!",
-  "wiki": "https://sts2.gg/ru/cards/guards-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:GUARDS!!!",
+  "otherWiki": "https://sts2.gg/ru/cards/guards-the-regent",
   "source": "https://spire-codex.com/rus/cards/guards",
   "sourceLabel": "Spire Codex",
   "desc": "Преобразует выбранное количество карт в руке в «Слуг-защитников».",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Transform any number of cards in your Hand into Minion Sacrifice.",
+  "enExtra": "Exhaust"
  },
  "cards:GAMMA_BLAST": {
   "name": "Gamma Blast",
   "ru": "Гамма-излучение",
-  "wiki": "https://sts2.gg/ru/cards/gamma-blast-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Gamma_Blast",
+  "otherWiki": "https://sts2.gg/ru/cards/gamma-blast-the-regent",
   "source": "https://spire-codex.com/rus/cards/gamma_blast",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 13 урона. Накладывает 2 слабости. Накладывает 2 уязвимости."
+  "desc": "Наносит 13 урона. Накладывает 2 слабости. Накладывает 2 уязвимости.",
+  "enDesc": "Deal 13 damage. Apply 2 Weak. Apply 2 Vulnerable."
  },
  "cards:GANG_UP": {
   "name": "Gang Up",
   "ru": "Куча мала",
-  "wiki": "https://sts2.gg/ru/cards/gang-up-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Gang_Up",
+  "otherWiki": "https://sts2.gg/ru/cards/gang-up-colorless",
   "source": "https://spire-codex.com/rus/cards/gang_up",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 5 урона. Наносит еще 5 урона за каждую атаку другого игрока по врагу."
+  "desc": "Наносит 5 урона. Наносит еще 5 урона за каждую атаку другого игрока по врагу.",
+  "enDesc": "Deal 5 damage. Deals 5 additional damage for each time another player has attacked the enemy this turn."
  },
  "cards:GATHER_LIGHT": {
   "name": "Gather Light",
   "ru": "Концентрация света",
-  "wiki": "https://sts2.gg/ru/cards/gather-light-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Gather_Light",
+  "otherWiki": "https://sts2.gg/ru/cards/gather-light-the-regent",
   "source": "https://spire-codex.com/rus/cards/gather_light",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 8 защиты. Дает 1 звезду."
+  "desc": "Дает 8 защиты. Дает 1 звезду.",
+  "enDesc": "Gain 8 Block. Gain 1 Star."
  },
  "cards:GENESIS": {
   "name": "Genesis",
   "ru": "Бытие",
-  "wiki": "https://sts2.gg/ru/cards/genesis-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Genesis",
+  "otherWiki": "https://sts2.gg/ru/cards/genesis-the-regent",
   "source": "https://spire-codex.com/rus/cards/genesis",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 звезды в начале хода."
+  "desc": "Дает 2 звезды в начале хода.",
+  "enDesc": "At the start of your turn, gain 2 Stars."
  },
  "cards:GENETIC_ALGORITHM": {
   "name": "Genetic Algorithm",
   "ru": "Генетический алгоритм",
-  "wiki": "https://sts2.gg/ru/cards/genetic-algorithm-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Genetic_Algorithm",
+  "otherWiki": "https://sts2.gg/ru/cards/genetic-algorithm-defect",
   "source": "https://spire-codex.com/rus/cards/genetic_algorithm",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 1 защиты. Даваемая защита повышается на 3 до конца вылазки.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Gain 1 Block. Permanently increase this card's Block by 3.",
+  "enExtra": "Exhaust"
  },
  "cards:GLACIER": {
   "name": "Glacier",
   "ru": "Ледник",
-  "wiki": "https://sts2.gg/ru/cards/glacier-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Glacier",
+  "otherWiki": "https://sts2.gg/ru/cards/glacier-defect",
   "source": "https://spire-codex.com/rus/cards/glacier",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 6 защиты. Заряжает 2 сферы льда."
+  "desc": "Дает 6 защиты. Заряжает 2 сферы льда.",
+  "enDesc": "Gain 6 Block. Channel 2 Frost."
  },
  "cards:GLASSWORK": {
   "name": "Glasswork",
   "ru": "Стеклодув",
-  "wiki": "https://sts2.gg/ru/cards/glasswork-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Glasswork",
+  "otherWiki": "https://sts2.gg/ru/cards/glasswork-defect",
   "source": "https://spire-codex.com/rus/cards/glasswork",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 5 защиты. Заряжает 1 сферу стекла."
+  "desc": "Дает 5 защиты. Заряжает 1 сферу стекла.",
+  "enDesc": "Gain 5 Block. Channel 1 Glass."
  },
  "cards:GLIMMER": {
   "name": "Glimmer",
   "ru": "Блик",
-  "wiki": "https://sts2.gg/ru/cards/glimmer-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Glimmer",
+  "otherWiki": "https://sts2.gg/ru/cards/glimmer-the-regent",
   "source": "https://spire-codex.com/rus/cards/glimmer",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете 3 карты. Вы кладете 1 выбранную карту из руки на верх стопки добора."
+  "desc": "Вы добираете 3 карты. Вы кладете 1 выбранную карту из руки на верх стопки добора.",
+  "enDesc": "Draw 3 cards. Put 1 card from your Hand on top of your Draw Pile."
  },
  "cards:GLIMPSE_BEYOND": {
   "name": "Glimpse Beyond",
   "ru": "Ясновидение",
-  "wiki": "https://sts2.gg/ru/cards/glimpse-beyond-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Glimpse_Beyond",
+  "otherWiki": "https://sts2.gg/ru/cards/glimpse-beyond-necrobinder",
   "source": "https://spire-codex.com/rus/cards/glimpse_beyond",
   "sourceLabel": "Spire Codex",
   "desc": "Добавляет ВСЕМ игрокам 3 «Души» в стопку добора.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "ALL players add 3 Souls into their Draw Pile.",
+  "enExtra": "Exhaust"
  },
  "cards:GLITTERSTREAM": {
   "name": "Glitterstream",
   "ru": "Блестящий шлейф",
-  "wiki": "https://sts2.gg/ru/cards/glitterstream-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Glitterstream",
+  "otherWiki": "https://sts2.gg/ru/cards/glitterstream-the-regent",
   "source": "https://spire-codex.com/rus/cards/glitterstream",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 11 защиты. Даcт 5 защиты в начале следующего хода."
+  "desc": "Дает 11 защиты. Даcт 5 защиты в начале следующего хода.",
+  "enDesc": "Gain 11 Block. Next turn, gain 5 Block."
  },
  "cards:GLOW": {
   "name": "Glow",
   "ru": "Сияние",
-  "wiki": "https://sts2.gg/ru/cards/glow-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Glow",
+  "otherWiki": "https://sts2.gg/ru/cards/glow-the-regent",
   "source": "https://spire-codex.com/rus/cards/glow",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 звезду. Вы добираете 1 карту. Вы доберете 1 карту в начале следующего хода."
+  "desc": "Дает 1 звезду. Вы добираете 1 карту. Вы доберете 1 карту в начале следующего хода.",
+  "enDesc": "Gain 1 Star. Draw 1 card. Next turn, draw 1 card."
  },
  "cards:GO_FOR_THE_EYES": {
   "name": "Go for the Eyes",
   "ru": "Целься в глаза",
-  "wiki": "https://sts2.gg/ru/cards/go-for-the-eyes-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Go_for_the_Eyes",
+  "otherWiki": "https://sts2.gg/ru/cards/go-for-the-eyes-defect",
   "source": "https://spire-codex.com/rus/cards/go_for_the_eyes",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 3 урона. Накладывает 1 слабости, если враг планирует атаковать."
+  "desc": "Наносит 3 урона. Накладывает 1 слабости, если враг планирует атаковать.",
+  "enDesc": "Deal 3 damage. If the enemy intends to attack, apply 1 Weak."
  },
  "cards:GOLD_AXE": {
   "name": "Gold Axe",
   "ru": "Золотой топор",
-  "wiki": "https://sts2.gg/ru/cards/gold-axe-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Gold_Axe",
+  "otherWiki": "https://sts2.gg/ru/cards/gold-axe-colorless",
   "source": "https://spire-codex.com/rus/cards/gold_axe",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит урон, равный количеству карт, разыгранных в этом бою."
+  "desc": "Наносит урон, равный количеству карт, разыгранных в этом бою.",
+  "enDesc": "Deal damage equal to the number of cards played this combat."
  },
  "cards:GRAND_FINALE": {
   "name": "Grand Finale",
   "ru": "Кульминация",
-  "wiki": "https://sts2.gg/ru/cards/grand-finale-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Grand_Finale",
+  "otherWiki": "https://sts2.gg/ru/cards/grand-finale-silent",
   "source": "https://spire-codex.com/rus/cards/grand_finale",
   "sourceLabel": "Spire Codex",
-  "desc": "Можно разыграть, только если в стопке добора нет карт. Наносит 60 урона ВСЕМ врагам."
+  "desc": "Можно разыграть, только если в стопке добора нет карт. Наносит 60 урона ВСЕМ врагам.",
+  "enDesc": "Can only be played if there are no cards in your Draw Pile. Deal 60 damage to ALL enemies."
  },
  "cards:GRAVE_WARDEN": {
   "name": "Grave Warden",
   "ru": "Хранитель усопших",
-  "wiki": "https://sts2.gg/ru/cards/grave-warden-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Grave_Warden",
+  "otherWiki": "https://sts2.gg/ru/cards/grave-warden-necrobinder",
   "source": "https://spire-codex.com/rus/cards/grave_warden",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 8 защиты. Добавляет «Душу» в стопку добора."
+  "desc": "Дает 8 защиты. Добавляет «Душу» в стопку добора.",
+  "enDesc": "Gain 8 Block. Add a Soul into your Draw Pile."
  },
  "cards:GRAVEBLAST": {
   "name": "Graveblast",
   "ru": "Могильная вспышка",
-  "wiki": "https://sts2.gg/ru/cards/graveblast-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Graveblast",
+  "otherWiki": "https://sts2.gg/ru/cards/graveblast-necrobinder",
   "source": "https://spire-codex.com/rus/cards/graveblast",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 4 урона. Вы берете выбранную карту из стопки сброса.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Deal 4 damage. Put a card from your Discard Pile into your Hand.",
+  "enExtra": "Exhaust"
  },
  "cards:GROWTH": {
   "name": "Growth",
   "ru": "Рост",
-  "wiki": "https://spire-codex.com/rus/cards/growth?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Growth",
+  "otherWiki": "https://spire-codex.com/rus/cards/growth?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 9 защиты. Преобразует 1 случайную «Печаль» в руке в копию этой карты.",
-  "extraLink": "https://spire-codex.com/api/cards/GROWTH?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/GROWTH?channel=beta&lang=rus",
+  "enDesc": "Gain 9 Block. Transform 1 random Sadness in your Hand into a copy of this card."
  },
  "cards:GUIDING_STAR": {
   "name": "Guiding Star",
   "ru": "Путеводная звезда",
-  "wiki": "https://sts2.gg/ru/cards/guiding-star-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Guiding_Star",
+  "otherWiki": "https://sts2.gg/ru/cards/guiding-star-the-regent",
   "source": "https://spire-codex.com/rus/cards/guiding_star",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 12 урона. Вы доберете 2 карты в начале следующего хода."
+  "desc": "Наносит 12 урона. Вы доберете 2 карты в начале следующего хода.",
+  "enDesc": "Deal 12 damage. Next turn, draw 2 cards."
  },
  "cards:GUNK_UP": {
   "name": "Gunk Up",
   "ru": "Загрязнение",
-  "wiki": "https://sts2.gg/ru/cards/gunk-up-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Gunk_Up",
+  "otherWiki": "https://sts2.gg/ru/cards/gunk-up-defect",
   "source": "https://spire-codex.com/rus/cards/gunk_up",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 4 урона 3 раза. Добавляет «Слизь» в стопку сброса."
+  "desc": "Наносит 4 урона 3 раза. Добавляет «Слизь» в стопку сброса.",
+  "enDesc": "Deal 4 damage 3 times. Add a Slimed into your Discard Pile."
  },
  "cards:HAILSTORM": {
   "name": "Hailstorm",
   "ru": "Град",
-  "wiki": "https://sts2.gg/ru/cards/hailstorm-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Hailstorm",
+  "otherWiki": "https://sts2.gg/ru/cards/hailstorm-defect",
   "source": "https://spire-codex.com/rus/cards/hailstorm",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 6 урона ВСЕМ врагам, если у вас есть заряженная сфера льда в конце хода."
+  "desc": "Наносит 6 урона ВСЕМ врагам, если у вас есть заряженная сфера льда в конце хода.",
+  "enDesc": "At the end of your turn, if you have Frost, deal 6 damage to ALL enemies."
  },
  "cards:HAMMER_TIME": {
   "name": "Hammer Time",
   "ru": "Кузница",
-  "wiki": "https://sts2.gg/ru/cards/hammer-time-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Hammer_Time",
+  "otherWiki": "https://sts2.gg/ru/cards/hammer-time-the-regent",
   "source": "https://spire-codex.com/rus/cards/hammer_time",
   "sourceLabel": "Spire Codex",
-  "desc": "Когда вы закаляете, другие игроки закаляют столько же."
+  "desc": "Когда вы закаляете, другие игроки закаляют столько же.",
+  "enDesc": "Whenever you Forge, all allies Forge as well."
  },
  "cards:HAND_TRICK": {
   "name": "Hand Trick",
   "ru": "Ловкость рук",
-  "wiki": "https://sts2.gg/ru/cards/hand-trick-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Hand_Trick",
+  "otherWiki": "https://sts2.gg/ru/cards/hand-trick-silent",
   "source": "https://spire-codex.com/rus/cards/hand_trick",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 7 защиты. Выбранный в руке Навык становится коварным на этот ход."
+  "desc": "Дает 7 защиты. Выбранный в руке Навык становится коварным на этот ход.",
+  "enDesc": "Gain 7 Block. Add Sly to a Skill in your Hand this turn."
  },
  "cards:HAND_OF_GREED": {
   "name": "Hand of Greed",
   "ru": "Алчущая длань",
-  "wiki": "https://sts2.gg/ru/cards/hand-of-greed-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Hand_of_Greed",
+  "otherWiki": "https://sts2.gg/ru/cards/hand-of-greed-colorless",
   "source": "https://spire-codex.com/rus/cards/hand_of_greed",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 20 урона. Дает 20 золота, если казнит врага."
+  "desc": "Наносит 20 урона. Дает 20 золота, если казнит врага.",
+  "enDesc": "Deal 20 damage. If Fatal, gain 20 Gold."
  },
  "cards:HANG": {
   "name": "Hang",
   "ru": "Повешение",
-  "wiki": "https://sts2.gg/ru/cards/hang-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Hang",
+  "otherWiki": "https://sts2.gg/ru/cards/hang-necrobinder",
   "source": "https://spire-codex.com/rus/cards/hang",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 10 урона. Удваивает урон ВСЕХ «Повешений» против врага."
+  "desc": "Наносит 10 урона. Удваивает урон ВСЕХ «Повешений» против врага.",
+  "enDesc": "Deal 10 damage. Double the damage ALL Hang cards deal to this enemy."
  },
  "cards:HARMONIC_SHIELD": {
   "name": "Harmonic Shield",
   "ru": "Гармонический щит",
-  "wiki": "https://spire-codex.com/rus/cards/harmonic_shield?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Harmonic_Shield",
+  "otherWiki": "https://spire-codex.com/rus/cards/harmonic_shield?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 5 защиты. Дает еще защиты за каждую вашу мелодию.",
-  "extraLink": "https://spire-codex.com/api/cards/HARMONIC_SHIELD?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/HARMONIC_SHIELD?channel=beta&lang=rus",
+  "enDesc": "Gain 5 Block. Gain Block an additional time for each Melody you have."
  },
  "cards:HAUNT": {
   "name": "Haunt",
   "ru": "Терзания",
-  "wiki": "https://sts2.gg/ru/cards/haunt-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Haunt",
+  "otherWiki": "https://sts2.gg/ru/cards/haunt-necrobinder",
   "source": "https://spire-codex.com/rus/cards/haunt",
   "sourceLabel": "Spire Codex",
-  "desc": "Отнимает 7 ОЗ у случайного врага, когда вы разыгрываете «Душу»."
+  "desc": "Отнимает 7 ОЗ у случайного врага, когда вы разыгрываете «Душу».",
+  "enDesc": "Whenever you play a Soul, a random enemy loses 7 HP."
  },
  "cards:HAVOC": {
   "name": "Havoc",
   "ru": "Опустошение",
-  "wiki": "https://sts2.gg/ru/cards/havoc-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Havoc",
+  "otherWiki": "https://sts2.gg/ru/cards/havoc-ironclad",
   "source": "https://spire-codex.com/rus/cards/havoc",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы разыгрываете и сжигаете карту с верха стопки добора."
+  "desc": "Вы разыгрываете и сжигаете карту с верха стопки добора.",
+  "enDesc": "Play the top card of your Draw Pile and Exhaust it."
  },
  "cards:HAZE": {
   "name": "Haze",
   "ru": "Дымка",
-  "wiki": "https://sts2.gg/ru/cards/haze-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Haze",
+  "otherWiki": "https://sts2.gg/ru/cards/haze-silent",
   "source": "https://spire-codex.com/rus/cards/haze",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает 4 яда и 1 слабости на ВСЕХ врагов."
+  "desc": "Накладывает 4 яда и 1 слабости на ВСЕХ врагов.",
+  "enDesc": "Apply 4 Poison and 1 Weak to ALL enemies."
  },
  "cards:HEADBUTT": {
   "name": "Headbutt",
   "ru": "Таран",
-  "wiki": "https://sts2.gg/ru/cards/headbutt-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Headbutt",
+  "otherWiki": "https://sts2.gg/ru/cards/headbutt-ironclad",
   "source": "https://spire-codex.com/rus/cards/headbutt",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 9 урона. Вы перекладываете карту из стопки сброса на верх стопки добора."
+  "desc": "Наносит 9 урона. Вы перекладываете карту из стопки сброса на верх стопки добора.",
+  "enDesc": "Deal 9 damage. Put a card from your Discard Pile on top of your Draw Pile."
  },
  "cards:HEAVENLY_DRILL": {
   "name": "Heavenly Drill",
   "ru": "Ангельский бур",
-  "wiki": "https://sts2.gg/ru/cards/heavenly-drill-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Heavenly_Drill",
+  "otherWiki": "https://sts2.gg/ru/cards/heavenly-drill-the-regent",
   "source": "https://spire-codex.com/rus/cards/heavenly_drill",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 8 урона X раз. X удваивается, если он не ниже 4."
+  "desc": "Наносит 8 урона X раз. X удваивается, если он не ниже 4.",
+  "enDesc": "Deal 8 damage X times. Double X if it's 4 or more."
  },
  "cards:HEAVY_SHOT": {
   "name": "Heavy Shot",
   "ru": "Мощный выстрел",
-  "wiki": "https://spire-codex.com/rus/cards/heavy_shot?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Heavy_Shot",
+  "otherWiki": "https://spire-codex.com/rus/cards/heavy_shot?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Пронзает врага стрелой и наносит 16 урона. Тяга влияет на эту карту 3 раза.",
-  "extraLink": "https://spire-codex.com/api/cards/HEAVY_SHOT?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/HEAVY_SHOT?channel=beta&lang=rus",
+  "enDesc": "Shoot an Arrow to deal 16 damage. Aim affects this card 3 times."
  },
  "cards:HEGEMONY": {
   "name": "Hegemony",
   "ru": "Гегемония",
-  "wiki": "https://sts2.gg/ru/cards/hegemony-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Hegemony",
+  "otherWiki": "https://sts2.gg/ru/cards/hegemony-the-regent",
   "source": "https://spire-codex.com/rus/cards/hegemony",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 15 урона. Даст 2 ед. энергии в начале следующего хода."
+  "desc": "Наносит 15 урона. Даст 2 ед. энергии в начале следующего хода.",
+  "enDesc": "Deal 15 damage. Next turn, gain 2 Energy."
  },
  "cards:HEIRLOOM_HAMMER": {
   "name": "Heirloom Hammer",
   "ru": "Фамильный молот",
-  "wiki": "https://sts2.gg/ru/cards/heirloom-hammer-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Heirloom_Hammer",
+  "otherWiki": "https://sts2.gg/ru/cards/heirloom-hammer-the-regent",
   "source": "https://spire-codex.com/rus/cards/heirloom_hammer",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 20 урона. Добавляет в руку копию выбранной в руке бесцветной карты."
+  "desc": "Наносит 20 урона. Добавляет в руку копию выбранной в руке бесцветной карты.",
+  "enDesc": "Deal 20 damage. Choose a Colorless card in your Hand. Add a copy of that card into your Hand."
  },
  "cards:HELIX_DRILL": {
   "name": "Helix Drill",
   "ru": "Спиральный бур",
-  "wiki": "https://sts2.gg/ru/cards/helix-drill-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Helix_Drill",
+  "otherWiki": "https://sts2.gg/ru/cards/helix-drill-defect",
   "source": "https://spire-codex.com/rus/cards/helix_drill",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит по 3 урона за каждую 1 ед. энергии, потраченную на другие карты в этом ходу."
+  "desc": "Наносит по 3 урона за каждую 1 ед. энергии, потраченную на другие карты в этом ходу.",
+  "enDesc": "Deal 3 damage for each 1 Energy spent on other cards this turn."
  },
  "cards:HELLRAISER": {
   "name": "Hellraiser",
   "ru": "Дебошир",
-  "wiki": "https://sts2.gg/ru/cards/hellraiser-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Hellraiser",
+  "otherWiki": "https://sts2.gg/ru/cards/hellraiser-ironclad",
   "source": "https://spire-codex.com/rus/cards/hellraiser",
   "sourceLabel": "Spire Codex",
-  "desc": "Когда вы добираете карту с «ударом» в названии, она разыгрывается против случайного врага."
+  "desc": "Когда вы добираете карту с «ударом» в названии, она разыгрывается против случайного врага.",
+  "enDesc": "Whenever you draw a card containing “Strike”, it is played against a random enemy."
  },
  "cards:HEMOKINESIS": {
   "name": "Hemokinesis",
   "ru": "Гемокинез",
-  "wiki": "https://sts2.gg/ru/cards/hemokinesis-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Hemokinesis",
+  "otherWiki": "https://sts2.gg/ru/cards/hemokinesis-ironclad",
   "source": "https://spire-codex.com/rus/cards/hemokinesis",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы теряете 2 ОЗ. Наносит 15 урона."
+  "desc": "Вы теряете 2 ОЗ. Наносит 15 урона.",
+  "enDesc": "Lose 2 HP. Deal 15 damage."
  },
  "cards:HIBERNATE": {
   "name": "Hibernate",
   "ru": "Спящий режим",
-  "wiki": "https://sts2.gg/ru/cards/hibernate-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Hibernate",
+  "otherWiki": "https://sts2.gg/ru/cards/hibernate-defect",
   "source": "https://spire-codex.com/rus/cards/hibernate",
   "sourceLabel": "Spire Codex",
-  "desc": "В этом ходу ваши сферы льда дают защиту ВСЕМ союзникам. Заряжает 2 сферы льда."
+  "desc": "В этом ходу ваши сферы льда дают защиту ВСЕМ союзникам. Заряжает 2 сферы льда.",
+  "enDesc": "This turn, your Frost grants ALL allies Block. Channel 2 Frost."
  },
  "cards:HIDDEN_CACHE": {
   "name": "Hidden Cache",
   "ru": "Тайник",
-  "wiki": "https://sts2.gg/ru/cards/hidden-cache-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Hidden_Cache",
+  "otherWiki": "https://sts2.gg/ru/cards/hidden-cache-the-regent",
   "source": "https://spire-codex.com/rus/cards/hidden_cache",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 звезду. Даст 3 звезды в начале следующего хода."
+  "desc": "Дает 1 звезду. Даст 3 звезды в начале следующего хода.",
+  "enDesc": "Gain 1 Star. Next turn, gain 3 Stars."
  },
  "cards:HIDDEN_DAGGERS": {
   "name": "Hidden Daggers",
   "ru": "Скрытые кинжалы",
-  "wiki": "https://sts2.gg/ru/cards/hidden-daggers-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Hidden_Daggers",
+  "otherWiki": "https://sts2.gg/ru/cards/hidden-daggers-silent",
   "source": "https://spire-codex.com/rus/cards/hidden_daggers",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы сбрасываете 2 карты. Добавляет в руку 2 «Заточку»."
+  "desc": "Вы сбрасываете 2 карты. Добавляет в руку 2 «Заточку».",
+  "enDesc": "Discard 2 cards. Add 2 Shivs into your Hand."
  },
  "cards:HIDDEN_GEM": {
   "name": "Hidden Gem",
   "ru": "Скрытая жемчужина",
-  "wiki": "https://sts2.gg/ru/cards/hidden-gem-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Hidden_Gem",
+  "otherWiki": "https://sts2.gg/ru/cards/hidden-gem-colorless",
   "source": "https://spire-codex.com/rus/cards/hidden_gem",
   "sourceLabel": "Spire Codex",
-  "desc": "Случайная карта без повтора в стопке добора получает повтор 2."
+  "desc": "Случайная карта без повтора в стопке добора получает повтор 2.",
+  "enDesc": "A random card without Replay in your Draw Pile gains Replay 2."
  },
  "cards:HIDDEN_ROOTS": {
   "name": "Hidden Roots",
   "ru": "Скрытые корни",
-  "wiki": "https://spire-codex.com/rus/cards/hidden_roots?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Hidden_Roots",
+  "otherWiki": "https://spire-codex.com/rus/cards/hidden_roots?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 3 растяжки в начале хода.",
-  "extraLink": "https://spire-codex.com/api/cards/HIDDEN_ROOTS?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/HIDDEN_ROOTS?channel=beta&lang=rus",
+  "enDesc": "At the start of your turn, gain 3 Stretch."
  },
  "cards:HIGH_FIVE": {
   "name": "High Five",
   "ru": "Дай пять",
-  "wiki": "https://sts2.gg/ru/cards/high-five-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:High_Five",
+  "otherWiki": "https://sts2.gg/ru/cards/high-five-necrobinder",
   "source": "https://spire-codex.com/rus/cards/high_five",
   "sourceLabel": "Spire Codex",
-  "desc": "Костя наносит 11 урона и накладывает 2 уязвимости на ВСЕХ врагов."
+  "desc": "Костя наносит 11 урона и накладывает 2 уязвимости на ВСЕХ врагов.",
+  "enDesc": "Osty deals 11 damage and applies 2 Vulnerable to ALL enemies."
  },
  "cards:HOBBLING_SHOT": {
   "name": "Hobbling Shot",
   "ru": "Калечащий выстрел",
-  "wiki": "https://spire-codex.com/rus/cards/hobbling_shot?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Hobbling_Shot",
+  "otherWiki": "https://spire-codex.com/rus/cards/hobbling_shot?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Пронзает врага стрелой, наносит 12 урона и накладывает 1 слабости и уязвимости.",
-  "extraLink": "https://spire-codex.com/api/cards/HOBBLING_SHOT?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/HOBBLING_SHOT?channel=beta&lang=rus",
+  "enDesc": "Shoot an Arrow to deal 12 damage and apply 1 Weak and Vulnerable."
  },
  "cards:HOLOGRAM": {
   "name": "Hologram",
   "ru": "Голограмма",
-  "wiki": "https://sts2.gg/ru/cards/hologram-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Hologram",
+  "otherWiki": "https://sts2.gg/ru/cards/hologram-defect",
   "source": "https://spire-codex.com/rus/cards/hologram",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 3 защиты. Вы берете карту из стопки сброса.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Gain 3 Block. Put a card from your Discard Pile into your Hand.",
+  "enExtra": "Exhaust"
  },
  "cards:HONING": {
   "name": "Honing",
   "ru": "Отточенность",
-  "wiki": "https://spire-codex.com/rus/cards/honing?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Honing",
+  "otherWiki": "https://spire-codex.com/rus/cards/honing?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Стрелы наносят двойной урон.",
-  "extraLink": "https://spire-codex.com/api/cards/HONING?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/HONING?channel=beta&lang=rus",
+  "enDesc": "Arrows deal double damage."
  },
  "cards:HOTFIX": {
   "name": "Hotfix",
   "ru": "Обновление",
-  "wiki": "https://sts2.gg/ru/cards/hotfix-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Hotfix",
+  "otherWiki": "https://sts2.gg/ru/cards/hotfix-defect",
   "source": "https://spire-codex.com/rus/cards/hotfix",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 2 фокуса на этот ход.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Gain 2 Focus this turn.",
+  "enExtra": "Exhaust"
  },
  "cards:HOWL_FROM_BEYOND": {
   "name": "Howl from Beyond",
   "ru": "Потусторонний вой",
-  "wiki": "https://sts2.gg/ru/cards/howl-from-beyond-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Howl_from_Beyond",
+  "otherWiki": "https://sts2.gg/ru/cards/howl-from-beyond-ironclad",
   "source": "https://spire-codex.com/rus/cards/howl_from_beyond",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 18 урона ВСЕМ врагам. Разыгрывается в конце хода, если находится в стопке пепла."
+  "desc": "Наносит 18 урона ВСЕМ врагам. Разыгрывается в конце хода, если находится в стопке пепла.",
+  "enDesc": "Deal 18 damage to ALL enemies. At the end of your turn, if this is in your Exhaust Pile, play it."
  },
  "cards:HUDDLE_UP": {
   "name": "Huddle Up",
   "ru": "Сплочение",
-  "wiki": "https://sts2.gg/ru/cards/huddle-up-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Huddle_Up",
+  "otherWiki": "https://sts2.gg/ru/cards/huddle-up-colorless",
   "source": "https://spire-codex.com/rus/cards/huddle_up",
   "sourceLabel": "Spire Codex",
   "desc": "ВСЕ игроки добирают по 2 карты.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "ALL players draw 2 cards.",
+  "enExtra": "Exhaust"
  },
  "cards:HYPERBEAM": {
   "name": "Hyperbeam",
   "ru": "Гиперлуч",
-  "wiki": "https://sts2.gg/ru/cards/hyperbeam-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Hyperbeam",
+  "otherWiki": "https://sts2.gg/ru/cards/hyperbeam-defect",
   "source": "https://spire-codex.com/rus/cards/hyperbeam",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 24 урона ВСЕМ врагам. Вы теряете 3 фокуса в этом ходу."
+  "desc": "Наносит 24 урона ВСЕМ врагам. Вы теряете 3 фокуса в этом ходу.",
+  "enDesc": "Deal 24 damage to ALL enemies. Lose 3 Focus this turn."
  },
  "cards:I_AM_INVINCIBLE": {
   "name": "I Am Invincible",
   "ru": "Неуязвимость",
-  "wiki": "https://sts2.gg/ru/cards/i-am-invincible-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:I_Am_Invincible",
+  "otherWiki": "https://sts2.gg/ru/cards/i-am-invincible-the-regent",
   "source": "https://spire-codex.com/rus/cards/i_am_invincible",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 10 защиты. Разыгрывается, если находится на верху стопки добора в конце хода."
+  "desc": "Дает 10 защиты. Разыгрывается, если находится на верху стопки добора в конце хода.",
+  "enDesc": "Gain 10 Block. At the end of your turn, if this is on top of your Draw Pile, play it."
  },
  "cards:ICE_LANCE": {
   "name": "Ice Lance",
   "ru": "Ледяное копье",
-  "wiki": "https://sts2.gg/ru/cards/ice-lance-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ice_Lance",
+  "otherWiki": "https://sts2.gg/ru/cards/ice-lance-defect",
   "source": "https://spire-codex.com/rus/cards/ice_lance",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 19 урона. Заряжает 3 сферы льда."
+  "desc": "Наносит 19 урона. Заряжает 3 сферы льда.",
+  "enDesc": "Deal 19 damage. Channel 3 Frost."
  },
  "cards:IGNITION": {
   "name": "Ignition",
   "ru": "Зажигание",
-  "wiki": "https://sts2.gg/ru/cards/ignition-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ignition",
+  "otherWiki": "https://sts2.gg/ru/cards/ignition-defect",
   "source": "https://spire-codex.com/rus/cards/ignition",
   "sourceLabel": "Spire Codex",
   "desc": "Другой игрок заряжает сферу плазмы.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Another player Channels Plasma.",
+  "enExtra": "Exhaust"
  },
  "cards:IMITATION_LEARNING": {
   "name": "Imitation Learning",
   "ru": "Имитационное обучение",
-  "wiki": "https://sts2.gg/ru/cards/imitation-learning-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Imitation_Learning",
+  "otherWiki": "https://sts2.gg/ru/cards/imitation-learning-defect",
   "source": "https://spire-codex.com/rus/cards/imitation_learning",
   "sourceLabel": "Spire Codex",
   "desc": "Выберите другого игрока. Вы разыгрываете копию 2 следующих талантов, которые он разыгрывает.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Choose another player. The next 2 times they play a Power, you play a copy of it.",
+  "enExtra": "Exhaust"
  },
  "cards:IMPATIENCE": {
   "name": "Impatience",
   "ru": "Неудержимость",
-  "wiki": "https://sts2.gg/ru/cards/impatience-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Impatience",
+  "otherWiki": "https://sts2.gg/ru/cards/impatience-colorless",
   "source": "https://spire-codex.com/rus/cards/impatience",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете 2 карты, если в руке нет Атак."
+  "desc": "Вы добираете 2 карты, если в руке нет Атак.",
+  "enDesc": "If you have no Attacks in your Hand, draw 2 cards."
  },
  "cards:IMPERVIOUS": {
   "name": "Impervious",
   "ru": "Непробиваемость",
-  "wiki": "https://sts2.gg/ru/cards/impervious-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Impervious",
+  "otherWiki": "https://sts2.gg/ru/cards/impervious-ironclad",
   "source": "https://spire-codex.com/rus/cards/impervious",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 30 защиты.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Gain 30 Block.",
+  "enExtra": "Exhaust"
  },
  "cards:INFERNAL_BLADE": {
   "name": "Infernal Blade",
   "ru": "Адский клинок",
-  "wiki": "https://sts2.gg/ru/cards/infernal-blade-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Infernal_Blade",
+  "otherWiki": "https://sts2.gg/ru/cards/infernal-blade-ironclad",
   "source": "https://spire-codex.com/rus/cards/infernal_blade",
   "sourceLabel": "Spire Codex",
   "desc": "Добавляет в руку случайную Атаку. В этом ходу она бесплатная.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Add a random Attack into your Hand. It's free to play this turn.",
+  "enExtra": "Exhaust"
  },
  "cards:INFERNO": {
   "name": "Inferno",
   "ru": "Кромешный ад",
-  "wiki": "https://sts2.gg/ru/cards/inferno-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Inferno",
+  "otherWiki": "https://sts2.gg/ru/cards/inferno-ironclad",
   "source": "https://spire-codex.com/rus/cards/inferno",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы теряете 1 ОЗ в начале хода. Наносит 6 урона ВСЕМ врагам, когда вы теряете ОЗ в свой ход."
+  "desc": "Вы теряете 1 ОЗ в начале хода. Наносит 6 урона ВСЕМ врагам, когда вы теряете ОЗ в свой ход.",
+  "enDesc": "At the start of your turn, lose 1 HP. Whenever you lose HP on your turn, deal 6 damage to ALL enemies."
  },
  "cards:INFINITE_BLADES": {
   "name": "Infinite Blades",
   "ru": "Бесконечные клинки",
-  "wiki": "https://sts2.gg/ru/cards/infinite-blades-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Infinite_Blades",
+  "otherWiki": "https://sts2.gg/ru/cards/infinite-blades-silent",
   "source": "https://spire-codex.com/rus/cards/infinite_blades",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку 1 «Заточку» в начале хода."
+  "desc": "Добавляет в руку 1 «Заточку» в начале хода.",
+  "enDesc": "At the start of your turn, add 1 Shiv into your Hand."
  },
  "cards:INFLAME": {
   "name": "Inflame",
   "ru": "Воспламенение",
-  "wiki": "https://sts2.gg/ru/cards/inflame-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Inflame",
+  "otherWiki": "https://sts2.gg/ru/cards/inflame-ironclad",
   "source": "https://spire-codex.com/rus/cards/inflame",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 силы."
+  "desc": "Дает 2 силы.",
+  "enDesc": "Gain 2 Strength."
  },
  "cards:INTERCEPT": {
   "name": "Intercept",
   "ru": "Перехват",
-  "wiki": "https://sts2.gg/ru/cards/intercept-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Intercept",
+  "otherWiki": "https://sts2.gg/ru/cards/intercept-colorless",
   "source": "https://spire-codex.com/rus/cards/intercept",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 9 защиты. Перенаправляет все атаки в этом ходу с другого игрока на вас."
+  "desc": "Дает 9 защиты. Перенаправляет все атаки в этом ходу с другого игрока на вас.",
+  "enDesc": "Gain 9 Block. Redirect all incoming attacks that would be dealt to another player this turn to you."
  },
  "cards:INVOKE": {
   "name": "Invoke",
   "ru": "Заклинание",
-  "wiki": "https://sts2.gg/ru/cards/invoke-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Invoke",
+  "otherWiki": "https://sts2.gg/ru/cards/invoke-necrobinder",
   "source": "https://spire-codex.com/rus/cards/invoke",
   "sourceLabel": "Spire Codex",
-  "desc": "Даст 2 ед. энергии и призовет 2 в начале следующего хода."
+  "desc": "Даст 2 ед. энергии и призовет 2 в начале следующего хода.",
+  "enDesc": "Next turn, Summon 2 and gain 2 Energy."
  },
  "cards:IRON_WAVE": {
   "name": "Iron Wave",
   "ru": "Стальная волна",
-  "wiki": "https://sts2.gg/ru/cards/iron-wave-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Iron_Wave",
+  "otherWiki": "https://sts2.gg/ru/cards/iron-wave-ironclad",
   "source": "https://spire-codex.com/rus/cards/iron_wave",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 5 защиты. Наносит 5 урона."
+  "desc": "Дает 5 защиты. Наносит 5 урона.",
+  "enDesc": "Gain 5 Block. Deal 5 damage."
  },
  "cards:ITERATION": {
   "name": "Iteration",
   "ru": "Пробы и ошибки",
-  "wiki": "https://sts2.gg/ru/cards/iteration-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Iteration",
+  "otherWiki": "https://sts2.gg/ru/cards/iteration-defect",
   "source": "https://spire-codex.com/rus/cards/iteration",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете 2 карты, когда добираете Статус первый раз за ход."
+  "desc": "Вы добираете 2 карты, когда добираете Статус первый раз за ход.",
+  "enDesc": "The first time you draw a Status each turn, draw 2 cards."
  },
  "cards:JACK_OF_ALL_TRADES": {
   "name": "Jack of All Trades",
   "ru": "Мастер на все руки",
-  "wiki": "https://sts2.gg/ru/cards/jack-of-all-trades-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Jack_of_All_Trades",
+  "otherWiki": "https://sts2.gg/ru/cards/jack-of-all-trades-colorless",
   "source": "https://spire-codex.com/rus/cards/jack_of_all_trades",
   "sourceLabel": "Spire Codex",
   "desc": "Добавляет в руку 1 случайную бесцветную карту.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Add 1 random Colorless card into your Hand.",
+  "enExtra": "Exhaust"
  },
  "cards:JACKPOT": {
   "name": "Jackpot",
   "ru": "Джекпот",
-  "wiki": "https://sts2.gg/ru/cards/jackpot-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Jackpot",
+  "otherWiki": "https://sts2.gg/ru/cards/jackpot-colorless",
   "source": "https://spire-codex.com/rus/cards/jackpot",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 25 урона. Добавляет в руку 3 случайную карту стоимостью 0 1 ед. энергии."
+  "desc": "Наносит 25 урона. Добавляет в руку 3 случайные карты стоимостью 0 ед. энергии.",
+  "enDesc": "Deal 25 damage. Add 3 random 0 Energy cards into your Hand."
  },
  "cards:JEST": {
   "name": "Jest",
   "ru": "Шутка",
-  "wiki": "https://spire-codex.com/rus/cards/jest?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Jest",
+  "otherWiki": "https://spire-codex.com/rus/cards/jest?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 15 защиты. Добавляет в руку 1 «Печаль».",
-  "extraLink": "https://spire-codex.com/api/cards/JEST?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/JEST?channel=beta&lang=rus",
+  "enDesc": "Gain 15 Block. Add 1 Sadness into your Hand."
  },
  "cards:JUGGERNAUT": {
   "name": "Juggernaut",
   "ru": "Махина",
-  "wiki": "https://sts2.gg/ru/cards/juggernaut-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Juggernaut",
+  "otherWiki": "https://sts2.gg/ru/cards/juggernaut-ironclad",
   "source": "https://spire-codex.com/rus/cards/juggernaut",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 6 урона случайному врагу, когда вы получаете защиту."
+  "desc": "Наносит 6 урона случайному врагу, когда вы получаете защиту.",
+  "enDesc": "Whenever you gain Block, deal 6 damage to a random enemy."
  },
  "cards:JUGGLING": {
   "name": "Juggling",
   "ru": "Жонглер",
-  "wiki": "https://sts2.gg/ru/cards/juggling-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Juggling",
+  "otherWiki": "https://sts2.gg/ru/cards/juggling-ironclad",
   "source": "https://spire-codex.com/rus/cards/juggling",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку копию каждой третьей Атаки, разыгранной за ход."
+  "desc": "Добавляет в руку копию каждой третьей Атаки, разыгранной за ход.",
+  "enDesc": "Add a copy of the third Attack you play each turn into your Hand."
  },
  "cards:KI_CHANT": {
   "name": "Ki Chant",
   "ru": "Ки. Песнь",
-  "wiki": "https://spire-codex.com/rus/cards/ki_chant?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ki_Chant",
+  "otherWiki": "https://spire-codex.com/rus/cards/ki_chant?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Просмотрите 3 карты с верха стопки добора. Вы берете 1 на выбор и сбрасываете остальные.",
-  "extraLink": "https://spire-codex.com/api/cards/KI_CHANT?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/KI_CHANT?channel=beta&lang=rus",
+  "enDesc": "Look at the top 3 cards of your Draw Pile. Choose 1 to add to your Hand and discard the rest."
  },
  "cards:KI_HOP": {
   "name": "Ki Hop",
   "ru": "Ки. Прыг",
-  "wiki": "https://spire-codex.com/rus/cards/ki_hop?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ki_Hop",
+  "otherWiki": "https://spire-codex.com/rus/cards/ki_hop?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 7 урона. Вы добираете 2 карты, если враг пронзен.",
-  "extraLink": "https://spire-codex.com/api/cards/KI_HOP?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/KI_HOP?channel=beta&lang=rus",
+  "enDesc": "Deal 7 damage. If the enemy is Impaled, draw 2 cards."
  },
  "cards:KI_REST": {
   "name": "Ki Rest",
   "ru": "Ки. Передышка",
-  "wiki": "https://spire-codex.com/rus/cards/ki_rest?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ki_Rest",
+  "otherWiki": "https://spire-codex.com/rus/cards/ki_rest?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Даст 4 ед. энергии в начале следующего хода. В этом ходу вы оставляете карты в руке, если у вас есть мелодия «Ва» или «Чу».",
-  "extraLink": "https://spire-codex.com/api/cards/KI_REST?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/KI_REST?channel=beta&lang=rus",
+  "enDesc": "Next turn, gain 4 Energy. If you have a “Wah” or “Cho” Melody, Retain your Hand this turn."
  },
  "cards:KI_VERSE": {
   "name": "Ki Verse",
   "ru": "Ки. Куплет",
-  "wiki": "https://spire-codex.com/rus/cards/ki_verse?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ki_Verse",
+  "otherWiki": "https://spire-codex.com/rus/cards/ki_verse?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Следующая карта «Ва» или «Чу» разыгрывается еще 1 раз.",
-  "extraLink": "https://spire-codex.com/api/cards/KI_VERSE?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/KI_VERSE?channel=beta&lang=rus",
+  "enDesc": "The next “Wah” or “Cho” card you play is played an additional time."
  },
  "cards:KI_WHIP": {
   "name": "Ki Whip",
   "ru": "Ки. Плеть",
-  "wiki": "https://spire-codex.com/rus/cards/ki_whip?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ki_Whip",
+  "otherWiki": "https://spire-codex.com/rus/cards/ki_whip?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 5 урона. Даст 2 ед. энергии в начале следующего хода.",
-  "extraLink": "https://spire-codex.com/api/cards/KI_WHIP?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/KI_WHIP?channel=beta&lang=rus",
+  "enDesc": "Deal 5 damage. Next turn, gain 2 Energy."
  },
  "cards:KINGLY_KICK": {
   "name": "Kingly Kick",
   "ru": "Королевский пинок",
-  "wiki": "https://sts2.gg/ru/cards/kingly-kick-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Kingly_Kick",
+  "otherWiki": "https://sts2.gg/ru/cards/kingly-kick-the-regent",
   "source": "https://spire-codex.com/rus/cards/kingly_kick",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 27 урона. Когда эта карта добирается, она стоит на 1 меньше."
+  "desc": "Наносит 27 урона. Когда эта карта добирается, она стоит на 1 меньше.",
+  "enDesc": "Deal 27 damage. Whenever you draw this card, reduce its cost by 1."
  },
  "cards:KINGLY_PUNCH": {
   "name": "Kingly Punch",
   "ru": "Королевская пощечина",
-  "wiki": "https://sts2.gg/ru/cards/kingly-punch-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Kingly_Punch",
+  "otherWiki": "https://sts2.gg/ru/cards/kingly-punch-the-regent",
   "source": "https://spire-codex.com/rus/cards/kingly_punch",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 8 урона. Когда вы добираете эту карту, ее урон повышается на 4 до конца боя."
+  "desc": "Наносит 8 урона. Когда вы добираете эту карту, ее урон повышается на 4 до конца боя.",
+  "enDesc": "Deal 8 damage. Whenever you draw this card, increase its damage by 4 this combat."
  },
  "cards:KNIFE_TRAP": {
   "name": "Knife Trap",
   "ru": "Капкан",
-  "wiki": "https://sts2.gg/ru/cards/knife-trap-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Knife_Trap",
+  "otherWiki": "https://sts2.gg/ru/cards/knife-trap-silent",
   "source": "https://spire-codex.com/rus/cards/knife_trap",
   "sourceLabel": "Spire Codex",
-  "desc": "Все сожженные «Заточки» разыгрываются против врага."
+  "desc": "Все сожженные «Заточки» разыгрываются против врага.",
+  "enDesc": "Play every Shiv in your Exhaust Pile on the enemy."
  },
  "cards:KNOCKDOWN": {
   "name": "Knockdown",
   "ru": "Наповал",
-  "wiki": "https://sts2.gg/ru/cards/knockdown-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Knockdown",
+  "otherWiki": "https://sts2.gg/ru/cards/knockdown-colorless",
   "source": "https://spire-codex.com/rus/cards/knockdown",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 10 урона. В этом ходу враг получает двойной урон от других игроков."
+  "desc": "Наносит 10 урона. В этом ходу враг получает двойной урон от других игроков.",
+  "enDesc": "Deal 10 damage. The enemy takes double damage from other players this turn."
  },
  "cards:KNOCKOUT_BLOW": {
   "name": "Knockout Blow",
   "ru": "Нокаут",
-  "wiki": "https://sts2.gg/ru/cards/knockout-blow-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Knockout_Blow",
+  "otherWiki": "https://sts2.gg/ru/cards/knockout-blow-the-regent",
   "source": "https://spire-codex.com/rus/cards/knockout_blow",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 30 урона. Дает 5 звёзд, если убивает врага."
+  "desc": "Наносит 30 урона. Дает 5 звёзд, если убивает врага.",
+  "enDesc": "Deal 30 damage. If this kills an enemy, gain 5 Stars."
  },
  "cards:KNOW_THY_PLACE": {
   "name": "Know Thy Place",
   "ru": "Знай свое место",
-  "wiki": "https://sts2.gg/ru/cards/know-thy-place-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Know_Thy_Place",
+  "otherWiki": "https://sts2.gg/ru/cards/know-thy-place-the-regent",
   "source": "https://spire-codex.com/rus/cards/know_thy_place",
   "sourceLabel": "Spire Codex",
   "desc": "Накладывает 1 слабости. Накладывает 1 уязвимости.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Apply 1 Weak. Apply 1 Vulnerable.",
+  "enExtra": "Exhaust"
  },
  "cards:LARGESSE": {
   "name": "Largesse",
   "ru": "Великодушие",
-  "wiki": "https://sts2.gg/ru/cards/largesse-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Largesse",
+  "otherWiki": "https://sts2.gg/ru/cards/largesse-the-regent",
   "source": "https://spire-codex.com/rus/cards/largesse",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку другому игроку случайную бесцветную карту."
+  "desc": "Добавляет в руку другому игроку случайную бесцветную карту.",
+  "enDesc": "Another player adds 1 random Colorless card to their Hand."
  },
  "cards:LEADING_STRIKE": {
   "name": "Leading Strike",
   "ru": "Ведущий удар",
-  "wiki": "https://sts2.gg/ru/cards/leading-strike-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Leading_Strike",
+  "otherWiki": "https://sts2.gg/ru/cards/leading-strike-silent",
   "source": "https://spire-codex.com/rus/cards/leading_strike",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 3 урона. Добавляет в руку 2 «Заточки»."
+  "desc": "Наносит 3 урона. Добавляет в руку 2 «Заточки».",
+  "enDesc": "Deal 3 damage. Add 2 Shivs into your Hand."
  },
  "cards:LEAP": {
   "name": "Leap",
   "ru": "Прыжок",
-  "wiki": "https://sts2.gg/ru/cards/leap-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Leap",
+  "otherWiki": "https://sts2.gg/ru/cards/leap-defect",
   "source": "https://spire-codex.com/rus/cards/leap",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 9 защиты."
+  "desc": "Дает 9 защиты.",
+  "enDesc": "Gain 9 Block."
  },
  "cards:LEG_SWEEP": {
   "name": "Leg Sweep",
   "ru": "Подсечка",
-  "wiki": "https://sts2.gg/ru/cards/leg-sweep-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Leg_Sweep",
+  "otherWiki": "https://sts2.gg/ru/cards/leg-sweep-silent",
   "source": "https://spire-codex.com/rus/cards/leg_sweep",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает 2 слабости. Дает 11 защиты."
+  "desc": "Накладывает 2 слабости. Дает 11 защиты.",
+  "enDesc": "Apply 2 Weak. Gain 11 Block."
  },
  "cards:LEGION_OF_BONE": {
   "name": "Legion of Bone",
   "ru": "Костяной легион",
-  "wiki": "https://sts2.gg/ru/cards/legion-of-bone-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Legion_of_Bone",
+  "otherWiki": "https://sts2.gg/ru/cards/legion-of-bone-necrobinder",
   "source": "https://spire-codex.com/rus/cards/legion_of_bone",
   "sourceLabel": "Spire Codex",
-  "desc": "ВСЕ игроки призывают 6."
+  "desc": "ВСЕ игроки призывают 6.",
+  "enDesc": "ALL players Summon 6."
  },
  "cards:LETHALITY": {
   "name": "Lethality",
   "ru": "Смертоубийство",
-  "wiki": "https://sts2.gg/ru/cards/lethality-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Lethality",
+  "otherWiki": "https://sts2.gg/ru/cards/lethality-necrobinder",
   "source": "https://spire-codex.com/rus/cards/lethality",
   "sourceLabel": "Spire Codex",
   "desc": "Первая Атака за ход наносит на 50% больше урона.",
-  "extra": "Эфирная"
+  "extra": "Эфирная",
+  "enDesc": "The first Attack each turn deals 50% additional damage.",
+  "enExtra": "Ethereal"
  },
  "cards:LIFT": {
   "name": "Lift",
   "ru": "Надежная опора",
-  "wiki": "https://sts2.gg/ru/cards/lift-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Lift",
+  "otherWiki": "https://sts2.gg/ru/cards/lift-colorless",
   "source": "https://spire-codex.com/rus/cards/lift",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает другому игроку 11 защиты."
+  "desc": "Дает другому игроку 11 защиты.",
+  "enDesc": "Give another player 11 Block."
  },
  "cards:LIGHTNING_ROD": {
   "name": "Lightning Rod",
   "ru": "Громоотвод",
-  "wiki": "https://sts2.gg/ru/cards/lightning-rod-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Lightning_Rod",
+  "otherWiki": "https://sts2.gg/ru/cards/lightning-rod-defect",
   "source": "https://spire-codex.com/rus/cards/lightning_rod",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 4 защиты. Заряжает 1 сферу молнии в начале 2 следующих ходов."
+  "desc": "Дает 4 защиты. Заряжает 1 сферу молнии в начале 2 следующих ходов.",
+  "enDesc": "Gain 4 Block. At the start of the next 2 turns, Channel 1 Lightning."
  },
  "cards:LOCKED_IN": {
   "name": "Locked In",
   "ru": "Мишень",
-  "wiki": "https://spire-codex.com/rus/cards/locked_in?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Locked_In",
+  "otherWiki": "https://spire-codex.com/rus/cards/locked_in?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Вы берете из стопки добора карту, позволяющую пронзить врага стрелой.",
   "extra": "Сжигается",
-  "extraLink": "https://spire-codex.com/api/cards/LOCKED_IN?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/LOCKED_IN?channel=beta&lang=rus",
+  "enDesc": "Put a card that can Shoot from your Draw Pile into your Hand.",
+  "enExtra": "Exhaust"
  },
  "cards:LOOP": {
   "name": "Loop",
   "ru": "Цикл",
-  "wiki": "https://sts2.gg/ru/cards/loop-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Loop",
+  "otherWiki": "https://sts2.gg/ru/cards/loop-defect",
   "source": "https://spire-codex.com/rus/cards/loop",
   "sourceLabel": "Spire Codex",
-  "desc": "Активирует пассивный эффект правой сферы в начале хода."
+  "desc": "Активирует пассивный эффект правой сферы в начале хода.",
+  "enDesc": "At the start of your turn, trigger the passive ability of your rightmost Orb."
  },
  "cards:LULLABY": {
   "name": "Lullaby",
   "ru": "Колыбельная",
-  "wiki": "https://spire-codex.com/rus/cards/lullaby?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Lullaby",
+  "otherWiki": "https://spire-codex.com/rus/cards/lullaby?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 16 защиты, когда вы получаете все мелодии.",
-  "extraLink": "https://spire-codex.com/api/cards/LULLABY?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/LULLABY?channel=beta&lang=rus",
+  "enDesc": "When you gain every Melody, gain 16 Block."
  },
  "cards:LUNAR_BLAST": {
   "name": "Lunar Blast",
   "ru": "Лунная вспышка",
-  "wiki": "https://sts2.gg/ru/cards/lunar-blast-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Lunar_Blast",
+  "otherWiki": "https://sts2.gg/ru/cards/lunar-blast-the-regent",
   "source": "https://spire-codex.com/rus/cards/lunar_blast",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит по 4 урона за каждый разыгранный в этом ходу Навык."
+  "desc": "Наносит по 4 урона за каждый разыгранный в этом ходу Навык.",
+  "enDesc": "Deal 4 damage for each Skill already played this turn."
  },
  "cards:MACHINE_LEARNING": {
   "name": "Machine Learning",
   "ru": "Машинное обучение",
-  "wiki": "https://sts2.gg/ru/cards/machine-learning-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Machine_Learning",
+  "otherWiki": "https://sts2.gg/ru/cards/machine-learning-defect",
   "source": "https://spire-codex.com/rus/cards/machine_learning",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете еще 1 карту в начале хода."
+  "desc": "Вы добираете еще 1 карту в начале хода.",
+  "enDesc": "At the start of your turn, draw 1 additional card."
  },
  "cards:MAKE_IT_SO": {
   "name": "Make It So",
   "ru": "Да будет так",
-  "wiki": "https://sts2.gg/ru/cards/make-it-so-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Make_It_So",
+  "otherWiki": "https://sts2.gg/ru/cards/make-it-so-the-regent",
   "source": "https://spire-codex.com/rus/cards/make_it_so",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 6 урона. Возвращается в руку, когда вы разыгрываете 3 Навыка за ход."
+  "desc": "Наносит 6 урона. Возвращается в руку, когда вы разыгрываете 3 Навыка за ход.",
+  "enDesc": "Deal 6 damage. Every 3 Skills you play in a turn, put this into your Hand."
  },
  "cards:MALAISE": {
   "name": "Malaise",
   "ru": "Хворь",
-  "wiki": "https://sts2.gg/ru/cards/malaise-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Malaise",
+  "otherWiki": "https://sts2.gg/ru/cards/malaise-silent",
   "source": "https://spire-codex.com/rus/cards/malaise",
   "sourceLabel": "Spire Codex",
   "desc": "Отнимает у врага X силы. Накладывает X слабости.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Enemy loses X Strength. Apply X Weak.",
+  "enExtra": "Exhaust"
  },
  "cards:MANGLE": {
   "name": "Mangle",
   "ru": "Увечья",
-  "wiki": "https://sts2.gg/ru/cards/mangle-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Mangle",
+  "otherWiki": "https://sts2.gg/ru/cards/mangle-ironclad",
   "source": "https://spire-codex.com/rus/cards/mangle",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 20 урона. Отнимает у врага 10 силы на этот ход."
+  "desc": "Наносит 20 урона. Отнимает у врага 10 силы на этот ход.",
+  "enDesc": "Deal 20 damage. Enemy loses 10 Strength this turn."
  },
  "cards:MANIFEST_AUTHORITY": {
   "name": "Manifest Authority",
   "ru": "Бразды правления",
-  "wiki": "https://sts2.gg/ru/cards/manifest-authority-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Manifest_Authority",
+  "otherWiki": "https://sts2.gg/ru/cards/manifest-authority-the-regent",
   "source": "https://spire-codex.com/rus/cards/manifest_authority",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 7 защиты. Добавляет в руку 1 случайную бесцветную карту."
+  "desc": "Дает 7 защиты. Добавляет в руку 1 случайную бесцветную карту.",
+  "enDesc": "Gain 7 Block. Add 1 random Colorless card into your Hand."
  },
  "cards:MASTER_PLANNER": {
   "name": "Master Planner",
   "ru": "Наготове",
-  "wiki": "https://sts2.gg/ru/cards/master-planner-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Master_Planner",
+  "otherWiki": "https://sts2.gg/ru/cards/master-planner-silent",
   "source": "https://spire-codex.com/rus/cards/master_planner",
   "sourceLabel": "Spire Codex",
-  "desc": "Разыгрываемые Навыки становятся коварными."
+  "desc": "Разыгрываемые Навыки становятся коварными.",
+  "enDesc": "When you play a Skill, it gains Sly."
  },
  "cards:MASTER_OF_STRATEGY": {
   "name": "Master of Strategy",
   "ru": "Верховный стратег",
-  "wiki": "https://sts2.gg/ru/cards/master-of-strategy-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Master_of_Strategy",
+  "otherWiki": "https://sts2.gg/ru/cards/master-of-strategy-colorless",
   "source": "https://spire-codex.com/rus/cards/master_of_strategy",
   "sourceLabel": "Spire Codex",
   "desc": "Вы добираете 3 карты.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Draw 3 cards.",
+  "enExtra": "Exhaust"
  },
  "cards:MAYHEM": {
   "name": "Mayhem",
   "ru": "Беспредел",
-  "wiki": "https://sts2.gg/ru/cards/mayhem-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Mayhem",
+  "otherWiki": "https://sts2.gg/ru/cards/mayhem-colorless",
   "source": "https://spire-codex.com/rus/cards/mayhem",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы разыгрываете карту с верха стопки добора в начале хода."
+  "desc": "Вы разыгрываете карту с верха стопки добора в начале хода.",
+  "enDesc": "At the start of your turn, play the top card of your Draw Pile."
  },
  "cards:MELANCHOLY": {
   "name": "Melancholy",
   "ru": "Меланхолия",
-  "wiki": "https://sts2.gg/ru/cards/melancholy-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Melancholy",
+  "otherWiki": "https://sts2.gg/ru/cards/melancholy-necrobinder",
   "source": "https://spire-codex.com/rus/cards/melancholy",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 13 защиты. Стоит на 1 ед. энергии меньше, когда КТО УГОДНО погибает."
+  "desc": "Дает 13 защиты. Стоит на 1 ед. энергии меньше, когда КТО УГОДНО погибает.",
+  "enDesc": "Gain 13 Block. Reduce this card's cost by 1 Energy whenever ANYONE dies."
  },
  "cards:MELODIC_SHOT": {
   "name": "Melodic Shot",
   "ru": "Мелодичный выстрел",
-  "wiki": "https://spire-codex.com/rus/cards/melodic_shot?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Melodic_Shot",
+  "otherWiki": "https://spire-codex.com/rus/cards/melodic_shot?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Пронзает врага стрелой и наносит 12 урона. Наносит урон еще раз за каждую вашу мелодию.",
-  "extraLink": "https://spire-codex.com/api/cards/MELODIC_SHOT?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/MELODIC_SHOT?channel=beta&lang=rus",
+  "enDesc": "Shoot an Arrow to deal 12 damage. Hits an additional time for each Melody you have."
  },
  "cards:MEMENTO_MORI": {
   "name": "Memento Mori",
   "ru": "Мементо мори",
-  "wiki": "https://sts2.gg/ru/cards/memento-mori-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Memento_Mori",
+  "otherWiki": "https://sts2.gg/ru/cards/memento-mori-silent",
   "source": "https://spire-codex.com/rus/cards/memento_mori",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 9 урона. Наносит на 4 урона больше за каждую сброшенную в этом ходу карту."
+  "desc": "Наносит 9 урона. Наносит на 4 урона больше за каждую сброшенную в этом ходу карту.",
+  "enDesc": "Deal 9 damage. Deals 4 additional damage for each card discarded this turn."
  },
  "cards:METEOR_STRIKE": {
   "name": "Meteor Strike",
   "ru": "Метеоритный удар",
-  "wiki": "https://sts2.gg/ru/cards/meteor-strike-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Meteor_Strike",
+  "otherWiki": "https://sts2.gg/ru/cards/meteor-strike-defect",
   "source": "https://spire-codex.com/rus/cards/meteor_strike",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 24 урона. Заряжает 3 сферы плазмы."
+  "desc": "Наносит 24 урона. Заряжает 3 сферы плазмы.",
+  "enDesc": "Deal 24 damage. Channel 3 Plasma."
  },
  "cards:MIDNIGHT": {
   "name": "Midnight",
   "ru": "Полночь",
-  "wiki": "https://sts2.gg/ru/cards/midnight-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Midnight",
+  "otherWiki": "https://sts2.gg/ru/cards/midnight-ironclad",
   "source": "https://spire-codex.com/rus/cards/midnight",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 60 урона. Стоит на 1 1 ед. энергии меньше за каждую карту, сожженную ЛЮБЫМ игроком в этом бою."
+  "desc": "Наносит 60 урона. Стоит на 1 ед. энергии меньше за каждую карту, сожженную ЛЮБЫМ игроком в этом бою.",
+  "enDesc": "Deal 60 damage. Costs 1 less Energy for each card Exhausted this combat by ANYONE."
  },
  "cards:MIMIC": {
   "name": "Mimic",
   "ru": "Подражание",
-  "wiki": "https://sts2.gg/ru/cards/mimic-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Mimic",
+  "otherWiki": "https://sts2.gg/ru/cards/mimic-colorless",
   "source": "https://spire-codex.com/rus/cards/mimic",
   "sourceLabel": "Spire Codex",
   "desc": "Дает защиту, равную защите другого игрока.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Gain Block equal to the Block on another player.",
+  "enExtra": "Exhaust"
  },
  "cards:MIND_BLAST": {
   "name": "Mind Blast",
   "ru": "Ментальный взрыв",
-  "wiki": "https://sts2.gg/ru/cards/mind-blast-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Mind_Blast",
+  "otherWiki": "https://sts2.gg/ru/cards/mind-blast-colorless",
   "source": "https://spire-codex.com/rus/cards/mind_blast",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит урон, равный количеству карт в стопке добора.",
-  "extra": "Начальная"
+  "extra": "Начальная",
+  "enDesc": "Deal damage equal to the number of cards in your Draw Pile.",
+  "enExtra": "Innate"
  },
  "cards:MIRAGE": {
   "name": "Mirage",
   "ru": "Мираж",
-  "wiki": "https://sts2.gg/ru/cards/mirage-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Mirage",
+  "otherWiki": "https://sts2.gg/ru/cards/mirage-silent",
   "source": "https://spire-codex.com/rus/cards/mirage",
   "sourceLabel": "Spire Codex",
   "desc": "Дает защиту, равную яду на ВСЕХ врагах.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Gain Block equal to Poison on ALL enemies.",
+  "enExtra": "Exhaust"
  },
  "cards:MISERY": {
   "name": "Misery",
   "ru": "Страдания",
-  "wiki": "https://sts2.gg/ru/cards/misery-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Misery",
+  "otherWiki": "https://sts2.gg/ru/cards/misery-necrobinder",
   "source": "https://spire-codex.com/rus/cards/misery",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 7 урона. Накладывает отрицательные эффекты врага на ВСЕХ врагов."
+  "desc": "Наносит 7 урона. Накладывает отрицательные эффекты врага на ВСЕХ врагов.",
+  "enDesc": "Deal 7 damage. Apply any debuffs on the enemy to ALL other enemies."
  },
  "cards:MODDED": {
   "name": "Modded",
   "ru": "Модификация",
-  "wiki": "https://sts2.gg/ru/cards/modded-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Modded",
+  "otherWiki": "https://sts2.gg/ru/cards/modded-defect",
   "source": "https://spire-codex.com/rus/cards/modded",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 слот. Вы добираете 1 карту. Стоимость повышается на 1."
+  "desc": "Дает 1 слот. Вы добираете 1 карту. Стоимость повышается на 1.",
+  "enDesc": "Gain 1 Orb Slot. Draw 1 card. Increase this card's cost by 1."
  },
  "cards:MOLTEN_FIST": {
   "name": "Molten Fist",
   "ru": "Раскаленный кулак",
-  "wiki": "https://sts2.gg/ru/cards/molten-fist-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Molten_Fist",
+  "otherWiki": "https://sts2.gg/ru/cards/molten-fist-ironclad",
   "source": "https://spire-codex.com/rus/cards/molten_fist",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 10 урона. Удваивает количество уязвимости врага.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Deal 10 damage. Double the enemy's Vulnerable.",
+  "enExtra": "Exhaust"
  },
  "cards:MOMENTUM_STRIKE": {
   "name": "Momentum Strike",
   "ru": "Своевременный удар",
-  "wiki": "https://sts2.gg/ru/cards/momentum-strike-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Momentum_Strike",
+  "otherWiki": "https://sts2.gg/ru/cards/momentum-strike-defect",
   "source": "https://spire-codex.com/rus/cards/momentum_strike",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 11 урона. Стоимость понижается до 0 1 ед. энергии."
+  "desc": "Наносит 11 урона. Стоимость понижается до 0 ед. энергии.",
+  "enDesc": "Deal 11 damage. Reduce this card's cost to 0 Energy."
  },
  "cards:MONARCHS_GAZE": {
   "name": "Monarch's Gaze",
   "ru": "Королевский нрав",
-  "wiki": "https://sts2.gg/ru/cards/monarchs-gaze-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Monarch%27s_Gaze",
+  "otherWiki": "https://sts2.gg/ru/cards/monarchs-gaze-the-regent",
   "source": "https://spire-codex.com/rus/cards/monarchs_gaze",
   "sourceLabel": "Spire Codex",
-  "desc": "Враг теряет 1 силы в этом ходу, когда вы его атакуете."
+  "desc": "Враг теряет 1 силы в этом ходу, когда вы его атакуете.",
+  "enDesc": "Whenever you attack an enemy, it loses 1 Strength this turn."
  },
  "cards:MONOLOGUE": {
   "name": "Monologue",
   "ru": "Монолог",
-  "wiki": "https://sts2.gg/ru/cards/monologue-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Monologue",
+  "otherWiki": "https://sts2.gg/ru/cards/monologue-the-regent",
   "source": "https://spire-codex.com/rus/cards/monologue",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 силы на этот ход, когда вы разыгрываете карту."
+  "desc": "Дает 1 силы на этот ход, когда вы разыгрываете карту.",
+  "enDesc": "Whenever you play a card this turn, gain 1 Strength this turn."
  },
  "cards:MOTIF": {
   "name": "Motif",
   "ru": "Мотив",
-  "wiki": "https://spire-codex.com/rus/cards/motif?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Motif",
+  "otherWiki": "https://spire-codex.com/rus/cards/motif?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Вы добираете 1 карту, когда получаете новую мелодию.",
-  "extraLink": "https://spire-codex.com/api/cards/MOTIF?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/MOTIF?channel=beta&lang=rus",
+  "enDesc": "Whenever you gain a Melody, draw 1 card."
  },
  "cards:MOURNING_BLOW": {
   "name": "Mourning Blow",
   "ru": "Болезненная скорбь",
-  "wiki": "https://spire-codex.com/rus/cards/mourning_blow?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Mourning_Blow",
+  "otherWiki": "https://spire-codex.com/rus/cards/mourning_blow?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 10 урона. Преобразуется в «Печаль» и возвращается в руку.",
-  "extraLink": "https://spire-codex.com/api/cards/MOURNING_BLOW?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/MOURNING_BLOW?channel=beta&lang=rus",
+  "enDesc": "Deal 10 damage. Transform this into Sadness and return it to your Hand."
  },
  "cards:MULTI_CAST": {
   "name": "Multi-Cast",
   "ru": "Цепная реакция",
-  "wiki": "https://sts2.gg/ru/cards/multi-cast-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Multi-Cast",
+  "otherWiki": "https://sts2.gg/ru/cards/multi-cast-defect",
   "source": "https://spire-codex.com/rus/cards/multi_cast",
   "sourceLabel": "Spire Codex",
-  "desc": "Разряжает правую сферу X раз."
+  "desc": "Разряжает правую сферу X раз.",
+  "enDesc": "Evoke your rightmost Orb X times."
  },
  "cards:MURDER": {
   "name": "Murder",
   "ru": "Налет",
-  "wiki": "https://sts2.gg/ru/cards/murder-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Murder",
+  "otherWiki": "https://sts2.gg/ru/cards/murder-silent",
   "source": "https://spire-codex.com/rus/cards/murder",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 1 урона. Наносит на 1 урона больше за каждую добранную в этом бою карту."
+  "desc": "Наносит 1 урона. Наносит на 1 урона больше за каждую добранную в этом бою карту.",
+  "enDesc": "Deal 1 damage. Deals 1 additional damage for each card drawn this combat."
  },
  "cards:MY_SHINIES": {
   "name": "My Shinies",
   "ru": "Мои монетки",
-  "wiki": "https://spire-codex.com/rus/cards/my_shinies?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:My_Shinies",
+  "otherWiki": "https://spire-codex.com/rus/cards/my_shinies?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 2 урона. Наносит урон еще раз за каждые 25 имеющегося у вас золота.",
-  "extraLink": "https://spire-codex.com/api/cards/MY_SHINIES?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/MY_SHINIES?channel=beta&lang=rus",
+  "enDesc": "Deal 2 damage. Hits an additional time for every 25 Gold you have."
  },
  "cards:MYTHIC_FORM": {
   "name": "Mythic Form",
   "ru": "Облик мистика",
-  "wiki": "https://spire-codex.com/rus/cards/mythic_form?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Mythic_Form",
+  "otherWiki": "https://spire-codex.com/rus/cards/mythic_form?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Добавляет в руку случайную карту таро в начале хода.",
   "extra": "Эфирная",
-  "extraLink": "https://spire-codex.com/api/cards/MYTHIC_FORM?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/MYTHIC_FORM?channel=beta&lang=rus",
+  "enDesc": "At the start of your turn, add a random Tarot card into your Hand.",
+  "enExtra": "Ethereal"
  },
  "cards:NAIL": {
   "name": "Nail",
   "ru": "Загвоздка",
-  "wiki": "https://spire-codex.com/rus/cards/nail?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Nail",
+  "otherWiki": "https://spire-codex.com/rus/cards/nail?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 25 урона и накладывает 2 слабости и уязвимости, если враг пронзен.",
-  "extraLink": "https://spire-codex.com/api/cards/NAIL?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/NAIL?channel=beta&lang=rus",
+  "enDesc": "If the enemy is Impaled, deal 25 damage and apply 2 Weak and Vulnerable."
  },
  "cards:NECRO_MASTERY": {
   "name": "Necro Mastery",
   "ru": "Высшая некромантия",
-  "wiki": "https://sts2.gg/ru/cards/necro-mastery-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Necro_Mastery",
+  "otherWiki": "https://sts2.gg/ru/cards/necro-mastery-necrobinder",
   "source": "https://spire-codex.com/rus/cards/necro_mastery",
   "sourceLabel": "Spire Codex",
-  "desc": "Призывает 5. Когда Костя теряет ОЗ, все враги теряют столько же."
+  "desc": "Призывает 5. Когда Костя теряет ОЗ, все враги теряют столько же.",
+  "enDesc": "Summon 5. Whenever Osty loses HP, ALL enemies lose that much HP as well."
  },
  "cards:NEGATIVE_PULSE": {
   "name": "Negative Pulse",
   "ru": "Отрицательный пульс",
-  "wiki": "https://sts2.gg/ru/cards/negative-pulse-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Negative_Pulse",
+  "otherWiki": "https://sts2.gg/ru/cards/negative-pulse-necrobinder",
   "source": "https://spire-codex.com/rus/cards/negative_pulse",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 5 защиты. Накладывает 7 злого рока на ВСЕХ врагов."
+  "desc": "Дает 5 защиты. Накладывает 7 злого рока на ВСЕХ врагов.",
+  "enDesc": "Gain 5 Block. Apply 7 Doom to ALL enemies."
  },
  "cards:NEUROSURGE": {
   "name": "Neurosurge",
   "ru": "Мозговой штурм",
-  "wiki": "https://sts2.gg/ru/cards/neurosurge-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Neurosurge",
+  "otherWiki": "https://sts2.gg/ru/cards/neurosurge-necrobinder",
   "source": "https://spire-codex.com/rus/cards/neurosurge",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 3 ед. энергии. Вы добираете 2 карты. Вы получаете 3 злого рока в начале хода."
+  "desc": "Дает 3 ед. энергии. Вы добираете 2 карты. Вы получаете 3 злого рока в начале хода.",
+  "enDesc": "Gain 3 Energy. Draw 2 cards. At the start of your turn, apply 3 Doom to yourself."
  },
  "cards:NEUTRON_AEGIS": {
   "name": "Neutron Aegis",
   "ru": "Нейтронный купол",
-  "wiki": "https://sts2.gg/ru/cards/neutron-aegis-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Neutron_Aegis",
+  "otherWiki": "https://sts2.gg/ru/cards/neutron-aegis-the-regent",
   "source": "https://spire-codex.com/rus/cards/neutron_aegis",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 8 панциря."
+  "desc": "Дает 8 панциря.",
+  "enDesc": "Gain 8 Plating."
  },
  "cards:NIGHTMARE": {
   "name": "Nightmare",
   "ru": "Кошмар",
-  "wiki": "https://sts2.gg/ru/cards/nightmare-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Nightmare",
+  "otherWiki": "https://sts2.gg/ru/cards/nightmare-silent",
   "source": "https://spire-codex.com/rus/cards/nightmare",
   "sourceLabel": "Spire Codex",
   "desc": "Добавит в руку 3 копии выбранной в руке карты в следующем ходу.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Choose a card. Next turn, add 3 copies of that card into your Hand.",
+  "enExtra": "Exhaust"
  },
  "cards:NO_ESCAPE": {
   "name": "No Escape",
   "ru": "Замкнутый круг",
-  "wiki": "https://sts2.gg/ru/cards/no-escape-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:No_Escape",
+  "otherWiki": "https://sts2.gg/ru/cards/no-escape-necrobinder",
   "source": "https://spire-codex.com/rus/cards/no_escape",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает 10 злого рока. Накладывает еще 5 злого рока за каждые 10 злого рока врага."
+  "desc": "Накладывает 10 злого рока. Накладывает еще 5 злого рока за каждые 10 злого рока врага.",
+  "enDesc": "Apply 10 Doom, plus an additional 5 Doom for every 10 Doom already on this enemy."
  },
  "cards:NOCK": {
   "name": "Nock",
   "ru": "Зарубка",
-  "wiki": "https://spire-codex.com/rus/cards/nock?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Nock",
+  "otherWiki": "https://spire-codex.com/rus/cards/nock?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 5 тяги.",
-  "extraLink": "https://spire-codex.com/api/cards/NOCK?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/NOCK?channel=beta&lang=rus",
+  "enDesc": "Gain 5 Aim."
  },
  "cards:NOSTALGIA": {
   "name": "Nostalgia",
   "ru": "Ностальгия",
-  "wiki": "https://sts2.gg/ru/cards/nostalgia-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Nostalgia",
+  "otherWiki": "https://sts2.gg/ru/cards/nostalgia-colorless",
   "source": "https://spire-codex.com/rus/cards/nostalgia",
   "sourceLabel": "Spire Codex",
-  "desc": "Первая за ход Атака или Навык кладется на верх стопки добора."
+  "desc": "Первая за ход Атака или Навык кладется на верх стопки добора.",
+  "enDesc": "The first Attack or Skill you play each turn is placed on top of your Draw Pile."
  },
  "cards:NOT_YET": {
   "name": "Not Yet",
   "ru": "Еще не время",
-  "wiki": "https://sts2.gg/ru/cards/not-yet-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Not_Yet",
+  "otherWiki": "https://sts2.gg/ru/cards/not-yet-ironclad",
   "source": "https://spire-codex.com/rus/cards/not_yet",
   "sourceLabel": "Spire Codex",
   "desc": "Восполняет 10 ОЗ.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Heal 10 HP.",
+  "enExtra": "Exhaust"
  },
  "cards:NOXIOUS_FUMES": {
   "name": "Noxious Fumes",
   "ru": "Едкие испарения",
-  "wiki": "https://sts2.gg/ru/cards/noxious-fumes-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Noxious_Fumes",
+  "otherWiki": "https://sts2.gg/ru/cards/noxious-fumes-silent",
   "source": "https://spire-codex.com/rus/cards/noxious_fumes",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает 2 яда на ВСЕХ врагов в начале хода."
+  "desc": "Накладывает 2 яда на ВСЕХ врагов в начале хода.",
+  "enDesc": "At the start of your turn, apply 2 Poison to ALL enemies."
  },
  "cards:NULL": {
   "name": "Null",
   "ru": "Нуль",
-  "wiki": "https://sts2.gg/ru/cards/null-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Null",
+  "otherWiki": "https://sts2.gg/ru/cards/null-defect",
   "source": "https://spire-codex.com/rus/cards/null",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 10 урона. Накладывает 1 слабости. Заряжает 1 сферу тьмы."
+  "desc": "Наносит 10 урона. Накладывает 1 слабости. Заряжает 1 сферу тьмы.",
+  "enDesc": "Deal 10 damage. Apply 1 Weak. Channel 1 Dark."
  },
  "cards:OBLIVION": {
   "name": "Oblivion",
   "ru": "Забвение",
-  "wiki": "https://sts2.gg/ru/cards/oblivion-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Oblivion",
+  "otherWiki": "https://sts2.gg/ru/cards/oblivion-necrobinder",
   "source": "https://spire-codex.com/rus/cards/oblivion",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает на врага 3 злого рока, когда вы разыгрываете карту в этом ходу."
+  "desc": "Накладывает на врага 3 злого рока, когда вы разыгрываете карту в этом ходу.",
+  "enDesc": "Whenever you play a card this turn, apply 3 Doom to the enemy."
  },
  "cards:OFFERING": {
   "name": "Offering",
   "ru": "Подношение",
-  "wiki": "https://sts2.gg/ru/cards/offering-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Offering",
+  "otherWiki": "https://sts2.gg/ru/cards/offering-ironclad",
   "source": "https://spire-codex.com/rus/cards/offering",
   "sourceLabel": "Spire Codex",
   "desc": "Вы теряете 6 ОЗ. Дает 2 ед. энергии. Вы добираете 3 карты.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Lose 6 HP. Gain 2 Energy. Draw 3 cards.",
+  "enExtra": "Exhaust"
  },
  "cards:OMNISLICE": {
   "name": "Omnislice",
   "ru": "Всепронзающий выпад",
-  "wiki": "https://sts2.gg/ru/cards/omnislice-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Omnislice",
+  "otherWiki": "https://sts2.gg/ru/cards/omnislice-colorless",
   "source": "https://spire-codex.com/rus/cards/omnislice",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 8 урона. Наносит остальным врагам столько же урона."
+  "desc": "Наносит 8 урона. Наносит остальным врагам столько же урона.",
+  "enDesc": "Deal 8 damage. Damage ALL other enemies equal to the damage dealt."
  },
  "cards:ONE_FOR_ALL": {
   "name": "One for All",
   "ru": "Один за всех",
-  "wiki": "https://sts2.gg/ru/cards/one-for-all-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:One_for_All",
+  "otherWiki": "https://sts2.gg/ru/cards/one-for-all-defect",
   "source": "https://spire-codex.com/rus/cards/one_for_all",
   "sourceLabel": "Spire Codex",
-  "desc": "Атаки ВСЕХ игроков, стоящие 0 1 ед. энергии, наносят на 3 урона больше."
+  "desc": "Атаки ВСЕХ игроков, стоящие 0 ед. энергии, наносят на 3 урона больше.",
+  "enDesc": "EVERYONE'S 0 Energy Attacks deal 3 additional damage."
  },
  "cards:ONE_TWO_PUNCH": {
   "name": "One-Two Punch",
   "ru": "Комбо",
-  "wiki": "https://sts2.gg/ru/cards/one-two-punch-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:One-Two_Punch",
+  "otherWiki": "https://sts2.gg/ru/cards/one-two-punch-ironclad",
   "source": "https://spire-codex.com/rus/cards/one_two_punch",
   "sourceLabel": "Spire Codex",
-  "desc": "В этом ходу следующая Атака разыгрывается еще 1 раз."
+  "desc": "В этом ходу следующая Атака разыгрывается еще 1 раз.",
+  "enDesc": "This turn, your next Attack is played an extra time."
  },
  "cards:OPTIMISM": {
   "name": "Optimism",
   "ru": "Оптимизм",
-  "wiki": "https://spire-codex.com/rus/cards/optimism?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Optimism",
+  "otherWiki": "https://spire-codex.com/rus/cards/optimism?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Сжигает ВСЕ «Печали» в руке. Вы добираете по 1 карте за каждую сожженную карту.",
-  "extraLink": "https://spire-codex.com/api/cards/OPTIMISM?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/OPTIMISM?channel=beta&lang=rus",
+  "enDesc": "Exhaust ALL Sadness in your Hand. Draw 1 card for each card Exhausted."
  },
  "cards:ORBIT": {
   "name": "Orbit",
   "ru": "Орбита",
-  "wiki": "https://sts2.gg/ru/cards/orbit-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Orbit",
+  "otherWiki": "https://sts2.gg/ru/cards/orbit-the-regent",
   "source": "https://spire-codex.com/rus/cards/orbit",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ед. энергии за каждые потраченные 4 ед. энергии."
+  "desc": "Дает 1 ед. энергии за каждые потраченные 4 ед. энергии.",
+  "enDesc": "Every 4 Energy you spend, gain 1 Energy."
  },
  "cards:OUTBREAK": {
   "name": "Outbreak",
   "ru": "Эпидемия",
-  "wiki": "https://sts2.gg/ru/cards/outbreak-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Outbreak",
+  "otherWiki": "https://sts2.gg/ru/cards/outbreak-silent",
   "source": "https://spire-codex.com/rus/cards/outbreak",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает 9 яда на ВСЕХ врагов. Яд немедленно наносит урон."
+  "desc": "Накладывает 9 яда на ВСЕХ врагов. Яд немедленно наносит урон.",
+  "enDesc": "Apply 9 Poison to ALL enemies. Poison triggers immediately."
  },
  "cards:OUTRAGE": {
   "name": "Outrage",
   "ru": "Негодование",
-  "wiki": "https://sts2.gg/ru/cards/outrage-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Outrage",
+  "otherWiki": "https://sts2.gg/ru/cards/outrage-ironclad",
   "source": "https://spire-codex.com/rus/cards/outrage",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 9 урона. Добавляет копию в стопку сброса ВСЕХ игроков."
+  "desc": "Наносит 9 урона. Добавляет копию в стопку сброса ВСЕХ игроков.",
+  "enDesc": "Deal 9 damage. Add a copy of this card into EVERYONE'S Discard Pile."
  },
  "cards:OVERCLOCK": {
   "name": "Overclock",
   "ru": "Перегрев",
-  "wiki": "https://sts2.gg/ru/cards/overclock-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Overclock",
+  "otherWiki": "https://sts2.gg/ru/cards/overclock-defect",
   "source": "https://spire-codex.com/rus/cards/overclock",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете 2 карты. Добавляет «Ожог» в стопку сброса."
+  "desc": "Вы добираете 2 карты. Добавляет «Ожог» в стопку сброса.",
+  "enDesc": "Draw 2 cards. Add a Burn into your Discard Pile."
  },
  "cards:PACTS_END": {
   "name": "Pact's End",
   "ru": "Окончательный пакт",
-  "wiki": "https://sts2.gg/ru/cards/pacts-end-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pact%27s_End",
+  "otherWiki": "https://sts2.gg/ru/cards/pacts-end-ironclad",
   "source": "https://spire-codex.com/rus/cards/pacts_end",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 18 урона ВСЕМ врагам, если в стопке пепла не менее 3 карт."
+  "desc": "Наносит 18 урона ВСЕМ врагам, если в стопке пепла не менее 3 карт.",
+  "enDesc": "If you have 3 or more cards in your Exhaust Pile, deal 18 damage to ALL enemies."
  },
  "cards:PAGESTORM": {
   "name": "Pagestorm",
   "ru": "Переплет",
-  "wiki": "https://sts2.gg/ru/cards/pagestorm-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pagestorm",
+  "otherWiki": "https://sts2.gg/ru/cards/pagestorm-necrobinder",
   "source": "https://spire-codex.com/rus/cards/pagestorm",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете 1 карту, когда добираете эфирную карту."
+  "desc": "Вы добираете 1 карту, когда добираете эфирную карту.",
+  "enDesc": "Whenever you draw an Ethereal card, draw 1 card."
  },
  "cards:PALE_BLUE_DOT": {
   "name": "Pale Blue Dot",
   "ru": "Земля в иллюминаторе",
-  "wiki": "https://sts2.gg/ru/cards/pale-blue-dot-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pale_Blue_Dot",
+  "otherWiki": "https://sts2.gg/ru/cards/pale-blue-dot-the-regent",
   "source": "https://spire-codex.com/rus/cards/pale_blue_dot",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете еще 1 карту в начале следующего хода, если разыгрываете не менее 5 карт в текущем."
+  "desc": "Вы добираете еще 1 карту в начале следующего хода, если разыгрываете не менее 5 карт в текущем.",
+  "enDesc": "If you play 5 or more cards in a turn, draw 1 card at the start of your next turn."
  },
  "cards:PANACHE": {
   "name": "Panache",
   "ru": "Искрометность",
-  "wiki": "https://sts2.gg/ru/cards/panache-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Panache",
+  "otherWiki": "https://sts2.gg/ru/cards/panache-colorless",
   "source": "https://spire-codex.com/rus/cards/panache",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 10 урона ВСЕМ врагам за каждые 5 разыгранных за ход карт."
+  "desc": "Наносит 10 урона ВСЕМ врагам за каждые 5 разыгранных за ход карт.",
+  "enDesc": "Every time you play 5 cards in a single turn, deal 10 damage to ALL enemies."
  },
  "cards:PANIC_BUTTON": {
   "name": "Panic Button",
   "ru": "Красная кнопка",
-  "wiki": "https://sts2.gg/ru/cards/panic-button-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Panic_Button",
+  "otherWiki": "https://sts2.gg/ru/cards/panic-button-colorless",
   "source": "https://spire-codex.com/rus/cards/panic_button",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 30 защиты. Вы не сможете получать защиту от карт в течение 2 ходов.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Gain 30 Block. You cannot gain Block from cards for 2 turns.",
+  "enExtra": "Exhaust"
  },
  "cards:PARRY": {
   "name": "Parry",
   "ru": "Парирование",
-  "wiki": "https://sts2.gg/ru/cards/parry-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Parry",
+  "otherWiki": "https://sts2.gg/ru/cards/parry-the-regent",
   "source": "https://spire-codex.com/rus/cards/parry",
   "sourceLabel": "Spire Codex",
-  "desc": "Клинок монарха теперь дает 10 защиты."
+  "desc": "Клинок монарха теперь дает 10 защиты.",
+  "enDesc": "Sovereign Blade now gains 10 Block."
  },
  "cards:PARSE": {
   "name": "Parse",
   "ru": "Анализ",
-  "wiki": "https://sts2.gg/ru/cards/parse-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Parse",
+  "otherWiki": "https://sts2.gg/ru/cards/parse-necrobinder",
   "source": "https://spire-codex.com/rus/cards/parse",
   "sourceLabel": "Spire Codex",
   "desc": "Вы добираете 3 карты.",
-  "extra": "Эфирная"
+  "extra": "Эфирная",
+  "enDesc": "Draw 3 cards.",
+  "enExtra": "Ethereal"
  },
  "cards:PARTICLE_WALL": {
   "name": "Particle Wall",
   "ru": "Силовое поле",
-  "wiki": "https://sts2.gg/ru/cards/particle-wall-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Particle_Wall",
+  "otherWiki": "https://sts2.gg/ru/cards/particle-wall-the-regent",
   "source": "https://spire-codex.com/rus/cards/particle_wall",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 9 защиты. Возвращается в руку."
+  "desc": "Дает 9 защиты. Возвращается в руку.",
+  "enDesc": "Gain 9 Block. Return this card to your Hand."
  },
  "cards:PATTER": {
   "name": "Patter",
   "ru": "Перестук",
-  "wiki": "https://sts2.gg/ru/cards/patter-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Patter",
+  "otherWiki": "https://sts2.gg/ru/cards/patter-the-regent",
   "source": "https://spire-codex.com/rus/cards/patter",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 8 защиты. Дает 2 бодрости."
+  "desc": "Дает 8 защиты. Дает 2 бодрости.",
+  "enDesc": "Gain 8 Block. Gain 2 Vigor."
  },
  "cards:PERFECTED_STRIKE": {
   "name": "Perfected Strike",
   "ru": "Отточенный удар",
-  "wiki": "https://sts2.gg/ru/cards/perfected-strike-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Perfected_Strike",
+  "otherWiki": "https://sts2.gg/ru/cards/perfected-strike-ironclad",
   "source": "https://spire-codex.com/rus/cards/perfected_strike",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 6 урона. Наносит на 2 урона больше за каждую карту с «ударом» в названии."
+  "desc": "Наносит 6 урона. Наносит на 2 урона больше за каждую карту с «ударом» в названии.",
+  "enDesc": "Deal 6 damage. Deals 2 additional damage for ALL your cards containing “Strike”."
  },
  "cards:PHANTOM_BLADES": {
   "name": "Phantom Blades",
   "ru": "Призрачные клинки",
-  "wiki": "https://sts2.gg/ru/cards/phantom-blades-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Phantom_Blades",
+  "otherWiki": "https://sts2.gg/ru/cards/phantom-blades-silent",
   "source": "https://spire-codex.com/rus/cards/phantom_blades",
   "sourceLabel": "Spire Codex",
-  "desc": "«Заточки» оставляются. Первая «Заточка» за ход наносит на 9 урона больше."
+  "desc": "«Заточки» оставляются. Первая «Заточка» за ход наносит на 9 урона больше.",
+  "enDesc": "Shivs gain Retain. The first Shiv you play each turn deals 9 additional damage."
  },
  "cards:PHOTON_CUT": {
   "name": "Photon Cut",
   "ru": "Квантовый порез",
-  "wiki": "https://sts2.gg/ru/cards/photon-cut-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Photon_Cut",
+  "otherWiki": "https://sts2.gg/ru/cards/photon-cut-the-regent",
   "source": "https://spire-codex.com/rus/cards/photon_cut",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 10 урона. Вы добираете 1 карту. Вы кладете 1 выбранную карту из руки на верх стопки добора."
+  "desc": "Наносит 10 урона. Вы добираете 1 карту. Вы кладете 1 выбранную карту из руки на верх стопки добора.",
+  "enDesc": "Deal 10 damage. Draw 1 card. Put 1 card from your Hand on top of your Draw Pile."
  },
  "cards:PIERCING_WAIL": {
   "name": "Piercing Wail",
   "ru": "Пронзительный крик",
-  "wiki": "https://sts2.gg/ru/cards/piercing-wail-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Piercing_Wail",
+  "otherWiki": "https://sts2.gg/ru/cards/piercing-wail-silent",
   "source": "https://spire-codex.com/rus/cards/piercing_wail",
   "sourceLabel": "Spire Codex",
   "desc": "Отнимает у ВСЕХ врагов 6 силы на этот ход.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "ALL enemies lose 6 Strength this turn.",
+  "enExtra": "Exhaust"
  },
  "cards:PILLAGE": {
   "name": "Pillage",
   "ru": "Разбой",
-  "wiki": "https://sts2.gg/ru/cards/pillage-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pillage",
+  "otherWiki": "https://sts2.gg/ru/cards/pillage-ironclad",
   "source": "https://spire-codex.com/rus/cards/pillage",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 6 урона. Вы добираете карты до тех пор, пока не возьмете что-то кроме Атаки."
+  "desc": "Наносит 6 урона. Вы добираете карты до тех пор, пока не возьмете что-то кроме Атаки.",
+  "enDesc": "Deal 6 damage. Draw cards until you draw a non-Attack card."
  },
  "cards:PILLAR_OF_CREATION": {
   "name": "Pillar of Creation",
   "ru": "Основа мироздания",
-  "wiki": "https://sts2.gg/ru/cards/pillar-of-creation-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pillar_of_Creation",
+  "otherWiki": "https://sts2.gg/ru/cards/pillar-of-creation-the-regent",
   "source": "https://spire-codex.com/rus/cards/pillar_of_creation",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 защиты, когда создается карта."
+  "desc": "Дает 2 защиты, когда создается карта.",
+  "enDesc": "Whenever you create a card, gain 2 Block."
  },
  "cards:PINPOINT": {
   "name": "Pinpoint",
   "ru": "Ориентир",
-  "wiki": "https://sts2.gg/ru/cards/pinpoint-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pinpoint",
+  "otherWiki": "https://sts2.gg/ru/cards/pinpoint-silent",
   "source": "https://spire-codex.com/rus/cards/pinpoint",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 15 урона. Стоит на 1 1 ед. энергии меньше за каждый разыгранный в этом ходу Навык."
+  "desc": "Наносит 15 урона. Стоит на 1 ед. энергии меньше за каждый разыгранный в этом ходу Навык.",
+  "enDesc": "Deal 15 damage. Costs 1 less Energy for each Skill played this turn."
  },
  "cards:PLOT": {
   "name": "Plot",
   "ru": "Хитрый план",
-  "wiki": "https://sts2.gg/ru/cards/plot-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Plot",
+  "otherWiki": "https://sts2.gg/ru/cards/plot-the-regent",
   "source": "https://spire-codex.com/rus/cards/plot",
   "sourceLabel": "Spire Codex",
-  "desc": "ВСЕ игроки доберут 2 карты в начале следующего хода."
+  "desc": "ВСЕ игроки доберут 2 карты в начале следующего хода.",
+  "enDesc": "Next turn, ALL players draw 2 cards."
  },
  "cards:POISONED_STAB": {
   "name": "Poisoned Stab",
   "ru": "Отравленный нож",
-  "wiki": "https://sts2.gg/ru/cards/poisoned-stab-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Poisoned_Stab",
+  "otherWiki": "https://sts2.gg/ru/cards/poisoned-stab-silent",
   "source": "https://spire-codex.com/rus/cards/poisoned_stab",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 6 урона. Накладывает 3 яда."
+  "desc": "Наносит 6 урона. Накладывает 3 яда.",
+  "enDesc": "Deal 6 damage. Apply 3 Poison."
  },
  "cards:POKE": {
   "name": "Poke",
   "ru": "Тычок",
-  "wiki": "https://sts2.gg/ru/cards/poke-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Poke",
+  "otherWiki": "https://sts2.gg/ru/cards/poke-necrobinder",
   "source": "https://spire-codex.com/rus/cards/poke",
   "sourceLabel": "Spire Codex",
-  "desc": "Костя наносит 6 урона."
+  "desc": "Костя наносит 6 урона.",
+  "enDesc": "Osty deals 6 damage."
  },
  "cards:POMMEL_STRIKE": {
   "name": "Pommel Strike",
   "ru": "Удар эфесом",
-  "wiki": "https://sts2.gg/ru/cards/pommel-strike-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pommel_Strike",
+  "otherWiki": "https://sts2.gg/ru/cards/pommel-strike-ironclad",
   "source": "https://spire-codex.com/rus/cards/pommel_strike",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 9 урона. Вы добираете 1 карту."
+  "desc": "Наносит 9 урона. Вы добираете 1 карту.",
+  "enDesc": "Deal 9 damage. Draw 1 card."
  },
  "cards:POUNCE": {
   "name": "Pounce",
   "ru": "Наскок",
-  "wiki": "https://sts2.gg/ru/cards/pounce-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pounce",
+  "otherWiki": "https://sts2.gg/ru/cards/pounce-silent",
   "source": "https://spire-codex.com/rus/cards/pounce",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 14 урона. Следующий Навык стоит 0 1 ед. энергии."
+  "desc": "Наносит 14 урона. Следующий Навык стоит 0 ед. энергии.",
+  "enDesc": "Deal 14 damage. The next Skill you play costs 0 Energy."
  },
  "cards:PRECISE_CUT": {
   "name": "Precise Cut",
   "ru": "Скальпель",
-  "wiki": "https://sts2.gg/ru/cards/precise-cut-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Precise_Cut",
+  "otherWiki": "https://sts2.gg/ru/cards/precise-cut-silent",
   "source": "https://spire-codex.com/rus/cards/precise_cut",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 13 урона. Наносит на 2 урона меньше за каждую карту в руке, кроме себя."
+  "desc": "Наносит 13 урона. Наносит на 2 урона меньше за каждую карту в руке, кроме себя.",
+  "enDesc": "Deal 13 damage. Deals 2 less damage for each other card in your Hand."
  },
  "cards:PREDATOR": {
   "name": "Predator",
   "ru": "Хищник",
-  "wiki": "https://sts2.gg/ru/cards/predator-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Predator",
+  "otherWiki": "https://sts2.gg/ru/cards/predator-silent",
   "source": "https://spire-codex.com/rus/cards/predator",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 15 урона. Вы доберете еще 2 карты в начале следующего хода."
+  "desc": "Наносит 15 урона. Вы доберете еще 2 карты в начале следующего хода.",
+  "enDesc": "Deal 15 damage. Next turn, draw 2 cards."
  },
  "cards:PREP_TIME": {
   "name": "Prep Time",
   "ru": "Подготовка",
-  "wiki": "https://sts2.gg/ru/cards/prep-time-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Prep_Time",
+  "otherWiki": "https://sts2.gg/ru/cards/prep-time-colorless",
   "source": "https://spire-codex.com/rus/cards/prep_time",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 4 бодрости в начале хода."
+  "desc": "Дает 4 бодрости в начале хода.",
+  "enDesc": "At the start of your turn, gain 4 Vigor."
  },
  "cards:PREPARED": {
   "name": "Prepared",
   "ru": "Все схвачено",
-  "wiki": "https://sts2.gg/ru/cards/prepared-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Prepared",
+  "otherWiki": "https://sts2.gg/ru/cards/prepared-silent",
   "source": "https://spire-codex.com/rus/cards/prepared",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете 1 карту, затем сбрасываете 1 карту."
+  "desc": "Вы добираете 1 карту, затем сбрасываете 1 карту.",
+  "enDesc": "Draw 1 card. Discard 1 card."
  },
  "cards:PRIMAL_FORCE": {
   "name": "Primal Force",
   "ru": "Зов природы",
-  "wiki": "https://sts2.gg/ru/cards/primal-force-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Primal_Force",
+  "otherWiki": "https://sts2.gg/ru/cards/primal-force-ironclad",
   "source": "https://spire-codex.com/rus/cards/primal_force",
   "sourceLabel": "Spire Codex",
-  "desc": "Преобразует все Атаки в руке в «Булыжники»."
+  "desc": "Преобразует все Атаки в руке в «Булыжники».",
+  "enDesc": "Transform all Attacks in your Hand into Giant Rock."
  },
  "cards:PRODUCTION": {
   "name": "Production",
   "ru": "Производство",
-  "wiki": "https://sts2.gg/ru/cards/production-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Production",
+  "otherWiki": "https://sts2.gg/ru/cards/production-colorless",
   "source": "https://spire-codex.com/rus/cards/production",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 2 ед. энергии.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Gain 2 Energy.",
+  "enExtra": "Exhaust"
  },
  "cards:PROLONG": {
   "name": "Prolong",
   "ru": "Продолжение",
-  "wiki": "https://sts2.gg/ru/cards/prolong-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Prolong",
+  "otherWiki": "https://sts2.gg/ru/cards/prolong-colorless",
   "source": "https://spire-codex.com/rus/cards/prolong",
   "sourceLabel": "Spire Codex",
   "desc": "Даст защиту, равную текущей защите, в начале следующего хода.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Next turn, gain Block equal to your current Block.",
+  "enExtra": "Exhaust"
  },
  "cards:PROPHESIZE": {
   "name": "Prophesize",
   "ru": "Пророчество",
-  "wiki": "https://sts2.gg/ru/cards/prophesize-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Prophesize",
+  "otherWiki": "https://sts2.gg/ru/cards/prophesize-the-regent",
   "source": "https://spire-codex.com/rus/cards/prophesize",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете 6 карт."
+  "desc": "Вы добираете 6 карт.",
+  "enDesc": "Draw 6 cards."
  },
  "cards:PROWESS": {
   "name": "Prowess",
   "ru": "Удаль",
-  "wiki": "https://sts2.gg/ru/cards/prowess-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Prowess",
+  "otherWiki": "https://sts2.gg/ru/cards/prowess-colorless",
   "source": "https://spire-codex.com/rus/cards/prowess",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 силы. Дает 1 ловкости."
+  "desc": "Дает 1 силы. Дает 1 ловкости.",
+  "enDesc": "Gain 1 Strength. Gain 1 Dexterity."
  },
  "cards:PULL_AGGRO": {
   "name": "Pull Aggro",
   "ru": "Отвлекающий маневр",
-  "wiki": "https://sts2.gg/ru/cards/pull-aggro-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pull_Aggro",
+  "otherWiki": "https://sts2.gg/ru/cards/pull-aggro-necrobinder",
   "source": "https://spire-codex.com/rus/cards/pull_aggro",
   "sourceLabel": "Spire Codex",
-  "desc": "Призывает 4. Дает 7 защиты."
+  "desc": "Призывает 4. Дает 7 защиты.",
+  "enDesc": "Summon 4. Gain 7 Block."
  },
  "cards:PULL_FROM_BELOW": {
   "name": "Pull from Below",
   "ru": "Загробный захват",
-  "wiki": "https://sts2.gg/ru/cards/pull-from-below-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pull_from_Below",
+  "otherWiki": "https://sts2.gg/ru/cards/pull-from-below-necrobinder",
   "source": "https://spire-codex.com/rus/cards/pull_from_below",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит по 5 урона за каждую разыгранную за бой эфирную карту."
+  "desc": "Наносит по 5 урона за каждую разыгранную за бой эфирную карту.",
+  "enDesc": "Deal 5 damage for each Ethereal card played this combat."
  },
  "cards:PUNCH_OF_JOY": {
   "name": "Punch of Joy",
   "ru": "Отдушина",
-  "wiki": "https://spire-codex.com/rus/cards/punch_of_joy?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Punch_of_Joy",
+  "otherWiki": "https://spire-codex.com/rus/cards/punch_of_joy?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 14 урона. Преобразует 1 случайную «Печаль» в руке в «Радость».",
-  "extraLink": "https://spire-codex.com/api/cards/PUNCH_OF_JOY?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/PUNCH_OF_JOY?channel=beta&lang=rus",
+  "enDesc": "Deal 14 damage. Transform 1 random Sadness in your Hand into Joy."
  },
  "cards:PURITY": {
   "name": "Purity",
   "ru": "Непорочность",
-  "wiki": "https://sts2.gg/ru/cards/purity-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Purity",
+  "otherWiki": "https://sts2.gg/ru/cards/purity-colorless",
   "source": "https://spire-codex.com/rus/cards/purity",
   "sourceLabel": "Spire Codex",
   "desc": "Сжигает до 3 карт в руке.",
-  "extra": "Сжигается · Оставляется"
+  "extra": "Сжигается · Оставляется",
+  "enDesc": "Exhaust up to 3 cards in your Hand.",
+  "enExtra": "Exhaust · Retain"
  },
  "cards:PUTREFY": {
   "name": "Putrefy",
   "ru": "Разложение",
-  "wiki": "https://sts2.gg/ru/cards/putrefy-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Putrefy",
+  "otherWiki": "https://sts2.gg/ru/cards/putrefy-necrobinder",
   "source": "https://spire-codex.com/rus/cards/putrefy",
   "sourceLabel": "Spire Codex",
   "desc": "Накладывает 2 слабости. Накладывает 2 уязвимости.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Apply 2 Weak. Apply 2 Vulnerable.",
+  "enExtra": "Exhaust"
  },
  "cards:PYRE": {
   "name": "Pyre",
   "ru": "Костер",
-  "wiki": "https://sts2.gg/ru/cards/pyre-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pyre",
+  "otherWiki": "https://sts2.gg/ru/cards/pyre-ironclad",
   "source": "https://spire-codex.com/rus/cards/pyre",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ед. энергии в начале хода."
+  "desc": "Дает 1 ед. энергии в начале хода.",
+  "enDesc": "Gain 1 Energy at the start of each turn."
  },
  "cards:QUASAR": {
   "name": "Quasar",
   "ru": "Квазар",
-  "wiki": "https://sts2.gg/ru/cards/quasar-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Quasar",
+  "otherWiki": "https://sts2.gg/ru/cards/quasar-the-regent",
   "source": "https://spire-codex.com/rus/cards/quasar",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку 1 из 3 случайных бесцветных карт на выбор."
+  "desc": "Добавляет в руку 1 из 3 случайных бесцветных карт на выбор.",
+  "enDesc": "Choose 1 of 3 random Colorless cards to add into your Hand."
  },
  "cards:QUICK_SHOT": {
   "name": "Quick Shot",
   "ru": "Резкий выстрел",
-  "wiki": "https://spire-codex.com/rus/cards/quick_shot?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Quick_Shot",
+  "otherWiki": "https://spire-codex.com/rus/cards/quick_shot?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Пронзает врага стрелой и наносит 10 урона.",
-  "extraLink": "https://spire-codex.com/api/cards/QUICK_SHOT?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/QUICK_SHOT?channel=beta&lang=rus",
+  "enDesc": "Shoot an Arrow to deal 10 damage."
  },
  "cards:QUIETUS": {
   "name": "Quietus",
   "ru": "Тишь",
-  "wiki": "https://spire-codex.com/rus/cards/quietus?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Quietus",
+  "otherWiki": "https://spire-codex.com/rus/cards/quietus?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "В этом ходу следующая стрела наносит двойной урон.",
   "extra": "Сжигается",
-  "extraLink": "https://spire-codex.com/api/cards/QUIETUS?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/QUIETUS?channel=beta&lang=rus",
+  "enDesc": "This turn, your next Shot deals double damage.",
+  "enExtra": "Exhaust"
  },
  "cards:QUIVER": {
   "name": "Quiver",
   "ru": "Колчан",
-  "wiki": "https://spire-codex.com/rus/cards/quiver?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Quiver",
+  "otherWiki": "https://spire-codex.com/rus/cards/quiver?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 1 дополнительную стрелу.",
-  "extraLink": "https://spire-codex.com/api/cards/QUIVER?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/QUIVER?channel=beta&lang=rus",
+  "enDesc": "Gain 1 additional Arrow."
  },
  "cards:RADIATE": {
   "name": "Radiate",
   "ru": "Лучезарность",
-  "wiki": "https://sts2.gg/ru/cards/radiate-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Radiate",
+  "otherWiki": "https://sts2.gg/ru/cards/radiate-the-regent",
   "source": "https://spire-codex.com/rus/cards/radiate",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит по 3 урона ВСЕМ врагам за каждую полученную за ход 1 звезду."
+  "desc": "Наносит по 3 урона ВСЕМ врагам за каждую полученную за ход 1 звезду.",
+  "enDesc": "Deal 3 damage to ALL enemies for each 1 Star gained this turn."
  },
  "cards:RAGE": {
   "name": "Rage",
   "ru": "Ярость",
-  "wiki": "https://sts2.gg/ru/cards/rage-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rage",
+  "otherWiki": "https://sts2.gg/ru/cards/rage-ironclad",
   "source": "https://spire-codex.com/rus/cards/rage",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 3 защиты, когда вы разыгрываете Атаку в этом ходу."
+  "desc": "Дает 3 защиты, когда вы разыгрываете Атаку в этом ходу.",
+  "enDesc": "Whenever you play an Attack this turn, gain 3 Block."
  },
  "cards:RAIN_SHOT": {
   "name": "Rain Shot",
   "ru": "Штормовой выстрел",
-  "wiki": "https://spire-codex.com/rus/cards/rain_shot?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rain_Shot",
+  "otherWiki": "https://spire-codex.com/rus/cards/rain_shot?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Пронзает врага стрелой и наносит 12 урона. Наносит урон, равный полученному врагом, всем остальным врагам.",
-  "extraLink": "https://spire-codex.com/api/cards/RAIN_SHOT?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/RAIN_SHOT?channel=beta&lang=rus",
+  "enDesc": "Shoot an Arrow to deal 12 damage. Damage ALL other enemies equal to the damage dealt."
  },
  "cards:RAINBOW": {
   "name": "Rainbow",
   "ru": "Радуга",
-  "wiki": "https://sts2.gg/ru/cards/rainbow-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rainbow",
+  "otherWiki": "https://sts2.gg/ru/cards/rainbow-defect",
   "source": "https://spire-codex.com/rus/cards/rainbow",
   "sourceLabel": "Spire Codex",
   "desc": "Заряжает 1 сферу молнии. Заряжает 1 сферу льда. Заряжает 1 сферу тьмы.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Channel 1 Lightning. Channel 1 Frost. Channel 1 Dark.",
+  "enExtra": "Exhaust"
  },
  "cards:RALLY": {
   "name": "Rally",
   "ru": "Боевой дух",
-  "wiki": "https://sts2.gg/ru/cards/rally-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rally",
+  "otherWiki": "https://sts2.gg/ru/cards/rally-colorless",
   "source": "https://spire-codex.com/rus/cards/rally",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 12 защиты ВСЕМ игрокам."
+  "desc": "Дает 12 защиты ВСЕМ игрокам.",
+  "enDesc": "ALL players gain 12 Block."
  },
  "cards:RAMPAGE": {
   "name": "Rampage",
   "ru": "Раж",
-  "wiki": "https://sts2.gg/ru/cards/rampage-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rampage",
+  "otherWiki": "https://sts2.gg/ru/cards/rampage-ironclad",
   "source": "https://spire-codex.com/rus/cards/rampage",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 10 урона. Урон повышается на 5 до конца боя."
+  "desc": "Наносит 10 урона. Урон повышается на 5 до конца боя.",
+  "enDesc": "Deal 10 damage. Increase this card's damage by 5 this combat."
  },
  "cards:RATTLE": {
   "name": "Rattle",
   "ru": "Грохот костей",
-  "wiki": "https://sts2.gg/ru/cards/rattle-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rattle",
+  "otherWiki": "https://sts2.gg/ru/cards/rattle-necrobinder",
   "source": "https://spire-codex.com/rus/cards/rattle",
   "sourceLabel": "Spire Codex",
-  "desc": "Костя наносит 7 урона. Наносит урон еще раз за каждую предыдущую атаку Кости в этом ходу."
+  "desc": "Костя наносит 7 урона. Наносит урон еще раз за каждую предыдущую атаку Кости в этом ходу.",
+  "enDesc": "Osty deals 7 damage. Hits an additional time for each other time he has attacked this turn."
  },
  "cards:REANIMATE": {
   "name": "Reanimate",
   "ru": "Реанимация",
-  "wiki": "https://sts2.gg/ru/cards/reanimate-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Reanimate",
+  "otherWiki": "https://sts2.gg/ru/cards/reanimate-necrobinder",
   "source": "https://spire-codex.com/rus/cards/reanimate",
   "sourceLabel": "Spire Codex",
   "desc": "Призывает 20.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Summon 20.",
+  "enExtra": "Exhaust"
  },
  "cards:REAP": {
   "name": "Reap",
   "ru": "Жатва",
-  "wiki": "https://sts2.gg/ru/cards/reap-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Reap",
+  "otherWiki": "https://sts2.gg/ru/cards/reap-necrobinder",
   "source": "https://spire-codex.com/rus/cards/reap",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 27 урона.",
-  "extra": "Оставляется"
+  "extra": "Оставляется",
+  "enDesc": "Deal 27 damage.",
+  "enExtra": "Retain"
  },
  "cards:REAPER_FORM": {
   "name": "Reaper Form",
   "ru": "Облик жнеца",
-  "wiki": "https://sts2.gg/ru/cards/reaper-form-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Reaper_Form",
+  "otherWiki": "https://sts2.gg/ru/cards/reaper-form-necrobinder",
   "source": "https://spire-codex.com/rus/cards/reaper_form",
   "sourceLabel": "Spire Codex",
-  "desc": "Атаки накладывают злой рок, равный нанесенному урону."
+  "desc": "Атаки накладывают злой рок, равный нанесенному урону.",
+  "enDesc": "Whenever Attacks deal damage, apply that much Doom."
  },
  "cards:REAVE": {
   "name": "Reave",
   "ru": "Расхищение",
-  "wiki": "https://sts2.gg/ru/cards/reave-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Reave",
+  "otherWiki": "https://sts2.gg/ru/cards/reave-necrobinder",
   "source": "https://spire-codex.com/rus/cards/reave",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 10 урона. Добавляет «Душу» в стопку добора."
+  "desc": "Наносит 10 урона. Добавляет «Душу» в стопку добора.",
+  "enDesc": "Deal 10 damage. Add a Soul into your Draw Pile."
  },
  "cards:REBOOT": {
   "name": "Reboot",
   "ru": "Перезагрузка",
-  "wiki": "https://sts2.gg/ru/cards/reboot-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Reboot",
+  "otherWiki": "https://sts2.gg/ru/cards/reboot-defect",
   "source": "https://spire-codex.com/rus/cards/reboot",
   "sourceLabel": "Spire Codex",
   "desc": "ВСЕ карты замешиваются в стопку добора. Вы добираете 4 карты.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Shuffle ALL your cards into your Draw Pile. Draw 4 cards.",
+  "enExtra": "Exhaust"
  },
  "cards:RECALL": {
   "name": "Recall",
   "ru": "Возврат",
-  "wiki": "https://spire-codex.com/rus/cards/recall?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Recall",
+  "otherWiki": "https://spire-codex.com/rus/cards/recall?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Вы извлекаете стрелу, если враг пронзен.",
   "extra": "Сжигается · Оставляется",
-  "extraLink": "https://spire-codex.com/api/cards/RECALL?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/RECALL?channel=beta&lang=rus",
+  "enDesc": "If the enemy is Impaled, Dislodge.",
+  "enExtra": "Exhaust · Retain"
  },
  "cards:REFINE_BLADE": {
   "name": "Refine Blade",
   "ru": "Отточенный клинок",
-  "wiki": "https://sts2.gg/ru/cards/refine-blade-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Refine_Blade",
+  "otherWiki": "https://sts2.gg/ru/cards/refine-blade-the-regent",
   "source": "https://spire-codex.com/rus/cards/refine_blade",
   "sourceLabel": "Spire Codex",
-  "desc": "Закаляет 8. Даст 1 ед. энергии в начале следующего хода."
+  "desc": "Закаляет 8. Даст 1 ед. энергии в начале следующего хода.",
+  "enDesc": "Forge 8. Next turn, gain 1 Energy."
  },
  "cards:REFLECT": {
   "name": "Reflect",
   "ru": "Отражение",
-  "wiki": "https://sts2.gg/ru/cards/reflect-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Reflect",
+  "otherWiki": "https://sts2.gg/ru/cards/reflect-the-regent",
   "source": "https://spire-codex.com/rus/cards/reflect",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 15 защиты. Наносит полученный по защите урон в ответ до следующего хода."
+  "desc": "Дает 15 защиты. Наносит полученный по защите урон в ответ до следующего хода.",
+  "enDesc": "Gain 15 Block. Blocked attack damage is reflected to your attacker this turn."
  },
  "cards:REFLEX": {
   "name": "Reflex",
   "ru": "Рефлекс",
-  "wiki": "https://sts2.gg/ru/cards/reflex-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Reflex",
+  "otherWiki": "https://sts2.gg/ru/cards/reflex-silent",
   "source": "https://spire-codex.com/rus/cards/reflex",
   "sourceLabel": "Spire Codex",
   "desc": "Вы добираете 2 карты.",
-  "extra": "Коварная"
+  "extra": "Коварная",
+  "enDesc": "Draw 2 cards.",
+  "enExtra": "Sly"
  },
  "cards:REFRACT": {
   "name": "Refract",
   "ru": "Преломление",
-  "wiki": "https://sts2.gg/ru/cards/refract-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Refract",
+  "otherWiki": "https://sts2.gg/ru/cards/refract-defect",
   "source": "https://spire-codex.com/rus/cards/refract",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 10 урона 2 раза. Заряжает 2 сферы стекла."
+  "desc": "Наносит 10 урона 2 раза. Заряжает 2 сферы стекла.",
+  "enDesc": "Deal 10 damage twice. Channel 2 Glass."
  },
  "cards:REND": {
   "name": "Rend",
   "ru": "Раскол",
-  "wiki": "https://sts2.gg/ru/cards/rend-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rend",
+  "otherWiki": "https://sts2.gg/ru/cards/rend-colorless",
   "source": "https://spire-codex.com/rus/cards/rend",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 10 урона. Наносит еще 5 больше за каждый отрицательный эффект врага."
+  "desc": "Наносит 10 урона. Наносит еще 5 больше за каждый отрицательный эффект врага.",
+  "enDesc": "Deal 10 damage. Deals 5 additional damage for each unique debuff on the enemy."
  },
  "cards:REPEAT_SHOT": {
   "name": "Repeat Shot",
   "ru": "Повторный выстрел",
-  "wiki": "https://spire-codex.com/rus/cards/repeat_shot?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Repeat_Shot",
+  "otherWiki": "https://spire-codex.com/rus/cards/repeat_shot?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Пронзает врага стрелой и наносит 13 урона X раз.",
-  "extraLink": "https://spire-codex.com/api/cards/REPEAT_SHOT?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/REPEAT_SHOT?channel=beta&lang=rus",
+  "enDesc": "Shoot an Arrow to deal 13 damage X times."
  },
  "cards:RESONANCE": {
   "name": "Resonance",
   "ru": "Резонанс",
-  "wiki": "https://sts2.gg/ru/cards/resonance-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Resonance",
+  "otherWiki": "https://sts2.gg/ru/cards/resonance-the-regent",
   "source": "https://spire-codex.com/rus/cards/resonance",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 силы. Отнимает у ВСЕХ врагов 1 силы."
+  "desc": "Дает 1 силы. Отнимает у ВСЕХ врагов 1 силы.",
+  "enDesc": "Gain 1 Strength. ALL enemies lose 1 Strength."
  },
  "cards:RESTLESSNESS": {
   "name": "Restlessness",
   "ru": "Неугомонность",
-  "wiki": "https://sts2.gg/ru/cards/restlessness-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Restlessness",
+  "otherWiki": "https://sts2.gg/ru/cards/restlessness-colorless",
   "source": "https://spire-codex.com/rus/cards/restlessness",
   "sourceLabel": "Spire Codex",
   "desc": "Вы добираете 2 карты и получаете 2 ед. энергии, если в руке нет карт.",
-  "extra": "Оставляется"
+  "extra": "Оставляется",
+  "enDesc": "If your Hand is empty, draw 2 cards and gain 2 Energy.",
+  "enExtra": "Retain"
  },
  "cards:RHYTHM_STRIKE": {
   "name": "Rhythm Strike",
   "ru": "Ритмичный удар",
-  "wiki": "https://spire-codex.com/rus/cards/rhythm_strike?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rhythm_Strike",
+  "otherWiki": "https://spire-codex.com/rus/cards/rhythm_strike?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 4 урона. Наносит урон еще раз за каждую вашу мелодию.",
-  "extraLink": "https://spire-codex.com/api/cards/RHYTHM_STRIKE?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/RHYTHM_STRIKE?channel=beta&lang=rus",
+  "enDesc": "Deal 4 damage. Hits an additional time for each Melody you have."
  },
  "cards:RICOCHET": {
   "name": "Ricochet",
   "ru": "Рикошет",
-  "wiki": "https://sts2.gg/ru/cards/ricochet-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ricochet",
+  "otherWiki": "https://sts2.gg/ru/cards/ricochet-silent",
   "source": "https://spire-codex.com/rus/cards/ricochet",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 3 урона случайному врагу 4 раза.",
-  "extra": "Коварная"
+  "extra": "Коварная",
+  "enDesc": "Deal 3 damage to a random enemy 4 times.",
+  "enExtra": "Sly"
  },
  "cards:RIGHT_HAND_HAND": {
   "name": "Right Hand Hand",
   "ru": "Десница",
-  "wiki": "https://sts2.gg/ru/cards/right-hand-hand-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Right_Hand_Hand",
+  "otherWiki": "https://sts2.gg/ru/cards/right-hand-hand-necrobinder",
   "source": "https://spire-codex.com/rus/cards/right_hand_hand",
   "sourceLabel": "Spire Codex",
-  "desc": "Костя наносит 4 урона. Вы берете эту карту из стопки сброса, когда разыгрываете карту стоимостью 2 ед. энергии или более."
+  "desc": "Костя наносит 4 урона. Вы берете эту карту из стопки сброса, когда разыгрываете карту стоимостью 2 ед. энергии или более.",
+  "enDesc": "Osty deals 4 damage. Whenever you play a card that costs 2 Energy or more, return this to your Hand from the Discard Pile."
  },
  "cards:ROCKET_PUNCH": {
   "name": "Rocket Punch",
   "ru": "Ракета-кулак",
-  "wiki": "https://sts2.gg/ru/cards/rocket-punch-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rocket_Punch",
+  "otherWiki": "https://sts2.gg/ru/cards/rocket-punch-defect",
   "source": "https://spire-codex.com/rus/cards/rocket_punch",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 13 урона. Вы добираете 1 карту. Стоимость понижается на 1 1 ед. энергии на одно разыгрывание, когда вы создаете Статус."
+  "desc": "Наносит 13 урона. Вы добираете 1 карту. Стоимость понижается на 1 ед. энергии на одно разыгрывание, когда вы создаете Статус.",
+  "enDesc": "Deal 13 damage. Draw 1 card. Whenever you create a Status, reduce this card's cost by 1 Energy until played."
  },
  "cards:ROLLING_BOULDER": {
   "name": "Rolling Boulder",
   "ru": "Каменная лавина",
-  "wiki": "https://sts2.gg/ru/cards/rolling-boulder-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rolling_Boulder",
+  "otherWiki": "https://sts2.gg/ru/cards/rolling-boulder-colorless",
   "source": "https://spire-codex.com/rus/cards/rolling_boulder",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 5 урона ВСЕМ врагам в начале хода, затем урон повышается на 5."
+  "desc": "Наносит 5 урона ВСЕМ врагам в начале хода, затем урон повышается на 5.",
+  "enDesc": "At the start of your turn, deal 5 damage to ALL enemies and increase this damage by 5."
  },
  "cards:ROYAL_GAMBLE": {
   "name": "Royal Gamble",
   "ru": "Королевская казна",
-  "wiki": "https://sts2.gg/ru/cards/royal-gamble-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Royal_Gamble",
+  "otherWiki": "https://sts2.gg/ru/cards/royal-gamble-the-regent",
   "source": "https://spire-codex.com/rus/cards/royal_gamble",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 9 1 звезду.",
-  "extra": "Сжигается"
+  "desc": "Дает 9 звёзд.",
+  "extra": "Сжигается",
+  "enDesc": "Gain 9 Stars.",
+  "enExtra": "Exhaust"
  },
  "cards:ROYALTIES": {
   "name": "Royalties",
   "ru": "Дань",
-  "wiki": "https://sts2.gg/ru/cards/royalties-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Royalties",
+  "otherWiki": "https://sts2.gg/ru/cards/royalties-the-regent",
   "source": "https://spire-codex.com/rus/cards/royalties",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 30 золота в конце боя."
+  "desc": "Дает 30 золота в конце боя.",
+  "enDesc": "At the end of combat, gain 30 Gold."
  },
  "cards:RUMMAGE": {
   "name": "Rummage",
   "ru": "Мелочевка",
-  "wiki": "https://spire-codex.com/rus/cards/rummage?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rummage",
+  "otherWiki": "https://spire-codex.com/rus/cards/rummage?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Вы добираете 3 карты. Добавляет в руку «Печаль».",
-  "extraLink": "https://spire-codex.com/api/cards/RUMMAGE?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/RUMMAGE?channel=beta&lang=rus",
+  "enDesc": "Draw 3 cards. Add a Sadness into your Hand."
  },
  "cards:RUPTURE": {
   "name": "Rupture",
   "ru": "Надрыв",
-  "wiki": "https://sts2.gg/ru/cards/rupture-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rupture",
+  "otherWiki": "https://sts2.gg/ru/cards/rupture-ironclad",
   "source": "https://spire-codex.com/rus/cards/rupture",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 силы, когда вы теряете ОЗ в свой ход."
+  "desc": "Дает 1 силы, когда вы теряете ОЗ в свой ход.",
+  "enDesc": "Whenever you lose HP on your turn, gain 1 Strength."
  },
  "cards:SACRIFICE": {
   "name": "Sacrifice",
   "ru": "Жертвоприношение",
-  "wiki": "https://sts2.gg/ru/cards/sacrifice-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sacrifice",
+  "otherWiki": "https://sts2.gg/ru/cards/sacrifice-necrobinder",
   "source": "https://spire-codex.com/rus/cards/sacrifice",
   "sourceLabel": "Spire Codex",
   "desc": "Если Костя призван, он погибает, а вы получаете защиту, втрое превышающую его максимальные ОЗ.",
-  "extra": "Оставляется"
+  "extra": "Оставляется",
+  "enDesc": "If Osty is alive, he dies and you gain Block equal to triple his Max HP.",
+  "enExtra": "Retain"
  },
  "cards:SALVO": {
   "name": "Salvo",
   "ru": "Залп",
-  "wiki": "https://sts2.gg/ru/cards/salvo-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Salvo",
+  "otherWiki": "https://sts2.gg/ru/cards/salvo-colorless",
   "source": "https://spire-codex.com/rus/cards/salvo",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 12 урона. В этом ходу вы оставляете карты в руке."
+  "desc": "Наносит 12 урона. В этом ходу вы оставляете карты в руке.",
+  "enDesc": "Deal 12 damage. Retain your Hand this turn."
  },
  "cards:SCAVENGE": {
   "name": "Scavenge",
   "ru": "Переработка",
-  "wiki": "https://sts2.gg/ru/cards/scavenge-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Scavenge",
+  "otherWiki": "https://sts2.gg/ru/cards/scavenge-defect",
   "source": "https://spire-codex.com/rus/cards/scavenge",
   "sourceLabel": "Spire Codex",
-  "desc": "Сжигает выбранную карту. Даст 2 ед. энергии в начале следующего хода."
+  "desc": "Сжигает выбранную карту. Даст 2 ед. энергии в начале следующего хода.",
+  "enDesc": "Exhaust a card. Next turn, gain 2 Energy."
  },
  "cards:SCOURGE": {
   "name": "Scourge",
   "ru": "Бичевание",
-  "wiki": "https://sts2.gg/ru/cards/scourge-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Scourge",
+  "otherWiki": "https://sts2.gg/ru/cards/scourge-necrobinder",
   "source": "https://spire-codex.com/rus/cards/scourge",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает 13 злого рока. Вы добираете 1 карту."
+  "desc": "Накладывает 13 злого рока. Вы добираете 1 карту.",
+  "enDesc": "Apply 13 Doom. Draw 1 card."
  },
  "cards:SCRAPE": {
   "name": "Scrape",
   "ru": "Освежевание",
-  "wiki": "https://sts2.gg/ru/cards/scrape-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Scrape",
+  "otherWiki": "https://sts2.gg/ru/cards/scrape-defect",
   "source": "https://spire-codex.com/rus/cards/scrape",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 7 урона. Вы добираете 4 карты. Вы сбрасываете все добранные карты стоимостью более 0 1 ед. энергии."
+  "desc": "Наносит 7 урона. Вы добираете 4 карты. Вы сбрасываете все добранные карты стоимостью более 0 ед. энергии.",
+  "enDesc": "Deal 7 damage. Draw 4 cards. Discard all cards drawn this way that do not cost 0 Energy."
  },
  "cards:SCRAWL": {
   "name": "Scrawl",
   "ru": "Писанина",
-  "wiki": "https://sts2.gg/ru/cards/scrawl-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Scrawl",
+  "otherWiki": "https://sts2.gg/ru/cards/scrawl-colorless",
   "source": "https://spire-codex.com/rus/cards/scrawl",
   "sourceLabel": "Spire Codex",
   "desc": "Вы добираете карты, пока рука не заполнится.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Draw cards until your Hand is full.",
+  "enExtra": "Exhaust"
  },
  "cards:SCULPTING_STRIKE": {
   "name": "Sculpting Strike",
   "ru": "Высекающий удар",
-  "wiki": "https://sts2.gg/ru/cards/sculpting-strike-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sculpting_Strike",
+  "otherWiki": "https://sts2.gg/ru/cards/sculpting-strike-necrobinder",
   "source": "https://spire-codex.com/rus/cards/sculpting_strike",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 9 урона. Выбранная в руке карта становится эфирной."
+  "desc": "Наносит 9 урона. Выбранная в руке карта становится эфирной.",
+  "enDesc": "Deal 9 damage. Add Ethereal to a card in your Hand."
  },
  "cards:SEANCE": {
   "name": "Seance",
   "ru": "Обряд",
-  "wiki": "https://sts2.gg/ru/cards/seance-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Seance",
+  "otherWiki": "https://sts2.gg/ru/cards/seance-necrobinder",
   "source": "https://spire-codex.com/rus/cards/seance",
   "sourceLabel": "Spire Codex",
   "desc": "Преобразует выбранную в стопке добора карту в «Душу».",
-  "extra": "Эфирная"
+  "extra": "Эфирная",
+  "enDesc": "Transform a card in your Draw Pile into Soul.",
+  "enExtra": "Ethereal"
  },
  "cards:SECOND_WIND": {
   "name": "Second Wind",
   "ru": "Второе дыхание",
-  "wiki": "https://sts2.gg/ru/cards/second-wind-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Second_Wind",
+  "otherWiki": "https://sts2.gg/ru/cards/second-wind-ironclad",
   "source": "https://spire-codex.com/rus/cards/second_wind",
   "sourceLabel": "Spire Codex",
-  "desc": "Сжигает все карты в руке, кроме Атак. Дает по 5 защиты за каждую."
+  "desc": "Сжигает все карты в руке, кроме Атак. Дает по 5 защиты за каждую.",
+  "enDesc": "Exhaust all non-Attack cards in your Hand. Gain 5 Block for each card Exhausted."
  },
  "cards:SECRET_TECHNIQUE": {
   "name": "Secret Technique",
   "ru": "Тайная техника",
-  "wiki": "https://sts2.gg/ru/cards/secret-technique-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Secret_Technique",
+  "otherWiki": "https://sts2.gg/ru/cards/secret-technique-colorless",
   "source": "https://spire-codex.com/rus/cards/secret_technique",
   "sourceLabel": "Spire Codex",
   "desc": "Вы берете Навык из стопки добора.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Put a Skill from your Draw Pile into your Hand.",
+  "enExtra": "Exhaust"
  },
  "cards:SECRET_WEAPON": {
   "name": "Secret Weapon",
   "ru": "Тайное оружие",
-  "wiki": "https://sts2.gg/ru/cards/secret-weapon-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Secret_Weapon",
+  "otherWiki": "https://sts2.gg/ru/cards/secret-weapon-colorless",
   "source": "https://spire-codex.com/rus/cards/secret_weapon",
   "sourceLabel": "Spire Codex",
   "desc": "Вы берете Атаку из стопки добора.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Put an Attack from your Draw Pile into your Hand.",
+  "enExtra": "Exhaust"
  },
  "cards:SEEKER_STRIKE": {
   "name": "Seeker Strike",
   "ru": "Удар искателя",
-  "wiki": "https://sts2.gg/ru/cards/seeker-strike-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Seeker_Strike",
+  "otherWiki": "https://sts2.gg/ru/cards/seeker-strike-colorless",
   "source": "https://spire-codex.com/rus/cards/seeker_strike",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 9 урона. Вы берете 1 из 3 карт из стопки добора на выбор."
+  "desc": "Наносит 9 урона. Вы берете 1 из 3 карт из стопки добора на выбор.",
+  "enDesc": "Deal 9 damage. Choose 1 of 3 cards in your Draw Pile to add into your Hand."
  },
  "cards:SEEKING_EDGE": {
   "name": "Seeking Edge",
   "ru": "Жаждущий клинок",
-  "wiki": "https://sts2.gg/ru/cards/seeking-edge-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Seeking_Edge",
+  "otherWiki": "https://sts2.gg/ru/cards/seeking-edge-the-regent",
   "source": "https://spire-codex.com/rus/cards/seeking_edge",
   "sourceLabel": "Spire Codex",
-  "desc": "Закаляет 7. Клинок монарха наносит урон ВСЕМ врагам."
+  "desc": "Закаляет 7. Клинок монарха наносит урон ВСЕМ врагам.",
+  "enDesc": "Forge 7. Sovereign Blade now deals damage to ALL enemies."
  },
  "cards:SELF_DEPRECATE": {
   "name": "Self Deprecate",
   "ru": "Самоирония",
-  "wiki": "https://spire-codex.com/rus/cards/self_deprecate?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Self_Deprecate",
+  "otherWiki": "https://spire-codex.com/rus/cards/self_deprecate?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Добавляет в руку «Печаль». Добавляет в руку другим игрокам «Радость».",
-  "extraLink": "https://spire-codex.com/api/cards/SELF_DEPRECATE?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/SELF_DEPRECATE?channel=beta&lang=rus",
+  "enDesc": "Add a Sadness to your Hand. Add 1 Joy to all allies' Hands."
  },
  "cards:SENTRY_MODE": {
   "name": "Sentry Mode",
   "ru": "Дозор",
-  "wiki": "https://sts2.gg/ru/cards/sentry-mode-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sentry_Mode",
+  "otherWiki": "https://sts2.gg/ru/cards/sentry-mode-necrobinder",
   "source": "https://spire-codex.com/rus/cards/sentry_mode",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку 1 «Всевидящее око» в начале хода."
+  "desc": "Добавляет в руку 1 «Всевидящее око» в начале хода.",
+  "enDesc": "At the start of your turn, add 1 Sweeping Gaze into your Hand."
  },
  "cards:SERPENT_FORM": {
   "name": "Serpent Form",
   "ru": "Облик змеи",
-  "wiki": "https://sts2.gg/ru/cards/serpent-form-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Serpent_Form",
+  "otherWiki": "https://sts2.gg/ru/cards/serpent-form-silent",
   "source": "https://spire-codex.com/rus/cards/serpent_form",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 4 урона случайному врагу, когда вы разыгрываете карту."
+  "desc": "Наносит 4 урона случайному врагу, когда вы разыгрываете карту.",
+  "enDesc": "Whenever you play a card, deal 4 damage to a random enemy."
  },
  "cards:SERRATED_ARROWS": {
   "name": "Serrated Arrows",
   "ru": "Зазубренные стрелы",
-  "wiki": "https://spire-codex.com/rus/cards/serrated_arrows?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Serrated_Arrows",
+  "otherWiki": "https://spire-codex.com/rus/cards/serrated_arrows?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Пронзенные враги получают на 50% больше урона от ваших Атак.",
-  "extraLink": "https://spire-codex.com/api/cards/SERRATED_ARROWS?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/SERRATED_ARROWS?channel=beta&lang=rus",
+  "enDesc": "Impaled enemies take 50% more damage from your Attacks."
  },
  "cards:SETUP_STRIKE": {
   "name": "Setup Strike",
   "ru": "Удар для разогрева",
-  "wiki": "https://sts2.gg/ru/cards/setup-strike-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Setup_Strike",
+  "otherWiki": "https://sts2.gg/ru/cards/setup-strike-ironclad",
   "source": "https://spire-codex.com/rus/cards/setup_strike",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 7 урона. Дает 3 силы на этот ход."
+  "desc": "Наносит 7 урона. Дает 3 силы на этот ход.",
+  "enDesc": "Deal 7 damage. Gain 3 Strength this turn."
  },
  "cards:SEVEN_STARS": {
   "name": "Seven Stars",
   "ru": "Семь звезд",
-  "wiki": "https://sts2.gg/ru/cards/seven-stars-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Seven_Stars",
+  "otherWiki": "https://sts2.gg/ru/cards/seven-stars-the-regent",
   "source": "https://spire-codex.com/rus/cards/seven_stars",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 7 урона ВСЕМ врагам 7 раз."
+  "desc": "Наносит 7 урона ВСЕМ врагам 7 раз.",
+  "enDesc": "Deal 7 damage to ALL enemies 7 times."
  },
  "cards:SEVERANCE": {
   "name": "Severance",
   "ru": "Отречение",
-  "wiki": "https://sts2.gg/ru/cards/severance-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Severance",
+  "otherWiki": "https://sts2.gg/ru/cards/severance-necrobinder",
   "source": "https://spire-codex.com/rus/cards/severance",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 13 урона. Добавляет «Душу» в стопку добора, руку и стопку сброса."
+  "desc": "Наносит 13 урона. Добавляет «Душу» в стопку добора, руку и стопку сброса.",
+  "enDesc": "Deal 13 damage. Add a Soul into your Draw Pile, Hand, and Discard Pile."
  },
  "cards:SHADOW_SHIELD": {
   "name": "Shadow Shield",
   "ru": "Теневой щит",
-  "wiki": "https://sts2.gg/ru/cards/shadow-shield-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Shadow_Shield",
+  "otherWiki": "https://sts2.gg/ru/cards/shadow-shield-defect",
   "source": "https://spire-codex.com/rus/cards/shadow_shield",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 11 защиты. Заряжает 1 сферу тьмы."
+  "desc": "Дает 11 защиты. Заряжает 1 сферу тьмы.",
+  "enDesc": "Gain 11 Block. Channel 1 Dark."
  },
  "cards:SHADOW_STEP": {
   "name": "Shadow Step",
   "ru": "Шаг в тень",
-  "wiki": "https://sts2.gg/ru/cards/shadow-step-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Shadow_Step",
+  "otherWiki": "https://sts2.gg/ru/cards/shadow-step-silent",
   "source": "https://spire-codex.com/rus/cards/shadow_step",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы сбрасываете все карты. В следующем ходу Атаки наносят двойной урон."
+  "desc": "Вы сбрасываете все карты. В следующем ходу Атаки наносят двойной урон.",
+  "enDesc": "Discard your Hand. Next turn, Attacks deal double damage."
  },
  "cards:SHADOWMELD": {
   "name": "Shadowmeld",
   "ru": "Бой с тенью",
-  "wiki": "https://sts2.gg/ru/cards/shadowmeld-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Shadowmeld",
+  "otherWiki": "https://sts2.gg/ru/cards/shadowmeld-silent",
   "source": "https://spire-codex.com/rus/cards/shadowmeld",
   "sourceLabel": "Spire Codex",
-  "desc": "Удваивает получаемую в этом ходу защиту."
+  "desc": "Удваивает получаемую в этом ходу защиту.",
+  "enDesc": "Double your Block gain this turn."
  },
  "cards:SHARED_FATE": {
   "name": "Shared Fate",
   "ru": "Сплетение судеб",
-  "wiki": "https://sts2.gg/ru/cards/shared-fate-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Shared_Fate",
+  "otherWiki": "https://sts2.gg/ru/cards/shared-fate-necrobinder",
   "source": "https://spire-codex.com/rus/cards/shared_fate",
   "sourceLabel": "Spire Codex",
   "desc": "Вы теряете 2 силы. Отнимает у врага 2 силы.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Lose 2 Strength. Enemy loses 2 Strength.",
+  "enExtra": "Exhaust"
  },
  "cards:SHATTER": {
   "name": "Shatter",
   "ru": "Встряска",
-  "wiki": "https://sts2.gg/ru/cards/shatter-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Shatter",
+  "otherWiki": "https://sts2.gg/ru/cards/shatter-defect",
   "source": "https://spire-codex.com/rus/cards/shatter",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 7 урона ВСЕМ врагам. Разряжает все сферы 2 раза.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Deal 7 damage to ALL enemies. Evoke all of your Orbs twice.",
+  "enExtra": "Exhaust"
  },
  "cards:SHINING_STRIKE": {
   "name": "Shining Strike",
   "ru": "Сияющий удар",
-  "wiki": "https://sts2.gg/ru/cards/shining-strike-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Shining_Strike",
+  "otherWiki": "https://sts2.gg/ru/cards/shining-strike-the-regent",
   "source": "https://spire-codex.com/rus/cards/shining_strike",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 8 урона. Дает 2 звезды. Кладется на верх стопки добора."
+  "desc": "Наносит 8 урона. Дает 2 звезды. Кладется на верх стопки добора.",
+  "enDesc": "Deal 8 damage. Gain 2 Stars. Put this card on top of your Draw Pile."
  },
  "cards:SHOCKWAVE": {
   "name": "Shockwave",
   "ru": "Силовая волна",
-  "wiki": "https://sts2.gg/ru/cards/shockwave-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Shockwave",
+  "otherWiki": "https://sts2.gg/ru/cards/shockwave-colorless",
   "source": "https://spire-codex.com/rus/cards/shockwave",
   "sourceLabel": "Spire Codex",
   "desc": "Накладывает 3 слабости и уязвимости на ВСЕХ врагов.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Apply 3 Weak and Vulnerable to ALL enemies.",
+  "enExtra": "Exhaust"
  },
  "cards:SHOW_OFF": {
   "name": "Show Off",
   "ru": "Хвастовство",
-  "wiki": "https://spire-codex.com/rus/cards/show_off?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Show_Off",
+  "otherWiki": "https://spire-codex.com/rus/cards/show_off?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 5 тяги. Повышает даваемую тягу на 3 до конца вылазки, если ваша следующая стрела убьет врага.",
   "extra": "Сжигается",
-  "extraLink": "https://spire-codex.com/api/cards/SHOW_OFF?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/SHOW_OFF?channel=beta&lang=rus",
+  "enDesc": "Gain 5 Aim. If your next Shot kills an enemy, permanently increase this card's Aim by 3.",
+  "enExtra": "Exhaust"
  },
  "cards:SHROUD": {
   "name": "Shroud",
   "ru": "Сумрак",
-  "wiki": "https://sts2.gg/ru/cards/shroud-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Shroud",
+  "otherWiki": "https://sts2.gg/ru/cards/shroud-necrobinder",
   "source": "https://spire-codex.com/rus/cards/shroud",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 3 защиты, когда вы накладываете злой рок."
+  "desc": "Дает 3 защиты, когда вы накладываете злой рок.",
+  "enDesc": "Whenever you apply Doom, gain 3 Block."
  },
  "cards:SHRUG_IT_OFF": {
   "name": "Shrug It Off",
   "ru": "Ерунда",
-  "wiki": "https://sts2.gg/ru/cards/shrug-it-off-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Shrug_It_Off",
+  "otherWiki": "https://sts2.gg/ru/cards/shrug-it-off-ironclad",
   "source": "https://spire-codex.com/rus/cards/shrug_it_off",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 8 защиты. Вы добираете 1 карту."
+  "desc": "Дает 8 защиты. Вы добираете 1 карту.",
+  "enDesc": "Gain 8 Block. Draw 1 card."
  },
  "cards:SIC_EM": {
   "name": "Sic 'Em",
   "ru": "Взять",
-  "wiki": "https://sts2.gg/ru/cards/sic-em-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sic_%27Em",
+  "otherWiki": "https://sts2.gg/ru/cards/sic-em-necrobinder",
   "source": "https://spire-codex.com/rus/cards/sic_em",
   "sourceLabel": "Spire Codex",
-  "desc": "Костя наносит 5 урона. Призывает 3, когда Костя атакует этого врага в этом ходу."
+  "desc": "Костя наносит 5 урона. Призывает 3, когда Костя атакует этого врага в этом ходу.",
+  "enDesc": "Osty deals 5 damage. Whenever Osty hits this enemy this turn, Summon 3."
  },
  "cards:SIDESTEP": {
   "name": "Sidestep",
   "ru": "Обходной маневр",
-  "wiki": "https://sts2.gg/ru/cards/sidestep-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sidestep",
+  "otherWiki": "https://sts2.gg/ru/cards/sidestep-silent",
   "source": "https://spire-codex.com/rus/cards/sidestep",
   "sourceLabel": "Spire Codex",
-  "desc": "Даст 1 ед. энергии в следующем ходу."
+  "desc": "Даст 1 ед. энергии в следующем ходу.",
+  "enDesc": "Next turn, gain 1 Energy."
  },
  "cards:SIGNAL_BOOST": {
   "name": "Signal Boost",
   "ru": "Усиленный сигнал",
-  "wiki": "https://sts2.gg/ru/cards/signal-boost-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Signal_Boost",
+  "otherWiki": "https://sts2.gg/ru/cards/signal-boost-defect",
   "source": "https://spire-codex.com/rus/cards/signal_boost",
   "sourceLabel": "Spire Codex",
   "desc": "Следующий Талант разыгрывается еще 1 раз.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "The next Power you play is played an additional time.",
+  "enExtra": "Exhaust"
  },
  "cards:SIMPLETON": {
   "name": "Simpleton",
   "ru": "Простофиля",
-  "wiki": "https://spire-codex.com/rus/cards/simpleton?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Simpleton",
+  "otherWiki": "https://spire-codex.com/rus/cards/simpleton?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Вы разыгрываете самую дешевую карту из руки в конце хода.",
-  "extraLink": "https://spire-codex.com/api/cards/SIMPLETON?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/SIMPLETON?channel=beta&lang=rus",
+  "enDesc": "At the end of your turn, play the least expensive card in your Hand."
  },
  "cards:SKEWER": {
   "name": "Skewer",
   "ru": "Шампур",
-  "wiki": "https://sts2.gg/ru/cards/skewer-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Skewer",
+  "otherWiki": "https://sts2.gg/ru/cards/skewer-silent",
   "source": "https://spire-codex.com/rus/cards/skewer",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 8 урона X раз."
+  "desc": "Наносит 8 урона X раз.",
+  "enDesc": "Deal 8 damage X times."
  },
  "cards:SKIM": {
   "name": "Skim",
   "ru": "Пролистать",
-  "wiki": "https://sts2.gg/ru/cards/skim-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Skim",
+  "otherWiki": "https://sts2.gg/ru/cards/skim-defect",
   "source": "https://spire-codex.com/rus/cards/skim",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете 3 карты."
+  "desc": "Вы добираете 3 карты.",
+  "enDesc": "Draw 3 cards."
  },
  "cards:SKY_SHOT": {
   "name": "Sky Shot",
   "ru": "Небесный выстрел",
-  "wiki": "https://spire-codex.com/rus/cards/sky_shot?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sky_Shot",
+  "otherWiki": "https://spire-codex.com/rus/cards/sky_shot?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Пронзает врага стрелой и наносит 30 урона.",
   "extra": "Сжигается · Начальная",
-  "extraLink": "https://spire-codex.com/api/cards/SKY_SHOT?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/SKY_SHOT?channel=beta&lang=rus",
+  "enDesc": "Shoot an Arrow to deal 30 damage.",
+  "enExtra": "Exhaust · Innate"
  },
  "cards:SLEIGHT_OF_FLESH": {
   "name": "Sleight of Flesh",
   "ru": "Податливая плоть",
-  "wiki": "https://sts2.gg/ru/cards/sleight-of-flesh-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sleight_of_Flesh",
+  "otherWiki": "https://sts2.gg/ru/cards/sleight-of-flesh-necrobinder",
   "source": "https://spire-codex.com/rus/cards/sleight_of_flesh",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит врагу 9 урона, когда вы накладываете на него отрицательный эффект."
+  "desc": "Наносит врагу 9 урона, когда вы накладываете на него отрицательный эффект.",
+  "enDesc": "Whenever you apply a debuff to an enemy, they take 9 damage."
  },
  "cards:SLICE": {
   "name": "Slice",
   "ru": "Разрез",
-  "wiki": "https://sts2.gg/ru/cards/slice-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Slice",
+  "otherWiki": "https://sts2.gg/ru/cards/slice-silent",
   "source": "https://spire-codex.com/rus/cards/slice",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 6 урона."
+  "desc": "Наносит 6 урона.",
+  "enDesc": "Deal 6 damage."
  },
  "cards:SMOKESTACK": {
   "name": "Smokestack",
   "ru": "Дымоход",
-  "wiki": "https://sts2.gg/ru/cards/smokestack-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Smokestack",
+  "otherWiki": "https://sts2.gg/ru/cards/smokestack-defect",
   "source": "https://spire-codex.com/rus/cards/smokestack",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 5 урона ВСЕМ врагам, когда вы создаете Статус."
+  "desc": "Наносит 5 урона ВСЕМ врагам, когда вы создаете Статус.",
+  "enDesc": "Whenever you create a Status, deal 5 damage to ALL enemies."
  },
  "cards:SNAKEBITE": {
   "name": "Snakebite",
   "ru": "Змеиный укус",
-  "wiki": "https://sts2.gg/ru/cards/snakebite-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Snakebite",
+  "otherWiki": "https://sts2.gg/ru/cards/snakebite-silent",
   "source": "https://spire-codex.com/rus/cards/snakebite",
   "sourceLabel": "Spire Codex",
   "desc": "Накладывает 7 яда.",
-  "extra": "Оставляется"
+  "extra": "Оставляется",
+  "enDesc": "Apply 7 Poison.",
+  "enExtra": "Retain"
  },
  "cards:SNAP": {
   "name": "Snap",
   "ru": "Щелк",
-  "wiki": "https://sts2.gg/ru/cards/snap-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Snap",
+  "otherWiki": "https://sts2.gg/ru/cards/snap-necrobinder",
   "source": "https://spire-codex.com/rus/cards/snap",
   "sourceLabel": "Spire Codex",
-  "desc": "Костя наносит 7 урона. Выбранная в руке карта оставляется."
+  "desc": "Костя наносит 7 урона. Выбранная в руке карта оставляется.",
+  "enDesc": "Osty deals 7 damage. Add Retain to a card in your Hand."
  },
  "cards:SNEAKY": {
   "name": "Sneaky",
   "ru": "Скрытность",
-  "wiki": "https://sts2.gg/ru/cards/sneaky-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sneaky",
+  "otherWiki": "https://sts2.gg/ru/cards/sneaky-silent",
   "source": "https://spire-codex.com/rus/cards/sneaky",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 1 защиты, когда другой игрок атакует врага.",
-  "extra": "Коварная"
+  "extra": "Коварная",
+  "enDesc": "Whenever another player attacks an enemy, gain 1 Block.",
+  "enExtra": "Sly"
  },
  "cards:SOLAR_STRIKE": {
   "name": "Solar Strike",
   "ru": "Солнечный удар",
-  "wiki": "https://sts2.gg/ru/cards/solar-strike-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Solar_Strike",
+  "otherWiki": "https://sts2.gg/ru/cards/solar-strike-the-regent",
   "source": "https://spire-codex.com/rus/cards/solar_strike",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 9 урона. Дает 1 звезду."
+  "desc": "Наносит 9 урона. Дает 1 звезду.",
+  "enDesc": "Deal 9 damage. Gain 1 Star."
  },
  "cards:SONG_PATH": {
   "name": "Song Path",
   "ru": "Путь песни",
-  "wiki": "https://spire-codex.com/rus/cards/song_path?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Song_Path",
+  "otherWiki": "https://spire-codex.com/rus/cards/song_path?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 4 защиты, когда вы получаете мелодию «Чу».",
-  "extraLink": "https://spire-codex.com/api/cards/SONG_PATH?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/SONG_PATH?channel=beta&lang=rus",
+  "enDesc": "Whenever you gain a “Cho” Melody, gain 4 Block."
  },
  "cards:SORROWFUL_STRIKE": {
   "name": "Sorrowful Strike",
   "ru": "Прискорбный удар",
-  "wiki": "https://spire-codex.com/rus/cards/sorrowful_strike?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sorrowful_Strike",
+  "otherWiki": "https://spire-codex.com/rus/cards/sorrowful_strike?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 13 урона. Добавляет в руку «Печаль».",
-  "extraLink": "https://spire-codex.com/api/cards/SORROWFUL_STRIKE?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/SORROWFUL_STRIKE?channel=beta&lang=rus",
+  "enDesc": "Deal 13 damage. Add 1 Sadness into your Hand."
  },
  "cards:SOUL_STORM": {
   "name": "Soul Storm",
   "ru": "Шквал душ",
-  "wiki": "https://sts2.gg/ru/cards/soul-storm-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Soul_Storm",
+  "otherWiki": "https://sts2.gg/ru/cards/soul-storm-necrobinder",
   "source": "https://spire-codex.com/rus/cards/soul_storm",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 9 урона. Наносит еще 4 урона за каждую «Душу» в стопке пепла."
+  "desc": "Наносит 9 урона. Наносит еще 4 урона за каждую «Душу» в стопке пепла.",
+  "enDesc": "Deal 9 damage. Deals 4 additional damage for each Soul in your Exhaust Pile."
  },
  "cards:SOULBOUND": {
   "name": "Soulbound",
   "ru": "Связь душ",
-  "wiki": "https://sts2.gg/ru/cards/soulbound-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Soulbound",
+  "otherWiki": "https://sts2.gg/ru/cards/soulbound-necrobinder",
   "source": "https://spire-codex.com/rus/cards/soulbound",
   "sourceLabel": "Spire Codex",
-  "desc": "Выберите другого игрока. Каждый раз, когда вы создаете «Душу», добавляет «Душу» в его стопку добора."
+  "desc": "Выберите другого игрока. Каждый раз, когда вы создаете «Душу», добавляет «Душу» в его стопку добора.",
+  "enDesc": "Choose an ally. Whenever you create a Soul, add a Soul to their Draw Pile."
  },
  "cards:SOW": {
   "name": "Sow",
   "ru": "Посев",
-  "wiki": "https://sts2.gg/ru/cards/sow-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sow",
+  "otherWiki": "https://sts2.gg/ru/cards/sow-necrobinder",
   "source": "https://spire-codex.com/rus/cards/sow",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 8 урона ВСЕМ врагам.",
-  "extra": "Оставляется"
+  "extra": "Оставляется",
+  "enDesc": "Deal 8 damage to ALL enemies.",
+  "enExtra": "Retain"
  },
  "cards:SPECTRUM_SHIFT": {
   "name": "Spectrum Shift",
   "ru": "Спектральный сдвиг",
-  "wiki": "https://sts2.gg/ru/cards/spectrum-shift-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Spectrum_Shift",
+  "otherWiki": "https://sts2.gg/ru/cards/spectrum-shift-the-regent",
   "source": "https://spire-codex.com/rus/cards/spectrum_shift",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку 1 случайную бесцветную карту в начале хода."
+  "desc": "Добавляет в руку 1 случайную бесцветную карту в начале хода.",
+  "enDesc": "At the start of your turn, add 1 random Colorless card into your Hand."
  },
  "cards:SPEEDSTER": {
   "name": "Speedster",
   "ru": "Гонщик",
-  "wiki": "https://sts2.gg/ru/cards/speedster-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Speedster",
+  "otherWiki": "https://sts2.gg/ru/cards/speedster-silent",
   "source": "https://spire-codex.com/rus/cards/speedster",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 2 урона ВСЕМ врагам, когда вы добираете карту в свой ход."
+  "desc": "Наносит 2 урона ВСЕМ врагам, когда вы добираете карту в свой ход.",
+  "enDesc": "Whenever you draw a card during your turn, deal 2 damage to ALL enemies."
  },
  "cards:SPINNER": {
   "name": "Spinner",
   "ru": "Спиннер",
-  "wiki": "https://sts2.gg/ru/cards/spinner-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Spinner",
+  "otherWiki": "https://sts2.gg/ru/cards/spinner-defect",
   "source": "https://spire-codex.com/rus/cards/spinner",
   "sourceLabel": "Spire Codex",
-  "desc": "Заряжает 1 сферу стекла в начале хода."
+  "desc": "Заряжает 1 сферу стекла в начале хода.",
+  "enDesc": "At the start of your turn, Channel 1 Glass."
  },
  "cards:SPIRIT_OF_ASH": {
   "name": "Spirit of Ash",
   "ru": "Дух пепла",
-  "wiki": "https://sts2.gg/ru/cards/spirit-of-ash-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Spirit_of_Ash",
+  "otherWiki": "https://sts2.gg/ru/cards/spirit-of-ash-necrobinder",
   "source": "https://spire-codex.com/rus/cards/spirit_of_ash",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 4 защиты, когда вы разыгрываете эфирную карту."
+  "desc": "Дает 4 защиты, когда вы разыгрываете эфирную карту.",
+  "enDesc": "Whenever you play an Ethereal card, gain 4 Block."
  },
  "cards:SPITE": {
   "name": "Spite",
   "ru": "Презрение",
-  "wiki": "https://sts2.gg/ru/cards/spite-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Spite",
+  "otherWiki": "https://sts2.gg/ru/cards/spite-ironclad",
   "source": "https://spire-codex.com/rus/cards/spite",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 5 урона. Наносит урон 2 раза, если вы теряли ОЗ в этом ходу."
+  "desc": "Наносит 5 урона. Наносит урон 2 раза, если вы теряли ОЗ в этом ходу.",
+  "enDesc": "Deal 5 damage. If you lost HP this turn, hits 2 times."
  },
  "cards:SPLASH": {
   "name": "Splash",
   "ru": "Капля в море",
-  "wiki": "https://sts2.gg/ru/cards/splash-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Splash",
+  "otherWiki": "https://sts2.gg/ru/cards/splash-colorless",
   "source": "https://spire-codex.com/rus/cards/splash",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку 1 из 3 случайных Атак другого персонажа на выбор. В этом ходу она бесплатная."
+  "desc": "Добавляет в руку 1 из 3 случайных Атак другого персонажа на выбор. В этом ходу она бесплатная.",
+  "enDesc": "Choose 1 of 3 random Attacks from another character to add into your Hand. It's free to play this turn."
  },
  "cards:SPOILS_OF_BATTLE": {
   "name": "Spoils of Battle",
   "ru": "Трофеи войны",
-  "wiki": "https://sts2.gg/ru/cards/spoils-of-battle-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Spoils_of_Battle",
+  "otherWiki": "https://sts2.gg/ru/cards/spoils-of-battle-the-regent",
   "source": "https://spire-codex.com/rus/cards/spoils_of_battle",
   "sourceLabel": "Spire Codex",
-  "desc": "Закаляет 6. Вы добираете 2 карты."
+  "desc": "Закаляет 6. Вы добираете 2 карты.",
+  "enDesc": "Forge 6. Draw 2 cards."
  },
  "cards:SPUR": {
   "name": "Spur",
   "ru": "К ноге",
-  "wiki": "https://sts2.gg/ru/cards/spur-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Spur",
+  "otherWiki": "https://sts2.gg/ru/cards/spur-necrobinder",
   "source": "https://spire-codex.com/rus/cards/spur",
   "sourceLabel": "Spire Codex",
   "desc": "Призывает 3. Костя восполняет 5 ОЗ.",
-  "extra": "Оставляется"
+  "extra": "Оставляется",
+  "enDesc": "Summon 3. Osty heals 5 HP.",
+  "enExtra": "Retain"
  },
  "cards:SQUEEZE": {
   "name": "Squeeze",
   "ru": "Тиски",
-  "wiki": "https://sts2.gg/ru/cards/squeeze-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Squeeze",
+  "otherWiki": "https://sts2.gg/ru/cards/squeeze-necrobinder",
   "source": "https://spire-codex.com/rus/cards/squeeze",
   "sourceLabel": "Spire Codex",
-  "desc": "Костя наносит 25 урона. Наносит еще 5 урона за КАЖДУЮ вашу Атаку Кости, кроме этой."
+  "desc": "Костя наносит 25 урона. Наносит еще 5 урона за КАЖДУЮ вашу Атаку Кости, кроме этой.",
+  "enDesc": "Osty deals 25 damage. Deals 5 additional damage for ALL your other Osty Attacks."
  },
  "cards:STAMPEDE": {
   "name": "Stampede",
   "ru": "Натиск",
-  "wiki": "https://sts2.gg/ru/cards/stampede-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Stampede",
+  "otherWiki": "https://sts2.gg/ru/cards/stampede-ironclad",
   "source": "https://spire-codex.com/rus/cards/stampede",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы разыгрываете 1 случайную Атаку из руки против случайного врага в конце хода."
+  "desc": "Вы разыгрываете 1 случайную Атаку из руки против случайного врага в конце хода.",
+  "enDesc": "At the end of your turn, 1 random Attack in your Hand is played against a random enemy."
  },
  "cards:STARDUST": {
   "name": "Stardust",
   "ru": "Звездная пыль",
-  "wiki": "https://sts2.gg/ru/cards/stardust-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Stardust",
+  "otherWiki": "https://sts2.gg/ru/cards/stardust-the-regent",
   "source": "https://spire-codex.com/rus/cards/stardust",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 5 урона случайному врагу X раз."
+  "desc": "Наносит 5 урона случайному врагу X раз.",
+  "enDesc": "Deal 5 damage to a random enemy X times."
  },
  "cards:STEADY_CADENCE": {
   "name": "Steady Cadence",
   "ru": "Размеренный темп",
-  "wiki": "https://spire-codex.com/rus/cards/steady_cadence?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Steady_Cadence",
+  "otherWiki": "https://spire-codex.com/rus/cards/steady_cadence?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Вы добираете 1 карту за каждую вашу мелодию Вы теряете все мелодии.",
   "extra": "Сжигается",
-  "extraLink": "https://spire-codex.com/api/cards/STEADY_CADENCE?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/STEADY_CADENCE?channel=beta&lang=rus",
+  "enDesc": "Draw 1 card for each Melody you have. Lose all Melodies.",
+  "enExtra": "Exhaust"
  },
  "cards:STOKE": {
   "name": "Stoke",
   "ru": "Хворост",
-  "wiki": "https://sts2.gg/ru/cards/stoke-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Stoke",
+  "otherWiki": "https://sts2.gg/ru/cards/stoke-ironclad",
   "source": "https://spire-codex.com/rus/cards/stoke",
   "sourceLabel": "Spire Codex",
-  "desc": "Сжигает все карты в руке. Добавляет в руку по 1 случайной карте за каждую сожженную карту."
+  "desc": "Сжигает все карты в руке. Добавляет в руку по 1 случайной карте за каждую сожженную карту.",
+  "enDesc": "Exhaust your Hand. Add 1 random card into your Hand for each card Exhausted."
  },
  "cards:STOMP": {
   "name": "Stomp",
   "ru": "Давка",
-  "wiki": "https://sts2.gg/ru/cards/stomp-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Stomp",
+  "otherWiki": "https://sts2.gg/ru/cards/stomp-ironclad",
   "source": "https://spire-codex.com/rus/cards/stomp",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 12 урона ВСЕМ врагам. Стоит на 1 1 ед. энергии меньше за каждую разыгранную в этом ходу Атаку."
+  "desc": "Наносит 12 урона ВСЕМ врагам. Стоит на 1 ед. энергии меньше за каждую разыгранную в этом ходу Атаку.",
+  "enDesc": "Deal 12 damage to ALL enemies. Costs 1 less Energy for each Attack played this turn."
  },
  "cards:STONE_ARMOR": {
   "name": "Stone Armor",
   "ru": "Каменная броня",
-  "wiki": "https://sts2.gg/ru/cards/stone-armor-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Stone_Armor",
+  "otherWiki": "https://sts2.gg/ru/cards/stone-armor-ironclad",
   "source": "https://spire-codex.com/rus/cards/stone_armor",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 4 панциря."
+  "desc": "Дает 4 панциря.",
+  "enDesc": "Gain 4 Plating."
  },
  "cards:STORM": {
   "name": "Storm",
   "ru": "Шторм",
-  "wiki": "https://sts2.gg/ru/cards/storm-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Storm",
+  "otherWiki": "https://sts2.gg/ru/cards/storm-defect",
   "source": "https://spire-codex.com/rus/cards/storm",
   "sourceLabel": "Spire Codex",
-  "desc": "Заряжает 1 сферу молнии, когда вы разыгрываете Талант."
+  "desc": "Заряжает 1 сферу молнии, когда вы разыгрываете Талант.",
+  "enDesc": "Whenever you play a Power, Channel 1 Lightning."
  },
  "cards:STORM_OF_STEEL": {
   "name": "Storm of Steel",
   "ru": "Ураган стали",
-  "wiki": "https://sts2.gg/ru/cards/storm-of-steel-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Storm_of_Steel",
+  "otherWiki": "https://sts2.gg/ru/cards/storm-of-steel-silent",
   "source": "https://spire-codex.com/rus/cards/storm_of_steel",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы сбрасываете все карты. Добавляет в руку по «Заточке» за каждую."
+  "desc": "Вы сбрасываете все карты. Добавляет в руку по «Заточке» за каждую.",
+  "enDesc": "Discard your Hand. Add 1 Shiv into your Hand for each card discarded."
  },
  "cards:STRANGLE": {
   "name": "Strangle",
   "ru": "Асфиксия",
-  "wiki": "https://sts2.gg/ru/cards/strangle-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Strangle",
+  "otherWiki": "https://sts2.gg/ru/cards/strangle-silent",
   "source": "https://spire-codex.com/rus/cards/strangle",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 8 урона. Отнимает у врага 2 ОЗ, когда вы разыгрываете карту в этом ходу."
+  "desc": "Наносит 8 урона. Отнимает у врага 2 ОЗ, когда вы разыгрываете карту в этом ходу.",
+  "enDesc": "Deal 8 damage. Whenever you play a card this turn, the enemy loses 2 HP."
  },
  "cards:STRATAGEM": {
   "name": "Stratagem",
   "ru": "Стратагема",
-  "wiki": "https://sts2.gg/ru/cards/stratagem-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Stratagem",
+  "otherWiki": "https://sts2.gg/ru/cards/stratagem-colorless",
   "source": "https://spire-codex.com/rus/cards/stratagem",
   "sourceLabel": "Spire Codex",
-  "desc": "Когда стопка добора перемешивается, вы берете из нее карту на выбор."
+  "desc": "Когда стопка добора перемешивается, вы берете из нее карту на выбор.",
+  "enDesc": "Whenever you shuffle your Draw Pile, choose a card from it to put into your Hand."
  },
  "cards:SUBROUTINE": {
   "name": "Subroutine",
   "ru": "Вторичный процесс",
-  "wiki": "https://sts2.gg/ru/cards/subroutine-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Subroutine",
+  "otherWiki": "https://sts2.gg/ru/cards/subroutine-defect",
   "source": "https://spire-codex.com/rus/cards/subroutine",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ед. энергии, когда вы разыгрываете Талант."
+  "desc": "Дает 1 ед. энергии, когда вы разыгрываете Талант.",
+  "enDesc": "Whenever you play a Power, gain 1 Energy."
  },
  "cards:SUCKER_PUNCH": {
   "name": "Sucker Punch",
   "ru": "Запрещенный прием",
-  "wiki": "https://sts2.gg/ru/cards/sucker-punch-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sucker_Punch",
+  "otherWiki": "https://sts2.gg/ru/cards/sucker-punch-silent",
   "source": "https://spire-codex.com/rus/cards/sucker_punch",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 8 урона. Накладывает 1 слабости."
+  "desc": "Наносит 8 урона. Накладывает 1 слабости.",
+  "enDesc": "Deal 8 damage. Apply 1 Weak."
  },
  "cards:SUMMON_FORTH": {
   "name": "Summon Forth",
   "ru": "По моему велению",
-  "wiki": "https://sts2.gg/ru/cards/summon-forth-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Summon_Forth",
+  "otherWiki": "https://sts2.gg/ru/cards/summon-forth-the-regent",
   "source": "https://spire-codex.com/rus/cards/summon_forth",
   "sourceLabel": "Spire Codex",
-  "desc": "Возвращает Клинок монарха в руку. Закаляет 8."
+  "desc": "Возвращает Клинок монарха в руку. Закаляет 8.",
+  "enDesc": "Put Sovereign Blade into your Hand from anywhere. Forge 8."
  },
  "cards:SUNDER": {
   "name": "Sunder",
   "ru": "Разлом",
-  "wiki": "https://sts2.gg/ru/cards/sunder-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sunder",
+  "otherWiki": "https://sts2.gg/ru/cards/sunder-defect",
   "source": "https://spire-codex.com/rus/cards/sunder",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 26 урона. Дает 3 ед. энергии, если убивает врага."
+  "desc": "Наносит 26 урона. Дает 3 ед. энергии, если убивает врага.",
+  "enDesc": "Deal 26 damage. If this kills an enemy, gain 3 Energy."
  },
  "cards:SUPERCRITICAL": {
   "name": "Supercritical",
   "ru": "Сверхкритичность",
-  "wiki": "https://sts2.gg/ru/cards/supercritical-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Supercritical",
+  "otherWiki": "https://sts2.gg/ru/cards/supercritical-defect",
   "source": "https://spire-codex.com/rus/cards/supercritical",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 4 ед. энергии.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Gain 4 Energy.",
+  "enExtra": "Exhaust"
  },
  "cards:SUPERMASSIVE": {
   "name": "Supermassive",
   "ru": "Сверхмассивность",
-  "wiki": "https://sts2.gg/ru/cards/supermassive-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Supermassive",
+  "otherWiki": "https://sts2.gg/ru/cards/supermassive-the-regent",
   "source": "https://spire-codex.com/rus/cards/supermassive",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 5 урона. Наносит еще 3 урона за каждую созданную за бой карту."
+  "desc": "Наносит 5 урона. Наносит еще 3 урона за каждую созданную за бой карту.",
+  "enDesc": "Deal 5 damage. Deals 3 additional damage for each card you created this combat."
  },
  "cards:SWEEPING_BEAM": {
   "name": "Sweeping Beam",
   "ru": "Сметающий луч",
-  "wiki": "https://sts2.gg/ru/cards/sweeping-beam-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sweeping_Beam",
+  "otherWiki": "https://sts2.gg/ru/cards/sweeping-beam-defect",
   "source": "https://spire-codex.com/rus/cards/sweeping_beam",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 6 урона ВСЕМ врагам. Вы добираете 1 карту."
+  "desc": "Наносит 6 урона ВСЕМ врагам. Вы добираете 1 карту.",
+  "enDesc": "Deal 6 damage to ALL enemies. Draw 1 card."
  },
  "cards:SWORD_BOOMERANG": {
   "name": "Sword Boomerang",
   "ru": "Меч-бумеранг",
-  "wiki": "https://sts2.gg/ru/cards/sword-boomerang-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sword_Boomerang",
+  "otherWiki": "https://sts2.gg/ru/cards/sword-boomerang-ironclad",
   "source": "https://spire-codex.com/rus/cards/sword_boomerang",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 3 урона случайному врагу 3 раза."
+  "desc": "Наносит 3 урона случайному врагу 3 раза.",
+  "enDesc": "Deal 3 damage to a random enemy 3 times."
  },
  "cards:SWORD_SAGE": {
   "name": "Sword Sage",
   "ru": "Мастер меча",
-  "wiki": "https://sts2.gg/ru/cards/sword-sage-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sword_Sage",
+  "otherWiki": "https://sts2.gg/ru/cards/sword-sage-the-regent",
   "source": "https://spire-codex.com/rus/cards/sword_sage",
   "sourceLabel": "Spire Codex",
-  "desc": "Клинок монарха получает 1 повтор."
+  "desc": "Клинок монарха получает 1 повтор.",
+  "enDesc": "Sovereign Blade gains Replay 1."
  },
  "cards:SYNCHRONIZE": {
   "name": "Synchronize",
   "ru": "Синхронизация",
-  "wiki": "https://sts2.gg/ru/cards/synchronize-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Synchronize",
+  "otherWiki": "https://sts2.gg/ru/cards/synchronize-defect",
   "source": "https://spire-codex.com/rus/cards/synchronize",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 фокуса на ход за каждую уникальную заряженную сферу."
+  "desc": "Дает 1 фокуса на ход за каждую уникальную заряженную сферу.",
+  "enDesc": "Gain 1 Focus this turn for each unique Orb you have."
  },
  "cards:SYNTHESIS": {
   "name": "Synthesis",
   "ru": "Синтез",
-  "wiki": "https://sts2.gg/ru/cards/synthesis-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Synthesis",
+  "otherWiki": "https://sts2.gg/ru/cards/synthesis-defect",
   "source": "https://spire-codex.com/rus/cards/synthesis",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 14 урона. Следующий Талант стоит 0 1 ед. энергии."
+  "desc": "Наносит 14 урона. Следующий Талант стоит 0 ед. энергии.",
+  "enDesc": "Deal 14 damage. The next Power you play costs 0 Energy."
  },
  "cards:TURBO": {
   "name": "TURBO",
   "ru": "ТУРБО",
-  "wiki": "https://sts2.gg/ru/cards/turbo-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:TURBO",
+  "otherWiki": "https://sts2.gg/ru/cards/turbo-defect",
   "source": "https://spire-codex.com/rus/cards/turbo",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 ед. энергии. Добавляет «Бездну» в стопку сброса."
+  "desc": "Дает 2 ед. энергии. Добавляет «Бездну» в стопку сброса.",
+  "enDesc": "Gain 2 Energy. Add a Void into your Discard Pile."
  },
  "cards:TACTICIAN": {
   "name": "Tactician",
   "ru": "Тактика",
-  "wiki": "https://sts2.gg/ru/cards/tactician-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tactician",
+  "otherWiki": "https://sts2.gg/ru/cards/tactician-silent",
   "source": "https://spire-codex.com/rus/cards/tactician",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 1 ед. энергии.",
-  "extra": "Коварная"
+  "extra": "Коварная",
+  "enDesc": "Gain 1 Energy.",
+  "enExtra": "Sly"
  },
  "cards:TAG_TEAM": {
   "name": "Tag Team",
   "ru": "Командная работа",
-  "wiki": "https://sts2.gg/ru/cards/tag-team-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tag_Team",
+  "otherWiki": "https://sts2.gg/ru/cards/tag-team-colorless",
   "source": "https://spire-codex.com/rus/cards/tag_team",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 11 урона. Следующая Атака другого игрока по врагу разыгрывается еще 1 раз."
+  "desc": "Наносит 11 урона. Следующая Атака другого игрока по врагу разыгрывается еще 1 раз.",
+  "enDesc": "Deal 11 damage. The next Attack another player plays on the enemy is played an extra time."
  },
  "cards:TANK": {
   "name": "Tank",
   "ru": "Танк",
-  "wiki": "https://sts2.gg/ru/cards/tank-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tank",
+  "otherWiki": "https://sts2.gg/ru/cards/tank-ironclad",
   "source": "https://spire-codex.com/rus/cards/tank",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы получаете на 50% больше урона от атак врагов. Другие игроки получают на 50% меньше урона от атак врагов."
+  "desc": "Вы получаете на 50% больше урона от атак врагов. Другие игроки получают на 50% меньше урона от атак врагов.",
+  "enDesc": "Take 50% more damage from enemies. Allies take 50% less damage from enemies."
  },
  "cards:TAUNT": {
   "name": "Taunt",
   "ru": "Насмешка",
-  "wiki": "https://sts2.gg/ru/cards/taunt-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Taunt",
+  "otherWiki": "https://sts2.gg/ru/cards/taunt-ironclad",
   "source": "https://spire-codex.com/rus/cards/taunt",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 6 защиты. Накладывает 1 уязвимости."
+  "desc": "Дает 6 защиты. Накладывает 1 уязвимости.",
+  "enDesc": "Gain 6 Block. Apply 1 Vulnerable."
  },
  "cards:TEAR_ASUNDER": {
   "name": "Tear Asunder",
   "ru": "В клочья",
-  "wiki": "https://sts2.gg/ru/cards/tear-asunder-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tear_Asunder",
+  "otherWiki": "https://sts2.gg/ru/cards/tear-asunder-ironclad",
   "source": "https://spire-codex.com/rus/cards/tear_asunder",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 5 урона. Наносит урон еще раз за каждый раз, когда вы теряли ОЗ в этом бою."
+  "desc": "Наносит 5 урона. Наносит урон еще раз за каждый раз, когда вы теряли ОЗ в этом бою.",
+  "enDesc": "Deal 5 damage. Hits an additional time for each time you lost HP this combat."
  },
  "cards:TEMPEST": {
   "name": "Tempest",
   "ru": "Буря",
-  "wiki": "https://sts2.gg/ru/cards/tempest-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tempest",
+  "otherWiki": "https://sts2.gg/ru/cards/tempest-defect",
   "source": "https://spire-codex.com/rus/cards/tempest",
   "sourceLabel": "Spire Codex",
-  "desc": "Заряжает X сфер молнии."
+  "desc": "Заряжает X сфер молнии.",
+  "enDesc": "Channel X Lightning."
  },
  "cards:TERRAFORMING": {
   "name": "Terraforming",
   "ru": "Терраформирование",
-  "wiki": "https://sts2.gg/ru/cards/terraforming-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Terraforming",
+  "otherWiki": "https://sts2.gg/ru/cards/terraforming-the-regent",
   "source": "https://spire-codex.com/rus/cards/terraforming",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 7 бодрости."
+  "desc": "Дает 7 бодрости.",
+  "enDesc": "Gain 7 Vigor."
  },
  "cards:TESLA_COIL": {
   "name": "Tesla Coil",
   "ru": "Трансформатор",
-  "wiki": "https://sts2.gg/ru/cards/tesla-coil-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tesla_Coil",
+  "otherWiki": "https://sts2.gg/ru/cards/tesla-coil-defect",
   "source": "https://spire-codex.com/rus/cards/tesla_coil",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 3 урона. Активирует пассивный эффект всех сфер молнии против врага."
+  "desc": "Наносит 3 урона. Активирует пассивный эффект всех сфер молнии против врага.",
+  "enDesc": "Deal 3 damage. Trigger all Lightning against the enemy."
  },
  "cards:THE_BALL": {
   "name": "The Ball",
   "ru": "Мяч",
-  "wiki": "https://sts2.gg/ru/cards/the-ball-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Ball",
+  "otherWiki": "https://sts2.gg/ru/cards/the-ball-colorless",
   "source": "https://spire-codex.com/rus/cards/the_ball",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 10 урона. Урон повышается на 10 до конца боя, а карта передается случайному игроку."
+  "desc": "Наносит 10 урона. Урон повышается на 10 до конца боя, а карта передается случайному игроку.",
+  "enDesc": "Deal 10 damage. Increase this card's damage by 10 this combat and give it to a random ally."
  },
  "cards:THE_BOMB": {
   "name": "The Bomb",
   "ru": "Бомба",
-  "wiki": "https://sts2.gg/ru/cards/the-bomb-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Bomb",
+  "otherWiki": "https://sts2.gg/ru/cards/the-bomb-colorless",
   "source": "https://spire-codex.com/rus/cards/the_bomb",
   "sourceLabel": "Spire Codex",
-  "desc": "Нанесет 40 урона ВСЕМ врагам после 3 ходов."
+  "desc": "Нанесет 40 урона ВСЕМ врагам после 3 ходов.",
+  "enDesc": "At the end of 3 turns, deal 40 damage to ALL enemies."
  },
  "cards:THE_GAMBIT": {
   "name": "The Gambit",
   "ru": "Игра стоит свеч",
-  "wiki": "https://sts2.gg/ru/cards/the-gambit-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Gambit",
+  "otherWiki": "https://sts2.gg/ru/cards/the-gambit-colorless",
   "source": "https://spire-codex.com/rus/cards/the_gambit",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 50 защиты. Вы умрете, если получите урон по ОЗ от атак в этом бою."
+  "desc": "Дает 50 защиты. Вы умрете, если получите урон по ОЗ от атак в этом бою.",
+  "enDesc": "Gain 50 Block. If you take unblocked attack damage this combat, die."
  },
  "cards:THE_HUNT": {
   "name": "The Hunt",
   "ru": "Великая охота",
-  "wiki": "https://sts2.gg/ru/cards/the-hunt-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Hunt",
+  "otherWiki": "https://sts2.gg/ru/cards/the-hunt-silent",
   "source": "https://spire-codex.com/rus/cards/the_hunt",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 10 урона. Если казнит врага, вы получите дополнительный наградной набор.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Deal 10 damage. If Fatal, gain an additional card reward.",
+  "enExtra": "Exhaust"
  },
  "cards:THE_SCYTHE": {
   "name": "The Scythe",
   "ru": "Коса",
-  "wiki": "https://sts2.gg/ru/cards/the-scythe-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Scythe",
+  "otherWiki": "https://sts2.gg/ru/cards/the-scythe-necrobinder",
   "source": "https://spire-codex.com/rus/cards/the_scythe",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 13 урона. Урон повышается на 5 до конца вылазки.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Deal 13 damage. Permanently increase this card's damage by 5.",
+  "enExtra": "Exhaust"
  },
  "cards:THE_SMITH": {
   "name": "The Smith",
   "ru": "Кузнец",
-  "wiki": "https://sts2.gg/ru/cards/the-smith-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Smith",
+  "otherWiki": "https://sts2.gg/ru/cards/the-smith-the-regent",
   "source": "https://spire-codex.com/rus/cards/the_smith",
   "sourceLabel": "Spire Codex",
-  "desc": "Закаляет 30."
+  "desc": "Закаляет 30.",
+  "enDesc": "Forge 30."
  },
  "cards:THINKING_AHEAD": {
   "name": "Thinking Ahead",
   "ru": "На шаг впереди",
-  "wiki": "https://sts2.gg/ru/cards/thinking-ahead-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Thinking_Ahead",
+  "otherWiki": "https://sts2.gg/ru/cards/thinking-ahead-colorless",
   "source": "https://spire-codex.com/rus/cards/thinking_ahead",
   "sourceLabel": "Spire Codex",
   "desc": "Вы добираете 2 карты. Вы кладете 1 выбранную из руки карту на верх стопки добора.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Draw 2 cards. Put 1 card from your Hand on top of your Draw Pile.",
+  "enExtra": "Exhaust"
  },
  "cards:THRASH": {
   "name": "Thrash",
   "ru": "Неистовство",
-  "wiki": "https://sts2.gg/ru/cards/thrash-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Thrash",
+  "otherWiki": "https://sts2.gg/ru/cards/thrash-ironclad",
   "source": "https://spire-codex.com/rus/cards/thrash",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 4 урона 2 раза. Сжигает случайную Атаку в руке и добавляет ее урон к своему."
+  "desc": "Наносит 4 урона 2 раза. Сжигает случайную Атаку в руке и добавляет ее урон к своему.",
+  "enDesc": "Deal 4 damage twice. Exhaust a random Attack in your Hand and add its damage to this card."
  },
  "cards:THRUMMING_HATCHET": {
   "name": "Thrumming Hatchet",
   "ru": "Возвратный топорик",
-  "wiki": "https://sts2.gg/ru/cards/thrumming-hatchet-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Thrumming_Hatchet",
+  "otherWiki": "https://sts2.gg/ru/cards/thrumming-hatchet-colorless",
   "source": "https://spire-codex.com/rus/cards/thrumming_hatchet",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 11 урона. Возвращается в руку в начале следующего хода."
+  "desc": "Наносит 11 урона. Возвращается в руку в начале следующего хода.",
+  "enDesc": "Deal 11 damage. At the start of your next turn, return this to your Hand."
  },
  "cards:THUNDER": {
   "name": "Thunder",
   "ru": "Гром",
-  "wiki": "https://sts2.gg/ru/cards/thunder-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Thunder",
+  "otherWiki": "https://sts2.gg/ru/cards/thunder-defect",
   "source": "https://spire-codex.com/rus/cards/thunder",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 8 урона каждому врагу, по которому попадает разряженная молния."
+  "desc": "Наносит 8 урона каждому врагу, по которому попадает разряженная молния.",
+  "enDesc": "Whenever you Evoke Lightning, deal 8 damage to each enemy hit."
  },
  "cards:THUNDERCLAP": {
   "name": "Thunderclap",
   "ru": "Раскат грома",
-  "wiki": "https://sts2.gg/ru/cards/thunderclap-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Thunderclap",
+  "otherWiki": "https://sts2.gg/ru/cards/thunderclap-ironclad",
   "source": "https://spire-codex.com/rus/cards/thunderclap",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 4 урона и накладывает 1 уязвимости на ВСЕХ врагов."
+  "desc": "Наносит 4 урона и накладывает 1 уязвимости на ВСЕХ врагов.",
+  "enDesc": "Deal 4 damage and apply 1 Vulnerable to ALL enemies."
  },
  "cards:TIMBER": {
   "name": "Timber",
   "ru": "Древо",
-  "wiki": "https://spire-codex.com/rus/cards/timber?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Timber",
+  "otherWiki": "https://spire-codex.com/rus/cards/timber?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 22 урона. Наносит 30 урона ВСЕМ врагам, если убивает врага.",
-  "extraLink": "https://spire-codex.com/api/cards/TIMBER?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/TIMBER?channel=beta&lang=rus",
+  "enDesc": "Deal 22 damage. If this kills an enemy, deal 30 damage to ALL enemies."
  },
  "cards:TIMES_UP": {
   "name": "Time's Up",
   "ru": "Время вышло",
-  "wiki": "https://sts2.gg/ru/cards/times-up-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Time%27s_Up",
+  "otherWiki": "https://sts2.gg/ru/cards/times-up-necrobinder",
   "source": "https://spire-codex.com/rus/cards/times_up",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит урон, равный злому року врага."
+  "desc": "Наносит урон, равный злому року врага.",
+  "enDesc": "Deal damage equal to the enemy's Doom."
  },
  "cards:TOOLS_OF_THE_TRADE": {
   "name": "Tools of the Trade",
   "ru": "Знаток дела",
-  "wiki": "https://sts2.gg/ru/cards/tools-of-the-trade-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tools_of_the_Trade",
+  "otherWiki": "https://sts2.gg/ru/cards/tools-of-the-trade-silent",
   "source": "https://spire-codex.com/rus/cards/tools_of_the_trade",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете еще 1 карту в начале хода, затем сбрасываете 1 карту."
+  "desc": "Вы добираете еще 1 карту в начале хода, затем сбрасываете 1 карту.",
+  "enDesc": "At the start of your turn, draw 1 card and discard 1 card."
  },
  "cards:TRACKING": {
   "name": "Tracking",
   "ru": "Следопыт",
-  "wiki": "https://sts2.gg/ru/cards/tracking-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tracking",
+  "otherWiki": "https://sts2.gg/ru/cards/tracking-silent",
   "source": "https://spire-codex.com/rus/cards/tracking",
   "sourceLabel": "Spire Codex",
-  "desc": "Слабые враги получают на 50% больше урона от Атак."
+  "desc": "Слабые враги получают на 50% больше урона от Атак.",
+  "enDesc": "Weak enemies take 50% more damage from Attacks."
  },
  "cards:TRANSFIGURE": {
   "name": "Transfigure",
   "ru": "Превращение",
-  "wiki": "https://sts2.gg/ru/cards/transfigure-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Transfigure",
+  "otherWiki": "https://sts2.gg/ru/cards/transfigure-necrobinder",
   "source": "https://spire-codex.com/rus/cards/transfigure",
   "sourceLabel": "Spire Codex",
-  "desc": "Выбранная в руке карта получает повтор. Она стоит на 1 1 ед. энергии больше.",
-  "extra": "Сжигается"
+  "desc": "Выбранная в руке карта получает повтор. Она стоит на 1 ед. энергии больше.",
+  "extra": "Сжигается",
+  "enDesc": "Add Replay to a card in your Hand. It costs an extra 1 Energy.",
+  "enExtra": "Exhaust"
  },
  "cards:TRASH_TO_TREASURE": {
   "name": "Trash to Treasure",
   "ru": "Алмаз среди камней",
-  "wiki": "https://sts2.gg/ru/cards/trash-to-treasure-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Trash_to_Treasure",
+  "otherWiki": "https://sts2.gg/ru/cards/trash-to-treasure-defect",
   "source": "https://spire-codex.com/rus/cards/trash_to_treasure",
   "sourceLabel": "Spire Codex",
-  "desc": "Заряжает 1 случайную сферу, когда вы создаете Статус."
+  "desc": "Заряжает 1 случайную сферу, когда вы создаете Статус.",
+  "enDesc": "Whenever you create a Status, Channel 1 random Orb."
  },
  "cards:TREMBLE": {
   "name": "Tremble",
   "ru": "Трепет",
-  "wiki": "https://sts2.gg/ru/cards/tremble-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tremble",
+  "otherWiki": "https://sts2.gg/ru/cards/tremble-ironclad",
   "source": "https://spire-codex.com/rus/cards/tremble",
   "sourceLabel": "Spire Codex",
   "desc": "Накладывает 3 уязвимости.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Apply 3 Vulnerable.",
+  "enExtra": "Exhaust"
  },
  "cards:TRICK_SHOT": {
   "name": "Trick Shot",
   "ru": "Искусный выстрел",
-  "wiki": "https://spire-codex.com/rus/cards/trick_shot?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Trick_Shot",
+  "otherWiki": "https://spire-codex.com/rus/cards/trick_shot?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Пронзает врага стрелой и наносит 13 урона. Вы добираете 2 карты.",
-  "extraLink": "https://spire-codex.com/api/cards/TRICK_SHOT?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/TRICK_SHOT?channel=beta&lang=rus",
+  "enDesc": "Shoot an Arrow to deal 13 damage and draw 2 cards."
  },
  "cards:TRUE_GRIT": {
   "name": "True Grit",
   "ru": "Железная воля",
-  "wiki": "https://sts2.gg/ru/cards/true-grit-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:True_Grit",
+  "otherWiki": "https://sts2.gg/ru/cards/true-grit-ironclad",
   "source": "https://spire-codex.com/rus/cards/true_grit",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 7 защиты. Сжигает 1 случайную карту."
+  "desc": "Дает 7 защиты. Сжигает 1 случайную карту.",
+  "enDesc": "Gain 7 Block. Exhaust 1 card at random."
  },
  "cards:TUNE": {
   "name": "Tune",
   "ru": "Настройка",
-  "wiki": "https://spire-codex.com/rus/cards/tune?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tune",
+  "otherWiki": "https://spire-codex.com/rus/cards/tune?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 8 тяги, когда вы получаете мелодию «Ки».",
-  "extraLink": "https://spire-codex.com/api/cards/TUNE?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/TUNE?channel=beta&lang=rus",
+  "enDesc": "Whenever you gain a “Ki” Melody, gain 8 Aim."
  },
  "cards:TUTOR": {
   "name": "Tutor",
   "ru": "Учение",
-  "wiki": "https://sts2.gg/ru/cards/tutor-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tutor",
+  "otherWiki": "https://sts2.gg/ru/cards/tutor-the-regent",
   "source": "https://spire-codex.com/rus/cards/tutor",
   "sourceLabel": "Spire Codex",
-  "desc": "Другой игрок выбирает карту из своей стопки добора и кладет ее себе в руку."
+  "desc": "Другой игрок выбирает карту из своей стопки добора и кладет ее себе в руку.",
+  "enDesc": "Another player chooses a card in their Draw Pile to add into their Hand."
  },
  "cards:TWIN_SHOT": {
   "name": "Twin Shot",
   "ru": "Двойной выстрел",
-  "wiki": "https://spire-codex.com/rus/cards/twin_shot?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Twin_Shot",
+  "otherWiki": "https://spire-codex.com/rus/cards/twin_shot?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Пронзает врага стрелой и наносит 8 урона дважды.",
-  "extraLink": "https://spire-codex.com/api/cards/TWIN_SHOT?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/TWIN_SHOT?channel=beta&lang=rus",
+  "enDesc": "Shoot an Arrow to deal 8 damage twice."
  },
  "cards:TWIN_STRIKE": {
   "name": "Twin Strike",
   "ru": "Двойной удар",
-  "wiki": "https://sts2.gg/ru/cards/twin-strike-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Twin_Strike",
+  "otherWiki": "https://sts2.gg/ru/cards/twin-strike-ironclad",
   "source": "https://spire-codex.com/rus/cards/twin_strike",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 5 урона 2 раза."
+  "desc": "Наносит 5 урона 2 раза.",
+  "enDesc": "Deal 5 damage twice."
  },
  "cards:TYRANNY": {
   "name": "Tyranny",
   "ru": "Тирания",
-  "wiki": "https://sts2.gg/ru/cards/tyranny-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tyranny",
+  "otherWiki": "https://sts2.gg/ru/cards/tyranny-the-regent",
   "source": "https://spire-codex.com/rus/cards/tyranny",
   "sourceLabel": "Spire Codex",
   "desc": "Вы добираете еще 1 карту, затем сжигаете 1 карту в руке в начале хода.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "At the start of your turn, draw 1 card and Exhaust 1 card from your Hand.",
+  "enExtra": "Exhaust"
  },
  "cards:ULTIMATE_DEFEND": {
   "name": "Ultimate Defend",
   "ru": "Превосходная оборона",
-  "wiki": "https://sts2.gg/ru/cards/ultimate-defend-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ultimate_Defend",
+  "otherWiki": "https://sts2.gg/ru/cards/ultimate-defend-colorless",
   "source": "https://spire-codex.com/rus/cards/ultimate_defend",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 11 защиты."
+  "desc": "Дает 11 защиты.",
+  "enDesc": "Gain 11 Block."
  },
  "cards:ULTIMATE_STRIKE": {
   "name": "Ultimate Strike",
   "ru": "Превосходный удар",
-  "wiki": "https://sts2.gg/ru/cards/ultimate-strike-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ultimate_Strike",
+  "otherWiki": "https://sts2.gg/ru/cards/ultimate-strike-colorless",
   "source": "https://spire-codex.com/rus/cards/ultimate_strike",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 14 урона."
+  "desc": "Наносит 14 урона.",
+  "enDesc": "Deal 14 damage."
  },
  "cards:UNDEATH": {
   "name": "Undeath",
   "ru": "Жизнь после смерти",
-  "wiki": "https://sts2.gg/ru/cards/undeath-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Undeath",
+  "otherWiki": "https://sts2.gg/ru/cards/undeath-necrobinder",
   "source": "https://spire-codex.com/rus/cards/undeath",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 7 защиты. Добавляет копию в стопку сброса."
+  "desc": "Дает 7 защиты. Добавляет копию в стопку сброса.",
+  "enDesc": "Gain 7 Block. Add a copy of this card into your Discard Pile."
  },
  "cards:UNDERWORLD": {
   "name": "Underworld",
   "ru": "Царство мертвых",
-  "wiki": "https://sts2.gg/ru/cards/underworld-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Underworld",
+  "otherWiki": "https://sts2.gg/ru/cards/underworld-necrobinder",
   "source": "https://spire-codex.com/rus/cards/underworld",
   "sourceLabel": "Spire Codex",
   "desc": "Атаки других игроков в этом ходу накладывают злой рок, равный нанесенному урону.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Whenever other players deal attack damage this turn, apply that much Doom.",
+  "enExtra": "Exhaust"
  },
  "cards:UNMOVABLE": {
   "name": "Unmovable",
   "ru": "Непоколебимость",
-  "wiki": "https://sts2.gg/ru/cards/unmovable-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Unmovable",
+  "otherWiki": "https://sts2.gg/ru/cards/unmovable-ironclad",
   "source": "https://spire-codex.com/rus/cards/unmovable",
   "sourceLabel": "Spire Codex",
-  "desc": "Защита, получаемая от карты первый раз за ход, удваивается."
+  "desc": "Защита, получаемая от карты первый раз за ход, удваивается.",
+  "enDesc": "The first time you gain Block from a card each turn, double the amount gained."
  },
  "cards:UNRELENTING": {
   "name": "Unrelenting",
   "ru": "Безустанность",
-  "wiki": "https://sts2.gg/ru/cards/unrelenting-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Unrelenting",
+  "otherWiki": "https://sts2.gg/ru/cards/unrelenting-ironclad",
   "source": "https://spire-codex.com/rus/cards/unrelenting",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 14 урона. Следующая Атака стоит 0 1 ед. энергии."
+  "desc": "Наносит 14 урона. Следующая Атака стоит 0 ед. энергии.",
+  "enDesc": "Deal 14 damage. The next Attack you play costs 0 Energy."
  },
  "cards:UNTOUCHABLE": {
   "name": "Untouchable",
   "ru": "Неприкосновенность",
-  "wiki": "https://sts2.gg/ru/cards/untouchable-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Untouchable",
+  "otherWiki": "https://sts2.gg/ru/cards/untouchable-silent",
   "source": "https://spire-codex.com/rus/cards/untouchable",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 6 защиты.",
-  "extra": "Коварная"
+  "extra": "Коварная",
+  "enDesc": "Gain 6 Block.",
+  "enExtra": "Sly"
  },
  "cards:UP_MY_SLEEVE": {
   "name": "Up My Sleeve",
   "ru": "Заточка в рукаве",
-  "wiki": "https://sts2.gg/ru/cards/up-my-sleeve-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Up_My_Sleeve",
+  "otherWiki": "https://sts2.gg/ru/cards/up-my-sleeve-silent",
   "source": "https://spire-codex.com/rus/cards/up_my_sleeve",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку 3 «Заточки». Стоимость понижается на 1."
+  "desc": "Добавляет в руку 3 «Заточки». Стоимость понижается на 1.",
+  "enDesc": "Add 3 Shivs into your Hand. Reduce this card's cost by 1."
  },
  "cards:UPPERCUT": {
   "name": "Uppercut",
   "ru": "Апперкот",
-  "wiki": "https://sts2.gg/ru/cards/uppercut-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Uppercut",
+  "otherWiki": "https://sts2.gg/ru/cards/uppercut-ironclad",
   "source": "https://spire-codex.com/rus/cards/uppercut",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 13 урона. Накладывает 1 слабости. Накладывает 1 уязвимости."
+  "desc": "Наносит 13 урона. Накладывает 1 слабости. Накладывает 1 уязвимости.",
+  "enDesc": "Deal 13 damage. Apply 1 Weak. Apply 1 Vulnerable."
  },
  "cards:UPROAR": {
   "name": "Uproar",
   "ru": "Взбучка",
-  "wiki": "https://sts2.gg/ru/cards/uproar-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Uproar",
+  "otherWiki": "https://sts2.gg/ru/cards/uproar-defect",
   "source": "https://spire-codex.com/rus/cards/uproar",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 6 урона 2 раза. Вы разыгрываете случайную Атаку из стопки добора."
+  "desc": "Наносит 6 урона 2 раза. Вы разыгрываете случайную Атаку из стопки добора.",
+  "enDesc": "Deal 6 damage twice. Play a random Attack from your Draw Pile."
  },
  "cards:UPROOT": {
   "name": "Uproot",
   "ru": "Сорняк",
-  "wiki": "https://spire-codex.com/rus/cards/uproot?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Uproot",
+  "otherWiki": "https://spire-codex.com/rus/cards/uproot?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Извлекает стрелу и накладывает 3 уязвимости, если враг пронзен.",
-  "extraLink": "https://spire-codex.com/api/cards/UPROOT?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/UPROOT?channel=beta&lang=rus",
+  "enDesc": "If the enemy is Impaled, Dislodge and apply 3 Vulnerable."
  },
  "cards:VEILPIERCER": {
   "name": "Veilpiercer",
   "ru": "Разоблачение",
-  "wiki": "https://sts2.gg/ru/cards/veilpiercer-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Veilpiercer",
+  "otherWiki": "https://sts2.gg/ru/cards/veilpiercer-necrobinder",
   "source": "https://spire-codex.com/rus/cards/veilpiercer",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 10 урона. Следующая эфирная карта стоит 0 1 ед. энергии."
+  "desc": "Наносит 10 урона. Следующая эфирная карта стоит 0 ед. энергии.",
+  "enDesc": "Deal 10 damage. The next Ethereal card you play costs 0 Energy."
  },
  "cards:VICIOUS": {
   "name": "Vicious",
   "ru": "Безжалостность",
-  "wiki": "https://sts2.gg/ru/cards/vicious-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Vicious",
+  "otherWiki": "https://sts2.gg/ru/cards/vicious-ironclad",
   "source": "https://spire-codex.com/rus/cards/vicious",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете 1 карту, когда накладываете уязвимость."
+  "desc": "Вы добираете 1 карту, когда накладываете уязвимость.",
+  "enDesc": "Whenever you apply Vulnerable, draw 1 card."
  },
  "cards:VIOLENT_CHORD": {
   "name": "Violent Chord",
   "ru": "Жестокий аккорд",
-  "wiki": "https://spire-codex.com/rus/cards/violent_chord?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Violent_Chord",
+  "otherWiki": "https://spire-codex.com/rus/cards/violent_chord?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 7 урона случайному врагу, когда вы получаете мелодию «Ва».",
-  "extraLink": "https://spire-codex.com/api/cards/VIOLENT_CHORD?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/VIOLENT_CHORD?channel=beta&lang=rus",
+  "enDesc": "Whenever you gain a “Wah” Melody, deal 7 damage to a random enemy."
  },
  "cards:VITRIOL": {
   "name": "Vitriol",
   "ru": "Едкость",
-  "wiki": "https://spire-codex.com/rus/cards/vitriol?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Vitriol",
+  "otherWiki": "https://spire-codex.com/rus/cards/vitriol?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Накладывает 2 слабости. Добавляет в руку 2 «Печали».",
-  "extraLink": "https://spire-codex.com/api/cards/VITRIOL?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/VITRIOL?channel=beta&lang=rus",
+  "enDesc": "Apply 2 Weak. Add 2 Sadness into your Hand."
  },
  "cards:VOID_FORM": {
   "name": "Void Form",
   "ru": "Облик бездны",
-  "wiki": "https://sts2.gg/ru/cards/void-form-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Void_Form",
+  "otherWiki": "https://sts2.gg/ru/cards/void-form-the-regent",
   "source": "https://spire-codex.com/rus/cards/void_form",
   "sourceLabel": "Spire Codex",
   "desc": "Ваш ход завершается. Первые 2 карты за ход разыгрываются бесплатно.",
-  "extra": "Эфирная"
+  "extra": "Эфирная",
+  "enDesc": "End your turn. The first 2 cards you play each turn are free to play.",
+  "enExtra": "Ethereal"
  },
  "cards:VOLLEY": {
   "name": "Volley",
   "ru": "Огонь на поражение",
-  "wiki": "https://sts2.gg/ru/cards/volley-colorless",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Volley",
+  "otherWiki": "https://sts2.gg/ru/cards/volley-colorless",
   "source": "https://spire-codex.com/rus/cards/volley",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 10 урона случайному врагу X раз."
+  "desc": "Наносит 10 урона случайному врагу X раз.",
+  "enDesc": "Deal 10 damage to a random enemy X times."
  },
  "cards:VOLTAIC": {
   "name": "Voltaic",
   "ru": "Проводник",
-  "wiki": "https://sts2.gg/ru/cards/voltaic-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Voltaic",
+  "otherWiki": "https://sts2.gg/ru/cards/voltaic-defect",
   "source": "https://spire-codex.com/rus/cards/voltaic",
   "sourceLabel": "Spire Codex",
   "desc": "Заряжает столько сфер молнии, сколько уже было заряжено за бой.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Channel Lightning equal to the Lightning already Channeled this combat.",
+  "enExtra": "Exhaust"
  },
  "cards:WAH_BLAST": {
   "name": "Wah Blast",
   "ru": "Ва. Взрыв",
-  "wiki": "https://spire-codex.com/rus/cards/wah_blast?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wah_Blast",
+  "otherWiki": "https://spire-codex.com/rus/cards/wah_blast?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 14 урона ВСЕМ врагам. Наносит урон два раза, если у вас есть мелодия «Чу» или «Ки».",
-  "extraLink": "https://spire-codex.com/api/cards/WAH_BLAST?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/WAH_BLAST?channel=beta&lang=rus",
+  "enDesc": "Deal 14 damage to ALL enemies. If you have a “Cho” or “Ki” Melody, hits twice."
  },
  "cards:WAH_CHO": {
   "name": "Wah Cho",
   "ru": "Ва Чу",
-  "wiki": "https://spire-codex.com/rus/cards/wah_cho?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wah_Cho",
+  "otherWiki": "https://spire-codex.com/rus/cards/wah_cho?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 3 защиты. Наносит 3 урона.",
-  "extraLink": "https://spire-codex.com/api/cards/WAH_CHO?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/WAH_CHO?channel=beta&lang=rus",
+  "enDesc": "Gain 3 Block. Deal 3 damage."
  },
  "cards:WAH_CHO_KI": {
   "name": "Wah Cho Ki",
   "ru": "Ва Чу Ки",
-  "wiki": "https://spire-codex.com/rus/cards/wah_cho_ki?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wah_Cho_Ki",
+  "otherWiki": "https://spire-codex.com/rus/cards/wah_cho_ki?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 8 урона. Дает 8 защиты. Вы добираете 1 карту.",
-  "extraLink": "https://spire-codex.com/api/cards/WAH_CHO_KI?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/WAH_CHO_KI?channel=beta&lang=rus",
+  "enDesc": "Deal 8 damage. Gain 8 Block. Draw 1 card."
  },
  "cards:WAH_HAMMER": {
   "name": "Wah Hammer",
   "ru": "Ва. Молот",
-  "wiki": "https://spire-codex.com/rus/cards/wah_hammer?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wah_Hammer",
+  "otherWiki": "https://spire-codex.com/rus/cards/wah_hammer?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 9 урона. Наносит двойной урон пронзенным врагам.",
-  "extraLink": "https://spire-codex.com/api/cards/WAH_HAMMER?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/WAH_HAMMER?channel=beta&lang=rus",
+  "enDesc": "Deal 9 damage. Deals double damage to Impaled enemies."
  },
  "cards:WAH_KI": {
   "name": "Wah Ki",
   "ru": "Ва Ки",
-  "wiki": "https://spire-codex.com/rus/cards/wah_ki?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wah_Ki",
+  "otherWiki": "https://spire-codex.com/rus/cards/wah_ki?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 3 урона 2 раза. Вы перекладываете выбранную из стопки сброса карту на верх стопки добора.",
-  "extraLink": "https://spire-codex.com/api/cards/WAH_KI?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/WAH_KI?channel=beta&lang=rus",
+  "enDesc": "Deal 3 damage 2 times. Put a card from your Discard Pile on top of your Draw Pile."
  },
  "cards:WAH_SWEEP": {
   "name": "Wah Sweep",
   "ru": "Ва. Размах",
-  "wiki": "https://spire-codex.com/rus/cards/wah_sweep?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wah_Sweep",
+  "otherWiki": "https://spire-codex.com/rus/cards/wah_sweep?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 8 урона ВСЕМ врагам.",
-  "extraLink": "https://spire-codex.com/api/cards/WAH_SWEEP?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/WAH_SWEEP?channel=beta&lang=rus",
+  "enDesc": "Deal 8 damage to ALL enemies."
  },
  "cards:WAH_SYMPHONY": {
   "name": "Wah Symphony",
   "ru": "Ва. Симфония",
-  "wiki": "https://spire-codex.com/rus/cards/wah_symphony?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wah_Symphony",
+  "otherWiki": "https://spire-codex.com/rus/cards/wah_symphony?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 6 урона ВСЕМ врагам. Наносит на 4 урона больше за КАЖДУЮ вашу карту с «Чу» или «Ки».",
-  "extraLink": "https://spire-codex.com/api/cards/WAH_SYMPHONY?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/WAH_SYMPHONY?channel=beta&lang=rus",
+  "enDesc": "Deal 6 damage to ALL enemies. Deals 4 additional damage for ALL your “Cho” or “Ki” cards."
  },
  "cards:WAH_TOUCH": {
   "name": "Wah Touch",
   "ru": "Ва. Касание",
-  "wiki": "https://spire-codex.com/rus/cards/wah_touch?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wah_Touch",
+  "otherWiki": "https://spire-codex.com/rus/cards/wah_touch?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 6 урона. Накладывает 1 уязвимости.",
-  "extraLink": "https://spire-codex.com/api/cards/WAH_TOUCH?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/WAH_TOUCH?channel=beta&lang=rus",
+  "enDesc": "Deal 6 damage. Apply 1 Vulnerable."
  },
  "cards:WELL_LAID_PLANS": {
   "name": "Well-Laid Plans",
   "ru": "Все по плану",
-  "wiki": "https://sts2.gg/ru/cards/well-laid-plans-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Well-Laid_Plans",
+  "otherWiki": "https://sts2.gg/ru/cards/well-laid-plans-silent",
   "source": "https://spire-codex.com/rus/cards/well_laid_plans",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы не сбрасываете карты в конце хода."
+  "desc": "Вы не сбрасываете карты в конце хода.",
+  "enDesc": "At the end of your turn, you no longer discard your Hand."
  },
  "cards:WHIRLWIND": {
   "name": "Whirlwind",
   "ru": "Вихрь",
-  "wiki": "https://sts2.gg/ru/cards/whirlwind-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Whirlwind",
+  "otherWiki": "https://sts2.gg/ru/cards/whirlwind-ironclad",
   "source": "https://spire-codex.com/rus/cards/whirlwind",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 5 урона ВСЕМ врагам X раз."
+  "desc": "Наносит 5 урона ВСЕМ врагам X раз.",
+  "enDesc": "Deal 5 damage to ALL enemies X times."
  },
  "cards:WHISTLING_ARROWS": {
   "name": "Whistling Arrows",
   "ru": "Свистящие стрелы",
-  "wiki": "https://spire-codex.com/rus/cards/whistling_arrows?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Whistling_Arrows",
+  "otherWiki": "https://spire-codex.com/rus/cards/whistling_arrows?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 3 защиты. Возвращается в руку из стопки сброса, когда вы пронзаете врага стрелой.",
-  "extraLink": "https://spire-codex.com/api/cards/WHISTLING_ARROWS?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/WHISTLING_ARROWS?channel=beta&lang=rus",
+  "enDesc": "Gain 3 Block. Whenever you Shoot an Arrow, return this to your Hand from the Discard Pile."
  },
  "cards:WHITE_NOISE": {
   "name": "White Noise",
   "ru": "Белый шум",
-  "wiki": "https://sts2.gg/ru/cards/white-noise-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:White_Noise",
+  "otherWiki": "https://sts2.gg/ru/cards/white-noise-defect",
   "source": "https://spire-codex.com/rus/cards/white_noise",
   "sourceLabel": "Spire Codex",
   "desc": "Добавляет в руку случайный Талант. В этом ходу он бесплатный.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Add a random Power into your Hand. It's free to play this turn.",
+  "enExtra": "Exhaust"
  },
  "cards:WISP": {
   "name": "Wisp",
   "ru": "Блуждающий огонек",
-  "wiki": "https://sts2.gg/ru/cards/wisp-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wisp",
+  "otherWiki": "https://sts2.gg/ru/cards/wisp-necrobinder",
   "source": "https://spire-codex.com/rus/cards/wisp",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 1 ед. энергии.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Gain 1 Energy.",
+  "enExtra": "Exhaust"
  },
  "cards:WREST": {
   "name": "Wrest",
   "ru": "Срыв",
-  "wiki": "https://spire-codex.com/rus/cards/wrest?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wrest",
+  "otherWiki": "https://spire-codex.com/rus/cards/wrest?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Вы извлекаете стрелу и добираете 2 карты, если враг пронзен.",
-  "extraLink": "https://spire-codex.com/api/cards/WREST?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/WREST?channel=beta&lang=rus",
+  "enDesc": "If the enemy is Impaled, Dislodge and draw 2 cards."
  },
  "cards:WROUGHT_IN_WAR": {
   "name": "Wrought in War",
   "ru": "Боевая закалка",
-  "wiki": "https://sts2.gg/ru/cards/wrought-in-war-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wrought_in_War",
+  "otherWiki": "https://sts2.gg/ru/cards/wrought-in-war-the-regent",
   "source": "https://spire-codex.com/rus/cards/wrought_in_war",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 7 урона. Закаляет 7."
+  "desc": "Наносит 7 урона. Закаляет 7.",
+  "enDesc": "Deal 7 damage. Forge 7."
  },
  "cards:YAH": {
   "name": "Yah!",
   "ru": "Раз, два!",
-  "wiki": "https://spire-codex.com/rus/cards/yah?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Yah!",
+  "otherWiki": "https://spire-codex.com/rus/cards/yah?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 1 ед. энергии, когда вы извлекаете стрелу.",
-  "extraLink": "https://spire-codex.com/api/cards/YAH?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/YAH?channel=beta&lang=rus",
+  "enDesc": "Whenever you Dislodge an Arrow, gain 1 Energy."
  },
  "cards:YOGA": {
   "name": "Yoga",
   "ru": "Йога",
-  "wiki": "https://spire-codex.com/rus/cards/yoga?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Yoga",
+  "otherWiki": "https://spire-codex.com/rus/cards/yoga?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 6 растяжки ВСЕМ игрокам.",
-  "extraLink": "https://spire-codex.com/api/cards/YOGA?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/YOGA?channel=beta&lang=rus",
+  "enDesc": "ALL players gain 6 Stretch."
  },
  "characters:defect": {
   "name": "The Defect",
   "ru": "Дефект",
-  "wiki": "https://sts2.gg/ru/characters/defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Defect",
+  "otherWiki": "https://sts2.gg/ru/characters/defect",
   "source": "https://spire-codex.com/rus/characters/defect",
   "sourceLabel": "Spire Codex",
-  "desc": "Автоматон, вечно модифицирующий себя, чтобы выжить. В бою использует технологию Сфер."
+  "desc": "Автоматон, вечно модифицирующий себя, чтобы выжить. В бою использует технологию Сфер.",
+  "enDesc": "A self-aware combat automaton that channels orbs using ancient technology."
  },
  "characters:fool": {
   "name": "The Fool",
   "ru": "Шут",
-  "wiki": "https://spire-codex.com/rus/characters/fool?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Fool",
+  "otherWiki": "https://spire-codex.com/rus/characters/fool?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Всеми любимый музыкант, чья музыка оживляла Столицу. Шут был вынужден податься в бега и скрылся в Шпиле.",
-  "extraLink": "https://spire-codex.com/api/characters/FOOL?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/characters/FOOL?channel=beta&lang=rus",
+  "enDesc": "A musician forced to flee the capital and take shelter in the Spire."
  },
  "characters:ironclad": {
   "name": "The Ironclad",
   "ru": "Латоносец",
-  "wiki": "https://sts2.gg/ru/characters/ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ironclad",
+  "otherWiki": "https://sts2.gg/ru/characters/ironclad",
   "source": "https://spire-codex.com/rus/characters/ironclad",
   "sourceLabel": "Spire Codex",
-  "desc": "Последний воин Латоносцев. Сокрушает врагов мечом и пламенем, пускай и не по своей воле."
+  "desc": "Последний воин Латоносцев. Сокрушает врагов мечом и пламенем, пускай и не по своей воле.",
+  "enDesc": "The last Ironclad. Sold his soul to harness demonic energies."
  },
  "characters:necrobinder": {
   "name": "The Necrobinder",
   "ru": "Призывающая",
-  "wiki": "https://sts2.gg/ru/characters/necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Necrobinder",
+  "otherWiki": "https://sts2.gg/ru/characters/necrobinder",
   "source": "https://spire-codex.com/rus/characters/necrobinder",
   "sourceLabel": "Spire Codex",
-  "desc": "Лич, рожденная в Шпиле. Ищет возможность отомстить. В бою, использует свою «левую руку» по имени Костя."
+  "desc": "Лич, рожденная в Шпиле. Ищет возможность отомстить. В бою, использует свою «левую руку» по имени Костя.",
+  "enDesc": "A lich seeking vengeance. Fights alongside her skeletal hand, Osty."
  },
  "characters:regent": {
   "name": "The Regent",
   "ru": "Наследник",
-  "wiki": "https://sts2.gg/ru/characters/regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Regent",
+  "otherWiki": "https://sts2.gg/ru/characters/regent",
   "source": "https://spire-codex.com/rus/characters/regent",
   "sourceLabel": "Spire Codex",
-  "desc": "Наследник Трона Звезд. Владеет космическими силами, но за него все делают слуги."
+  "desc": "Наследник Трона Звезд. Владеет космическими силами, но за него все делают слуги.",
+  "enDesc": "Heir to the Throne of Stars. Commands his minions and wields cosmic power."
  },
  "characters:silent": {
   "name": "The Silent",
   "ru": "Безмолвная",
-  "wiki": "https://sts2.gg/ru/characters/silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Silent",
+  "otherWiki": "https://sts2.gg/ru/characters/silent",
   "source": "https://spire-codex.com/rus/characters/silent",
   "sourceLabel": "Spire Codex",
-  "desc": "Охотница из мира вне Шпиля. Всегда готова отравить или заколоть всех, кто попытается ей помешать."
+  "desc": "Охотница из мира вне Шпиля. Всегда готова отравить или заколоть всех, кто попытается ей помешать.",
+  "enDesc": "A huntress from the Foglands who fights with daggers and poison."
  },
  "relics:AKABEKO": {
   "name": "Akabeko",
   "ru": "Акабеко",
-  "wiki": "https://sts2.gg/ru/relics/akabeko",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Akabeko",
+  "otherWiki": "https://sts2.gg/ru/relics/akabeko",
   "source": "https://spire-codex.com/rus/relics/akabeko",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 8 бодрости в начале боя."
+  "desc": "Дает 8 бодрости в начале боя.",
+  "enDesc": "At the start of each combat, gain 8 Vigor."
  },
  "relics:ALCHEMICAL_COFFER": {
   "name": "Alchemical Coffer",
   "ru": "Алхимический ларец",
-  "wiki": "https://sts2.gg/ru/relics/alchemical-coffer",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Alchemical_Coffer",
+  "otherWiki": "https://sts2.gg/ru/relics/alchemical-coffer",
   "source": "https://spire-codex.com/rus/relics/alchemical_coffer",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении дает 4 места для зелий и 4 случайных зелья."
+  "desc": "При получении дает 4 места для зелий и 4 случайных зелья.",
+  "enDesc": "Upon pickup, gain 4 potion slots filled with random Potions."
  },
  "relics:AMETHYST_AUBERGINE": {
   "name": "Amethyst Aubergine",
   "ru": "Аметистовый баклажан",
-  "wiki": "https://sts2.gg/ru/relics/amethyst-aubergine",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Amethyst_Aubergine",
+  "otherWiki": "https://sts2.gg/ru/relics/amethyst-aubergine",
   "source": "https://spire-codex.com/rus/relics/amethyst_aubergine",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает еще 15 золота за победу над врагами."
+  "desc": "Дает еще 15 золота за победу над врагами.",
+  "enDesc": "Enemies drop 15 additional Gold."
  },
  "relics:ANCHOR": {
   "name": "Anchor",
   "ru": "Якорь",
-  "wiki": "https://sts2.gg/ru/relics/anchor",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Anchor",
+  "otherWiki": "https://sts2.gg/ru/relics/anchor",
   "source": "https://spire-codex.com/rus/relics/anchor",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 10 защиты в начале боя."
+  "desc": "Дает 10 защиты в начале боя.",
+  "enDesc": "Start each combat with 10 Block."
  },
  "relics:FAKE_ANCHOR": {
   "name": "Anchor???",
   "ru": "Якорь???",
-  "wiki": "https://sts2.gg/ru/relics/anchor",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Anchor%3F%3F%3F",
+  "otherWiki": "https://sts2.gg/ru/relics/anchor",
   "source": "https://spire-codex.com/rus/relics/fake_anchor",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 4 защиты в начале боя."
+  "desc": "Дает 4 защиты в начале боя.",
+  "enDesc": "Start each combat with 4 Block."
  },
  "relics:ARCANE_SCROLL": {
   "name": "Arcane Scroll",
   "ru": "Магический свиток",
-  "wiki": "https://sts2.gg/ru/relics/arcane-scroll",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Arcane_Scroll",
+  "otherWiki": "https://sts2.gg/ru/relics/arcane-scroll",
   "source": "https://spire-codex.com/rus/relics/arcane_scroll",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении добавляет в колоду случайную редкую карту."
+  "desc": "При получении добавляет в колоду случайную редкую карту.",
+  "enDesc": "Upon pickup, obtain a random Rare Card to add to your Deck."
  },
  "relics:ARCHAIC_TOOTH": {
   "name": "Archaic Tooth",
   "ru": "Древний зуб",
-  "wiki": "https://sts2.gg/ru/relics/archaic-tooth",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Archaic_Tooth",
+  "otherWiki": "https://sts2.gg/ru/relics/archaic-tooth",
   "source": "https://spire-codex.com/rus/relics/archaic_tooth",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении преобразует базовую карту в ее древнюю версию."
+  "desc": "При получении преобразует базовую карту в ее древнюю версию.",
+  "enDesc": "Upon pickup, Transform a starter card into an ancient version."
  },
  "relics:ART_OF_WAR": {
   "name": "Art of War",
   "ru": "Искусство войны",
-  "wiki": "https://sts2.gg/ru/relics/art-of-war",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Art_of_War",
+  "otherWiki": "https://sts2.gg/ru/relics/art-of-war",
   "source": "https://spire-codex.com/rus/relics/art_of_war",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ед. энергии в следующем ходу, если вы не разыгрывали Атаки в текущем."
+  "desc": "Дает 1 ед. энергии в следующем ходу, если вы не разыгрывали Атаки в текущем.",
+  "enDesc": "If you do not play any Attacks during your turn, gain an additional 1 Energy next turn."
  },
  "relics:ASTROLABE": {
   "name": "Astrolabe",
   "ru": "Астролябия",
-  "wiki": "https://sts2.gg/ru/relics/astrolabe",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Astrolabe",
+  "otherWiki": "https://sts2.gg/ru/relics/astrolabe",
   "source": "https://spire-codex.com/rus/relics/astrolabe",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении преобразует, а затем улучшает 3 выбранные карты."
+  "desc": "При получении преобразует, а затем улучшает 3 выбранные карты.",
+  "enDesc": "Upon pickup, Transform 3 cards, then Upgrade them."
  },
  "relics:BAG_OF_MARBLES": {
   "name": "Bag of Marbles",
   "ru": "Мешочек с шариками",
-  "wiki": "https://sts2.gg/ru/relics/bag-of-marbles",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bag_of_Marbles",
+  "otherWiki": "https://sts2.gg/ru/relics/bag-of-marbles",
   "source": "https://spire-codex.com/rus/relics/bag_of_marbles",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает 1 уязвимости на ВСЕХ врагов в начале боя."
+  "desc": "Накладывает 1 уязвимости на ВСЕХ врагов в начале боя.",
+  "enDesc": "At the start of each combat, apply 1 Vulnerable to ALL enemies."
  },
  "relics:BAG_OF_PREPARATION": {
   "name": "Bag of Preparation",
   "ru": "Сумка готовности",
-  "wiki": "https://sts2.gg/ru/relics/bag-of-preparation",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bag_of_Preparation",
+  "otherWiki": "https://sts2.gg/ru/relics/bag-of-preparation",
   "source": "https://spire-codex.com/rus/relics/bag_of_preparation",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете еще 2 карты в начале боя."
+  "desc": "Вы добираете еще 2 карты в начале боя.",
+  "enDesc": "At the start of each combat, draw 2 additional cards."
  },
  "relics:BATH_ROBES": {
   "name": "Bath Robes",
   "ru": "Махровый халат",
-  "wiki": "https://spire-codex.com/rus/relics/bath_robes?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bath_Robes",
+  "otherWiki": "https://spire-codex.com/rus/relics/bath_robes?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Восполняет все ваши ОЗ в начале боя с боссом.",
-  "extraLink": "https://spire-codex.com/api/relics/BATH_ROBES?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/relics/BATH_ROBES?channel=beta&lang=rus",
+  "enDesc": "At the start of the next Boss combat, heal all of your HP."
  },
  "relics:BATH_TOWEL": {
   "name": "Bath Towel",
   "ru": "Махровое полотенце",
-  "wiki": "https://spire-codex.com/rus/relics/bath_towel?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bath_Towel",
+  "otherWiki": "https://spire-codex.com/rus/relics/bath_towel?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Восполняет 8 ОЗ в начале каждого боя.",
-  "extraLink": "https://spire-codex.com/api/relics/BATH_TOWEL?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/relics/BATH_TOWEL?channel=beta&lang=rus",
+  "enDesc": "At the start of each combat, heal 8 HP."
  },
  "relics:BEATING_REMNANT": {
   "name": "Beating Remnant",
   "ru": "Пульсирующие останки",
-  "wiki": "https://sts2.gg/ru/relics/beating-remnant",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Beating_Remnant",
+  "otherWiki": "https://sts2.gg/ru/relics/beating-remnant",
   "source": "https://spire-codex.com/rus/relics/beating_remnant",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы не можете потерять больше 20 ОЗ за ход."
+  "desc": "Вы не можете потерять больше 20 ОЗ за ход.",
+  "enDesc": "You cannot lose more than 20 HP in a single turn."
  },
  "relics:BEAUTIFUL_BRACELET": {
   "name": "Beautiful Bracelet",
   "ru": "Красивый браслет",
-  "wiki": "https://sts2.gg/ru/relics/beautiful-bracelet",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Beautiful_Bracelet",
+  "otherWiki": "https://sts2.gg/ru/relics/beautiful-bracelet",
   "source": "https://spire-codex.com/rus/relics/beautiful_bracelet",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении накладывает чары «Скорость» 2 на 4 случайные карты."
+  "desc": "При получении накладывает чары «Скорость» 2 на 4 случайные карты.",
+  "enDesc": "Upon pickup, Enchant 4 random cards in your Deck with Swift 2."
  },
  "relics:BELLOWS": {
   "name": "Bellows",
   "ru": "Мехи",
-  "wiki": "https://sts2.gg/ru/relics/bellows",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bellows",
+  "otherWiki": "https://sts2.gg/ru/relics/bellows",
   "source": "https://spire-codex.com/rus/relics/bellows",
   "sourceLabel": "Spire Codex",
-  "desc": "Улучшает карты в первой руке каждого боя."
+  "desc": "Улучшает карты в первой руке каждого боя.",
+  "enDesc": "The first Hand you draw each combat is Upgraded."
  },
  "relics:BELT_BUCKLE": {
   "name": "Belt Buckle",
   "ru": "Пряжка для ремня",
-  "wiki": "https://sts2.gg/ru/relics/belt-buckle",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Belt_Buckle",
+  "otherWiki": "https://sts2.gg/ru/relics/belt-buckle",
   "source": "https://spire-codex.com/rus/relics/belt_buckle",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 ловкости, если у вас нет зелий."
+  "desc": "Дает 2 ловкости, если у вас нет зелий.",
+  "enDesc": "While you have no Potions, you have 2 additional Dexterity."
  },
  "relics:BIG_HAT": {
   "name": "Big Hat",
   "ru": "Широкополая шляпа",
-  "wiki": "https://sts2.gg/ru/relics/big-hat",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Big_Hat",
+  "otherWiki": "https://sts2.gg/ru/relics/big-hat",
   "source": "https://spire-codex.com/rus/relics/big_hat",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку 2 случайные эфирные карты в начале боя."
+  "desc": "Добавляет в руку 2 случайные эфирные карты в начале боя.",
+  "enDesc": "At the start of each combat, add 2 random Ethereal cards into your Hand."
  },
  "relics:BIG_MUSHROOM": {
   "name": "Big Mushroom",
   "ru": "Большой гриб",
-  "wiki": "https://sts2.gg/ru/relics/big-mushroom",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Big_Mushroom",
+  "otherWiki": "https://sts2.gg/ru/relics/big-mushroom",
   "source": "https://spire-codex.com/rus/relics/big_mushroom",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении повышает максимальные ОЗ на 20. Вы добираете на 2 карты меньше в начале боя."
+  "desc": "При получении повышает максимальные ОЗ на 20. Вы добираете на 2 карты меньше в начале боя.",
+  "enDesc": "Upon pickup, raise your Max HP by 20. At the start of each combat, draw 2 fewer cards."
  },
  "relics:BIIIG_HUG": {
   "name": "Biiig Hug",
   "ru": "Медвежьи объятия",
-  "wiki": "https://sts2.gg/ru/relics/biiig-hug",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Biiig_Hug",
+  "otherWiki": "https://sts2.gg/ru/relics/biiig-hug",
   "source": "https://spire-codex.com/rus/relics/biiig_hug",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении удаляет из колоды 4 карты. При перемешивании стопки добора в нее добавляется «Сажа»."
+  "desc": "При получении удаляет из колоды 4 карты. При перемешивании стопки добора в нее добавляется «Сажа».",
+  "enDesc": "Upon pickup, remove 4 cards from your Deck. Whenever you shuffle your Draw Pile, add a Soot into your Draw Pile."
  },
  "relics:BING_BONG": {
   "name": "Bing Bong",
   "ru": "Бинг-Бонг",
-  "wiki": "https://sts2.gg/ru/relics/bing-bong",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bing_Bong",
+  "otherWiki": "https://sts2.gg/ru/relics/bing-bong",
   "source": "https://spire-codex.com/rus/relics/bing_bong",
   "sourceLabel": "Spire Codex",
-  "desc": "Когда в колоду добавляется карта, добавляется еще одна ее копия."
+  "desc": "Когда в колоду добавляется карта, добавляется еще одна ее копия.",
+  "enDesc": "Whenever you add a card to your Deck, add one additional copy."
  },
  "relics:BIZARRE_LAMP": {
   "name": "Bizarre Lamp",
   "ru": "Курьезная лампа",
-  "wiki": "https://spire-codex.com/rus/relics/bizarre_lamp?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bizarre_Lamp",
+  "otherWiki": "https://spire-codex.com/rus/relics/bizarre_lamp?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Добавляет в руку «Радость» и «Печаль» в начале каждого боя.",
-  "extraLink": "https://spire-codex.com/api/relics/BIZARRE_LAMP?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/relics/BIZARRE_LAMP?channel=beta&lang=rus",
+  "enDesc": "At the start of each combat, add a Joy and a Sadness into your Hand."
  },
  "relics:BLACK_BLOOD": {
   "name": "Black Blood",
   "ru": "Черная кровь",
-  "wiki": "https://sts2.gg/ru/relics/black-blood",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Black_Blood",
+  "otherWiki": "https://sts2.gg/ru/relics/black-blood",
   "source": "https://spire-codex.com/rus/relics/black_blood",
   "sourceLabel": "Spire Codex",
-  "desc": "Восполняет 12 ОЗ в конце боя."
+  "desc": "Восполняет 12 ОЗ в конце боя.",
+  "enDesc": "At the end of combat, heal 12 HP."
  },
  "relics:BLACK_STAR": {
   "name": "Black Star",
   "ru": "Черная звезда",
-  "wiki": "https://sts2.gg/ru/relics/black-star",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Black_Star",
+  "otherWiki": "https://sts2.gg/ru/relics/black-star",
   "source": "https://spire-codex.com/rus/relics/black_star",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает дополнительную реликвию за победу над элитными врагами."
+  "desc": "Дает дополнительную реликвию за победу над элитными врагами.",
+  "enDesc": "Elites drop an additional Relic when defeated."
  },
  "relics:BLESSED_ANTLER": {
   "name": "Blessed Antler",
   "ru": "Благословленный рог",
-  "wiki": "https://sts2.gg/ru/relics/blessed-antler",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Blessed_Antler",
+  "otherWiki": "https://sts2.gg/ru/relics/blessed-antler",
   "source": "https://spire-codex.com/rus/relics/blessed_antler",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ед. энергии в начале хода. Добавляет 3 «Головокружения» в стопку добора в начале боя."
+  "desc": "Дает 1 ед. энергии в начале хода. Добавляет 3 «Головокружения» в стопку добора в начале боя.",
+  "enDesc": "Gain 1 Energy at the start of each turn. At the start of each combat, shuffle 3 Dazed into your Draw Pile."
  },
  "relics:BLOOD_VIAL": {
   "name": "Blood Vial",
   "ru": "Пузырек с кровью",
-  "wiki": "https://sts2.gg/ru/relics/blood-vial",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Blood_Vial",
+  "otherWiki": "https://sts2.gg/ru/relics/blood-vial",
   "source": "https://spire-codex.com/rus/relics/blood_vial",
   "sourceLabel": "Spire Codex",
-  "desc": "Восполняет 2 ОЗ в начале боя."
+  "desc": "Восполняет 2 ОЗ в начале боя.",
+  "enDesc": "At the start of each combat, heal 2 HP."
  },
  "relics:FAKE_BLOOD_VIAL": {
   "name": "Blood Vial???",
   "ru": "Пузырек с кровью???",
-  "wiki": "https://sts2.gg/ru/relics/blood-vial",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Blood_Vial%3F%3F%3F",
+  "otherWiki": "https://sts2.gg/ru/relics/blood-vial",
   "source": "https://spire-codex.com/rus/relics/fake_blood_vial",
   "sourceLabel": "Spire Codex",
-  "desc": "Восполняет 1 ОЗ в начале боя."
+  "desc": "Восполняет 1 ОЗ в начале боя.",
+  "enDesc": "At the start of each combat, heal 1 HP."
  },
  "relics:BLOOD_SOAKED_ROSE": {
   "name": "Blood-Soaked Rose",
   "ru": "Окровавленная роза",
-  "wiki": "https://sts2.gg/ru/relics/blood-soaked-rose",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Blood-Soaked_Rose",
+  "otherWiki": "https://sts2.gg/ru/relics/blood-soaked-rose",
   "source": "https://spire-codex.com/rus/relics/blood_soaked_rose",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении добавляет в колоду 1 «Порабощение». Дает 1 ед. энергии в начале хода."
+  "desc": "При получении добавляет в колоду 1 «Порабощение». Дает 1 ед. энергии в начале хода.",
+  "enDesc": "Upon pickup, add 1 Enthralled to your Deck. Gain 1 Energy at the start of each turn."
  },
  "relics:BONE_FLUTE": {
   "name": "Bone Flute",
   "ru": "Костяная флейта",
-  "wiki": "https://sts2.gg/ru/relics/bone-flute",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bone_Flute",
+  "otherWiki": "https://sts2.gg/ru/relics/bone-flute",
   "source": "https://spire-codex.com/rus/relics/bone_flute",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 защиты, когда Костя атакует."
+  "desc": "Дает 2 защиты, когда Костя атакует.",
+  "enDesc": "Whenever Osty attacks, gain 2 Block."
  },
  "relics:BONE_TEA": {
   "name": "Bone Tea",
   "ru": "Костный чай",
-  "wiki": "https://sts2.gg/ru/relics/bone-tea",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bone_Tea",
+  "otherWiki": "https://sts2.gg/ru/relics/bone-tea",
   "source": "https://spire-codex.com/rus/relics/bone_tea",
   "sourceLabel": "Spire Codex",
-  "desc": "Улучшает карты в первой руке следующего боя."
+  "desc": "Улучшает карты в первой руке следующего боя.",
+  "enDesc": "At the start of the next combat, Upgrade your starting hand."
  },
  "relics:BOOK_REPAIR_KNIFE": {
   "name": "Book Repair Knife",
   "ru": "Переплетный нож",
-  "wiki": "https://sts2.gg/ru/relics/book-repair-knife",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Book_Repair_Knife",
+  "otherWiki": "https://sts2.gg/ru/relics/book-repair-knife",
   "source": "https://spire-codex.com/rus/relics/book_repair_knife",
   "sourceLabel": "Spire Codex",
-  "desc": "Восполняет 3 ОЗ, когда враг погибает от злого рока (кроме прислужников)."
+  "desc": "Восполняет 3 ОЗ, когда враг погибает от злого рока (кроме прислужников).",
+  "enDesc": "Whenever a non-Minion enemy dies to Doom, heal 3 HP."
  },
  "relics:BOOK_OF_FIVE_RINGS": {
   "name": "Book of Five Rings",
   "ru": "Книга пяти колец",
-  "wiki": "https://sts2.gg/ru/relics/book-of-five-rings",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Book_of_Five_Rings",
+  "otherWiki": "https://sts2.gg/ru/relics/book-of-five-rings",
   "source": "https://spire-codex.com/rus/relics/book_of_five_rings",
   "sourceLabel": "Spire Codex",
-  "desc": "Восполняет 20 ОЗ за каждую 20 карт, добавляемых в колоду."
+  "desc": "Восполняет 20 ОЗ за каждую 20 карт, добавляемых в колоду.",
+  "enDesc": "Every 5 cards you add to your Deck, heal 20 HP."
  },
  "relics:BOOKMARK": {
   "name": "Bookmark",
   "ru": "Закладка",
-  "wiki": "https://sts2.gg/ru/relics/bookmark",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bookmark",
+  "otherWiki": "https://sts2.gg/ru/relics/bookmark",
   "source": "https://spire-codex.com/rus/relics/bookmark",
   "sourceLabel": "Spire Codex",
-  "desc": "Понижает стоимость случайной оставленной в руке карты на 1 в конце хода, пока она не разыграна."
+  "desc": "Понижает стоимость случайной оставленной в руке карты на 1 в конце хода, пока она не разыграна.",
+  "enDesc": "At the end of each turn, lower the cost of a random Retained card by 1 until played."
  },
  "relics:BOOMING_CONCH": {
   "name": "Booming Conch",
   "ru": "Трубящая раковина",
-  "wiki": "https://sts2.gg/ru/relics/booming-conch",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Booming_Conch",
+  "otherWiki": "https://sts2.gg/ru/relics/booming-conch",
   "source": "https://spire-codex.com/rus/relics/booming_conch",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы получаете 1 ед. энергии и добираете еще 2 карты в начале боя с элитными врагами."
+  "desc": "Вы получаете 1 ед. энергии и добираете еще 2 карты в начале боя с элитными врагами.",
+  "enDesc": "At the start of Elite combats, draw 2 additional cards and gain 1 Energy."
  },
  "relics:BOUND_PHYLACTERY": {
   "name": "Bound Phylactery",
   "ru": "Замкнутая филактерия",
-  "wiki": "https://sts2.gg/ru/relics/bound-phylactery",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bound_Phylactery",
+  "otherWiki": "https://sts2.gg/ru/relics/bound-phylactery",
   "source": "https://spire-codex.com/rus/relics/bound_phylactery",
   "sourceLabel": "Spire Codex",
-  "desc": "Призывает 1 в начале хода."
+  "desc": "Призывает 1 в начале хода.",
+  "enDesc": "At the start of your turn, Summon 1."
  },
  "relics:BOWLER_HAT": {
   "name": "Bowler Hat",
   "ru": "Котелок",
-  "wiki": "https://sts2.gg/ru/relics/bowler-hat",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bowler_Hat",
+  "otherWiki": "https://sts2.gg/ru/relics/bowler-hat",
   "source": "https://spire-codex.com/rus/relics/bowler_hat",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы получаете на 25% больше золота."
+  "desc": "Вы получаете на 25% больше золота.",
+  "enDesc": "Gain 25% additional Gold."
  },
  "relics:BREAD": {
   "name": "Bread",
   "ru": "Хлеб",
-  "wiki": "https://sts2.gg/ru/relics/bread",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bread",
+  "otherWiki": "https://sts2.gg/ru/relics/bread",
   "source": "https://spire-codex.com/rus/relics/bread",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы теряете 2 ед. энергии в начале первого хода. Дает 1 ед. энергии в начале второго и последующих ходов."
+  "desc": "Вы теряете 2 ед. энергии в начале первого хода. Дает 1 ед. энергии в начале второго и последующих ходов.",
+  "enDesc": "At the start of your first turn, lose 2 Energy. At the start of all other turns, gain 1 Energy."
  },
  "relics:BRILLIANT_SCARF": {
   "name": "Brilliant Scarf",
   "ru": "Изумительный шарф",
-  "wiki": "https://sts2.gg/ru/relics/brilliant-scarf",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Brilliant_Scarf",
+  "otherWiki": "https://sts2.gg/ru/relics/brilliant-scarf",
   "source": "https://spire-codex.com/rus/relics/brilliant_scarf",
   "sourceLabel": "Spire Codex",
-  "desc": "5-я разыгрываемая за ход с руки карта становится бесплатной."
+  "desc": "5-я разыгрываемая за ход с руки карта становится бесплатной.",
+  "enDesc": "The 5th card you play from your hand each turn is free."
  },
  "relics:BRIMSTONE": {
   "name": "Brimstone",
   "ru": "Сера",
-  "wiki": "https://sts2.gg/ru/relics/brimstone",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Brimstone",
+  "otherWiki": "https://sts2.gg/ru/relics/brimstone",
   "source": "https://spire-codex.com/rus/relics/brimstone",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 силы в начале хода. ВСЕ враги получают 1 силы в начале хода."
+  "desc": "Дает 2 силы в начале хода. ВСЕ враги получают 1 силы в начале хода.",
+  "enDesc": "At the start of your turn, gain 2 Strength and ALL enemies gain 1 Strength."
  },
  "relics:BRONZE_SCALES": {
   "name": "Bronze Scales",
   "ru": "Бронзовая чешуя",
-  "wiki": "https://sts2.gg/ru/relics/bronze-scales",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bronze_Scales",
+  "otherWiki": "https://sts2.gg/ru/relics/bronze-scales",
   "source": "https://spire-codex.com/rus/relics/bronze_scales",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 3 шипа в начале боя."
+  "desc": "Дает 3 шипа в начале боя.",
+  "enDesc": "Start each combat with 3 Thorns."
  },
  "relics:BURNING_BLOOD": {
   "name": "Burning Blood",
   "ru": "Пылающая кровь",
-  "wiki": "https://sts2.gg/ru/relics/burning-blood",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Burning_Blood",
+  "otherWiki": "https://sts2.gg/ru/relics/burning-blood",
   "source": "https://spire-codex.com/rus/relics/burning_blood",
   "sourceLabel": "Spire Codex",
-  "desc": "Восполяет 6 ОЗ в конце боя."
+  "desc": "Восполяет 6 ОЗ в конце боя.",
+  "enDesc": "At the end of combat, heal 6 HP."
  },
  "relics:BURNING_STICKS": {
   "name": "Burning Sticks",
   "ru": "Благовония",
-  "wiki": "https://sts2.gg/ru/relics/burning-sticks",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Burning_Sticks",
+  "otherWiki": "https://sts2.gg/ru/relics/burning-sticks",
   "source": "https://spire-codex.com/rus/relics/burning_sticks",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку копию первого сожженного за бой Навыка."
+  "desc": "Добавляет в руку копию первого сожженного за бой Навыка.",
+  "enDesc": "The first time each combat you Exhaust a Skill, add a copy of it into your Hand."
  },
  "relics:BYRDINE": {
   "name": "Byrdine",
   "ru": "Птахун",
-  "wiki": "https://spire-codex.com/rus/relics/byrdine?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Byrdine",
+  "otherWiki": "https://spire-codex.com/rus/relics/byrdine?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "При получении преобразует «Налет птаха» в «Абсолютного птаха». Вас сопровождает Птахун.",
-  "extraLink": "https://spire-codex.com/api/relics/BYRDINE?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/relics/BYRDINE?channel=beta&lang=rus",
+  "enDesc": "Upon pickup, Transform Byrd Swoop into God Byrd. A Byrdine will accompany you in battles."
  },
  "relics:BYRDPIP": {
   "name": "Byrdpip",
   "ru": "Птахоня",
-  "wiki": "https://sts2.gg/ru/relics/byrdpip",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Byrdpip",
+  "otherWiki": "https://sts2.gg/ru/relics/byrdpip",
   "source": "https://spire-codex.com/rus/relics/byrdpip",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении добавляет в колоду «Налет птаха». Вас сопровождает Птахоня."
+  "desc": "При получении добавляет в колоду «Налет птаха». Вас сопровождает Птахоня.",
+  "enDesc": "Upon pickup, gain the card Byrd Swoop. A Byrdpip will accompany you in battles."
  },
  "relics:CALLING_BELL": {
   "name": "Calling Bell",
   "ru": "Призывающий колокол",
-  "wiki": "https://sts2.gg/ru/relics/calling-bell",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Calling_Bell",
+  "otherWiki": "https://sts2.gg/ru/relics/calling-bell",
   "source": "https://spire-codex.com/rus/relics/calling_bell",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении добавляет в колоду уникальное проклятие и дает 3 реликвии."
+  "desc": "При получении добавляет в колоду уникальное проклятие и дает 3 реликвии.",
+  "enDesc": "Upon pickup, obtain a unique Curse and 3 Relics."
  },
  "relics:CANDELABRA": {
   "name": "Candelabra",
   "ru": "Канделябр",
-  "wiki": "https://sts2.gg/ru/relics/candelabra",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Candelabra",
+  "otherWiki": "https://sts2.gg/ru/relics/candelabra",
   "source": "https://spire-codex.com/rus/relics/candelabra",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 ед. энергии в начале 2-го хода."
+  "desc": "Дает 2 ед. энергии в начале 2-го хода.",
+  "enDesc": "At the start of your 2nd turn, gain 2 Energy."
  },
  "relics:CAPTAINS_WHEEL": {
   "name": "Captain's Wheel",
   "ru": "Капитанский штурвал",
-  "wiki": "https://sts2.gg/ru/relics/captains-wheel",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Captain%27s_Wheel",
+  "otherWiki": "https://sts2.gg/ru/relics/captains-wheel",
   "source": "https://spire-codex.com/rus/relics/captains_wheel",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 18 защиты в начале 3-го хода."
+  "desc": "Дает 18 защиты в начале 3-го хода.",
+  "enDesc": "At the start of your 3rd turn, gain 18 Block."
  },
  "relics:CAULDRON": {
   "name": "Cauldron",
   "ru": "Котел",
-  "wiki": "https://sts2.gg/ru/relics/cauldron",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Cauldron",
+  "otherWiki": "https://sts2.gg/ru/relics/cauldron",
   "source": "https://spire-codex.com/rus/relics/cauldron",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении дает 5 случайных зелий."
+  "desc": "При получении дает 5 случайных зелий.",
+  "enDesc": "Upon pickup, brews 5 random Potions."
  },
  "relics:CENTENNIAL_PUZZLE": {
   "name": "Centennial Puzzle",
   "ru": "Столетняя головоломка",
-  "wiki": "https://sts2.gg/ru/relics/centennial-puzzle",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Centennial_Puzzle",
+  "otherWiki": "https://sts2.gg/ru/relics/centennial-puzzle",
   "source": "https://spire-codex.com/rus/relics/centennial_puzzle",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете 3 карты, когда теряете ОЗ первый раз за бой."
+  "desc": "Вы добираете 3 карты, когда теряете ОЗ первый раз за бой.",
+  "enDesc": "The first time you lose HP each combat, draw 3 cards."
  },
  "relics:CHANDELIER": {
   "name": "Chandelier",
   "ru": "Шандельер",
-  "wiki": "https://sts2.gg/ru/relics/chandelier",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Chandelier",
+  "otherWiki": "https://sts2.gg/ru/relics/chandelier",
   "source": "https://spire-codex.com/rus/relics/chandelier",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 3 ед. энергии в начале 3-го хода."
+  "desc": "Дает 3 ед. энергии в начале 3-го хода.",
+  "enDesc": "At the start of your 3rd turn, gain 3 Energy."
  },
  "relics:CHARONS_ASHES": {
   "name": "Charon's Ashes",
   "ru": "Прах Харона",
-  "wiki": "https://sts2.gg/ru/relics/charons-ashes",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Charon%27s_Ashes",
+  "otherWiki": "https://sts2.gg/ru/relics/charons-ashes",
   "source": "https://spire-codex.com/rus/relics/charons_ashes",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 3 урона ВСЕМ врагам, когда вы сжигаете карту."
+  "desc": "Наносит 3 урона ВСЕМ врагам, когда вы сжигаете карту.",
+  "enDesc": "Whenever you Exhaust a card, deal 3 damage to ALL enemies."
  },
  "relics:CHEMICAL_X": {
   "name": "Chemical X",
   "ru": "Вещество Икс",
-  "wiki": "https://sts2.gg/ru/relics/chemical-x",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Chemical_X",
+  "otherWiki": "https://sts2.gg/ru/relics/chemical-x",
   "source": "https://spire-codex.com/rus/relics/chemical_x",
   "sourceLabel": "Spire Codex",
-  "desc": "Повышает эффективность карт со стоимостью X на 2."
+  "desc": "Повышает эффективность карт со стоимостью X на 2.",
+  "enDesc": "The effects of your cost X cards are increased by 2."
  },
  "relics:CHOICES_PARADOX": {
   "name": "Choices Paradox",
   "ru": "Парадокс выбора",
-  "wiki": "https://sts2.gg/ru/relics/choices-paradox",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Choices_Paradox",
+  "otherWiki": "https://sts2.gg/ru/relics/choices-paradox",
   "source": "https://spire-codex.com/rus/relics/choices_paradox",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку 1 из 5 случайных карт на выбор в начале боя. Эта карта оставляется."
+  "desc": "Добавляет в руку 1 из 5 случайных карт на выбор в начале боя. Эта карта оставляется.",
+  "enDesc": "At the start of each combat, add 1 of 5 random cards into your Hand. Add Retain to the chosen card."
  },
  "relics:CIRCLET": {
   "name": "Circlet",
   "ru": "Обруч",
-  "wiki": "https://sts2.gg/ru/relics/circlet",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Circlet",
+  "otherWiki": "https://sts2.gg/ru/relics/circlet",
   "source": "https://spire-codex.com/rus/relics/circlet",
   "sourceLabel": "Spire Codex",
-  "desc": "Это обруч."
+  "desc": "Это обруч.",
+  "enDesc": "It's a circlet."
  },
  "relics:CLAWS": {
   "name": "Claws",
   "ru": "Когти",
-  "wiki": "https://sts2.gg/ru/relics/claws",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Claws",
+  "otherWiki": "https://sts2.gg/ru/relics/claws",
   "source": "https://spire-codex.com/rus/relics/claws",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении преобразует до 6 выбранных карт в «Побои»."
+  "desc": "При получении преобразует до 6 выбранных карт в «Побои».",
+  "enDesc": "Upon pickup, Transform up to 6 cards into Maul."
  },
  "relics:CLOAK_CLASP": {
   "name": "Cloak Clasp",
   "ru": "Фибула",
-  "wiki": "https://sts2.gg/ru/relics/cloak-clasp",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Cloak_Clasp",
+  "otherWiki": "https://sts2.gg/ru/relics/cloak-clasp",
   "source": "https://spire-codex.com/rus/relics/cloak_clasp",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 защиты за каждую карту в руке в конце хода."
+  "desc": "Дает 1 защиты за каждую карту в руке в конце хода.",
+  "enDesc": "At the end of your turn, gain 1 Block for each card in your Hand."
  },
  "relics:CONDUCTORS_BATON": {
   "name": "Conductor's Baton",
   "ru": "Палочка дирижера",
-  "wiki": "https://spire-codex.com/rus/relics/conductors_baton?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Conductor%27s_Baton",
+  "otherWiki": "https://spire-codex.com/rus/relics/conductors_baton?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Вы получаете на 25% меньше урона от атак, когда получаете каждую мелодию.",
-  "extraLink": "https://spire-codex.com/api/relics/CONDUCTORS_BATON?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/relics/CONDUCTORS_BATON?channel=beta&lang=rus",
+  "enDesc": "When you gain every Melody, receive 25% less attack damage until your next turn."
  },
  "relics:CRACKED_CORE": {
   "name": "Cracked Core",
   "ru": "Треснувшее ядро",
-  "wiki": "https://sts2.gg/ru/relics/cracked-core",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Cracked_Core",
+  "otherWiki": "https://sts2.gg/ru/relics/cracked-core",
   "source": "https://spire-codex.com/rus/relics/cracked_core",
   "sourceLabel": "Spire Codex",
-  "desc": "Заряжает 1 сферу молнии в начале боя."
+  "desc": "Заряжает 1 сферу молнии в начале боя.",
+  "enDesc": "At the start of each combat, Channel 1 Lightning."
  },
  "relics:CROSSBOW": {
   "name": "Crossbow",
   "ru": "Арбалет",
-  "wiki": "https://sts2.gg/ru/relics/crossbow",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Crossbow",
+  "otherWiki": "https://sts2.gg/ru/relics/crossbow",
   "source": "https://spire-codex.com/rus/relics/crossbow",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку случайную Атаку в начале хода. В этом ходу она бесплатная."
+  "desc": "Добавляет в руку случайную Атаку в начале хода. В этом ходу она бесплатная.",
+  "enDesc": "At the start of your turn, add a random Attack into your Hand. It's free to play this turn."
  },
  "relics:CURSED_PEARL": {
   "name": "Cursed Pearl",
   "ru": "Проклятая жемчужина",
-  "wiki": "https://sts2.gg/ru/relics/cursed-pearl",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Cursed_Pearl",
+  "otherWiki": "https://sts2.gg/ru/relics/cursed-pearl",
   "source": "https://spire-codex.com/rus/relics/cursed_pearl",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении добавляет в колоду «Алчность». Дает 333 золота."
+  "desc": "При получении добавляет в колоду «Алчность». Дает 333 золота.",
+  "enDesc": "Upon pickup, receive Greed. Gain 333 Gold."
  },
  "relics:DARKSTONE_PERIAPT": {
   "name": "Darkstone Periapt",
   "ru": "Амулет из темного камня",
-  "wiki": "https://sts2.gg/ru/relics/darkstone-periapt",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Darkstone_Periapt",
+  "otherWiki": "https://sts2.gg/ru/relics/darkstone-periapt",
   "source": "https://spire-codex.com/rus/relics/darkstone_periapt",
   "sourceLabel": "Spire Codex",
-  "desc": "Повышает максимальные ОЗ на 6, когда в колоду добавляется проклятие."
+  "desc": "Повышает максимальные ОЗ на 6, когда в колоду добавляется проклятие.",
+  "enDesc": "Whenever you obtain a Curse, raise your Max HP by 6."
  },
  "relics:DATA_DISK": {
   "name": "Data Disk",
   "ru": "Диск с данными",
-  "wiki": "https://sts2.gg/ru/relics/data-disk",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Data_Disk",
+  "otherWiki": "https://sts2.gg/ru/relics/data-disk",
   "source": "https://spire-codex.com/rus/relics/data_disk",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 фокуса в начале боя."
+  "desc": "Дает 1 фокуса в начале боя.",
+  "enDesc": "Start each combat with 1 Focus."
  },
  "relics:DAUGHTER_OF_THE_WIND": {
   "name": "Daughter of the Wind",
   "ru": "Дочь бури",
-  "wiki": "https://sts2.gg/ru/relics/daughter-of-the-wind",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Daughter_of_the_Wind",
+  "otherWiki": "https://sts2.gg/ru/relics/daughter-of-the-wind",
   "source": "https://spire-codex.com/rus/relics/daughter_of_the_wind",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 защиты, когда вы разыгрываете Атаку."
+  "desc": "Дает 1 защиты, когда вы разыгрываете Атаку.",
+  "enDesc": "Whenever you play an Attack, gain 1 Block."
  },
  "relics:DELICATE_FROND": {
   "name": "Delicate Frond",
   "ru": "Деликатный стебелек",
-  "wiki": "https://sts2.gg/ru/relics/delicate-frond",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Delicate_Frond",
+  "otherWiki": "https://sts2.gg/ru/relics/delicate-frond",
   "source": "https://spire-codex.com/rus/relics/delicate_frond",
   "sourceLabel": "Spire Codex",
-  "desc": "Заполняет все места для зелий случайными зельями в начале боя."
+  "desc": "Заполняет все места для зелий случайными зельями в начале боя.",
+  "enDesc": "At the start of each combat, fill all empty potion slots with random Potions."
  },
  "relics:DEMON_TONGUE": {
   "name": "Demon Tongue",
   "ru": "Язык демона",
-  "wiki": "https://sts2.gg/ru/relics/demon-tongue",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Demon_Tongue",
+  "otherWiki": "https://sts2.gg/ru/relics/demon-tongue",
   "source": "https://spire-codex.com/rus/relics/demon_tongue",
   "sourceLabel": "Spire Codex",
-  "desc": "Восполняет первую потерю ОЗ в вашем ходу."
+  "desc": "Восполняет первую потерю ОЗ в вашем ходу.",
+  "enDesc": "The first time you lose HP on your turn, heal HP equal to the amount lost."
  },
  "relics:DIAMOND_DIADEM": {
   "name": "Diamond Diadem",
   "ru": "Алмазная диадема",
-  "wiki": "https://sts2.gg/ru/relics/diamond-diadem",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Diamond_Diadem",
+  "otherWiki": "https://sts2.gg/ru/relics/diamond-diadem",
   "source": "https://spire-codex.com/rus/relics/diamond_diadem",
   "sourceLabel": "Spire Codex",
-  "desc": "В начале каждого боя дает 20 защиты. Защита не пропадет в начале вашего второго хода."
+  "desc": "В начале каждого боя дает 20 защиты. Защита не пропадет в начале вашего второго хода.",
+  "enDesc": "Start combat with 20 Block. Your Block is not removed at the start of your 2nd turn."
  },
  "relics:DINGY_RUG": {
   "name": "Dingy Rug",
   "ru": "Ветхий коврик",
-  "wiki": "https://sts2.gg/ru/relics/dingy-rug",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dingy_Rug",
+  "otherWiki": "https://sts2.gg/ru/relics/dingy-rug",
   "source": "https://spire-codex.com/rus/relics/dingy_rug",
   "sourceLabel": "Spire Codex",
-  "desc": "В наградных наборах встречаются бесцветные карты."
+  "desc": "В наградных наборах встречаются бесцветные карты.",
+  "enDesc": "Card rewards can now contain Colorless cards."
  },
  "relics:DISTINGUISHED_CAPE": {
   "name": "Distinguished Cape",
   "ru": "Выдающийся плащ",
-  "wiki": "https://sts2.gg/ru/relics/distinguished-cape",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Distinguished_Cape",
+  "otherWiki": "https://sts2.gg/ru/relics/distinguished-cape",
   "source": "https://spire-codex.com/rus/relics/distinguished_cape",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении добавляет в колоду 2 случайных проклятия и 3 «Привидения»."
+  "desc": "При получении добавляет в колоду 2 случайных проклятия и 3 «Привидения».",
+  "enDesc": "Upon pickup, add 2 random Curses and 3 Apparitions to your Deck."
  },
  "relics:DIVINE_DESTINY": {
   "name": "Divine Destiny",
   "ru": "Божественная судьба",
-  "wiki": "https://sts2.gg/ru/relics/divine-destiny",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Divine_Destiny",
+  "otherWiki": "https://sts2.gg/ru/relics/divine-destiny",
   "source": "https://spire-codex.com/rus/relics/divine_destiny",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 7 звёзд в начале боя."
+  "desc": "Дает 7 звёзд в начале боя.",
+  "enDesc": "At the start of each combat, gain 7 Stars."
  },
  "relics:DIVINE_RIGHT": {
   "name": "Divine Right",
   "ru": "Божественное право",
-  "wiki": "https://sts2.gg/ru/relics/divine-right",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Divine_Right",
+  "otherWiki": "https://sts2.gg/ru/relics/divine-right",
   "source": "https://spire-codex.com/rus/relics/divine_right",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 3 звезды в начале боя."
+  "desc": "Дает 3 звезды в начале боя.",
+  "enDesc": "At the start of each combat, gain 3 Stars."
  },
  "relics:DOLLYS_MIRROR": {
   "name": "Dolly's Mirror",
   "ru": "Зеркало Долли",
-  "wiki": "https://sts2.gg/ru/relics/dollys-mirror",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dolly%27s_Mirror",
+  "otherWiki": "https://sts2.gg/ru/relics/dollys-mirror",
   "source": "https://spire-codex.com/rus/relics/dollys_mirror",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении добавляет в колоду копию одной из ваших карт на выбор."
+  "desc": "При получении добавляет в колоду копию одной из ваших карт на выбор.",
+  "enDesc": "Upon pickup, obtain an additional copy of a card in your Deck."
  },
  "relics:DOWSING_ROD": {
   "name": "Dowsing Rod",
   "ru": "Ищущая лоза",
-  "wiki": "https://sts2.gg/ru/relics/dowsing-rod",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dowsing_Rod",
+  "otherWiki": "https://sts2.gg/ru/relics/dowsing-rod",
   "source": "https://spire-codex.com/rus/relics/dowsing_rod",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении добавляет в колоду 1 «Лозоходство»."
+  "desc": "При получении добавляет в колоду 1 «Лозоходство».",
+  "enDesc": "Upon pickup, add 1 Dowsing to your Deck."
  },
  "relics:DRAGON_FRUIT": {
   "name": "Dragon Fruit",
   "ru": "Драконий плод",
-  "wiki": "https://sts2.gg/ru/relics/dragon-fruit",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dragon_Fruit",
+  "otherWiki": "https://sts2.gg/ru/relics/dragon-fruit",
   "source": "https://spire-codex.com/rus/relics/dragon_fruit",
   "sourceLabel": "Spire Codex",
-  "desc": "Повышает максимальные ОЗ на 1, когда вы получаете золото."
+  "desc": "Повышает максимальные ОЗ на 1, когда вы получаете золото.",
+  "enDesc": "Whenever you gain Gold, raise your Max HP by 1."
  },
  "relics:DREAM_CATCHER": {
   "name": "Dream Catcher",
   "ru": "Ловец снов",
-  "wiki": "https://sts2.gg/ru/relics/dream-catcher",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dream_Catcher",
+  "otherWiki": "https://sts2.gg/ru/relics/dream-catcher",
   "source": "https://spire-codex.com/rus/relics/dream_catcher",
   "sourceLabel": "Spire Codex",
-  "desc": "Позволяет добавить в колоду карту, когда вы отдыхаете."
+  "desc": "Позволяет добавить в колоду карту, когда вы отдыхаете.",
+  "enDesc": "Whenever you Rest, you may add a card to your Deck."
  },
  "relics:DRIFTWOOD": {
   "name": "Driftwood",
   "ru": "Обломок плотины",
-  "wiki": "https://sts2.gg/ru/relics/driftwood",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Driftwood",
+  "otherWiki": "https://sts2.gg/ru/relics/driftwood",
   "source": "https://spire-codex.com/rus/relics/driftwood",
   "sourceLabel": "Spire Codex",
-  "desc": "Позволяет сменить карты из каждого наградного набора один раз."
+  "desc": "Позволяет сменить карты из каждого наградного набора один раз.",
+  "enDesc": "You may reroll each card reward once."
  },
  "relics:DUSTY_TOME": {
   "name": "Dusty Tome",
   "ru": "Пыльный сборник",
-  "wiki": "https://sts2.gg/ru/relics/dusty-tome",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dusty_Tome",
+  "otherWiki": "https://sts2.gg/ru/relics/dusty-tome",
   "source": "https://spire-codex.com/rus/relics/dusty_tome",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении добавляет в колоду древнюю карту."
+  "desc": "При получении добавляет в колоду древнюю карту.",
+  "enDesc": "Upon pickup, obtain an Ancient Card."
  },
  "relics:ECTOPLASM": {
   "name": "Ectoplasm",
   "ru": "Эктоплазма",
-  "wiki": "https://sts2.gg/ru/relics/ectoplasm",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ectoplasm",
+  "otherWiki": "https://sts2.gg/ru/relics/ectoplasm",
   "source": "https://spire-codex.com/rus/relics/ectoplasm",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы не можете получать золото. Дает 1 ед. энергии в начале хода."
+  "desc": "Вы не можете получать золото. Дает 1 ед. энергии в начале хода.",
+  "enDesc": "You can no longer gain Gold. Gain 1 Energy at the start of each turn."
  },
  "relics:ELECTRIC_SHRYMP": {
   "name": "Electric Shrymp",
   "ru": "Электрический кревед",
-  "wiki": "https://sts2.gg/ru/relics/electric-shrymp",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Electric_Shrymp",
+  "otherWiki": "https://sts2.gg/ru/relics/electric-shrymp",
   "source": "https://spire-codex.com/rus/relics/electric_shrymp",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении накладывает чары «Знаковость» на выбранный Навык."
+  "desc": "При получении накладывает чары «Знаковость» на выбранный Навык.",
+  "enDesc": "Upon pickup, Enchant a Skill with Imbued."
  },
  "relics:EMBER_TEA": {
   "name": "Ember Tea",
   "ru": "Янтарный чай",
-  "wiki": "https://sts2.gg/ru/relics/ember-tea",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ember_Tea",
+  "otherWiki": "https://sts2.gg/ru/relics/ember-tea",
   "source": "https://spire-codex.com/rus/relics/ember_tea",
   "sourceLabel": "Spire Codex",
-  "desc": "Даст 2 силы в начале 2 следующих боев."
+  "desc": "Даст 2 силы в начале 2 следующих боев.",
+  "enDesc": "At the start of the next 5 combats, gain 2 Strength."
  },
  "relics:EMOTION_CHIP": {
   "name": "Emotion Chip",
   "ru": "Чип эмоций",
-  "wiki": "https://sts2.gg/ru/relics/emotion-chip",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Emotion_Chip",
+  "otherWiki": "https://sts2.gg/ru/relics/emotion-chip",
   "source": "https://spire-codex.com/rus/relics/emotion_chip",
   "sourceLabel": "Spire Codex",
-  "desc": "Активирует пассивный эффект всех заряженных сфер в начале следующего хода, если вы теряли ОЗ в текущем."
+  "desc": "Активирует пассивный эффект всех заряженных сфер в начале следующего хода, если вы теряли ОЗ в текущем.",
+  "enDesc": "If you lost HP during the previous turn, trigger the passive ability of all Orbs at the start of your turn."
  },
  "relics:EMPTY_CAGE": {
   "name": "Empty Cage",
   "ru": "Пустая клетка",
-  "wiki": "https://sts2.gg/ru/relics/empty-cage",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Empty_Cage",
+  "otherWiki": "https://sts2.gg/ru/relics/empty-cage",
   "source": "https://spire-codex.com/rus/relics/empty_cage",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении удаляет из колоды 2 карты."
+  "desc": "При получении удаляет из колоды 2 карты.",
+  "enDesc": "Upon pickup, remove 2 cards from your Deck."
  },
  "relics:ETERNAL_FEATHER": {
   "name": "Eternal Feather",
   "ru": "Вечное перо",
-  "wiki": "https://sts2.gg/ru/relics/eternal-feather",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Eternal_Feather",
+  "otherWiki": "https://sts2.gg/ru/relics/eternal-feather",
   "source": "https://spire-codex.com/rus/relics/eternal_feather",
   "sourceLabel": "Spire Codex",
-  "desc": "Восполняет 3 ОЗ за каждые 3 карты в колоде, когда вы посещаете лагерь."
+  "desc": "Восполняет 3 ОЗ за каждые 3 карты в колоде, когда вы посещаете лагерь.",
+  "enDesc": "For every 5 cards in your Deck, heal 3 HP whenever you enter a Rest Site."
  },
  "relics:EXERCISE_MAT": {
   "name": "Exercise Mat",
   "ru": "Коврик для упражнений",
-  "wiki": "https://spire-codex.com/rus/relics/exercise_mat?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Exercise_Mat",
+  "otherWiki": "https://spire-codex.com/rus/relics/exercise_mat?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 6 растяжки в начале боя.",
-  "extraLink": "https://spire-codex.com/api/relics/EXERCISE_MAT?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/relics/EXERCISE_MAT?channel=beta&lang=rus",
+  "enDesc": "Start each combat with 6 Stretch."
  },
  "relics:FENCING_MANUAL": {
   "name": "Fencing Manual",
   "ru": "Пособие по фехтованию",
-  "wiki": "https://sts2.gg/ru/relics/fencing-manual",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Fencing_Manual",
+  "otherWiki": "https://sts2.gg/ru/relics/fencing-manual",
   "source": "https://spire-codex.com/rus/relics/fencing_manual",
   "sourceLabel": "Spire Codex",
-  "desc": "Закаляет 10 в начале боя."
+  "desc": "Закаляет 10 в начале боя.",
+  "enDesc": "At the start of each combat, Forge 10."
  },
  "relics:FERTILIZER": {
   "name": "Fertilizer",
   "ru": "Удобрения",
-  "wiki": "https://spire-codex.com/rus/relics/fertilizer?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Fertilizer",
+  "otherWiki": "https://spire-codex.com/rus/relics/fertilizer?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 1 силы, когда вы создаете «Печаль».",
-  "extraLink": "https://spire-codex.com/api/relics/FERTILIZER?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/relics/FERTILIZER?channel=beta&lang=rus",
+  "enDesc": "Whenever you create a Sadness, gain 1 Strength."
  },
  "relics:FESTIVE_POPPER": {
   "name": "Festive Popper",
   "ru": "Праздничная хлопушка",
-  "wiki": "https://sts2.gg/ru/relics/festive-popper",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Festive_Popper",
+  "otherWiki": "https://sts2.gg/ru/relics/festive-popper",
   "source": "https://spire-codex.com/rus/relics/festive_popper",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 9 урона ВСЕМ врагам в начале боя."
+  "desc": "Наносит 9 урона ВСЕМ врагам в начале боя.",
+  "enDesc": "At the start of each combat, deal 9 damage to ALL enemies."
  },
  "relics:FIDDLE": {
   "name": "Fiddle",
   "ru": "Скрипка",
-  "wiki": "https://sts2.gg/ru/relics/fiddle",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Fiddle",
+  "otherWiki": "https://sts2.gg/ru/relics/fiddle",
   "source": "https://spire-codex.com/rus/relics/fiddle",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете еще 2 карты в начале хода. Вы не можете добирать карты в свой ход."
+  "desc": "Вы добираете еще 2 карты в начале хода. Вы не можете добирать карты в свой ход.",
+  "enDesc": "At the start of each turn, draw 2 additional cards. You may not draw cards during your turn."
  },
  "relics:FISHING_ROD": {
   "name": "Fishing Rod",
   "ru": "Удилище",
-  "wiki": "https://sts2.gg/ru/relics/fishing-rod",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Fishing_Rod",
+  "otherWiki": "https://sts2.gg/ru/relics/fishing-rod",
   "source": "https://spire-codex.com/rus/relics/fishing_rod",
   "sourceLabel": "Spire Codex",
-  "desc": "Улучшает случайную карту в колоде после каждого боя с обычным врагом."
+  "desc": "Улучшает случайную карту в колоде после каждого боя с обычным врагом.",
+  "enDesc": "Every 3 normal combats, Upgrade a random card in your Deck."
  },
  "relics:FORGOTTEN_SOUL": {
   "name": "Forgotten Soul",
   "ru": "Позабытая душа",
-  "wiki": "https://sts2.gg/ru/relics/forgotten-soul",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Forgotten_Soul",
+  "otherWiki": "https://sts2.gg/ru/relics/forgotten-soul",
   "source": "https://spire-codex.com/rus/relics/forgotten_soul",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 1 урона случайному врагу, когда вы сжигаете карту."
+  "desc": "Наносит 1 урона случайному врагу, когда вы сжигаете карту.",
+  "enDesc": "Whenever you Exhaust a card, deal 1 damage to a random enemy."
  },
  "relics:FRAGRANT_MUSHROOM": {
   "name": "Fragrant Mushroom",
   "ru": "Ароматный гриб",
-  "wiki": "https://sts2.gg/ru/relics/fragrant-mushroom",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Fragrant_Mushroom",
+  "otherWiki": "https://sts2.gg/ru/relics/fragrant-mushroom",
   "source": "https://spire-codex.com/rus/relics/fragrant_mushroom",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении вы теряете 15 ОЗ и улучшаете 2 случайные карты."
+  "desc": "При получении вы теряете 15 ОЗ и улучшаете 2 случайные карты.",
+  "enDesc": "Upon pickup, lose 15 HP and Upgrade 2 random cards."
  },
  "relics:FRESNEL_LENS": {
   "name": "Fresnel Lens",
   "ru": "Рассеивающая линза",
-  "wiki": "https://sts2.gg/ru/relics/fresnel-lens",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Fresnel_Lens",
+  "otherWiki": "https://sts2.gg/ru/relics/fresnel-lens",
   "source": "https://spire-codex.com/rus/relics/fresnel_lens",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает чары «Гибкость» 2 на добавляемые в колоду карты, дающие защиту."
+  "desc": "Накладывает чары «Гибкость» 2 на добавляемые в колоду карты, дающие защиту.",
+  "enDesc": "Whenever you add a card that gains Block to your Deck, Enchant it with Nimble 2."
  },
  "relics:FROZEN_EGG": {
   "name": "Frozen Egg",
   "ru": "Замерзшее яйцо",
-  "wiki": "https://sts2.gg/ru/relics/frozen-egg",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Frozen_Egg",
+  "otherWiki": "https://sts2.gg/ru/relics/frozen-egg",
   "source": "https://spire-codex.com/rus/relics/frozen_egg",
   "sourceLabel": "Spire Codex",
-  "desc": "Улучшает добавляемые в колоду Таланты."
+  "desc": "Улучшает добавляемые в колоду Таланты.",
+  "enDesc": "Whenever you add a Power into your Deck, Upgrade it."
  },
  "relics:FUNERARY_MASK": {
   "name": "Funerary Mask",
   "ru": "Погребальная маска",
-  "wiki": "https://sts2.gg/ru/relics/funerary-mask",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Funerary_Mask",
+  "otherWiki": "https://sts2.gg/ru/relics/funerary-mask",
   "source": "https://spire-codex.com/rus/relics/funerary_mask",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет 3 «Души» в стопку добора в начале боя."
+  "desc": "Добавляет 3 «Души» в стопку добора в начале боя.",
+  "enDesc": "At the start of each combat, add 3 Souls into your Draw Pile."
  },
  "relics:FUR_COAT": {
   "name": "Fur Coat",
   "ru": "Шуба",
-  "wiki": "https://sts2.gg/ru/relics/fur-coat",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Fur_Coat",
+  "otherWiki": "https://sts2.gg/ru/relics/fur-coat",
   "source": "https://spire-codex.com/rus/relics/fur_coat",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении отмечает 8 случайных комнат с врагами. Враги в них имеют 1 ОЗ."
+  "desc": "При получении отмечает 8 случайных комнат с врагами. Враги в них имеют 1 ОЗ.",
+  "enDesc": "Upon pickup, mark 8 random combats. Enemies in those rooms have 1 HP."
  },
  "relics:GALACTIC_DUST": {
   "name": "Galactic Dust",
   "ru": "Галактическая пыль",
-  "wiki": "https://sts2.gg/ru/relics/galactic-dust",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Galactic_Dust",
+  "otherWiki": "https://sts2.gg/ru/relics/galactic-dust",
   "source": "https://spire-codex.com/rus/relics/galactic_dust",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 10 защиты за каждые 10 потраченных 1 звезду."
+  "desc": "Дает 10 защиты за каждые 10 потраченных звёзд.",
+  "enDesc": "For every 10 Stars spent, gain 10 Block."
  },
  "relics:GAMBLING_CHIP": {
   "name": "Gambling Chip",
   "ru": "Фишка для ставок",
-  "wiki": "https://sts2.gg/ru/relics/gambling-chip",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Gambling_Chip",
+  "otherWiki": "https://sts2.gg/ru/relics/gambling-chip",
   "source": "https://spire-codex.com/rus/relics/gambling_chip",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы сбрасываете любое количество карт в начале боя, затем добираете столько же."
+  "desc": "Вы сбрасываете любое количество карт в начале боя, затем добираете столько же.",
+  "enDesc": "At the start of each combat, discard any number of cards then draw that many."
  },
  "relics:GAME_PIECE": {
   "name": "Game Piece",
   "ru": "Игровая фигура",
-  "wiki": "https://sts2.gg/ru/relics/game-piece",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Game_Piece",
+  "otherWiki": "https://sts2.gg/ru/relics/game-piece",
   "source": "https://spire-codex.com/rus/relics/game_piece",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете 1 карту, когда разыгрываете Талант."
+  "desc": "Вы добираете 1 карту, когда разыгрываете Талант.",
+  "enDesc": "Whenever you play a Power, draw 1 card."
  },
  "relics:GHOST_SEED": {
   "name": "Ghost Seed",
   "ru": "Призрачное зерно",
-  "wiki": "https://sts2.gg/ru/relics/ghost-seed",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ghost_Seed",
+  "otherWiki": "https://sts2.gg/ru/relics/ghost-seed",
   "source": "https://spire-codex.com/rus/relics/ghost_seed",
   "sourceLabel": "Spire Codex",
-  "desc": "«Удары» и «Обороны» становятся эфирными."
+  "desc": "«Удары» и «Обороны» становятся эфирными.",
+  "enDesc": "Strikes and Defends gain Ethereal."
  },
  "relics:GIRYA": {
   "name": "Girya",
   "ru": "Гиря",
-  "wiki": "https://sts2.gg/ru/relics/girya",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Girya",
+  "otherWiki": "https://sts2.gg/ru/relics/girya",
   "source": "https://spire-codex.com/rus/relics/girya",
   "sourceLabel": "Spire Codex",
-  "desc": "Позволяет получать силу в лагере до конца вылазки (максимум 3 раза)."
+  "desc": "Позволяет получать силу в лагере до конца вылазки (максимум 3 раза).",
+  "enDesc": "You can now gain Strength at Rest Sites. (3 times max)"
  },
  "relics:GLASS_EYE": {
   "name": "Glass Eye",
   "ru": "Стеклянное око",
-  "wiki": "https://sts2.gg/ru/relics/glass-eye",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Glass_Eye",
+  "otherWiki": "https://sts2.gg/ru/relics/glass-eye",
   "source": "https://spire-codex.com/rus/relics/glass_eye",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении добавляет в колоду 2 обычные карты, 2 необычные карты и 1 редкую карту."
+  "desc": "При получении добавляет в колоду 2 обычные карты, 2 необычные карты и 1 редкую карту.",
+  "enDesc": "Upon pickup, obtain 2 Common cards, 2 Uncommon cards, and 1 Rare card."
  },
  "relics:GLITTER": {
   "name": "Glitter",
   "ru": "Блестки",
-  "wiki": "https://sts2.gg/ru/relics/glitter",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Glitter",
+  "otherWiki": "https://sts2.gg/ru/relics/glitter",
   "source": "https://spire-codex.com/rus/relics/glitter",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает чары «Шик» на все карты в наградных наборах."
+  "desc": "Накладывает чары «Шик» на все карты в наградных наборах.",
+  "enDesc": "Enchant all card rewards with Glam."
  },
  "relics:GNARLED_HAMMER": {
   "name": "Gnarled Hammer",
   "ru": "Искривленный молот",
-  "wiki": "https://sts2.gg/ru/relics/gnarled-hammer",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Gnarled_Hammer",
+  "otherWiki": "https://sts2.gg/ru/relics/gnarled-hammer",
   "source": "https://spire-codex.com/rus/relics/gnarled_hammer",
   "sourceLabel": "Spire Codex",
-  "desc": "Позволяет наложить чары «Острота» 3 на 3 выбранные Атаки."
+  "desc": "Позволяет наложить чары «Острота» 3 на 3 выбранные Атаки.",
+  "enDesc": "Upon pickup, Enchant up to 3 Attacks with Sharp 3."
  },
  "relics:GOLD_PLATED_CABLES": {
   "name": "Gold-Plated Cables",
   "ru": "Позолоченный кабель",
-  "wiki": "https://sts2.gg/ru/relics/gold-plated-cables",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Gold-Plated_Cables",
+  "otherWiki": "https://sts2.gg/ru/relics/gold-plated-cables",
   "source": "https://spire-codex.com/rus/relics/gold_plated_cables",
   "sourceLabel": "Spire Codex",
-  "desc": "Пассивный эффект правой сферы срабатывает еще 1 раз."
+  "desc": "Пассивный эффект правой сферы срабатывает еще 1 раз.",
+  "enDesc": "Your rightmost Orb triggers its passive an additional time."
  },
  "relics:GOLDEN_COMPASS": {
   "name": "Golden Compass",
   "ru": "Золотой компас",
-  "wiki": "https://sts2.gg/ru/relics/golden-compass",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Golden_Compass",
+  "otherWiki": "https://sts2.gg/ru/relics/golden-compass",
   "source": "https://spire-codex.com/rus/relics/golden_compass",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении заменяет путь 2-го акта на особую прямую дорогу."
+  "desc": "При получении заменяет путь 2-го акта на особую прямую дорогу.",
+  "enDesc": "Upon pickup, replace the Act 2 Map with a single special path."
  },
  "relics:GOLDEN_PEARL": {
   "name": "Golden Pearl",
   "ru": "Золотая жемчужина",
-  "wiki": "https://sts2.gg/ru/relics/golden-pearl",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Golden_Pearl",
+  "otherWiki": "https://sts2.gg/ru/relics/golden-pearl",
   "source": "https://spire-codex.com/rus/relics/golden_pearl",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении дает 150 золота."
+  "desc": "При получении дает 150 золота.",
+  "enDesc": "Upon pickup, gain 150 Gold."
  },
  "relics:GORGET": {
   "name": "Gorget",
   "ru": "Горжет",
-  "wiki": "https://sts2.gg/ru/relics/gorget",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Gorget",
+  "otherWiki": "https://sts2.gg/ru/relics/gorget",
   "source": "https://spire-codex.com/rus/relics/gorget",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 4 панциря в начале боя."
+  "desc": "Дает 4 панциря в начале боя.",
+  "enDesc": "At the start of each combat, gain 4 Plating."
  },
  "relics:GREMLIN_HORN": {
   "name": "Gremlin Horn",
   "ru": "Рог гремлина",
-  "wiki": "https://sts2.gg/ru/relics/gremlin-horn",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Gremlin_Horn",
+  "otherWiki": "https://sts2.gg/ru/relics/gremlin-horn",
   "source": "https://spire-codex.com/rus/relics/gremlin_horn",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы получаете 1 ед. энергии и добираете 1 карту, когда погибает враг."
+  "desc": "Вы получаете 1 ед. энергии и добираете 1 карту, когда погибает враг.",
+  "enDesc": "Whenever an enemy dies, gain 1 Energy and draw 1 card."
  },
  "relics:HAND_DRILL": {
   "name": "Hand Drill",
   "ru": "Ручная дрель",
-  "wiki": "https://sts2.gg/ru/relics/hand-drill",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Hand_Drill",
+  "otherWiki": "https://sts2.gg/ru/relics/hand-drill",
   "source": "https://spire-codex.com/rus/relics/hand_drill",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает на врага 2 уязвимости, когда вы сбиваете его защиту."
+  "desc": "Накладывает на врага 2 уязвимости, когда вы сбиваете его защиту.",
+  "enDesc": "Whenever you break an enemy's Block, apply 2 Vulnerable."
  },
  "relics:HAPPY_FLOWER": {
   "name": "Happy Flower",
   "ru": "Счастливый цветок",
-  "wiki": "https://sts2.gg/ru/relics/happy-flower",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Happy_Flower",
+  "otherWiki": "https://sts2.gg/ru/relics/happy-flower",
   "source": "https://spire-codex.com/rus/relics/happy_flower",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ед. энергии каждый ход."
+  "desc": "Дает 1 ед. энергии каждый ход.",
+  "enDesc": "Every 3 turns, gain 1 Energy."
  },
  "relics:FAKE_HAPPY_FLOWER": {
   "name": "Happy Flower???",
   "ru": "Счастливый цветок???",
-  "wiki": "https://sts2.gg/ru/relics/happy-flower",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Happy_Flower%3F%3F%3F",
+  "otherWiki": "https://sts2.gg/ru/relics/happy-flower",
   "source": "https://spire-codex.com/rus/relics/fake_happy_flower",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ед. энергии каждый ход."
+  "desc": "Дает 1 ед. энергии каждый ход.",
+  "enDesc": "Every 5 turns, gain 1 Energy."
  },
  "relics:HEFTY_TABLET": {
   "name": "Hefty Tablet",
   "ru": "Громоздкая плита",
-  "wiki": "https://sts2.gg/ru/relics/hefty-tablet",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Hefty_Tablet",
+  "otherWiki": "https://sts2.gg/ru/relics/hefty-tablet",
   "source": "https://spire-codex.com/rus/relics/hefty_tablet",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении добавляет в колоду «Травму» и 1 из 3 редких карт на выбор."
+  "desc": "При получении добавляет в колоду «Травму» и 1 из 3 редких карт на выбор.",
+  "enDesc": "Upon pickup, choose 1 of 3 Rare cards to add to your Deck, and add 1 Injury to your Deck."
  },
  "relics:HELICAL_DART": {
   "name": "Helical Dart",
   "ru": "Вьющийся дротик",
-  "wiki": "https://sts2.gg/ru/relics/helical-dart",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Helical_Dart",
+  "otherWiki": "https://sts2.gg/ru/relics/helical-dart",
   "source": "https://spire-codex.com/rus/relics/helical_dart",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ловкости на ход, когда вы разыгрываете «Заточку»."
+  "desc": "Дает 1 ловкости на ход, когда вы разыгрываете «Заточку».",
+  "enDesc": "Whenever you play a Shiv, gain 1 Dexterity this turn."
  },
  "relics:HISTORY_COURSE": {
   "name": "History Course",
   "ru": "Лекция по истории",
-  "wiki": "https://sts2.gg/ru/relics/history-course",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:History_Course",
+  "otherWiki": "https://sts2.gg/ru/relics/history-course",
   "source": "https://spire-codex.com/rus/relics/history_course",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы разыгрываете копию последней разыгранной Атаки в начале хода."
+  "desc": "Вы разыгрываете копию последней разыгранной Атаки в начале хода.",
+  "enDesc": "At the start of your turn, play a copy of your last played Attack."
  },
  "relics:HORN_CLEAT": {
   "name": "Horn Cleat",
   "ru": "Швартовочный кнехт",
-  "wiki": "https://sts2.gg/ru/relics/horn-cleat",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Horn_Cleat",
+  "otherWiki": "https://sts2.gg/ru/relics/horn-cleat",
   "source": "https://spire-codex.com/rus/relics/horn_cleat",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 14 защиты в начале 2-го хода."
+  "desc": "Дает 14 защиты в начале 2-го хода.",
+  "enDesc": "At the start of your 2nd turn, gain 14 Block."
  },
  "relics:ICE_CREAM": {
   "name": "Ice Cream",
   "ru": "Мороженое",
-  "wiki": "https://sts2.gg/ru/relics/ice-cream",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ice_Cream",
+  "otherWiki": "https://sts2.gg/ru/relics/ice-cream",
   "source": "https://spire-codex.com/rus/relics/ice_cream",
   "sourceLabel": "Spire Codex",
-  "desc": "Оставшаяся энергия не пропадает в конце хода."
+  "desc": "Оставшаяся энергия не пропадает в конце хода.",
+  "enDesc": "Energy is now conserved between turns."
  },
  "relics:INFUSED_CORE": {
   "name": "Infused Core",
   "ru": "Заряженное ядро",
-  "wiki": "https://sts2.gg/ru/relics/infused-core",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Infused_Core",
+  "otherWiki": "https://sts2.gg/ru/relics/infused-core",
   "source": "https://spire-codex.com/rus/relics/infused_core",
   "sourceLabel": "Spire Codex",
-  "desc": "Заряжает 3 сферы молнии в начале боя. Сферы молнии наносят на 1 урона больше."
+  "desc": "Заряжает 3 сферы молнии в начале боя. Сферы молнии наносят на 1 урона больше.",
+  "enDesc": "At the start of each combat, Channel 3 Lightning. Lightning deals 1 additional damage."
  },
  "relics:INTIMIDATING_HELMET": {
   "name": "Intimidating Helmet",
   "ru": "Устрашающий шлем",
-  "wiki": "https://sts2.gg/ru/relics/intimidating-helmet",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Intimidating_Helmet",
+  "otherWiki": "https://sts2.gg/ru/relics/intimidating-helmet",
   "source": "https://spire-codex.com/rus/relics/intimidating_helmet",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 4 защиты, когда вы разыгрываете карту стоимостью не менее 2 ед. энергии."
+  "desc": "Дает 4 защиты, когда вы разыгрываете карту стоимостью не менее 2 ед. энергии.",
+  "enDesc": "Whenever you play a card that costs 2 Energy or more, gain 4 Block."
  },
  "relics:IRON_CLUB": {
   "name": "Iron Club",
   "ru": "Железная дубина",
-  "wiki": "https://sts2.gg/ru/relics/iron-club",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Iron_Club",
+  "otherWiki": "https://sts2.gg/ru/relics/iron-club",
   "source": "https://spire-codex.com/rus/relics/iron_club",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете 1 карту за каждую разыгранную карту."
+  "desc": "Вы добираете 1 карту за каждую разыгранную карту.",
+  "enDesc": "Every 4 cards you play, draw 1 card."
  },
  "relics:IVORY_TILE": {
   "name": "Ivory Tile",
   "ru": "Игральная кость",
-  "wiki": "https://sts2.gg/ru/relics/ivory-tile",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ivory_Tile",
+  "otherWiki": "https://sts2.gg/ru/relics/ivory-tile",
   "source": "https://spire-codex.com/rus/relics/ivory_tile",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ед. энергии, когда вы разыгрываете карту стоимостью не менее 3 ед. энергии."
+  "desc": "Дает 1 ед. энергии, когда вы разыгрываете карту стоимостью не менее 3 ед. энергии.",
+  "enDesc": "Whenever you play a card that costs 3 Energy or more, gain 1 Energy."
  },
  "relics:JEWELED_MASK": {
   "name": "Jeweled Mask",
   "ru": "Инкрустированная маска",
-  "wiki": "https://sts2.gg/ru/relics/jeweled-mask",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Jeweled_Mask",
+  "otherWiki": "https://sts2.gg/ru/relics/jeweled-mask",
   "source": "https://spire-codex.com/rus/relics/jeweled_mask",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы берете случайный Талант из стопки добора в начале каждого боя. В этом бою он бесплатный."
+  "desc": "Вы берете случайный Талант из стопки добора в начале каждого боя. В этом бою он бесплатный.",
+  "enDesc": "At the start of each combat, put a random Power from your Draw Pile into your Hand. It's free to play this combat."
  },
  "relics:JEWELRY_BOX": {
   "name": "Jewelry Box",
   "ru": "Шкатулка с украшениями",
-  "wiki": "https://sts2.gg/ru/relics/jewelry-box",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Jewelry_Box",
+  "otherWiki": "https://sts2.gg/ru/relics/jewelry-box",
   "source": "https://spire-codex.com/rus/relics/jewelry_box",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении добавляет в колоду 1 «Апофеоз»."
+  "desc": "При получении добавляет в колоду 1 «Апофеоз».",
+  "enDesc": "Upon pickup, add 1 Apotheosis to your Deck."
  },
  "relics:JOSS_PAPER": {
   "name": "Joss Paper",
   "ru": "Ритуальная бумага",
-  "wiki": "https://sts2.gg/ru/relics/joss-paper",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Joss_Paper",
+  "otherWiki": "https://sts2.gg/ru/relics/joss-paper",
   "source": "https://spire-codex.com/rus/relics/joss_paper",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете 1 карту за каждые 5 сожженных карт."
+  "desc": "Вы добираете 1 карту за каждые 5 сожженных карт.",
+  "enDesc": "Every 5 times you Exhaust a card, draw 1 card."
  },
  "relics:JUZU_BRACELET": {
   "name": "Juzu Bracelet",
   "ru": "Браслет дзюдзу",
-  "wiki": "https://sts2.gg/ru/relics/juzu-bracelet",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Juzu_Bracelet",
+  "otherWiki": "https://sts2.gg/ru/relics/juzu-bracelet",
   "source": "https://spire-codex.com/rus/relics/juzu_bracelet",
   "sourceLabel": "Spire Codex",
-  "desc": "В комнатах с ? больше нет обычных врагов."
+  "desc": "В комнатах с ? больше нет обычных врагов.",
+  "enDesc": "Regular enemy combats are no longer encountered in ? rooms."
  },
  "relics:KALEIDOSCOPE": {
   "name": "Kaleidoscope",
   "ru": "Калейдоскоп",
-  "wiki": "https://sts2.gg/ru/relics/kaleidoscope",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Kaleidoscope",
+  "otherWiki": "https://sts2.gg/ru/relics/kaleidoscope",
   "source": "https://spire-codex.com/rus/relics/kaleidoscope",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении дает 2 наградных набора с картами других персонажей."
+  "desc": "При получении дает 2 наградных набора с картами других персонажей.",
+  "enDesc": "Upon pickup, obtain 2 card rewards from other characters."
  },
  "relics:KIFUDA": {
   "name": "Kifuda",
   "ru": "Кифуда",
-  "wiki": "https://sts2.gg/ru/relics/kifuda",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Kifuda",
+  "otherWiki": "https://sts2.gg/ru/relics/kifuda",
   "source": "https://spire-codex.com/rus/relics/kifuda",
   "sourceLabel": "Spire Codex",
-  "desc": "Позволяет наложить чары «Смекалка» на 3 выбранные карты."
+  "desc": "Позволяет наложить чары «Смекалка» на 3 выбранные карты.",
+  "enDesc": "Upon pickup, Enchant up to 3 cards with Adroit."
  },
  "relics:KUNAI": {
   "name": "Kunai",
   "ru": "Кунай",
-  "wiki": "https://sts2.gg/ru/relics/kunai",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Kunai",
+  "otherWiki": "https://sts2.gg/ru/relics/kunai",
   "source": "https://spire-codex.com/rus/relics/kunai",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ловкости, когда вы разыгрываете 3 Атаки за ход."
+  "desc": "Дает 1 ловкости, когда вы разыгрываете 3 Атаки за ход.",
+  "enDesc": "Every time you play 3 Attacks in a single turn, gain 1 Dexterity."
  },
  "relics:KUSARIGAMA": {
   "name": "Kusarigama",
   "ru": "Кусаригама",
-  "wiki": "https://sts2.gg/ru/relics/kusarigama",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Kusarigama",
+  "otherWiki": "https://sts2.gg/ru/relics/kusarigama",
   "source": "https://spire-codex.com/rus/relics/kusarigama",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 6 урона случайному врагу, когда вы разыгрываете 3 Атаки за ход."
+  "desc": "Наносит 6 урона случайному врагу, когда вы разыгрываете 3 Атаки за ход.",
+  "enDesc": "Every time you play 3 Attacks in a single turn, deal 6 damage to a random enemy."
  },
  "relics:LANTERN": {
   "name": "Lantern",
   "ru": "Фонарь",
-  "wiki": "https://sts2.gg/ru/relics/lantern",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Lantern",
+  "otherWiki": "https://sts2.gg/ru/relics/lantern",
   "source": "https://spire-codex.com/rus/relics/lantern",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ед. энергии в начале боя."
+  "desc": "Дает 1 ед. энергии в начале боя.",
+  "enDesc": "Start each combat with an additional 1 Energy."
  },
  "relics:LARGE_CAPSULE": {
   "name": "Large Capsule",
   "ru": "Большая капсула",
-  "wiki": "https://sts2.gg/ru/relics/large-capsule",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Large_Capsule",
+  "otherWiki": "https://sts2.gg/ru/relics/large-capsule",
   "source": "https://spire-codex.com/rus/relics/large_capsule",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении дает 2 случайные реликвии. Добавляет в колоду еще 1 «Удар» и 1 «Оборону»."
+  "desc": "При получении дает 2 случайные реликвии. Добавляет в колоду еще 1 «Удар» и 1 «Оборону».",
+  "enDesc": "Upon pickup, obtain 2 random Relics. Add an additional Strike and Defend to your Deck."
  },
  "relics:LASTING_CANDY": {
   "name": "Lasting Candy",
   "ru": "Долгоиграющая конфета",
-  "wiki": "https://sts2.gg/ru/relics/lasting-candy",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Lasting_Candy",
+  "otherWiki": "https://sts2.gg/ru/relics/lasting-candy",
   "source": "https://spire-codex.com/rus/relics/lasting_candy",
   "sourceLabel": "Spire Codex",
-  "desc": "В наградных наборах за каждый второй бой есть дополнительный Талант."
+  "desc": "В наградных наборах за каждый второй бой есть дополнительный Талант.",
+  "enDesc": "Every other combat, your card rewards gain an additional Power."
  },
  "relics:LAVA_LAMP": {
   "name": "Lava Lamp",
   "ru": "Лавовая лампа",
-  "wiki": "https://sts2.gg/ru/relics/lava-lamp",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Lava_Lamp",
+  "otherWiki": "https://sts2.gg/ru/relics/lava-lamp",
   "source": "https://spire-codex.com/rus/relics/lava_lamp",
   "sourceLabel": "Spire Codex",
-  "desc": "Улучшает карты в наградном наборе за бой, если вы не получали в этом бою урон."
+  "desc": "Улучшает карты в наградном наборе за бой, если вы не получали в этом бою урон.",
+  "enDesc": "At the end of combat, Upgrade all card rewards if you took no damage."
  },
  "relics:LAVA_ROCK": {
   "name": "Lava Rock",
   "ru": "Вулканический камень",
-  "wiki": "https://sts2.gg/ru/relics/lava-rock",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Lava_Rock",
+  "otherWiki": "https://sts2.gg/ru/relics/lava-rock",
   "source": "https://spire-codex.com/rus/relics/lava_rock",
   "sourceLabel": "Spire Codex",
-  "desc": "Даст 2 реликвии за победу над боссом 1-го акта."
+  "desc": "Даст 2 реликвии за победу над боссом 1-го акта.",
+  "enDesc": "The Act 1 Boss drops 2 Relics."
  },
  "relics:LEAD_PAPERWEIGHT": {
   "name": "Lead Paperweight",
   "ru": "Свинцовое пресс-папье",
-  "wiki": "https://sts2.gg/ru/relics/lead-paperweight",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Lead_Paperweight",
+  "otherWiki": "https://sts2.gg/ru/relics/lead-paperweight",
   "source": "https://spire-codex.com/rus/relics/lead_paperweight",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении добавляет в колоду 1 из 2 бесцветных карт на выбор."
+  "desc": "При получении добавляет в колоду 1 из 2 бесцветных карт на выбор.",
+  "enDesc": "Upon pickup, choose 1 of 2 Colorless cards to add to your Deck."
  },
  "relics:LEAFY_POULTICE": {
   "name": "Leafy Poultice",
   "ru": "Травяная настойка",
-  "wiki": "https://sts2.gg/ru/relics/leafy-poultice",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Leafy_Poultice",
+  "otherWiki": "https://sts2.gg/ru/relics/leafy-poultice",
   "source": "https://spire-codex.com/rus/relics/leafy_poultice",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении понижает максимальные ОЗ на 12 и преобразует 1 «Удар» и 1 «Оборону»."
+  "desc": "При получении понижает максимальные ОЗ на 12 и преобразует 1 «Удар» и 1 «Оборону».",
+  "enDesc": "Upon pickup, Transform 1 of your Strikes and 1 of your Defends and lose 12 Max HP."
  },
  "relics:LEES_WAFFLE": {
   "name": "Lee's Waffle",
   "ru": "Вафля Ли",
-  "wiki": "https://sts2.gg/ru/relics/lees-waffle",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Lee%27s_Waffle",
+  "otherWiki": "https://sts2.gg/ru/relics/lees-waffle",
   "source": "https://spire-codex.com/rus/relics/lees_waffle",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении повышает максимальные ОЗ на 7 и полностью восполняет ОЗ."
+  "desc": "При получении повышает максимальные ОЗ на 7 и полностью восполняет ОЗ.",
+  "enDesc": "Upon pickup, raise your Max HP by 7 and heal all of your HP."
  },
  "relics:FAKE_LEES_WAFFLE": {
   "name": "Lee's Waffle???",
   "ru": "Вафля Ли???",
-  "wiki": "https://sts2.gg/ru/relics/lees-waffle",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Lee%27s_Waffle%3F%3F%3F",
+  "otherWiki": "https://sts2.gg/ru/relics/lees-waffle",
   "source": "https://spire-codex.com/rus/relics/fake_lees_waffle",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении восполняет 10% ОЗ."
+  "desc": "При получении восполняет 10% ОЗ.",
+  "enDesc": "Upon pickup, heal 10% of your HP."
  },
  "relics:LETTER_OPENER": {
   "name": "Letter Opener",
   "ru": "Нож для писем",
-  "wiki": "https://sts2.gg/ru/relics/letter-opener",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Letter_Opener",
+  "otherWiki": "https://sts2.gg/ru/relics/letter-opener",
   "source": "https://spire-codex.com/rus/relics/letter_opener",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 5 урона ВСЕМ врагам, когда вы разыгрываете 3 Навыка за ход."
+  "desc": "Наносит 5 урона ВСЕМ врагам, когда вы разыгрываете 3 Навыка за ход.",
+  "enDesc": "Every time you play 3 Skills in a single turn, deal 5 damage to ALL enemies."
  },
  "relics:LIZARD_TAIL": {
   "name": "Lizard Tail",
   "ru": "Хвост ящерицы",
-  "wiki": "https://sts2.gg/ru/relics/lizard-tail",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Lizard_Tail",
+  "otherWiki": "https://sts2.gg/ru/relics/lizard-tail",
   "source": "https://spire-codex.com/rus/relics/lizard_tail",
   "sourceLabel": "Spire Codex",
-  "desc": "Когда ОЗ понижаются до 0, вы исцеляетесь до 50% от максимальных ОЗ вместо того, чтобы умереть (срабатывает один раз)."
+  "desc": "Когда ОЗ понижаются до 0, вы исцеляетесь до 50% от максимальных ОЗ вместо того, чтобы умереть (срабатывает один раз).",
+  "enDesc": "When your HP would be reduced to 0, heal to 50% of your Max HP instead (works once)."
  },
  "relics:LOOMING_FRUIT": {
   "name": "Looming Fruit",
   "ru": "Увесистый фрукт",
-  "wiki": "https://sts2.gg/ru/relics/looming-fruit",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Looming_Fruit",
+  "otherWiki": "https://sts2.gg/ru/relics/looming-fruit",
   "source": "https://spire-codex.com/rus/relics/looming_fruit",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении повышает максимальные ОЗ на 31."
+  "desc": "При получении повышает максимальные ОЗ на 31.",
+  "enDesc": "Upon pickup, raise your Max HP by 31."
  },
  "relics:LORDS_PARASOL": {
   "name": "Lord's Parasol",
   "ru": "Зонт правителя",
-  "wiki": "https://sts2.gg/ru/relics/lords-parasol",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Lord%27s_Parasol",
+  "otherWiki": "https://sts2.gg/ru/relics/lords-parasol",
   "source": "https://spire-codex.com/rus/relics/lords_parasol",
   "sourceLabel": "Spire Codex",
-  "desc": "При следующей встрече с Торговцем вы сразу получите ВСЕ, что он продает."
+  "desc": "При следующей встрече с Торговцем вы сразу получите ВСЕ, что он продает.",
+  "enDesc": "When you encounter the Merchant, immediately obtain EVERYTHING he sells."
  },
  "relics:LOST_COFFER": {
   "name": "Lost Coffer",
   "ru": "Утерянный багаж",
-  "wiki": "https://sts2.gg/ru/relics/lost-coffer",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Lost_Coffer",
+  "otherWiki": "https://sts2.gg/ru/relics/lost-coffer",
   "source": "https://spire-codex.com/rus/relics/lost_coffer",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении дает 1 наградной набор и 1 случайное зелье."
+  "desc": "При получении дает 1 наградной набор и 1 случайное зелье.",
+  "enDesc": "Upon pickup, gain 1 card reward and procure 1 random potion."
  },
  "relics:LOST_WISP": {
   "name": "Lost Wisp",
   "ru": "Блуждающий огонек",
-  "wiki": "https://sts2.gg/ru/relics/lost-wisp",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Lost_Wisp",
+  "otherWiki": "https://sts2.gg/ru/relics/lost-wisp",
   "source": "https://spire-codex.com/rus/relics/lost_wisp",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 8 урона ВСЕМ врагам, когда вы разыгрываете Талант."
+  "desc": "Наносит 8 урона ВСЕМ врагам, когда вы разыгрываете Талант.",
+  "enDesc": "Whenever you play a Power, deal 8 damage to ALL enemies."
  },
  "relics:LUCKY_FYSH": {
   "name": "Lucky Fysh",
   "ru": "Рыб удачи",
-  "wiki": "https://sts2.gg/ru/relics/lucky-fysh",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Lucky_Fysh",
+  "otherWiki": "https://sts2.gg/ru/relics/lucky-fysh",
   "source": "https://spire-codex.com/rus/relics/lucky_fysh",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 15 золота, когда вы добавляете карту в колоду."
+  "desc": "Дает 15 золота, когда вы добавляете карту в колоду.",
+  "enDesc": "Whenever you add a card to your Deck, gain 15 Gold."
  },
  "relics:LUNAR_PASTRY": {
   "name": "Lunar Pastry",
   "ru": "Лунная выпечка",
-  "wiki": "https://sts2.gg/ru/relics/lunar-pastry",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Lunar_Pastry",
+  "otherWiki": "https://sts2.gg/ru/relics/lunar-pastry",
   "source": "https://spire-codex.com/rus/relics/lunar_pastry",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 звезду в конце хода."
+  "desc": "Дает 1 звезду в конце хода.",
+  "enDesc": "At the end of your turn, gain 1 Star."
  },
  "relics:MANGO": {
   "name": "Mango",
   "ru": "Манго",
-  "wiki": "https://sts2.gg/ru/relics/mango",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Mango",
+  "otherWiki": "https://sts2.gg/ru/relics/mango",
   "source": "https://spire-codex.com/rus/relics/mango",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении повышает максимальные ОЗ на 14."
+  "desc": "При получении повышает максимальные ОЗ на 14.",
+  "enDesc": "Upon pickup, raise your Max HP by 14."
  },
  "relics:FAKE_MANGO": {
   "name": "Mango???",
   "ru": "Манго???",
-  "wiki": "https://sts2.gg/ru/relics/mango",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Mango%3F%3F%3F",
+  "otherWiki": "https://sts2.gg/ru/relics/mango",
   "source": "https://spire-codex.com/rus/relics/fake_mango",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении повышает максимальные ОЗ на 3."
+  "desc": "При получении повышает максимальные ОЗ на 3.",
+  "enDesc": "Upon pickup, raise your Max HP by 3."
  },
  "relics:MASSIVE_SCROLL": {
   "name": "Massive Scroll",
   "ru": "Длиннющий свиток",
-  "wiki": "https://sts2.gg/ru/relics/massive-scroll",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Massive_Scroll",
+  "otherWiki": "https://sts2.gg/ru/relics/massive-scroll",
   "source": "https://spire-codex.com/rus/relics/massive_scroll",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении добавляет в колоду 1 из 3 командных карт на выбор."
+  "desc": "При получении добавляет в колоду 1 из 3 командных карт на выбор.",
+  "enDesc": "Upon pickup, choose 1 of 3 Multiplayer Cards to add to your Deck."
  },
  "relics:MAW_BANK": {
   "name": "Maw Bank",
   "ru": "Пасть-копилка",
-  "wiki": "https://sts2.gg/ru/relics/maw-bank",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Maw_Bank",
+  "otherWiki": "https://sts2.gg/ru/relics/maw-bank",
   "source": "https://spire-codex.com/rus/relics/maw_bank",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 12 золота, когда вы посещаете комнату. Перестает работать, если вы тратите золото в магазине."
+  "desc": "Дает 12 золота, когда вы посещаете комнату. Перестает работать, если вы тратите золото в магазине.",
+  "enDesc": "Whenever you climb a floor, gain 12 Gold. No longer works when you spend any Gold at the shop."
  },
  "relics:MEAL_TICKET": {
   "name": "Meal Ticket",
   "ru": "Талон",
-  "wiki": "https://sts2.gg/ru/relics/meal-ticket",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Meal_Ticket",
+  "otherWiki": "https://sts2.gg/ru/relics/meal-ticket",
   "source": "https://spire-codex.com/rus/relics/meal_ticket",
   "sourceLabel": "Spire Codex",
-  "desc": "Восполняет 15 ОЗ, когда вы посещаете магазин."
+  "desc": "Восполняет 15 ОЗ, когда вы посещаете магазин.",
+  "enDesc": "Whenever you enter a shop room, heal 15 HP."
  },
  "relics:MEAT_CLEAVER": {
   "name": "Meat Cleaver",
   "ru": "Разделочный тесак",
-  "wiki": "https://sts2.gg/ru/relics/meat-cleaver",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Meat_Cleaver",
+  "otherWiki": "https://sts2.gg/ru/relics/meat-cleaver",
   "source": "https://spire-codex.com/rus/relics/meat_cleaver",
   "sourceLabel": "Spire Codex",
-  "desc": "Позволяет готовить в лагере."
+  "desc": "Позволяет готовить в лагере.",
+  "enDesc": "You may Cook at Rest Sites."
  },
  "relics:MEAT_ON_THE_BONE": {
   "name": "Meat on the Bone",
   "ru": "Мясо на кости",
-  "wiki": "https://sts2.gg/ru/relics/meat-on-the-bone",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Meat_on_the_Bone",
+  "otherWiki": "https://sts2.gg/ru/relics/meat-on-the-bone",
   "source": "https://spire-codex.com/rus/relics/meat_on_the_bone",
   "sourceLabel": "Spire Codex",
-  "desc": "Восполняет 12 ОЗ в конце боя, если ваши ОЗ не выше 50%."
+  "desc": "Восполняет 12 ОЗ в конце боя, если ваши ОЗ не выше 50%.",
+  "enDesc": "If your HP is at or below 50% at the end of combat, heal 12 HP."
  },
  "relics:MEMBERSHIP_CARD": {
   "name": "Membership Card",
   "ru": "Абонемент",
-  "wiki": "https://sts2.gg/ru/relics/membership-card",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Membership_Card",
+  "otherWiki": "https://sts2.gg/ru/relics/membership-card",
   "source": "https://spire-codex.com/rus/relics/membership_card",
   "sourceLabel": "Spire Codex",
-  "desc": "Скидка 50% на все товары!"
+  "desc": "Скидка 50% на все товары!",
+  "enDesc": "50% discount on all products!"
  },
  "relics:MERCURY_HOURGLASS": {
   "name": "Mercury Hourglass",
   "ru": "Ртутные часы",
-  "wiki": "https://sts2.gg/ru/relics/mercury-hourglass",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Mercury_Hourglass",
+  "otherWiki": "https://sts2.gg/ru/relics/mercury-hourglass",
   "source": "https://spire-codex.com/rus/relics/mercury_hourglass",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносят 3 урона ВСЕМ врагам в начале хода."
+  "desc": "Наносят 3 урона ВСЕМ врагам в начале хода.",
+  "enDesc": "At the start of your turn, deal 3 damage to ALL enemies."
  },
  "relics:METRONOME": {
   "name": "Metronome",
   "ru": "Метроном",
-  "wiki": "https://sts2.gg/ru/relics/metronome",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Metronome",
+  "otherWiki": "https://sts2.gg/ru/relics/metronome",
   "source": "https://spire-codex.com/rus/relics/metronome",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 30 урона ВСЕМ врагам, когда вы заряжаете 7 сфер первый раз за бой."
+  "desc": "Наносит 30 урона ВСЕМ врагам, когда вы заряжаете 7 сфер первый раз за бой.",
+  "enDesc": "The first time you Channel 7 Orbs each combat, deal 30 damage to ALL enemies."
  },
  "relics:MIGHTY_WINGS": {
   "name": "Mighty Wings",
   "ru": "Могучие крылья",
-  "wiki": "https://spire-codex.com/rus/relics/mighty_wings?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Mighty_Wings",
+  "otherWiki": "https://spire-codex.com/rus/relics/mighty_wings?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 2 силы, когда вы наносите врагу 30 или больше урона за атаку.",
-  "extraLink": "https://spire-codex.com/api/relics/MIGHTY_WINGS?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/relics/MIGHTY_WINGS?channel=beta&lang=rus",
+  "enDesc": "Whenever you deal 30 or more attack damage in a single hit, gain 2 Strength."
  },
  "relics:MINI_REGENT": {
   "name": "Mini Regent",
   "ru": "Мини-наследник",
-  "wiki": "https://sts2.gg/ru/relics/mini-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Mini_Regent",
+  "otherWiki": "https://sts2.gg/ru/relics/mini-regent",
   "source": "https://spire-codex.com/rus/relics/mini_regent",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 силы, когда вы тратите 1 звезду первый раз за ход."
+  "desc": "Дает 1 силы, когда вы тратите 1 звезду первый раз за ход.",
+  "enDesc": "The first time you spend 1 Star each turn, gain 1 Strength."
  },
  "relics:MINIATURE_CANNON": {
   "name": "Miniature Cannon",
   "ru": "Миниатюрная пушка",
-  "wiki": "https://sts2.gg/ru/relics/miniature-cannon",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Miniature_Cannon",
+  "otherWiki": "https://sts2.gg/ru/relics/miniature-cannon",
   "source": "https://spire-codex.com/rus/relics/miniature_cannon",
   "sourceLabel": "Spire Codex",
-  "desc": "Повышает урон улучшенных Атак на 3."
+  "desc": "Повышает урон улучшенных Атак на 3.",
+  "enDesc": "Upgraded Attacks deal 3 additional damage."
  },
  "relics:MINIATURE_TENT": {
   "name": "Miniature Tent",
   "ru": "Миниатюрная палатка",
-  "wiki": "https://sts2.gg/ru/relics/miniature-tent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Miniature_Tent",
+  "otherWiki": "https://sts2.gg/ru/relics/miniature-tent",
   "source": "https://spire-codex.com/rus/relics/miniature_tent",
   "sourceLabel": "Spire Codex",
-  "desc": "Позволяет выбирать несколько вариантов в лагере."
+  "desc": "Позволяет выбирать несколько вариантов в лагере.",
+  "enDesc": "You may choose any number of options at Rest Sites."
  },
  "relics:MOLTEN_EGG": {
   "name": "Molten Egg",
   "ru": "Раскаленное яйцо",
-  "wiki": "https://sts2.gg/ru/relics/molten-egg",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Molten_Egg",
+  "otherWiki": "https://sts2.gg/ru/relics/molten-egg",
   "source": "https://spire-codex.com/rus/relics/molten_egg",
   "sourceLabel": "Spire Codex",
-  "desc": "Улучшает добавляемые в колоду Атаки."
+  "desc": "Улучшает добавляемые в колоду Атаки.",
+  "enDesc": "Whenever you add an Attack card to your Deck, Upgrade it."
  },
  "relics:MR_STRUGGLES": {
   "name": "Mr. Struggles",
   "ru": "Игрушечный страдалец",
-  "wiki": "https://sts2.gg/ru/relics/mr-struggles",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Mr._Struggles",
+  "otherWiki": "https://sts2.gg/ru/relics/mr-struggles",
   "source": "https://spire-codex.com/rus/relics/mr_struggles",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит урон, равный номеру текущего хода, ВСЕМ врагам в начале хода."
+  "desc": "Наносит урон, равный номеру текущего хода, ВСЕМ врагам в начале хода.",
+  "enDesc": "At the start of your turn, deal damage equal to the turn number to ALL enemies."
  },
  "relics:MUMMIFIED_HAND": {
   "name": "Mummified Hand",
   "ru": "Высохшая рука",
-  "wiki": "https://sts2.gg/ru/relics/mummified-hand",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Mummified_Hand",
+  "otherWiki": "https://sts2.gg/ru/relics/mummified-hand",
   "source": "https://spire-codex.com/rus/relics/mummified_hand",
   "sourceLabel": "Spire Codex",
-  "desc": "Случайная карта в руке становится бесплатной на ход, когда вы разыгрываете Талант."
+  "desc": "Случайная карта в руке становится бесплатной на ход, когда вы разыгрываете Талант.",
+  "enDesc": "Whenever you play a Power, a random card in your Hand is free to play that turn."
  },
  "relics:MUSIC_BOX": {
   "name": "Music Box",
   "ru": "Музыкальная шкатулка",
-  "wiki": "https://sts2.gg/ru/relics/music-box",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Music_Box",
+  "otherWiki": "https://sts2.gg/ru/relics/music-box",
   "source": "https://spire-codex.com/rus/relics/music_box",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку эфирную копию первой разыгранной за ход Атаки."
+  "desc": "Добавляет в руку эфирную копию первой разыгранной за ход Атаки.",
+  "enDesc": "Create an Ethereal copy of the first Attack you play each turn."
  },
  "relics:MYSTIC_LIGHTER": {
   "name": "Mystic Lighter",
   "ru": "Загадочная зажигалка",
-  "wiki": "https://sts2.gg/ru/relics/mystic-lighter",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Mystic_Lighter",
+  "otherWiki": "https://sts2.gg/ru/relics/mystic-lighter",
   "source": "https://spire-codex.com/rus/relics/mystic_lighter",
   "sourceLabel": "Spire Codex",
-  "desc": "Повышает урон зачарованных Атак на 9."
+  "desc": "Повышает урон зачарованных Атак на 9.",
+  "enDesc": "Enchanted Attacks deal 9 additional damage."
  },
  "relics:NEOWS_BONES": {
   "name": "Neow's Bones",
   "ru": "Кости Ньяу",
-  "wiki": "https://sts2.gg/ru/relics/neows-bones",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Neow%27s_Bones",
+  "otherWiki": "https://sts2.gg/ru/relics/neows-bones",
   "source": "https://spire-codex.com/rus/relics/neows_bones",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении дает 2 случайные реликвии Ньяу и добавляет в колоду 1 случайное проклятие."
+  "desc": "При получении дает 2 случайные реликвии Ньяу и добавляет в колоду 1 случайное проклятие.",
+  "enDesc": "Upon pickup, gain 2 random Neow Relics. Add 1 random Curse to your Deck."
  },
  "relics:NEOWS_SACRIFICE": {
   "name": "Neow's Sacrifice",
   "ru": "Жертва Ньяу",
-  "wiki": "https://sts2.gg/ru/relics/neows-sacrifice",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Neow%27s_Sacrifice",
+  "otherWiki": "https://sts2.gg/ru/relics/neows-sacrifice",
   "source": "https://spire-codex.com/rus/relics/neows_sacrifice",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении дает 1 Амбру и добавляет в колоду 1 «Угрызения совести»."
+  "desc": "При получении дает 1 Амбру и добавляет в колоду 1 «Угрызения совести».",
+  "enDesc": "Upon pickup, procure 1 Ambergris and add 1 Guilty to your Deck."
  },
  "relics:NEOWS_TALISMAN": {
   "name": "Neow's Talisman",
   "ru": "Талисман Ньяу",
-  "wiki": "https://sts2.gg/ru/relics/neows-talisman",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Neow%27s_Talisman",
+  "otherWiki": "https://sts2.gg/ru/relics/neows-talisman",
   "source": "https://spire-codex.com/rus/relics/neows_talisman",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении улучшает 1 «Удар» и 1 «Оборону»."
+  "desc": "При получении улучшает 1 «Удар» и 1 «Оборону».",
+  "enDesc": "Upon pickup, Upgrade 1 of your Strikes and 1 of your Defends."
  },
  "relics:NEOWS_TORMENT": {
   "name": "Neow's Torment",
   "ru": "Угнетение Ньяу",
-  "wiki": "https://sts2.gg/ru/relics/neows-torment",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Neow%27s_Torment",
+  "otherWiki": "https://sts2.gg/ru/relics/neows-torment",
   "source": "https://spire-codex.com/rus/relics/neows_torment",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении добавляет в колоду 1 «Ярость Ньяу»."
+  "desc": "При получении добавляет в колоду 1 «Ярость Ньяу».",
+  "enDesc": "Upon pickup, add 1 Neow's Fury to your Deck."
  },
  "relics:NEW_LEAF": {
   "name": "New Leaf",
   "ru": "Чистый лист",
-  "wiki": "https://sts2.gg/ru/relics/new-leaf",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:New_Leaf",
+  "otherWiki": "https://sts2.gg/ru/relics/new-leaf",
   "source": "https://spire-codex.com/rus/relics/new_leaf",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении преобразует 1 карту."
+  "desc": "При получении преобразует 1 карту.",
+  "enDesc": "Upon pickup, Transform 1 card."
  },
  "relics:NINJA_SCROLL": {
   "name": "Ninja Scroll",
   "ru": "Свиток ниндзя",
-  "wiki": "https://sts2.gg/ru/relics/ninja-scroll",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ninja_Scroll",
+  "otherWiki": "https://sts2.gg/ru/relics/ninja-scroll",
   "source": "https://spire-codex.com/rus/relics/ninja_scroll",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку 3 «Заточки» в начале боя."
+  "desc": "Добавляет в руку 3 «Заточки» в начале боя.",
+  "enDesc": "At the start of each combat, add 3 Shivs into your Hand."
  },
  "relics:NUNCHAKU": {
   "name": "Nunchaku",
   "ru": "Нунчаки",
-  "wiki": "https://sts2.gg/ru/relics/nunchaku",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Nunchaku",
+  "otherWiki": "https://sts2.gg/ru/relics/nunchaku",
   "source": "https://spire-codex.com/rus/relics/nunchaku",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ед. энергии за каждые 10 разыгрываемых Атак."
+  "desc": "Дает 1 ед. энергии за каждые 10 разыгрываемых Атак.",
+  "enDesc": "Every time you play 10 Attacks, gain 1 Energy."
  },
  "relics:NUTRITIOUS_OYSTER": {
   "name": "Nutritious Oyster",
   "ru": "Питательная устрица",
-  "wiki": "https://sts2.gg/ru/relics/nutritious-oyster",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Nutritious_Oyster",
+  "otherWiki": "https://sts2.gg/ru/relics/nutritious-oyster",
   "source": "https://spire-codex.com/rus/relics/nutritious_oyster",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении повышает максимальные ОЗ на 11."
+  "desc": "При получении повышает максимальные ОЗ на 11.",
+  "enDesc": "Upon pickup, raise your Max HP by 11."
  },
  "relics:NUTRITIOUS_SOUP": {
   "name": "Nutritious Soup",
   "ru": "Наваристый суп",
-  "wiki": "https://sts2.gg/ru/relics/nutritious-soup",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Nutritious_Soup",
+  "otherWiki": "https://sts2.gg/ru/relics/nutritious-soup",
   "source": "https://spire-codex.com/rus/relics/nutritious_soup",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении чарует все «Удары» в колоде угольком Тецкатары."
+  "desc": "При получении чарует все «Удары» в колоде угольком Тецкатары.",
+  "enDesc": "Upon pickup, Enchant all Strikes in your Deck with Tezcatara's Ember."
  },
  "relics:OBSIDIAN_VICE": {
   "name": "Obsidian Vice",
   "ru": "Вулканические тиски",
-  "wiki": "https://spire-codex.com/rus/relics/obsidian_vice?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Obsidian_Vice",
+  "otherWiki": "https://spire-codex.com/rus/relics/obsidian_vice?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 1 урона случайному врагу за каждую карту в руке в конце хода.",
-  "extraLink": "https://spire-codex.com/api/relics/OBSIDIAN_VICE?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/relics/OBSIDIAN_VICE?channel=beta&lang=rus",
+  "enDesc": "At the end of your turn, deal 1 damage to a random enemy for each card in your Hand."
  },
  "relics:OCARINA": {
   "name": "Ocarina",
   "ru": "Окарина",
-  "wiki": "https://spire-codex.com/rus/relics/ocarina?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ocarina",
+  "otherWiki": "https://spire-codex.com/rus/relics/ocarina?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Добавляет в руку случайную карту «Ва», «Чу» или «Ки» в начале боя.",
-  "extraLink": "https://spire-codex.com/api/relics/OCARINA?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/relics/OCARINA?channel=beta&lang=rus",
+  "enDesc": "At the start of each combat, add a random “Wah”, “Cho”, or “Ki” card into your Hand."
  },
  "relics:ODDLY_SMOOTH_STONE": {
   "name": "Oddly Smooth Stone",
   "ru": "Подозрительно гладкая галька",
-  "wiki": "https://sts2.gg/ru/relics/oddly-smooth-stone",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Oddly_Smooth_Stone",
+  "otherWiki": "https://sts2.gg/ru/relics/oddly-smooth-stone",
   "source": "https://spire-codex.com/rus/relics/oddly_smooth_stone",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ловкости в начале боя."
+  "desc": "Дает 1 ловкости в начале боя.",
+  "enDesc": "Start each combat with 1 Dexterity."
  },
  "relics:OLD_COIN": {
   "name": "Old Coin",
   "ru": "Старая монета",
-  "wiki": "https://sts2.gg/ru/relics/old-coin",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Old_Coin",
+  "otherWiki": "https://sts2.gg/ru/relics/old-coin",
   "source": "https://spire-codex.com/rus/relics/old_coin",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении дает 300 золота."
+  "desc": "При получении дает 300 золота.",
+  "enDesc": "Upon pickup, gain 300 Gold."
  },
  "relics:ORANGE_DOUGH": {
   "name": "Orange Dough",
   "ru": "Оранжевое тесто",
-  "wiki": "https://sts2.gg/ru/relics/orange-dough",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Orange_Dough",
+  "otherWiki": "https://sts2.gg/ru/relics/orange-dough",
   "source": "https://spire-codex.com/rus/relics/orange_dough",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку 2 случайные бесцветные карты в начале боя."
+  "desc": "Добавляет в руку 2 случайные бесцветные карты в начале боя.",
+  "enDesc": "At the start of each combat, add 2 random Colorless cards into your Hand."
  },
  "relics:ORICHALCUM": {
   "name": "Orichalcum",
   "ru": "Орихалк",
-  "wiki": "https://sts2.gg/ru/relics/orichalcum",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Orichalcum",
+  "otherWiki": "https://sts2.gg/ru/relics/orichalcum",
   "source": "https://spire-codex.com/rus/relics/orichalcum",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 6 защиты, когда вы заканчиваете ход без защиты."
+  "desc": "Дает 6 защиты, когда вы заканчиваете ход без защиты.",
+  "enDesc": "If you end your turn without Block, gain 6 Block."
  },
  "relics:FAKE_ORICHALCUM": {
   "name": "Orichalcum???",
   "ru": "Орихалк???",
-  "wiki": "https://sts2.gg/ru/relics/orichalcum",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Orichalcum%3F%3F%3F",
+  "otherWiki": "https://sts2.gg/ru/relics/orichalcum",
   "source": "https://spire-codex.com/rus/relics/fake_orichalcum",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 3 защиты, когда вы заканчиваете ход без защиты."
+  "desc": "Дает 3 защиты, когда вы заканчиваете ход без защиты.",
+  "enDesc": "If you end your turn without Block, gain 3 Block."
  },
  "relics:ORNAMENTAL_FAN": {
   "name": "Ornamental Fan",
   "ru": "Узорчатый веер",
-  "wiki": "https://sts2.gg/ru/relics/ornamental-fan",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ornamental_Fan",
+  "otherWiki": "https://sts2.gg/ru/relics/ornamental-fan",
   "source": "https://spire-codex.com/rus/relics/ornamental_fan",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 4 защиты, когда вы разыгрываете 3 Атаки за ход."
+  "desc": "Дает 4 защиты, когда вы разыгрываете 3 Атаки за ход.",
+  "enDesc": "Every time you play 3 Attacks in a single turn, gain 4 Block."
  },
  "relics:ORRERY": {
   "name": "Orrery",
   "ru": "Миниатюрный планетарий",
-  "wiki": "https://sts2.gg/ru/relics/orrery",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Orrery",
+  "otherWiki": "https://sts2.gg/ru/relics/orrery",
   "source": "https://spire-codex.com/rus/relics/orrery",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении дает 5 наградных наборов."
+  "desc": "При получении дает 5 наградных наборов.",
+  "enDesc": "Upon pickup, gain 5 card rewards."
  },
  "relics:PAELS_BLOOD": {
   "name": "Pael's Blood",
   "ru": "Кровь Паэля",
-  "wiki": "https://sts2.gg/ru/relics/paels-blood",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pael%27s_Blood",
+  "otherWiki": "https://sts2.gg/ru/relics/paels-blood",
   "source": "https://spire-codex.com/rus/relics/paels_blood",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете еще 1 карту в начале хода."
+  "desc": "Вы добираете еще 1 карту в начале хода.",
+  "enDesc": "At the start of your turn, draw 1 additional card."
  },
  "relics:PAELS_CLAW": {
   "name": "Pael's Claw",
   "ru": "Коготь Паэля",
-  "wiki": "https://sts2.gg/ru/relics/paels-claw",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pael%27s_Claw",
+  "otherWiki": "https://sts2.gg/ru/relics/paels-claw",
   "source": "https://spire-codex.com/rus/relics/paels_claw",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении накладывает чары «Вязкая» на все «Обороны»."
+  "desc": "При получении накладывает чары «Вязкая» на все «Обороны».",
+  "enDesc": "Upon pickup, Enchant all Defends with Goopy."
  },
  "relics:PAELS_EYE": {
   "name": "Pael's Eye",
   "ru": "Глаз Паэля",
-  "wiki": "https://sts2.gg/ru/relics/paels-eye",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pael%27s_Eye",
+  "otherWiki": "https://sts2.gg/ru/relics/paels-eye",
   "source": "https://spire-codex.com/rus/relics/paels_eye",
   "sourceLabel": "Spire Codex",
-  "desc": "Сжигает все карты в руке и дает дополнительный ход, когда вы заканчиваете ход, не разыгрывая карт (один раз за бой)."
+  "desc": "Сжигает все карты в руке и дает дополнительный ход, когда вы заканчиваете ход, не разыгрывая карт (один раз за бой).",
+  "enDesc": "The first time each combat you end your turn without playing cards, Exhaust your Hand, and take an extra turn."
  },
  "relics:PAELS_FLESH": {
   "name": "Pael's Flesh",
   "ru": "Плоть Паэля",
-  "wiki": "https://sts2.gg/ru/relics/paels-flesh",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pael%27s_Flesh",
+  "otherWiki": "https://sts2.gg/ru/relics/paels-flesh",
   "source": "https://spire-codex.com/rus/relics/paels_flesh",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ед. энергии каждый ход, начиная с 3-го."
+  "desc": "Дает 1 ед. энергии каждый ход, начиная с 3-го.",
+  "enDesc": "Gain an additional 1 Energy at the start of your 3rd turn, and every turn after that."
  },
  "relics:PAELS_GROWTH": {
   "name": "Pael's Growth",
   "ru": "Изобилие Паэля",
-  "wiki": "https://sts2.gg/ru/relics/paels-growth",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pael%27s_Growth",
+  "otherWiki": "https://sts2.gg/ru/relics/paels-growth",
   "source": "https://spire-codex.com/rus/relics/paels_growth",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении накладывает чары «Удвоение» на выбранную карту."
+  "desc": "При получении накладывает чары «Удвоение» на выбранную карту.",
+  "enDesc": "Upon pickup, Enchant a card with Clone."
  },
  "relics:PAELS_HORN": {
   "name": "Pael's Horn",
   "ru": "Рог Паэля",
-  "wiki": "https://sts2.gg/ru/relics/paels-horn",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pael%27s_Horn",
+  "otherWiki": "https://sts2.gg/ru/relics/paels-horn",
   "source": "https://spire-codex.com/rus/relics/paels_horn",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении добавляет в колоду 2 «Передышки»."
+  "desc": "При получении добавляет в колоду 2 «Передышки».",
+  "enDesc": "Upon pickup, add 2 Relax to your Deck."
  },
  "relics:PAELS_LEGION": {
   "name": "Pael's Legion",
   "ru": "Легион Паэля",
-  "wiki": "https://sts2.gg/ru/relics/paels-legion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pael%27s_Legion",
+  "otherWiki": "https://sts2.gg/ru/relics/paels-legion",
   "source": "https://spire-codex.com/rus/relics/paels_legion",
   "sourceLabel": "Spire Codex",
-  "desc": "Удваивает получаемую от карты защиту, затем спит 2 хода."
+  "desc": "Удваивает получаемую от карты защиту, затем спит 2 хода.",
+  "enDesc": "Doubles Block gained from a card, then goes to sleep for 2 turns."
  },
  "relics:PAELS_TEARS": {
   "name": "Pael's Tears",
   "ru": "Слезы Паэля",
-  "wiki": "https://sts2.gg/ru/relics/paels-tears",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pael%27s_Tears",
+  "otherWiki": "https://sts2.gg/ru/relics/paels-tears",
   "source": "https://spire-codex.com/rus/relics/paels_tears",
   "sourceLabel": "Spire Codex",
-  "desc": "Дают 2 ед. энергии в начале следующего хода, если у вас остается 1 ед. энергии в конце текущего."
+  "desc": "Дают 2 ед. энергии в начале следующего хода, если у вас остается 1 ед. энергии в конце текущего.",
+  "enDesc": "If you end your turn with unspent 1 Energy, gain an additional 2 Energy next turn."
  },
  "relics:PAELS_TOOTH": {
   "name": "Pael's Tooth",
   "ru": "Клык Паэля",
-  "wiki": "https://sts2.gg/ru/relics/paels-tooth",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pael%27s_Tooth",
+  "otherWiki": "https://sts2.gg/ru/relics/paels-tooth",
   "source": "https://spire-codex.com/rus/relics/paels_tooth",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении удаляет из колоды 5 карт. Улучшает и возвращает по 1 в случайном порядке в конце боя."
+  "desc": "При получении удаляет из колоды 5 карт. Улучшает и возвращает по 1 в случайном порядке в конце боя.",
+  "enDesc": "Upon pickup, remove 5 cards from your Deck. After each combat, randomly add 1 back Upgraded."
  },
  "relics:PAELS_WING": {
   "name": "Pael's Wing",
   "ru": "Крыло Паэля",
-  "wiki": "https://sts2.gg/ru/relics/paels-wing",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pael%27s_Wing",
+  "otherWiki": "https://sts2.gg/ru/relics/paels-wing",
   "source": "https://spire-codex.com/rus/relics/paels_wing",
   "sourceLabel": "Spire Codex",
-  "desc": "Позволяет жертвовать наградные наборы Паэлю. Дает реликвию за каждое подношение."
+  "desc": "Позволяет жертвовать наградные наборы Паэлю. Дает реликвию за каждое подношение.",
+  "enDesc": "You may sacrifice card rewards to Pael. Every 2 sacrifices, obtain a Relic."
  },
  "relics:PANDORAS_BOX": {
   "name": "Pandora's Box",
   "ru": "Ящик Пандоры",
-  "wiki": "https://sts2.gg/ru/relics/pandoras-box",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pandora%27s_Box",
+  "otherWiki": "https://sts2.gg/ru/relics/pandoras-box",
   "source": "https://spire-codex.com/rus/relics/pandoras_box",
   "sourceLabel": "Spire Codex",
-  "desc": "Преобразует ВСЕ «Удары» и «Обороны»."
+  "desc": "Преобразует ВСЕ «Удары» и «Обороны».",
+  "enDesc": "Transform ALL Strikes and Defends."
  },
  "relics:PANTOGRAPH": {
   "name": "Pantograph",
   "ru": "Пантограф",
-  "wiki": "https://sts2.gg/ru/relics/pantograph",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pantograph",
+  "otherWiki": "https://sts2.gg/ru/relics/pantograph",
   "source": "https://spire-codex.com/rus/relics/pantograph",
   "sourceLabel": "Spire Codex",
-  "desc": "Восполняет 25 ОЗ в начале боя с боссом."
+  "desc": "Восполняет 25 ОЗ в начале боя с боссом.",
+  "enDesc": "At the start of each Boss combat, heal 25 HP."
  },
  "relics:PAPER_KRANE": {
   "name": "Paper Krane",
   "ru": "Бумажный журавель",
-  "wiki": "https://sts2.gg/ru/relics/paper-krane",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Paper_Krane",
+  "otherWiki": "https://sts2.gg/ru/relics/paper-krane",
   "source": "https://spire-codex.com/rus/relics/paper_krane",
   "sourceLabel": "Spire Codex",
-  "desc": "Повышает эффективность слабости на врагах с -25% до -40% урона."
+  "desc": "Повышает эффективность слабости на врагах с -25% до -40% урона.",
+  "enDesc": "Enemies with Weak deal 40% less damage to you rather than 25%."
  },
  "relics:PAPER_PHROG": {
   "name": "Paper Phrog",
   "ru": "Бумажный лягуш",
-  "wiki": "https://sts2.gg/ru/relics/paper-phrog",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Paper_Phrog",
+  "otherWiki": "https://sts2.gg/ru/relics/paper-phrog",
   "source": "https://spire-codex.com/rus/relics/paper_phrog",
   "sourceLabel": "Spire Codex",
-  "desc": "Повышает эффективность уязвимости на врагах с +50% до +75% урона."
+  "desc": "Повышает эффективность уязвимости на врагах с +50% до +75% урона.",
+  "enDesc": "Enemies with Vulnerable take 75% more damage rather than 50%."
  },
  "relics:PARRYING_SHIELD": {
   "name": "Parrying Shield",
   "ru": "Парирующий щит",
-  "wiki": "https://sts2.gg/ru/relics/parrying-shield",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Parrying_Shield",
+  "otherWiki": "https://sts2.gg/ru/relics/parrying-shield",
   "source": "https://spire-codex.com/rus/relics/parrying_shield",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 6 урона случайному врагу, если в конца хода у вас не меньше 10 защиты."
+  "desc": "Наносит 6 урона случайному врагу, если в конца хода у вас не меньше 10 защиты.",
+  "enDesc": "If you end a turn with at least 10 Block, deal 6 damage to a random enemy."
  },
  "relics:PEAR": {
   "name": "Pear",
   "ru": "Груша",
-  "wiki": "https://sts2.gg/ru/relics/pear",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pear",
+  "otherWiki": "https://sts2.gg/ru/relics/pear",
   "source": "https://spire-codex.com/rus/relics/pear",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении повышает максимальные ОЗ на 10."
+  "desc": "При получении повышает максимальные ОЗ на 10.",
+  "enDesc": "Upon pickup, raise your Max HP by 10."
  },
  "relics:PEN_NIB": {
   "name": "Pen Nib",
   "ru": "Наконечник пера",
-  "wiki": "https://sts2.gg/ru/relics/pen-nib",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pen_Nib",
+  "otherWiki": "https://sts2.gg/ru/relics/pen-nib",
   "source": "https://spire-codex.com/rus/relics/pen_nib",
   "sourceLabel": "Spire Codex",
-  "desc": "Каждая 10-я разыгрываемая Атака наносит двойной урон."
+  "desc": "Каждая 10-я разыгрываемая Атака наносит двойной урон.",
+  "enDesc": "Every 10th Attack you play deals double damage."
  },
  "relics:PENDULUM": {
   "name": "Pendulum",
   "ru": "Маятник",
-  "wiki": "https://sts2.gg/ru/relics/pendulum",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pendulum",
+  "otherWiki": "https://sts2.gg/ru/relics/pendulum",
   "source": "https://spire-codex.com/rus/relics/pendulum",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете еще 1 карту в начале хода."
+  "desc": "Вы добираете еще 1 карту в начале хода.",
+  "enDesc": "Every 3 turns, draw 1 card."
  },
  "relics:PERMAFROST": {
   "name": "Permafrost",
   "ru": "Заледеневшая снежинка",
-  "wiki": "https://sts2.gg/ru/relics/permafrost",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Permafrost",
+  "otherWiki": "https://sts2.gg/ru/relics/permafrost",
   "source": "https://spire-codex.com/rus/relics/permafrost",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 7 защиты, когда вы разыгрываете Талант первый раз за бой."
+  "desc": "Дает 7 защиты, когда вы разыгрываете Талант первый раз за бой.",
+  "enDesc": "The first time you play a Power each combat, gain 7 Block."
  },
  "relics:PETRIFIED_TOAD": {
   "name": "Petrified Toad",
   "ru": "Окаменевшая жаба",
-  "wiki": "https://sts2.gg/ru/relics/petrified-toad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Petrified_Toad",
+  "otherWiki": "https://sts2.gg/ru/relics/petrified-toad",
   "source": "https://spire-codex.com/rus/relics/petrified_toad",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает Камень в форме зелья в начале боя."
+  "desc": "Дает Камень в форме зелья в начале боя.",
+  "enDesc": "At the start of each combat, procure a Potion-Shaped Rock."
  },
  "relics:PHIAL_HOLSTER": {
   "name": "Phial Holster",
   "ru": "Кобура для пробирок",
-  "wiki": "https://sts2.gg/ru/relics/phial-holster",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Phial_Holster",
+  "otherWiki": "https://sts2.gg/ru/relics/phial-holster",
   "source": "https://spire-codex.com/rus/relics/phial_holster",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении дает 1 место для зелий и 2 случайных зелья."
+  "desc": "При получении дает 1 место для зелий и 2 случайных зелья.",
+  "enDesc": "Upon pickup, gain 1 potion slot and procure 2 random Potions."
  },
  "relics:PHILOSOPHERS_STONE": {
   "name": "Philosopher's Stone",
   "ru": "Философский камень",
-  "wiki": "https://sts2.gg/ru/relics/philosophers-stone",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Philosopher%27s_Stone",
+  "otherWiki": "https://sts2.gg/ru/relics/philosophers-stone",
   "source": "https://spire-codex.com/rus/relics/philosophers_stone",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ед. энергии в начале хода. ВСЕ враги получают 1 силы в начале боя."
+  "desc": "Дает 1 ед. энергии в начале хода. ВСЕ враги получают 1 силы в начале боя.",
+  "enDesc": "Gain 1 Energy at the start of each turn. ALL enemies start combat with 1 Strength."
  },
  "relics:PHYLACTERY_UNBOUND": {
   "name": "Phylactery Unbound",
   "ru": "Неподвластная филактерия",
-  "wiki": "https://sts2.gg/ru/relics/phylactery-unbound",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Phylactery_Unbound",
+  "otherWiki": "https://sts2.gg/ru/relics/phylactery-unbound",
   "source": "https://spire-codex.com/rus/relics/phylactery_unbound",
   "sourceLabel": "Spire Codex",
-  "desc": "Призывает 5 в начале боя. Призывает 2 в начале хода."
+  "desc": "Призывает 5 в начале боя. Призывает 2 в начале хода.",
+  "enDesc": "At the start of each combat, Summon 5. At the start of your turn, Summon 2."
  },
  "relics:PLANISPHERE": {
   "name": "Planisphere",
   "ru": "Планисфера",
-  "wiki": "https://sts2.gg/ru/relics/planisphere",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Planisphere",
+  "otherWiki": "https://sts2.gg/ru/relics/planisphere",
   "source": "https://spire-codex.com/rus/relics/planisphere",
   "sourceLabel": "Spire Codex",
-  "desc": "Восполняет 5 ОЗ, когда вы посещаете комнату с ?."
+  "desc": "Восполняет 5 ОЗ, когда вы посещаете комнату с ?.",
+  "enDesc": "Whenever you enter a ? room, heal 5 HP."
  },
  "relics:POCKETWATCH": {
   "name": "Pocketwatch",
   "ru": "Карманные часы",
-  "wiki": "https://sts2.gg/ru/relics/pocketwatch",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pocketwatch",
+  "otherWiki": "https://sts2.gg/ru/relics/pocketwatch",
   "source": "https://spire-codex.com/rus/relics/pocketwatch",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете еще 3 карты в начале следующего хода, если разыгрываете не более 3 карт в текущем."
+  "desc": "Вы добираете еще 3 карты в начале следующего хода, если разыгрываете не более 3 карт в текущем.",
+  "enDesc": "Whenever you play 3 or fewer cards during your turn, draw 3 additional cards at the start of your next turn."
  },
  "relics:POLLINOUS_CORE": {
   "name": "Pollinous Core",
   "ru": "Пыльцовая сердцевина",
-  "wiki": "https://sts2.gg/ru/relics/pollinous-core",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pollinous_Core",
+  "otherWiki": "https://sts2.gg/ru/relics/pollinous-core",
   "source": "https://spire-codex.com/rus/relics/pollinous_core",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете еще 2 карты в начале каждого 2-го хода."
+  "desc": "Вы добираете еще 2 карты в начале каждого 2-го хода.",
+  "enDesc": "Every 4 turns, draw 2 additional cards."
  },
  "relics:POMANDER": {
   "name": "Pomander",
   "ru": "Помандер",
-  "wiki": "https://sts2.gg/ru/relics/pomander",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pomander",
+  "otherWiki": "https://sts2.gg/ru/relics/pomander",
   "source": "https://spire-codex.com/rus/relics/pomander",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении улучшает выбранную карту."
+  "desc": "При получении улучшает выбранную карту.",
+  "enDesc": "Upon pickup, Upgrade a card."
  },
  "relics:POTION_BELT": {
   "name": "Potion Belt",
   "ru": "Пояс для зелий",
-  "wiki": "https://sts2.gg/ru/relics/potion-belt",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Potion_Belt",
+  "otherWiki": "https://sts2.gg/ru/relics/potion-belt",
   "source": "https://spire-codex.com/rus/relics/potion_belt",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении дает 2 места для зелий."
+  "desc": "При получении дает 2 места для зелий.",
+  "enDesc": "Upon pickup, gain 2 potion slots."
  },
  "relics:POWER_CELL": {
   "name": "Power Cell",
   "ru": "Батарейка",
-  "wiki": "https://sts2.gg/ru/relics/power-cell",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Power_Cell",
+  "otherWiki": "https://sts2.gg/ru/relics/power-cell",
   "source": "https://spire-codex.com/rus/relics/power_cell",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы берете 2 карты стоимостью 0 из стопки добора в начале боя."
+  "desc": "Вы берете 2 карты стоимостью 0 из стопки добора в начале боя.",
+  "enDesc": "At the start of each combat, add 2 zero-cost cards from your Draw Pile into your Hand."
  },
  "relics:PRAYER_WHEEL": {
   "name": "Prayer Wheel",
   "ru": "Молитвенный барабан",
-  "wiki": "https://sts2.gg/ru/relics/prayer-wheel",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Prayer_Wheel",
+  "otherWiki": "https://sts2.gg/ru/relics/prayer-wheel",
   "source": "https://spire-codex.com/rus/relics/prayer_wheel",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает дополнительный наградной набор за победу над обычными врагами."
+  "desc": "Дает дополнительный наградной набор за победу над обычными врагами.",
+  "enDesc": "Normal enemies drop an additional card reward."
  },
  "relics:PRECARIOUS_SHEARS": {
   "name": "Precarious Shears",
   "ru": "Разболтавшиеся кусцы",
-  "wiki": "https://sts2.gg/ru/relics/precarious-shears",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Precarious_Shears",
+  "otherWiki": "https://sts2.gg/ru/relics/precarious-shears",
   "source": "https://spire-codex.com/rus/relics/precarious_shears",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении удаляет из колоды 2 карты, вы теряете 16 ОЗ."
+  "desc": "При получении удаляет из колоды 2 карты, вы теряете 16 ОЗ.",
+  "enDesc": "Upon pickup, remove 2 cards from your Deck and lose 16 HP."
  },
  "relics:PRECISE_SCISSORS": {
   "name": "Precise Scissors",
   "ru": "Надежные ножницы",
-  "wiki": "https://sts2.gg/ru/relics/precise-scissors",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Precise_Scissors",
+  "otherWiki": "https://sts2.gg/ru/relics/precise-scissors",
   "source": "https://spire-codex.com/rus/relics/precise_scissors",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении удаляет из колоды 1 карту."
+  "desc": "При получении удаляет из колоды 1 карту.",
+  "enDesc": "Upon pickup, remove 1 card from your Deck."
  },
  "relics:PRESERVED_FOG": {
   "name": "Preserved Fog",
   "ru": "Банка с туманом",
-  "wiki": "https://sts2.gg/ru/relics/preserved-fog",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Preserved_Fog",
+  "otherWiki": "https://sts2.gg/ru/relics/preserved-fog",
   "source": "https://spire-codex.com/rus/relics/preserved_fog",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении удаляет из колоды 3 карты. Добавляет в колоду «Тщетность»."
+  "desc": "При получении удаляет из колоды 3 карты. Добавляет в колоду «Тщетность».",
+  "enDesc": "Upon pickup, remove 3 cards from your Deck. Add Folly to your Deck."
  },
  "relics:PRISMATIC_GEM": {
   "name": "Prismatic Gem",
   "ru": "Призматический самоцвет",
-  "wiki": "https://sts2.gg/ru/relics/prismatic-gem",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Prismatic_Gem",
+  "otherWiki": "https://sts2.gg/ru/relics/prismatic-gem",
   "source": "https://spire-codex.com/rus/relics/prismatic_gem",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ед. энергии в начале хода. В наградных наборах встречаются карты других цветов."
+  "desc": "Дает 1 ед. энергии в начале хода. В наградных наборах встречаются карты других цветов.",
+  "enDesc": "Gain 1 Energy at the start of each turn. Card rewards now contain cards from other colors."
  },
  "relics:PUMPKIN_CANDLE": {
   "name": "Pumpkin Candle",
   "ru": "Тыквенная свеча",
-  "wiki": "https://sts2.gg/ru/relics/pumpkin-candle",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pumpkin_Candle",
+  "otherWiki": "https://sts2.gg/ru/relics/pumpkin-candle",
   "source": "https://spire-codex.com/rus/relics/pumpkin_candle",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ед. энергии в начале хода. Затухает через 5 боя. Вы можете раздуть пламя в лагере."
+  "desc": "Дает 1 ед. энергии в начале хода. Затухает через 5 боя. Вы можете раздуть пламя в лагере.",
+  "enDesc": "Gain 1 Energy at the start of each turn. Extinguishes after 5 combats. Can be Kindled at Rest Sites."
  },
  "relics:PUNCH_DAGGER": {
   "name": "Punch Dagger",
   "ru": "Тычковый нож",
-  "wiki": "https://sts2.gg/ru/relics/punch-dagger",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Punch_Dagger",
+  "otherWiki": "https://sts2.gg/ru/relics/punch-dagger",
   "source": "https://spire-codex.com/rus/relics/punch_dagger",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении накладывает чары «Размах» 5 на выбранную Атаку."
+  "desc": "При получении накладывает чары «Размах» 5 на выбранную Атаку.",
+  "enDesc": "Upon pickup, Enchant an Attack with Momentum 5."
  },
  "relics:RADIANT_PEARL": {
   "name": "Radiant Pearl",
   "ru": "Ослепительная жемчужина",
-  "wiki": "https://sts2.gg/ru/relics/radiant-pearl",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Radiant_Pearl",
+  "otherWiki": "https://sts2.gg/ru/relics/radiant-pearl",
   "source": "https://spire-codex.com/rus/relics/radiant_pearl",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку 1 «Свечение» в начале боя."
+  "desc": "Добавляет в руку 1 «Свечение» в начале боя.",
+  "enDesc": "At the start of each combat, add 1 Luminesce into your Hand."
  },
  "relics:RAINBOW_RING": {
   "name": "Rainbow Ring",
   "ru": "Радужное кольцо",
-  "wiki": "https://sts2.gg/ru/relics/rainbow-ring",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rainbow_Ring",
+  "otherWiki": "https://sts2.gg/ru/relics/rainbow-ring",
   "source": "https://spire-codex.com/rus/relics/rainbow_ring",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 силы и 1 ловкости, когда вы разыгрываете Атаку, Навык и Талант за ход."
+  "desc": "Дает 1 силы и 1 ловкости, когда вы разыгрываете Атаку, Навык и Талант за ход.",
+  "enDesc": "The first time you play an Attack, Skill, and Power each turn, gain 1 Strength and 1 Dexterity."
  },
  "relics:RAZOR_TOOTH": {
   "name": "Razor Tooth",
   "ru": "Заостренный зуб",
-  "wiki": "https://sts2.gg/ru/relics/razor-tooth",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Razor_Tooth",
+  "otherWiki": "https://sts2.gg/ru/relics/razor-tooth",
   "source": "https://spire-codex.com/rus/relics/razor_tooth",
   "sourceLabel": "Spire Codex",
-  "desc": "Улучшает разыгрываемые Атаки и Навыки до конца боя."
+  "desc": "Улучшает разыгрываемые Атаки и Навыки до конца боя.",
+  "enDesc": "Every time you play an Attack or Skill, Upgrade it for the remainder of combat."
  },
  "relics:RED_MASK": {
   "name": "Red Mask",
   "ru": "Красная маска",
-  "wiki": "https://sts2.gg/ru/relics/red-mask",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Red_Mask",
+  "otherWiki": "https://sts2.gg/ru/relics/red-mask",
   "source": "https://spire-codex.com/rus/relics/red_mask",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает 1 слабости на ВСЕХ врагов в начале боя."
+  "desc": "Накладывает 1 слабости на ВСЕХ врагов в начале боя.",
+  "enDesc": "At the start of each combat, apply 1 Weak to ALL enemies."
  },
  "relics:RED_SKULL": {
   "name": "Red Skull",
   "ru": "Красный череп",
-  "wiki": "https://sts2.gg/ru/relics/red-skull",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Red_Skull",
+  "otherWiki": "https://sts2.gg/ru/relics/red-skull",
   "source": "https://spire-codex.com/rus/relics/red_skull",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 3 силы, когда ваши ОЗ не выше 50%."
+  "desc": "Дает 3 силы, когда ваши ОЗ не выше 50%.",
+  "enDesc": "While your HP is at or below 50%, you have 3 additional Strength."
  },
  "relics:REGAL_PILLOW": {
   "name": "Regal Pillow",
   "ru": "Королевская подушка",
-  "wiki": "https://sts2.gg/ru/relics/regal-pillow",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Regal_Pillow",
+  "otherWiki": "https://sts2.gg/ru/relics/regal-pillow",
   "source": "https://spire-codex.com/rus/relics/regal_pillow",
   "sourceLabel": "Spire Codex",
-  "desc": "Восполняет 15 ОЗ дополнительно, когда вы отдыхаете."
+  "desc": "Восполняет 15 ОЗ дополнительно, когда вы отдыхаете.",
+  "enDesc": "Whenever you Rest, heal an additional 15 HP."
  },
  "relics:REGALITE": {
   "name": "Regalite",
   "ru": "Регалит",
-  "wiki": "https://sts2.gg/ru/relics/regalite",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Regalite",
+  "otherWiki": "https://sts2.gg/ru/relics/regalite",
   "source": "https://spire-codex.com/rus/relics/regalite",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 4 защиты за первую созданную за ход карту."
+  "desc": "Дает 4 защиты за первую созданную за ход карту.",
+  "enDesc": "The first time you create a card each turn, gain 4 Block."
  },
  "relics:REPTILE_TRINKET": {
   "name": "Reptile Trinket",
   "ru": "Талисман ящерицы",
-  "wiki": "https://sts2.gg/ru/relics/reptile-trinket",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Reptile_Trinket",
+  "otherWiki": "https://sts2.gg/ru/relics/reptile-trinket",
   "source": "https://spire-codex.com/rus/relics/reptile_trinket",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 3 силы на ход, когда вы используете зелье."
+  "desc": "Дает 3 силы на ход, когда вы используете зелье.",
+  "enDesc": "Whenever you use a potion, gain 3 Strength this turn."
  },
  "relics:RING_OF_THE_DRAKE": {
   "name": "Ring of the Drake",
   "ru": "Кольцо ящера",
-  "wiki": "https://sts2.gg/ru/relics/ring-of-the-drake",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ring_of_the_Drake",
+  "otherWiki": "https://sts2.gg/ru/relics/ring-of-the-drake",
   "source": "https://spire-codex.com/rus/relics/ring_of_the_drake",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете еще 2 карты в начале первых 2 ходов."
+  "desc": "Вы добираете еще 2 карты в начале первых 2 ходов.",
+  "enDesc": "At the start of your first 3 turns, draw 2 additional cards."
  },
  "relics:RING_OF_THE_SNAKE": {
   "name": "Ring of the Snake",
   "ru": "Кольцо змеи",
-  "wiki": "https://sts2.gg/ru/relics/ring-of-the-snake",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ring_of_the_Snake",
+  "otherWiki": "https://sts2.gg/ru/relics/ring-of-the-snake",
   "source": "https://spire-codex.com/rus/relics/ring_of_the_snake",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете еще 2 карты в начале боя."
+  "desc": "Вы добираете еще 2 карты в начале боя.",
+  "enDesc": "At the start of each combat, draw 2 additional cards."
  },
  "relics:RINGING_TRIANGLE": {
   "name": "Ringing Triangle",
   "ru": "Звонкий треугольник",
-  "wiki": "https://sts2.gg/ru/relics/ringing-triangle",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ringing_Triangle",
+  "otherWiki": "https://sts2.gg/ru/relics/ringing-triangle",
   "source": "https://spire-codex.com/rus/relics/ringing_triangle",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы оставляете карты в руке в конце первого хода."
+  "desc": "Вы оставляете карты в руке в конце первого хода.",
+  "enDesc": "Retain your Hand on the first turn of combat."
  },
  "relics:RIPPLE_BASIN": {
   "name": "Ripple Basin",
   "ru": "Волнистая чаша",
-  "wiki": "https://sts2.gg/ru/relics/ripple-basin",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ripple_Basin",
+  "otherWiki": "https://sts2.gg/ru/relics/ripple-basin",
   "source": "https://spire-codex.com/rus/relics/ripple_basin",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 4 защиты в конце хода, если вы не разыгрывали Атаки."
+  "desc": "Дает 4 защиты в конце хода, если вы не разыгрывали Атаки.",
+  "enDesc": "If you did not play any Attacks during your turn, gain 4 Block."
  },
  "relics:ROYAL_POISON": {
   "name": "Royal Poison",
   "ru": "Королевский яд",
-  "wiki": "https://sts2.gg/ru/relics/royal-poison",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Royal_Poison",
+  "otherWiki": "https://sts2.gg/ru/relics/royal-poison",
   "source": "https://spire-codex.com/rus/relics/royal_poison",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы теряете 4 ОЗ в начале боя."
+  "desc": "Вы теряете 4 ОЗ в начале боя.",
+  "enDesc": "At the start of each combat, lose 4 HP."
  },
  "relics:ROYAL_STAMP": {
   "name": "Royal Stamp",
   "ru": "Королевская печать",
-  "wiki": "https://sts2.gg/ru/relics/royal-stamp",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Royal_Stamp",
+  "otherWiki": "https://sts2.gg/ru/relics/royal-stamp",
   "source": "https://spire-codex.com/rus/relics/royal_stamp",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении накладывает чары «Королевская печать» на выбранную Атаку или Навык."
+  "desc": "При получении накладывает чары «Королевская печать» на выбранную Атаку или Навык.",
+  "enDesc": "Upon pickup, choose an Attack or Skill in your Deck to Enchant with Royally Approved."
  },
  "relics:RUINED_HELMET": {
   "name": "Ruined Helmet",
   "ru": "Сокрушенный шлем",
-  "wiki": "https://sts2.gg/ru/relics/ruined-helmet",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ruined_Helmet",
+  "otherWiki": "https://sts2.gg/ru/relics/ruined-helmet",
   "source": "https://spire-codex.com/rus/relics/ruined_helmet",
   "sourceLabel": "Spire Codex",
-  "desc": "Удваивает получаемую первый раз за бой силу."
+  "desc": "Удваивает получаемую первый раз за бой силу.",
+  "enDesc": "The first time you gain Strength each combat, double the amount gained."
  },
  "relics:RUNIC_CAPACITOR": {
   "name": "Runic Capacitor",
   "ru": "Рунический конденсатор",
-  "wiki": "https://sts2.gg/ru/relics/runic-capacitor",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Runic_Capacitor",
+  "otherWiki": "https://sts2.gg/ru/relics/runic-capacitor",
   "source": "https://spire-codex.com/rus/relics/runic_capacitor",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 3 слота в начале боя."
+  "desc": "Дает 3 слота в начале боя.",
+  "enDesc": "Start each combat with 3 additional Orb Slots."
  },
  "relics:RUNIC_PYRAMID": {
   "name": "Runic Pyramid",
   "ru": "Руническая пирамида",
-  "wiki": "https://sts2.gg/ru/relics/runic-pyramid",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Runic_Pyramid",
+  "otherWiki": "https://sts2.gg/ru/relics/runic-pyramid",
   "source": "https://spire-codex.com/rus/relics/runic_pyramid",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы не сбрасываете карты в конце хода."
+  "desc": "Вы не сбрасываете карты в конце хода.",
+  "enDesc": "At the end of your turn, you no longer discard your Hand."
  },
  "relics:SAI": {
   "name": "Sai",
   "ru": "Саи",
-  "wiki": "https://sts2.gg/ru/relics/sai",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sai",
+  "otherWiki": "https://sts2.gg/ru/relics/sai",
   "source": "https://spire-codex.com/rus/relics/sai",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 7 защиты в начале хода."
+  "desc": "Дает 7 защиты в начале хода.",
+  "enDesc": "At the start of your turn, gain 7 Block."
  },
  "relics:SAND_CASTLE": {
   "name": "Sand Castle",
   "ru": "Песочный замок",
-  "wiki": "https://sts2.gg/ru/relics/sand-castle",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sand_Castle",
+  "otherWiki": "https://sts2.gg/ru/relics/sand-castle",
   "source": "https://spire-codex.com/rus/relics/sand_castle",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении улучшает 6 случайных карт."
+  "desc": "При получении улучшает 6 случайных карт.",
+  "enDesc": "Upon pickup, Upgrade 6 random cards."
  },
  "relics:SCREAMING_FLAGON": {
   "name": "Screaming Flagon",
   "ru": "Громогласный кувшин",
-  "wiki": "https://sts2.gg/ru/relics/screaming-flagon",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Screaming_Flagon",
+  "otherWiki": "https://sts2.gg/ru/relics/screaming-flagon",
   "source": "https://spire-codex.com/rus/relics/screaming_flagon",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 20 урона ВСЕМ врагам, когда вы заканчиваете ход без карт в руке."
+  "desc": "Наносит 20 урона ВСЕМ врагам, когда вы заканчиваете ход без карт в руке.",
+  "enDesc": "If you end your turn with no cards in your Hand, deal 20 damage to ALL enemies."
  },
  "relics:SCROLL_BOXES": {
   "name": "Scroll Boxes",
   "ru": "Ящик свитков",
-  "wiki": "https://sts2.gg/ru/relics/scroll-boxes",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Scroll_Boxes",
+  "otherWiki": "https://sts2.gg/ru/relics/scroll-boxes",
   "source": "https://spire-codex.com/rus/relics/scroll_boxes",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении добавляет в колоду 1 из 2 наборов карт на выбор."
+  "desc": "При получении добавляет в колоду 1 из 2 наборов карт на выбор.",
+  "enDesc": "Upon pickup, choose 1 of 2 packs of cards to add to your Deck."
  },
  "relics:SEA_GLASS": {
   "name": "Sea Glass",
   "ru": "Морское стеклышко",
-  "wiki": "https://sts2.gg/ru/relics/sea-glass",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sea_Glass",
+  "otherWiki": "https://sts2.gg/ru/relics/sea-glass",
   "source": "https://spire-codex.com/rus/relics/sea_glass",
   "sourceLabel": "Spire Codex",
-  "desc": "Другой персонаж покажет вам 15 карт. Вы можете добавить любые их них в колоду."
+  "desc": "Другой персонаж покажет вам 15 карт. Вы можете добавить любые их них в колоду.",
+  "enDesc": "See 15 cards from another character. Choose any number of them to add to your Deck."
  },
  "relics:SEAL_OF_GOLD": {
   "name": "Seal of Gold",
   "ru": "Золотая печать",
-  "wiki": "https://sts2.gg/ru/relics/seal-of-gold",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Seal_of_Gold",
+  "otherWiki": "https://sts2.gg/ru/relics/seal-of-gold",
   "source": "https://spire-codex.com/rus/relics/seal_of_gold",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ед. энергии в обмен на 3 золота в начале хода."
+  "desc": "Дает 1 ед. энергии в обмен на 3 золота в начале хода.",
+  "enDesc": "At the start of your turn, spend 3 Gold to gain 1 Energy."
  },
  "relics:SELF_FORMING_CLAY": {
   "name": "Self-Forming Clay",
   "ru": "Самолепящаяся глина",
-  "wiki": "https://sts2.gg/ru/relics/self-forming-clay",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Self-Forming_Clay",
+  "otherWiki": "https://sts2.gg/ru/relics/self-forming-clay",
   "source": "https://spire-codex.com/rus/relics/self_forming_clay",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 3 защиты в следующем ходу за каждую потерю ОЗ в текущем."
+  "desc": "Дает 3 защиты в следующем ходу за каждую потерю ОЗ в текущем.",
+  "enDesc": "Whenever you lose HP in combat, gain 3 Block next turn."
  },
  "relics:SERE_TALON": {
   "name": "Sere Talon",
   "ru": "Иссушенный коготь",
-  "wiki": "https://sts2.gg/ru/relics/sere-talon",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sere_Talon",
+  "otherWiki": "https://sts2.gg/ru/relics/sere-talon",
   "source": "https://spire-codex.com/rus/relics/sere_talon",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении понижает максимальные ОЗ на 9. Добавляет вколоду 3 «Желания»."
+  "desc": "При получении понижает максимальные ОЗ на 9. Добавляет вколоду 3 «Желания».",
+  "enDesc": "Upon pickup, lose 9 Max HP. Add 3 Wishes to your Deck."
  },
  "relics:SHOVEL": {
   "name": "Shovel",
   "ru": "Лопата",
-  "wiki": "https://sts2.gg/ru/relics/shovel",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Shovel",
+  "otherWiki": "https://sts2.gg/ru/relics/shovel",
   "source": "https://spire-codex.com/rus/relics/shovel",
   "sourceLabel": "Spire Codex",
-  "desc": "Позволяет копать в лагере, чтобы добывать реликвии."
+  "desc": "Позволяет копать в лагере, чтобы добывать реликвии.",
+  "enDesc": "You can now dig at Rest Sites to obtain a random Relic."
  },
  "relics:SHURIKEN": {
   "name": "Shuriken",
   "ru": "Сюрикен",
-  "wiki": "https://sts2.gg/ru/relics/shuriken",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Shuriken",
+  "otherWiki": "https://sts2.gg/ru/relics/shuriken",
   "source": "https://spire-codex.com/rus/relics/shuriken",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 силы, когда вы разыгрываете 3 Атаки за ход."
+  "desc": "Дает 1 силы, когда вы разыгрываете 3 Атаки за ход.",
+  "enDesc": "Every time you play 3 Attacks in a single turn, gain 1 Strength."
  },
  "relics:SIGNET_RING": {
   "name": "Signet Ring",
   "ru": "Перстень с печатью",
-  "wiki": "https://sts2.gg/ru/relics/signet-ring",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Signet_Ring",
+  "otherWiki": "https://sts2.gg/ru/relics/signet-ring",
   "source": "https://spire-codex.com/rus/relics/signet_ring",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении дает 888 золота."
+  "desc": "При получении дает 888 золота.",
+  "enDesc": "Upon pickup, gain 888 Gold."
  },
  "relics:SILKEN_TRESS": {
   "name": "Silken Tress",
   "ru": "Шелковая прядь",
-  "wiki": "https://sts2.gg/ru/relics/silken-tress",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Silken_Tress",
+  "otherWiki": "https://sts2.gg/ru/relics/silken-tress",
   "source": "https://spire-codex.com/rus/relics/silken_tress",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении вы теряете все золото. Накладывает чары «Шик» на все карты в вашем первом наградном наборе."
+  "desc": "При получении вы теряете все золото. Накладывает чары «Шик» на все карты в вашем первом наградном наборе.",
+  "enDesc": "Upon pickup, lose all Gold. Enchant all cards in your first card reward with Glam."
  },
  "relics:SILVER_CRUCIBLE": {
   "name": "Silver Crucible",
   "ru": "Серебрянное горнило",
-  "wiki": "https://sts2.gg/ru/relics/silver-crucible",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Silver_Crucible",
+  "otherWiki": "https://sts2.gg/ru/relics/silver-crucible",
   "source": "https://spire-codex.com/rus/relics/silver_crucible",
   "sourceLabel": "Spire Codex",
-  "desc": "Карты в 3 первых наградных наборах улучшены. В первом наградном сундуке пусто."
+  "desc": "Карты в 3 первых наградных наборах улучшены. В первом наградном сундуке пусто.",
+  "enDesc": "The first 3 card rewards you see are Upgraded. The first Treasure Chest you open is empty."
  },
  "relics:SLING_OF_COURAGE": {
   "name": "Sling of Courage",
   "ru": "Праща отваги",
-  "wiki": "https://sts2.gg/ru/relics/sling-of-courage",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sling_of_Courage",
+  "otherWiki": "https://sts2.gg/ru/relics/sling-of-courage",
   "source": "https://spire-codex.com/rus/relics/sling_of_courage",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 силы в начале боя с элитным врагом."
+  "desc": "Дает 2 силы в начале боя с элитным врагом.",
+  "enDesc": "Start each Elite combat with 2 Strength."
  },
  "relics:SMALL_CAPSULE": {
   "name": "Small Capsule",
   "ru": "Маленькая капсула",
-  "wiki": "https://sts2.gg/ru/relics/small-capsule",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Small_Capsule",
+  "otherWiki": "https://sts2.gg/ru/relics/small-capsule",
   "source": "https://spire-codex.com/rus/relics/small_capsule",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении дает случайную реликвию."
+  "desc": "При получении дает случайную реликвию.",
+  "enDesc": "Upon pickup, obtain a random Relic."
  },
  "relics:SNECKO_EYE": {
   "name": "Snecko Eye",
   "ru": "Глаз змекко",
-  "wiki": "https://sts2.gg/ru/relics/snecko-eye",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Snecko_Eye",
+  "otherWiki": "https://sts2.gg/ru/relics/snecko-eye",
   "source": "https://spire-codex.com/rus/relics/snecko_eye",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете еще 2 карты в начале хода. Вы начинаете бой в замешательстве."
+  "desc": "Вы добираете еще 2 карты в начале хода. Вы начинаете бой в замешательстве.",
+  "enDesc": "At the start of your turn, draw 2 additional cards. Start each combat Confused."
  },
  "relics:FAKE_SNECKO_EYE": {
   "name": "Snecko Eye???",
   "ru": "Глаз змекко???",
-  "wiki": "https://sts2.gg/ru/relics/snecko-eye",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Snecko_Eye%3F%3F%3F",
+  "otherWiki": "https://sts2.gg/ru/relics/snecko-eye",
   "source": "https://spire-codex.com/rus/relics/fake_snecko_eye",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы начинаете каждый бой в замешательстве."
+  "desc": "Вы начинаете каждый бой в замешательстве.",
+  "enDesc": "Start each combat Confused."
  },
  "relics:SNECKO_SKULL": {
   "name": "Snecko Skull",
   "ru": "Череп змекко",
-  "wiki": "https://sts2.gg/ru/relics/snecko-skull",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Snecko_Skull",
+  "otherWiki": "https://sts2.gg/ru/relics/snecko-skull",
   "source": "https://spire-codex.com/rus/relics/snecko_skull",
   "sourceLabel": "Spire Codex",
-  "desc": "Повышает накладываемый на врага яд на 1."
+  "desc": "Повышает накладываемый на врага яд на 1.",
+  "enDesc": "Whenever you apply Poison, apply an additional 1 Poison."
  },
  "relics:SONG_BOW": {
   "name": "Song Bow",
   "ru": "Музыкальный смычок",
-  "wiki": "https://spire-codex.com/rus/relics/song_bow?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Song_Bow",
+  "otherWiki": "https://spire-codex.com/rus/relics/song_bow?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 6 тяги в начале боя.",
-  "extraLink": "https://spire-codex.com/api/relics/SONG_BOW?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/relics/SONG_BOW?channel=beta&lang=rus",
+  "enDesc": "Start each combat with 6 Aim."
  },
  "relics:SOZU": {
   "name": "Sozu",
   "ru": "Содзу",
-  "wiki": "https://sts2.gg/ru/relics/sozu",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sozu",
+  "otherWiki": "https://sts2.gg/ru/relics/sozu",
   "source": "https://spire-codex.com/rus/relics/sozu",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ед. энергии в начале хода. Вы не можете получать зелья."
+  "desc": "Дает 1 ед. энергии в начале хода. Вы не можете получать зелья.",
+  "enDesc": "Gain 1 Energy at the start of each turn. You can no longer obtain Potions."
  },
  "relics:SPARKLING_ROUGE": {
   "name": "Sparkling Rouge",
   "ru": "Сверкающая помада",
-  "wiki": "https://sts2.gg/ru/relics/sparkling-rouge",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sparkling_Rouge",
+  "otherWiki": "https://sts2.gg/ru/relics/sparkling-rouge",
   "source": "https://spire-codex.com/rus/relics/sparkling_rouge",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 силы и 1 ловкости в начале 3-го хода."
+  "desc": "Дает 1 силы и 1 ловкости в начале 3-го хода.",
+  "enDesc": "At the start of your 3rd turn, gain 1 Strength and 1 Dexterity."
  },
  "relics:SPIKED_GAUNTLETS": {
   "name": "Spiked Gauntlets",
   "ru": "Шипастые рукавицы",
-  "wiki": "https://sts2.gg/ru/relics/spiked-gauntlets",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Spiked_Gauntlets",
+  "otherWiki": "https://sts2.gg/ru/relics/spiked-gauntlets",
   "source": "https://spire-codex.com/rus/relics/spiked_gauntlets",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ед. энергии в начале хода. Таланты стоят на 1 1 ед. энергии больше."
+  "desc": "Дает 1 ед. энергии в начале хода. Таланты стоят на 1 ед. энергии больше.",
+  "enDesc": "Gain 1 Energy at the start of each turn. Powers cost 1 more Energy."
  },
  "relics:STONE_CALENDAR": {
   "name": "Stone Calendar",
   "ru": "Каменный календарь",
-  "wiki": "https://sts2.gg/ru/relics/stone-calendar",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Stone_Calendar",
+  "otherWiki": "https://sts2.gg/ru/relics/stone-calendar",
   "source": "https://spire-codex.com/rus/relics/stone_calendar",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 52 урона ВСЕМ врагам в конце 7-го хода."
+  "desc": "Наносит 52 урона ВСЕМ врагам в конце 7-го хода.",
+  "enDesc": "At the end of turn 7, deal 52 damage to ALL enemies."
  },
  "relics:STONE_CRACKER": {
   "name": "Stone Cracker",
   "ru": "Дробитель камней",
-  "wiki": "https://sts2.gg/ru/relics/stone-cracker",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Stone_Cracker",
+  "otherWiki": "https://sts2.gg/ru/relics/stone-cracker",
   "source": "https://spire-codex.com/rus/relics/stone_cracker",
   "sourceLabel": "Spire Codex",
-  "desc": "Улучшает 2 случайные карты в стопке добора в начале боя."
+  "desc": "Улучшает 2 случайные карты в стопке добора в начале боя.",
+  "enDesc": "At the start of each combat, Upgrade 2 random cards in your Draw Pile for the rest of combat."
  },
  "relics:STONE_HUMIDIFIER": {
   "name": "Stone Humidifier",
   "ru": "Каменный увлажнитель",
-  "wiki": "https://sts2.gg/ru/relics/stone-humidifier",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Stone_Humidifier",
+  "otherWiki": "https://sts2.gg/ru/relics/stone-humidifier",
   "source": "https://spire-codex.com/rus/relics/stone_humidifier",
   "sourceLabel": "Spire Codex",
-  "desc": "Повышает максимальные ОЗ на 5, когда вы отдыхаете в лагере."
+  "desc": "Повышает максимальные ОЗ на 5, когда вы отдыхаете в лагере.",
+  "enDesc": "Whenever you Rest at a Rest Site, raise your Max HP by 5."
  },
  "relics:STORYBOOK": {
   "name": "Storybook",
   "ru": "Сказка",
-  "wiki": "https://sts2.gg/ru/relics/storybook",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Storybook",
+  "otherWiki": "https://sts2.gg/ru/relics/storybook",
   "source": "https://spire-codex.com/rus/relics/storybook",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении добавляет в колоду 1 «Ярчайшее пламя»."
+  "desc": "При получении добавляет в колоду 1 «Ярчайшее пламя».",
+  "enDesc": "Upon pickup, add 1 Brightest Flame to your Deck."
  },
  "relics:STORYTELLER": {
   "name": "Storyteller",
   "ru": "Рассказчик",
-  "wiki": "https://spire-codex.com/rus/relics/storyteller?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Storyteller",
+  "otherWiki": "https://spire-codex.com/rus/relics/storyteller?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 12 тяги в начале боя. Дает 3 тяги в конце хода.",
-  "extraLink": "https://spire-codex.com/api/relics/STORYTELLER?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/relics/STORYTELLER?channel=beta&lang=rus",
+  "enDesc": "Start each combat with 12 Aim. At the end of your turn, gain 3 Aim."
  },
  "relics:STRAWBERRY": {
   "name": "Strawberry",
   "ru": "Клубника",
-  "wiki": "https://sts2.gg/ru/relics/strawberry",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Strawberry",
+  "otherWiki": "https://sts2.gg/ru/relics/strawberry",
   "source": "https://spire-codex.com/rus/relics/strawberry",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении повышает максимальные ОЗ на 7."
+  "desc": "При получении повышает максимальные ОЗ на 7.",
+  "enDesc": "Upon pickup, raise your Max HP by 7."
  },
  "relics:STRIKE_DUMMY": {
   "name": "Strike Dummy",
   "ru": "Побитый манекен",
-  "wiki": "https://sts2.gg/ru/relics/strike-dummy",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Strike_Dummy",
+  "otherWiki": "https://sts2.gg/ru/relics/strike-dummy",
   "source": "https://spire-codex.com/rus/relics/strike_dummy",
   "sourceLabel": "Spire Codex",
-  "desc": "Карты с «ударом» в названии наносят на 3 урона больше."
+  "desc": "Карты с «ударом» в названии наносят на 3 урона больше.",
+  "enDesc": "Cards containing “Strike” deal 3 additional damage."
  },
  "relics:FAKE_STRIKE_DUMMY": {
   "name": "Strike Dummy???",
   "ru": "Побитый манекен???",
-  "wiki": "https://sts2.gg/ru/relics/strike-dummy",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Strike_Dummy%3F%3F%3F",
+  "otherWiki": "https://sts2.gg/ru/relics/strike-dummy",
   "source": "https://spire-codex.com/rus/relics/fake_strike_dummy",
   "sourceLabel": "Spire Codex",
-  "desc": "Карты с «ударом» в названии наносят на 1 урона больше."
+  "desc": "Карты с «ударом» в названии наносят на 1 урона больше.",
+  "enDesc": "Cards containing “Strike” deal 1 additional damage."
  },
  "relics:STURDY_CLAMP": {
   "name": "Sturdy Clamp",
   "ru": "Прочная заклепка",
-  "wiki": "https://sts2.gg/ru/relics/sturdy-clamp",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sturdy_Clamp",
+  "otherWiki": "https://sts2.gg/ru/relics/sturdy-clamp",
   "source": "https://spire-codex.com/rus/relics/sturdy_clamp",
   "sourceLabel": "Spire Codex",
-  "desc": "Сохраняет до 10 защиты в конце хода."
+  "desc": "Сохраняет до 10 защиты в конце хода.",
+  "enDesc": "Up to 10 Block persists across turns."
  },
  "relics:SWORD_OF_JADE": {
   "name": "Sword of Jade",
   "ru": "Нефритовый меч",
-  "wiki": "https://sts2.gg/ru/relics/sword-of-jade",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sword_of_Jade",
+  "otherWiki": "https://sts2.gg/ru/relics/sword-of-jade",
   "source": "https://spire-codex.com/rus/relics/sword_of_jade",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 3 силы в начале боя."
+  "desc": "Дает 3 силы в начале боя.",
+  "enDesc": "Start each combat with 3 Strength."
  },
  "relics:SWORD_OF_STONE": {
   "name": "Sword of Stone",
   "ru": "Окаменевший меч",
-  "wiki": "https://sts2.gg/ru/relics/sword-of-stone",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sword_of_Stone",
+  "otherWiki": "https://sts2.gg/ru/relics/sword-of-stone",
   "source": "https://spire-codex.com/rus/relics/sword_of_stone",
   "sourceLabel": "Spire Codex",
-  "desc": "Преобразуется в могучую реликвию после победы над 5 элитными врагами."
+  "desc": "Преобразуется в могучую реликвию после победы над 5 элитными врагами.",
+  "enDesc": "Transforms into a powerful Relic after defeating 5 Elites."
  },
  "relics:SYMBIOTIC_VIRUS": {
   "name": "Symbiotic Virus",
   "ru": "Вирус-симбионт",
-  "wiki": "https://sts2.gg/ru/relics/symbiotic-virus",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Symbiotic_Virus",
+  "otherWiki": "https://sts2.gg/ru/relics/symbiotic-virus",
   "source": "https://spire-codex.com/rus/relics/symbiotic_virus",
   "sourceLabel": "Spire Codex",
-  "desc": "Заряжает 1 сферу тьмы в начале боя."
+  "desc": "Заряжает 1 сферу тьмы в начале боя.",
+  "enDesc": "At the start of each combat, Channel 1 Dark."
  },
  "relics:TANXS_WHISTLE": {
   "name": "Tanx's Whistle",
   "ru": "Свисток Танкcа",
-  "wiki": "https://sts2.gg/ru/relics/tanxs-whistle",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tanx%27s_Whistle",
+  "otherWiki": "https://sts2.gg/ru/relics/tanxs-whistle",
   "source": "https://spire-codex.com/rus/relics/tanxs_whistle",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении добавляет в колоду 1 «Свисток»."
+  "desc": "При получении добавляет в колоду 1 «Свисток».",
+  "enDesc": "Upon pickup, add 1 Whistle to your Deck."
  },
  "relics:TEA_OF_DISCOURTESY": {
   "name": "Tea of Discourtesy",
   "ru": "Грубый чай",
-  "wiki": "https://sts2.gg/ru/relics/tea-of-discourtesy",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tea_of_Discourtesy",
+  "otherWiki": "https://sts2.gg/ru/relics/tea-of-discourtesy",
   "source": "https://spire-codex.com/rus/relics/tea_of_discourtesy",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавит 2 «Головокружения» в стопку добора в начале следующего боя."
+  "desc": "Добавит 2 «Головокружения» в стопку добора в начале следующего боя.",
+  "enDesc": "At the start of the next combat, shuffle 2 Dazed into your Draw Pile."
  },
  "relics:THE_ABACUS": {
   "name": "The Abacus",
   "ru": "Счеты",
-  "wiki": "https://sts2.gg/ru/relics/the-abacus",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Abacus",
+  "otherWiki": "https://sts2.gg/ru/relics/the-abacus",
   "source": "https://spire-codex.com/rus/relics/the_abacus",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 6 защиты, когда перемешивается стопка добора."
+  "desc": "Дает 6 защиты, когда перемешивается стопка добора.",
+  "enDesc": "Whenever you shuffle your Draw Pile, gain 6 Block."
  },
  "relics:THE_BOOT": {
   "name": "The Boot",
   "ru": "Могучий ботинок",
-  "wiki": "https://sts2.gg/ru/relics/the-boot",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Boot",
+  "otherWiki": "https://sts2.gg/ru/relics/the-boot",
   "source": "https://spire-codex.com/rus/relics/the_boot",
   "sourceLabel": "Spire Codex",
-  "desc": "Повышает наносимый Атаками урон по ОЗ до 5, если он не выше 4."
+  "desc": "Повышает наносимый Атаками урон по ОЗ до 5, если он не выше 4.",
+  "enDesc": "Whenever you would deal 4 or less unblocked attack damage, increase it to 5."
  },
  "relics:CHOSEN_CHEESE": {
   "name": "The Chosen Cheese",
   "ru": "Избранный сыр",
-  "wiki": "https://sts2.gg/ru/relics/chosen-cheese",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Chosen_Cheese",
+  "otherWiki": "https://sts2.gg/ru/relics/chosen-cheese",
   "source": "https://spire-codex.com/rus/relics/chosen_cheese",
   "sourceLabel": "Spire Codex",
-  "desc": "Повышает максимальные ОЗ на 1 в конце боя."
+  "desc": "Повышает максимальные ОЗ на 1 в конце боя.",
+  "enDesc": "At the end of combat, gain 1 Max HP."
  },
  "relics:THE_COURIER": {
   "name": "The Courier",
   "ru": "Курьер",
-  "wiki": "https://sts2.gg/ru/relics/the-courier",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Courier",
+  "otherWiki": "https://sts2.gg/ru/relics/the-courier",
   "source": "https://spire-codex.com/rus/relics/the_courier",
   "sourceLabel": "Spire Codex",
-  "desc": "Цены Торговца снижены на 20%. Его запас карт, реликвий и зелий не иссякает."
+  "desc": "Цены Торговца снижены на 20%. Его запас карт, реликвий и зелий не иссякает.",
+  "enDesc": "The merchant no longer runs out of cards, relics, or potions and his prices are reduced by 20%."
  },
  "relics:FAKE_MERCHANTS_RUG": {
   "name": "The Merchant's Rug???",
   "ru": "Ковер Торговца???",
-  "wiki": "https://sts2.gg/ru/relics/fake-merchants-rug",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Merchant%27s_Rug%3F%3F%3F",
+  "otherWiki": "https://sts2.gg/ru/relics/fake-merchants-rug",
   "source": "https://spire-codex.com/rus/relics/fake_merchants_rug",
   "sourceLabel": "Spire Codex",
-  "desc": "Никудышная подделка. Бесполезный."
+  "desc": "Никудышная подделка. Бесполезный.",
+  "enDesc": "Poor imitation. Does nothing."
  },
  "relics:THROWING_AXE": {
   "name": "Throwing Axe",
   "ru": "Метательный топор",
-  "wiki": "https://sts2.gg/ru/relics/throwing-axe",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Throwing_Axe",
+  "otherWiki": "https://sts2.gg/ru/relics/throwing-axe",
   "source": "https://spire-codex.com/rus/relics/throwing_axe",
   "sourceLabel": "Spire Codex",
-  "desc": "Первая разыгранная за бой карта разыгрывается еще 1 раз."
+  "desc": "Первая разыгранная за бой карта разыгрывается еще 1 раз.",
+  "enDesc": "The first card you play each combat is played an extra time."
  },
  "relics:THUMBSCREW": {
   "name": "Thumbscrew",
   "ru": "Винт",
-  "wiki": "https://spire-codex.com/rus/relics/thumbscrew?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Thumbscrew",
+  "otherWiki": "https://spire-codex.com/rus/relics/thumbscrew?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Атаки, наносящие урон несколько раз, наносят урон дополнительный раз.",
-  "extraLink": "https://spire-codex.com/api/relics/THUMBSCREW?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/relics/THUMBSCREW?channel=beta&lang=rus",
+  "enDesc": "Attacks that hit multiple times hit one additional time."
  },
  "relics:TINGSHA": {
   "name": "Tingsha",
   "ru": "Тингша",
-  "wiki": "https://sts2.gg/ru/relics/tingsha",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tingsha",
+  "otherWiki": "https://sts2.gg/ru/relics/tingsha",
   "source": "https://spire-codex.com/rus/relics/tingsha",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит по 3 урона случайному врагу за каждую сбрасываемую в ваш ход карту."
+  "desc": "Наносит по 3 урона случайному врагу за каждую сбрасываемую в ваш ход карту.",
+  "enDesc": "Whenever you discard a card during your turn, deal 3 damage to a random enemy for each card discarded."
  },
  "relics:TINY_MAILBOX": {
   "name": "Tiny Mailbox",
   "ru": "Почтовый ящичек",
-  "wiki": "https://sts2.gg/ru/relics/tiny-mailbox",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tiny_Mailbox",
+  "otherWiki": "https://sts2.gg/ru/relics/tiny-mailbox",
   "source": "https://spire-codex.com/rus/relics/tiny_mailbox",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 случайных зелья, когда вы отдыхаете."
+  "desc": "Дает 2 случайных зелья, когда вы отдыхаете.",
+  "enDesc": "Whenever you Rest, procure 2 random Potions."
  },
  "relics:TOASTY_MITTENS": {
   "name": "Toasty Mittens",
   "ru": "Прихватки",
-  "wiki": "https://sts2.gg/ru/relics/toasty-mittens",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Toasty_Mittens",
+  "otherWiki": "https://sts2.gg/ru/relics/toasty-mittens",
   "source": "https://spire-codex.com/rus/relics/toasty_mittens",
   "sourceLabel": "Spire Codex",
-  "desc": "Сжигает 1 карту в руке и дает 1 силы в начале хода."
+  "desc": "Сжигает 1 карту в руке и дает 1 силы в начале хода.",
+  "enDesc": "At the start of your turn, Exhaust 1 card from your Hand and gain 1 Strength."
  },
  "relics:TOOLBOX": {
   "name": "Toolbox",
   "ru": "Набор инструментов",
-  "wiki": "https://sts2.gg/ru/relics/toolbox",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Toolbox",
+  "otherWiki": "https://sts2.gg/ru/relics/toolbox",
   "source": "https://spire-codex.com/rus/relics/toolbox",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку 1 из 3 случайных бесцветных карт на выбор в начале боя."
+  "desc": "Добавляет в руку 1 из 3 случайных бесцветных карт на выбор в начале боя.",
+  "enDesc": "At the start of each combat, choose 1 of 3 random Colorless cards and add the chosen card into your Hand."
  },
  "relics:TORMENTOUS_COLLAR": {
   "name": "Tormentous Collar",
   "ru": "Ошейник истязателя",
-  "wiki": "https://spire-codex.com/rus/relics/tormentous_collar?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tormentous_Collar",
+  "otherWiki": "https://spire-codex.com/rus/relics/tormentous_collar?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Накладывает 2 слабости на ВСЕХ врагов в начале боя с элитным врагом.",
-  "extraLink": "https://spire-codex.com/api/relics/TORMENTOUS_COLLAR?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/relics/TORMENTOUS_COLLAR?channel=beta&lang=rus",
+  "enDesc": "At the start of Elite combats, apply 2 Weak to ALL enemies."
  },
  "relics:TOUCH_OF_OROBAS": {
   "name": "Touch of Orobas",
   "ru": "Касание Оробаса",
-  "wiki": "https://sts2.gg/ru/relics/touch-of-orobas",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Touch_of_Orobas",
+  "otherWiki": "https://sts2.gg/ru/relics/touch-of-orobas",
   "source": "https://spire-codex.com/rus/relics/touch_of_orobas",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении заменяет стартовую реликвию на ее древнюю версию."
+  "desc": "При получении заменяет стартовую реликвию на ее древнюю версию.",
+  "enDesc": "Upon pickup, replace your starter Relic with an Ancient version."
  },
  "relics:TOUGH_BANDAGES": {
   "name": "Tough Bandages",
   "ru": "Крепкие бинты",
-  "wiki": "https://sts2.gg/ru/relics/tough-bandages",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tough_Bandages",
+  "otherWiki": "https://sts2.gg/ru/relics/tough-bandages",
   "source": "https://spire-codex.com/rus/relics/tough_bandages",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 3 защиты за каждую сбрасываемую в ваш ход карту."
+  "desc": "Дает 3 защиты за каждую сбрасываемую в ваш ход карту.",
+  "enDesc": "Whenever you discard a card during your turn, gain 3 Block."
  },
  "relics:TOXIC_EGG": {
   "name": "Toxic Egg",
   "ru": "Ядовитое яйцо",
-  "wiki": "https://sts2.gg/ru/relics/toxic-egg",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Toxic_Egg",
+  "otherWiki": "https://sts2.gg/ru/relics/toxic-egg",
   "source": "https://spire-codex.com/rus/relics/toxic_egg",
   "sourceLabel": "Spire Codex",
-  "desc": "Улучшает добавляемые в колоду Навыки."
+  "desc": "Улучшает добавляемые в колоду Навыки.",
+  "enDesc": "Whenever you add a Skill into your Deck, Upgrade it."
  },
  "relics:TOY_BOX": {
   "name": "Toy Box",
   "ru": "Ящик с игрушками",
-  "wiki": "https://sts2.gg/ru/relics/toy-box",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Toy_Box",
+  "otherWiki": "https://sts2.gg/ru/relics/toy-box",
   "source": "https://spire-codex.com/rus/relics/toy_box",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении дает 5 восковых реликвий. Каждые 5 боев самая левая восковая реликвия тает."
+  "desc": "При получении дает 5 восковых реликвий. Каждые 5 боев самая левая восковая реликвия тает.",
+  "enDesc": "Upon pickup, obtain 5 Wax Relics. Every 3 combats, your left-most Wax Relic will melt away."
  },
  "relics:TRI_BOOMERANG": {
   "name": "Tri-Boomerang",
   "ru": "Трехлопастный бумеранг",
-  "wiki": "https://sts2.gg/ru/relics/tri-boomerang",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tri-Boomerang",
+  "otherWiki": "https://sts2.gg/ru/relics/tri-boomerang",
   "source": "https://spire-codex.com/rus/relics/tri_boomerang",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает чары «Инстинкт» на 3 выбранные Атаки."
+  "desc": "Накладывает чары «Инстинкт» на 3 выбранные Атаки.",
+  "enDesc": "Choose 3 Attacks in your Deck. Enchant them with Instinct."
  },
  "relics:TUNGSTEN_ROD": {
   "name": "Tungsten Rod",
   "ru": "Вольфрамовый стержень",
-  "wiki": "https://sts2.gg/ru/relics/tungsten-rod",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tungsten_Rod",
+  "otherWiki": "https://sts2.gg/ru/relics/tungsten-rod",
   "source": "https://spire-codex.com/rus/relics/tungsten_rod",
   "sourceLabel": "Spire Codex",
-  "desc": "Понижает каждую потерю ОЗ на 1."
+  "desc": "Понижает каждую потерю ОЗ на 1.",
+  "enDesc": "Whenever you would lose HP, lose 1 less."
  },
  "relics:TUNING_FORK": {
   "name": "Tuning Fork",
   "ru": "Камертон",
-  "wiki": "https://sts2.gg/ru/relics/tuning-fork",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tuning_Fork",
+  "otherWiki": "https://sts2.gg/ru/relics/tuning-fork",
   "source": "https://spire-codex.com/rus/relics/tuning_fork",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 7 защиты за каждые 10 разыгрываемых Навыков."
+  "desc": "Дает 7 защиты за каждые 10 разыгрываемых Навыков.",
+  "enDesc": "Every time you play 10 Skills, gain 7 Block."
  },
  "relics:TWINE": {
   "name": "Twine",
   "ru": "Нить",
-  "wiki": "https://spire-codex.com/rus/relics/twine?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Twine",
+  "otherWiki": "https://spire-codex.com/rus/relics/twine?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 4 защиты, когда вы извлекаете стрелу.",
-  "extraLink": "https://spire-codex.com/api/relics/TWINE?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/relics/TWINE?channel=beta&lang=rus",
+  "enDesc": "Whenever you Dislodge an Arrow, gain 4 Block."
  },
  "relics:TWISTED_FUNNEL": {
   "name": "Twisted Funnel",
   "ru": "Искаженная воронка",
-  "wiki": "https://sts2.gg/ru/relics/twisted-funnel",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Twisted_Funnel",
+  "otherWiki": "https://sts2.gg/ru/relics/twisted-funnel",
   "source": "https://spire-codex.com/rus/relics/twisted_funnel",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает 4 яда на ВСЕХ врагов в начале боя."
+  "desc": "Накладывает 4 яда на ВСЕХ врагов в начале боя.",
+  "enDesc": "At the start of each combat, apply 4 Poison to ALL enemies."
  },
  "relics:UNCEASING_TOP": {
   "name": "Unceasing Top",
   "ru": "Вечный волчок",
-  "wiki": "https://sts2.gg/ru/relics/unceasing-top",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Unceasing_Top",
+  "otherWiki": "https://sts2.gg/ru/relics/unceasing-top",
   "source": "https://spire-codex.com/rus/relics/unceasing_top",
   "sourceLabel": "Spire Codex",
-  "desc": "Когда в руке заканчиваются карты, вы добираете 1 карту."
+  "desc": "Когда в руке заканчиваются карты, вы добираете 1 карту.",
+  "enDesc": "Whenever you have no cards in Hand during your turn, draw a card."
  },
  "relics:UNDYING_SIGIL": {
   "name": "Undying Sigil",
   "ru": "Амулет бессмертия",
-  "wiki": "https://sts2.gg/ru/relics/undying-sigil",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Undying_Sigil",
+  "otherWiki": "https://sts2.gg/ru/relics/undying-sigil",
   "source": "https://spire-codex.com/rus/relics/undying_sigil",
   "sourceLabel": "Spire Codex",
-  "desc": "Враги, чей злой рок не ниже их ОЗ, наносят на 50% меньше урона."
+  "desc": "Враги, чей злой рок не ниже их ОЗ, наносят на 50% меньше урона.",
+  "enDesc": "Enemies with at least as much Doom as HP deal 50% less damage."
  },
  "relics:UNSETTLING_LAMP": {
   "name": "Unsettling Lamp",
   "ru": "Мрачная лампа",
-  "wiki": "https://sts2.gg/ru/relics/unsettling-lamp",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Unsettling_Lamp",
+  "otherWiki": "https://sts2.gg/ru/relics/unsettling-lamp",
   "source": "https://spire-codex.com/rus/relics/unsettling_lamp",
   "sourceLabel": "Spire Codex",
-  "desc": "Удваивает отрицательные эффекты, которые вы накладываете картой первый раз за бой."
+  "desc": "Удваивает отрицательные эффекты, которые вы накладываете картой первый раз за бой.",
+  "enDesc": "Each combat, the first time you play a card that Debuffs an enemy, double its effect."
  },
  "relics:VAJRA": {
   "name": "Vajra",
   "ru": "Ваджра",
-  "wiki": "https://sts2.gg/ru/relics/vajra",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Vajra",
+  "otherWiki": "https://sts2.gg/ru/relics/vajra",
   "source": "https://spire-codex.com/rus/relics/vajra",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 силы в начале боя."
+  "desc": "Дает 1 силы в начале боя.",
+  "enDesc": "Start each combat with 1 Strength."
  },
  "relics:VAMBRACE": {
   "name": "Vambrace",
   "ru": "Наруч",
-  "wiki": "https://sts2.gg/ru/relics/vambrace",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Vambrace",
+  "otherWiki": "https://sts2.gg/ru/relics/vambrace",
   "source": "https://spire-codex.com/rus/relics/vambrace",
   "sourceLabel": "Spire Codex",
-  "desc": "Удваивает защиту, получаемую от карты первый раз за бой."
+  "desc": "Удваивает защиту, получаемую от карты первый раз за бой.",
+  "enDesc": "The first time you gain Block from a card each combat, double the amount gained."
  },
  "relics:VELVET_CHOKER": {
   "name": "Velvet Choker",
   "ru": "Бархатный чокер",
-  "wiki": "https://sts2.gg/ru/relics/velvet-choker",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Velvet_Choker",
+  "otherWiki": "https://sts2.gg/ru/relics/velvet-choker",
   "source": "https://spire-codex.com/rus/relics/velvet_choker",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ед. энергии в начале хода. Вы не можете разыгрывать более 6 карт за ход."
+  "desc": "Дает 1 ед. энергии в начале хода. Вы не можете разыгрывать более 6 карт за ход.",
+  "enDesc": "Gain 1 Energy at the start of each turn. You cannot play more than 6 cards per turn."
  },
  "relics:VENERABLE_TEA_SET": {
   "name": "Venerable Tea Set",
   "ru": "Античный чайный сервиз",
-  "wiki": "https://sts2.gg/ru/relics/venerable-tea-set",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Venerable_Tea_Set",
+  "otherWiki": "https://sts2.gg/ru/relics/venerable-tea-set",
   "source": "https://spire-codex.com/rus/relics/venerable_tea_set",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 ед. энергии в начале первого после лагеря боя."
+  "desc": "Дает 2 ед. энергии в начале первого после лагеря боя.",
+  "enDesc": "Whenever you enter a Rest Site, start the next combat with an additional 2 Energy."
  },
  "relics:FAKE_VENERABLE_TEA_SET": {
   "name": "Venerable Tea Set???",
   "ru": "Античный чайный сервиз???",
-  "wiki": "https://sts2.gg/ru/relics/venerable-tea-set",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Venerable_Tea_Set%3F%3F%3F",
+  "otherWiki": "https://sts2.gg/ru/relics/venerable-tea-set",
   "source": "https://spire-codex.com/rus/relics/fake_venerable_tea_set",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ед. энергии в начале первого после лагеря боя."
+  "desc": "Дает 1 ед. энергии в начале первого после лагеря боя.",
+  "enDesc": "Whenever you enter a Rest Site, start the next combat with an additional 1 Energy."
  },
  "relics:VERY_HOT_COCOA": {
   "name": "Very Hot Cocoa",
   "ru": "Очень горячий шоколад",
-  "wiki": "https://sts2.gg/ru/relics/very-hot-cocoa",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Very_Hot_Cocoa",
+  "otherWiki": "https://sts2.gg/ru/relics/very-hot-cocoa",
   "source": "https://spire-codex.com/rus/relics/very_hot_cocoa",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 4 ед. энергии в начале боя."
+  "desc": "Дает 4 ед. энергии в начале боя.",
+  "enDesc": "Start each combat with an additional 4 Energy."
  },
  "relics:VEXING_PUZZLEBOX": {
   "name": "Vexing Puzzlebox",
   "ru": "Мудреный конструктор",
-  "wiki": "https://sts2.gg/ru/relics/vexing-puzzlebox",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Vexing_Puzzlebox",
+  "otherWiki": "https://sts2.gg/ru/relics/vexing-puzzlebox",
   "source": "https://spire-codex.com/rus/relics/vexing_puzzlebox",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку случайную карту в начале боя. В этом ходу она бесплатная."
+  "desc": "Добавляет в руку случайную карту в начале боя. В этом ходу она бесплатная.",
+  "enDesc": "At the start of each combat, add a random card into your Hand. It's free to play this turn."
  },
  "relics:VITRUVIAN_MINION": {
   "name": "Vitruvian Minion",
   "ru": "Витрувианский слуга",
-  "wiki": "https://sts2.gg/ru/relics/vitruvian-minion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Vitruvian_Minion",
+  "otherWiki": "https://sts2.gg/ru/relics/vitruvian-minion",
   "source": "https://spire-codex.com/rus/relics/vitruvian_minion",
   "sourceLabel": "Spire Codex",
-  "desc": "Карты со «слугой» в названии наносят двойной урон и дают двойную защиту."
+  "desc": "Карты со «слугой» в названии наносят двойной урон и дают двойную защиту.",
+  "enDesc": "Cards containing “Minion” deal double damage and gain double Block."
  },
  "relics:WAR_HAMMER": {
   "name": "War Hammer",
   "ru": "Молот войны",
-  "wiki": "https://sts2.gg/ru/relics/war-hammer",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:War_Hammer",
+  "otherWiki": "https://sts2.gg/ru/relics/war-hammer",
   "source": "https://spire-codex.com/rus/relics/war_hammer",
   "sourceLabel": "Spire Codex",
-  "desc": "Улучшает 4 случайные карты, когда вы побеждаете элитного врага."
+  "desc": "Улучшает 4 случайные карты, когда вы побеждаете элитного врага.",
+  "enDesc": "Whenever you kill an Elite, Upgrade 4 random cards."
  },
  "relics:WAR_PAINT": {
   "name": "War Paint",
   "ru": "Боевая раскраска",
-  "wiki": "https://sts2.gg/ru/relics/war-paint",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:War_Paint",
+  "otherWiki": "https://sts2.gg/ru/relics/war-paint",
   "source": "https://spire-codex.com/rus/relics/war_paint",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении улучшает 2 случайных Навыка."
+  "desc": "При получении улучшает 2 случайных Навыка.",
+  "enDesc": "Upon pickup, Upgrade 2 random Skills."
  },
  "relics:WHETSTONE": {
   "name": "Whetstone",
   "ru": "Точильный камень",
-  "wiki": "https://sts2.gg/ru/relics/whetstone",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Whetstone",
+  "otherWiki": "https://sts2.gg/ru/relics/whetstone",
   "source": "https://spire-codex.com/rus/relics/whetstone",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении улучшает 2 случайные Атаки."
+  "desc": "При получении улучшает 2 случайные Атаки.",
+  "enDesc": "Upon pickup, Upgrade 2 random Attacks."
  },
  "relics:WHISPERING_EARRING": {
   "name": "Whispering Earring",
   "ru": "Шепчущая серьга",
-  "wiki": "https://sts2.gg/ru/relics/whispering-earring",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Whispering_Earring",
+  "otherWiki": "https://sts2.gg/ru/relics/whispering-earring",
   "source": "https://spire-codex.com/rus/relics/whispering_earring",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ед. энергии в начале хода. Вакуу играет первый ход за вас."
+  "desc": "Дает 1 ед. энергии в начале хода. Вакуу играет первый ход за вас.",
+  "enDesc": "Gain 1 Energy at the start of each turn. Vakuu plays your first turn for you."
  },
  "relics:WHITE_BEAST_STATUE": {
   "name": "White Beast Statue",
   "ru": "Статуэтка белого зверя",
-  "wiki": "https://sts2.gg/ru/relics/white-beast-statue",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:White_Beast_Statue",
+  "otherWiki": "https://sts2.gg/ru/relics/white-beast-statue",
   "source": "https://spire-codex.com/rus/relics/white_beast_statue",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы всегда получаете зелье в награду за бой."
+  "desc": "Вы всегда получаете зелье в награду за бой.",
+  "enDesc": "Potions always appear in combat rewards."
  },
  "relics:WHITE_STAR": {
   "name": "White Star",
   "ru": "Белая звезда",
-  "wiki": "https://sts2.gg/ru/relics/white-star",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:White_Star",
+  "otherWiki": "https://sts2.gg/ru/relics/white-star",
   "source": "https://spire-codex.com/rus/relics/white_star",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает редкий наградной набор за победу над элитным врагом."
+  "desc": "Дает редкий наградной набор за победу над элитным врагом.",
+  "enDesc": "Elites drop an additional Rare card reward."
  },
  "relics:WHITTLING_KNIFE": {
   "name": "Whittling Knife",
   "ru": "Строгальный нож",
-  "wiki": "https://spire-codex.com/rus/relics/whittling_knife?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Whittling_Knife",
+  "otherWiki": "https://spire-codex.com/rus/relics/whittling_knife?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 5 тяги при перемешивании стопки добора.",
-  "extraLink": "https://spire-codex.com/api/relics/WHITTLING_KNIFE?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/relics/WHITTLING_KNIFE?channel=beta&lang=rus",
+  "enDesc": "Whenever you shuffle your Draw Pile, gain 5 Aim."
  },
  "relics:WING_CHARM": {
   "name": "Wing Charm",
   "ru": "Крыловидный оберег",
-  "wiki": "https://sts2.gg/ru/relics/wing-charm",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wing_Charm",
+  "otherWiki": "https://sts2.gg/ru/relics/wing-charm",
   "source": "https://spire-codex.com/rus/relics/wing_charm",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает чары Скорость 1 на случайную карту в каждом наградном наборе."
+  "desc": "Накладывает чары Скорость 1 на случайную карту в каждом наградном наборе.",
+  "enDesc": "A random card in each card reward is Enchanted with Swift 1."
  },
  "relics:WINGED_BOOTS": {
   "name": "Winged Boots",
   "ru": "Крылатые ботинки",
-  "wiki": "https://sts2.gg/ru/relics/winged-boots",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Winged_Boots",
+  "otherWiki": "https://sts2.gg/ru/relics/winged-boots",
   "source": "https://spire-codex.com/rus/relics/winged_boots",
   "sourceLabel": "Spire Codex",
-  "desc": "Позволяет 3 раза выбрать следующую комнату, находящуюся на недоступном пути."
+  "desc": "Позволяет 3 раза выбрать следующую комнату, находящуюся на недоступном пути.",
+  "enDesc": "You may ignore paths when choosing the next rooms to travel to 3 times."
  },
  "relics:WONGO_CUSTOMER_APPRECIATION_BADGE": {
   "name": "Wongo Customer Appreciation Badge",
   "ru": "Значок почетного покупателя «Вонго»",
-  "wiki": "https://sts2.gg/ru/relics/wongo-customer-appreciation-badge",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wongo_Customer_Appreciation_Badge",
+  "otherWiki": "https://sts2.gg/ru/relics/wongo-customer-appreciation-badge",
   "source": "https://spire-codex.com/rus/relics/wongo_customer_appreciation_badge",
   "sourceLabel": "Spire Codex",
-  "desc": "Ничего не делает."
+  "desc": "Ничего не делает.",
+  "enDesc": "Does nothing."
  },
  "relics:WONGOS_MYSTERY_TICKET": {
   "name": "Wongo's Mystery Ticket",
   "ru": "Загадочный билет «Вонго»",
-  "wiki": "https://sts2.gg/ru/relics/wongos-mystery-ticket",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wongo%27s_Mystery_Ticket",
+  "otherWiki": "https://sts2.gg/ru/relics/wongos-mystery-ticket",
   "source": "https://spire-codex.com/rus/relics/wongos_mystery_ticket",
   "sourceLabel": "Spire Codex",
-  "desc": "Даст 3 3 случайные реликвии после 5 боев."
+  "desc": "Даст 3 случайные реликвии после 5 боев.",
+  "enDesc": "Receive 3 random Relics after 5 combats."
  },
  "relics:WUPPY": {
   "name": "Wuppy",
   "ru": "Вопс",
-  "wiki": "https://spire-codex.com/rus/relics/wuppy?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wuppy",
+  "otherWiki": "https://spire-codex.com/rus/relics/wuppy?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "У вопса 60/60 ОЗ. Вопс перенимает ВЕСЬ урон от атак в бою.",
-  "extraLink": "https://spire-codex.com/api/relics/WUPPY?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/relics/WUPPY?channel=beta&lang=rus",
+  "enDesc": "Wuppy has 60/60 HP. Wuppy absorbs ALL attack damage in combat."
  },
  "relics:YUMMY_COOKIE": {
   "name": "Yummy Cookie",
   "ru": "Вкусное печенье",
-  "wiki": "https://sts2.gg/ru/relics/yummy-cookie",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Yummy_Cookie",
+  "otherWiki": "https://sts2.gg/ru/relics/yummy-cookie",
   "source": "https://spire-codex.com/rus/relics/yummy_cookie",
   "sourceLabel": "Spire Codex",
-  "desc": "При получении улучшает 4 выбранные карты."
+  "desc": "При получении улучшает 4 выбранные карты.",
+  "enDesc": "Upon pickup, Upgrade 4 cards."
  },
  "potions:AMBERGRIS": {
   "name": "Ambergris",
   "ru": "Амбра",
-  "wiki": "https://sts2.gg/ru/potions/ambergris",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ambergris",
+  "otherWiki": "https://sts2.gg/ru/potions/ambergris",
   "source": "https://spire-codex.com/rus/potions/ambergris",
   "sourceLabel": "Spire Codex",
-  "desc": "Восполняет 50% максимальных ОЗ. При использовании в бою дает дополнительный ход."
+  "desc": "Восполняет 50% максимальных ОЗ. При использовании в бою дает дополнительный ход.",
+  "enDesc": "Heal for 50% of your Max HP. If used in combat, take an extra turn."
  },
  "potions:ASHWATER": {
   "name": "Ashwater",
   "ru": "Настой пепла",
-  "wiki": "https://spire-codex.com/rus/potions/ashwater",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ashwater",
+  "otherWiki": "https://spire-codex.com/rus/potions/ashwater",
   "sourceLabel": "Spire Codex",
-  "desc": "Сжигает любое количество выбранных карт в руке."
+  "desc": "Сжигает любое количество выбранных карт в руке.",
+  "enDesc": "Exhaust any number of cards in your Hand."
  },
  "potions:ATTACK_POTION": {
   "name": "Attack Potion",
   "ru": "Зелье атаки",
-  "wiki": "https://spire-codex.com/rus/potions/attack_potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Attack_Potion",
+  "otherWiki": "https://spire-codex.com/rus/potions/attack_potion",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы выбираете 1 из 3 случайных Атак и добавляете ее в руку. В этом ходу она разыгрывается бесплатно."
+  "desc": "Вы выбираете 1 из 3 случайных Атак и добавляете ее в руку. В этом ходу она разыгрывается бесплатно.",
+  "enDesc": "Choose 1 of 3 random Attack cards to add into your Hand. It's free to play this turn."
  },
  "potions:BEETLE_JUICE": {
   "name": "Beetle Juice",
   "ru": "Жучиный сок",
-  "wiki": "https://spire-codex.com/rus/potions/beetle_juice",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Beetle_Juice",
+  "otherWiki": "https://spire-codex.com/rus/potions/beetle_juice",
   "sourceLabel": "Spire Codex",
-  "desc": "Атаки выбранного противника наносят на 30% меньше урона в течение 30 ходов."
+  "desc": "Атаки выбранного противника наносят на 30% меньше урона в течение 30 ходов.",
+  "enDesc": "Enemy's attacks deal 30% less damage for the next 4 turns."
  },
  "potions:BLESSING_OF_THE_FORGE": {
   "name": "Blessing of the Forge",
   "ru": "Благословение кузни",
-  "wiki": "https://spire-codex.com/rus/potions/blessing_of_the_forge",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Blessing_of_the_Forge",
+  "otherWiki": "https://spire-codex.com/rus/potions/blessing_of_the_forge",
   "sourceLabel": "Spire Codex",
-  "desc": "Улучшает ВСЕ карты в руке до конца боя."
+  "desc": "Улучшает ВСЕ карты в руке до конца боя.",
+  "enDesc": "Upgrade all cards in your Hand for the rest of combat."
  },
  "potions:BLOCK_POTION": {
   "name": "Block Potion",
   "ru": "Зелье защиты",
-  "wiki": "https://sts2.gg/ru/potions/block-potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Block_Potion",
+  "otherWiki": "https://sts2.gg/ru/potions/block-potion",
   "source": "https://spire-codex.com/rus/potions/block_potion",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 12 защиты."
+  "desc": "Дает 12 защиты.",
+  "enDesc": "Gain 12 Block."
  },
  "potions:BLOOD_POTION": {
   "name": "Blood Potion",
   "ru": "Зелье крови",
-  "wiki": "https://sts2.gg/ru/potions/blood-potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Blood_Potion",
+  "otherWiki": "https://sts2.gg/ru/potions/blood-potion",
   "source": "https://spire-codex.com/rus/potions/blood_potion",
   "sourceLabel": "Spire Codex",
-  "desc": "Восполняет 20% максимальных ОЗ."
+  "desc": "Восполняет 20% максимальных ОЗ.",
+  "enDesc": "Heal for 20% of your Max HP."
  },
  "potions:BONE_BREW": {
   "name": "Bone Brew",
   "ru": "Костяное зелье",
-  "wiki": "https://spire-codex.com/rus/potions/bone_brew",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bone_Brew",
+  "otherWiki": "https://spire-codex.com/rus/potions/bone_brew",
   "sourceLabel": "Spire Codex",
-  "desc": "Призывает 15."
+  "desc": "Призывает 15.",
+  "enDesc": "Summon 15."
  },
  "potions:BOTTLED_POTENTIAL": {
   "name": "Bottled Potential",
   "ru": "Закупоренный потенциал",
-  "wiki": "https://spire-codex.com/rus/potions/bottled_potential",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bottled_Potential",
+  "otherWiki": "https://spire-codex.com/rus/potions/bottled_potential",
   "sourceLabel": "Spire Codex",
-  "desc": "Замешивает ВСЕ карты в стопку добора. Вы добираете 5 карт."
+  "desc": "Замешивает ВСЕ карты в стопку добора. Вы добираете 5 карт.",
+  "enDesc": "Shuffle ALL your cards into your Draw Pile. Draw 5 cards."
  },
  "potions:BOTTLED_SONG": {
   "name": "Bottled Song",
   "ru": "Закупоренная песня",
-  "wiki": "https://spire-codex.com/rus/potions/bottled_song?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bottled_Song",
+  "otherWiki": "https://spire-codex.com/rus/potions/bottled_song?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Добавляет в руку случайные карты «Ва», «Чу» и «Ки». В этом ходу они бесплатные.",
-  "extraLink": "https://spire-codex.com/api/potions/BOTTLED_SONG?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/potions/BOTTLED_SONG?channel=beta&lang=rus",
+  "enDesc": "Add a random “Wah”, “Cho”, and “Ki” card into your Hand. They're free to play this turn."
  },
  "potions:CLARITY": {
   "name": "Clarity Extract",
   "ru": "Вытяжка проницательности",
-  "wiki": "https://spire-codex.com/rus/potions/clarity",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Clarity_Extract",
+  "otherWiki": "https://spire-codex.com/rus/potions/clarity",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете 1 карту. Вы добираете еще 1 карту в начале следующего хода."
+  "desc": "Вы добираете 1 карту. Вы добираете еще 1 карту в начале следующего хода.",
+  "enDesc": "Draw 1 card. At the start of your next 3 turns, draw 1 additional card."
  },
  "potions:COLORLESS_POTION": {
   "name": "Colorless Potion",
   "ru": "Бесцветное зелье",
-  "wiki": "https://spire-codex.com/rus/potions/colorless_potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Colorless_Potion",
+  "otherWiki": "https://spire-codex.com/rus/potions/colorless_potion",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы выбираете 1 из 3 случайных бесцветных карт и добавляете ее в руку. В этом ходу она бесплатна."
+  "desc": "Вы выбираете 1 из 3 случайных бесцветных карт и добавляете ее в руку. В этом ходу она бесплатна.",
+  "enDesc": "Choose 1 of 3 random Colorless cards to add into your Hand. It's free to play this turn."
  },
  "potions:COSMIC_CONCOCTION": {
   "name": "Cosmic Concoction",
   "ru": "Космическое варево",
-  "wiki": "https://spire-codex.com/rus/potions/cosmic_concoction",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Cosmic_Concoction",
+  "otherWiki": "https://spire-codex.com/rus/potions/cosmic_concoction",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку 3 улучшенных бесцветные карты."
+  "desc": "Добавляет в руку 3 улучшенных бесцветные карты.",
+  "enDesc": "Add 3 Upgraded Colorless cards into your Hand."
  },
  "potions:CRYSTALLINE_EUPHORIA": {
   "name": "Crystalline Euphoria",
   "ru": "Кристаллическая эйфория",
-  "wiki": "https://spire-codex.com/rus/potions/crystalline_euphoria?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Crystalline_Euphoria",
+  "otherWiki": "https://spire-codex.com/rus/potions/crystalline_euphoria?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Добавляет в руку 3 «Радости». Заполняет руку «Печалями».",
-  "extraLink": "https://spire-codex.com/api/potions/CRYSTALLINE_EUPHORIA?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/potions/CRYSTALLINE_EUPHORIA?channel=beta&lang=rus",
+  "enDesc": "Add 3 Joy into your Hand. Fill your Hand with Sadness."
  },
  "potions:CUNNING_POTION": {
   "name": "Cunning Potion",
   "ru": "Зелье хитростей",
-  "wiki": "https://spire-codex.com/rus/potions/cunning_potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Cunning_Potion",
+  "otherWiki": "https://spire-codex.com/rus/potions/cunning_potion",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку 3 улучшенных заточки."
+  "desc": "Добавляет в руку 3 улучшенных заточки.",
+  "enDesc": "Add 3 Upgraded Shivs into your Hand."
  },
  "potions:CURE_ALL": {
   "name": "Cure All",
   "ru": "Панацея",
-  "wiki": "https://spire-codex.com/rus/potions/cure_all",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Cure_All",
+  "otherWiki": "https://spire-codex.com/rus/potions/cure_all",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ед. энергии. Вы добираете 2 карты."
+  "desc": "Дает 1 ед. энергии. Вы добираете 2 карты.",
+  "enDesc": "Gain 1 Energy. Draw 2 cards."
  },
  "potions:DEXTERITY_POTION": {
   "name": "Dexterity Potion",
   "ru": "Зелье ловкости",
-  "wiki": "https://spire-codex.com/rus/potions/dexterity_potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dexterity_Potion",
+  "otherWiki": "https://spire-codex.com/rus/potions/dexterity_potion",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 ловкости."
+  "desc": "Дает 2 ловкости.",
+  "enDesc": "Gain 2 Dexterity."
  },
  "potions:DISTILLED_CHAOS": {
   "name": "Distilled Chaos",
   "ru": "Перегнанный хаос",
-  "wiki": "https://sts2.gg/ru/potions/distilled-chaos",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Distilled_Chaos",
+  "otherWiki": "https://sts2.gg/ru/potions/distilled-chaos",
   "source": "https://spire-codex.com/rus/potions/distilled_chaos",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы разыгрываете 3 карт с верха стопки добора."
+  "desc": "Вы разыгрываете 3 карт с верха стопки добора.",
+  "enDesc": "Play the top 3 cards of your Draw Pile."
  },
  "potions:DROPLET_OF_PRECOGNITION": {
   "name": "Droplet of Precognition",
   "ru": "Капля ясновидения",
-  "wiki": "https://spire-codex.com/rus/potions/droplet_of_precognition",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Droplet_of_Precognition",
+  "otherWiki": "https://spire-codex.com/rus/potions/droplet_of_precognition",
   "sourceLabel": "Spire Codex",
-  "desc": "Выберите и возьмите карту из стопки добора."
+  "desc": "Выберите и возьмите карту из стопки добора.",
+  "enDesc": "Choose a card in your Draw Pile and add it into your Hand."
  },
  "potions:DUPLICATOR": {
   "name": "Duplicator",
   "ru": "Дубликатор",
-  "wiki": "https://spire-codex.com/rus/potions/duplicator",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Duplicator",
+  "otherWiki": "https://spire-codex.com/rus/potions/duplicator",
   "sourceLabel": "Spire Codex",
-  "desc": "Следующая разыгранная в этом ходу карта разыгрывается еще раз."
+  "desc": "Следующая разыгранная в этом ходу карта разыгрывается еще раз.",
+  "enDesc": "This turn, your next card is played an extra time."
  },
  "potions:ENERGY_POTION": {
   "name": "Energy Potion",
   "ru": "Зелье энергии",
-  "wiki": "https://sts2.gg/ru/potions/energy-potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Energy_Potion",
+  "otherWiki": "https://sts2.gg/ru/potions/energy-potion",
   "source": "https://spire-codex.com/rus/potions/energy_potion",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 ед. энергии."
+  "desc": "Дает 2 ед. энергии.",
+  "enDesc": "Gain 2 Energy."
  },
  "potions:ENTROPIC_BREW": {
   "name": "Entropic Brew",
   "ru": "Настой энтропии",
-  "wiki": "https://spire-codex.com/rus/potions/entropic_brew",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Entropic_Brew",
+  "otherWiki": "https://spire-codex.com/rus/potions/entropic_brew",
   "sourceLabel": "Spire Codex",
-  "desc": "Заполняет все пустые места для зелий случайными зельями."
+  "desc": "Заполняет все пустые места для зелий случайными зельями.",
+  "enDesc": "Fill all your empty potion slots with random potions."
  },
  "potions:ESSENCE_OF_DARKNESS": {
   "name": "Essence of Darkness",
   "ru": "Эссенция тьмы",
-  "wiki": "https://spire-codex.com/rus/potions/essence_of_darkness",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Essence_of_Darkness",
+  "otherWiki": "https://spire-codex.com/rus/potions/essence_of_darkness",
   "sourceLabel": "Spire Codex",
-  "desc": "Заряжает сферу тьмы в каждом слоте."
+  "desc": "Заряжает сферу тьмы в каждом слоте.",
+  "enDesc": "Channel a Dark for each of your Orb Slots."
  },
  "potions:EXPLOSIVE_AMPOULE": {
   "name": "Explosive Ampoule",
   "ru": "Взрывная ампула",
-  "wiki": "https://spire-codex.com/rus/potions/explosive_ampoule",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Explosive_Ampoule",
+  "otherWiki": "https://spire-codex.com/rus/potions/explosive_ampoule",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 10 урона ВСЕМ врагам."
+  "desc": "Наносит 10 урона ВСЕМ врагам.",
+  "enDesc": "Deal 10 damage to ALL enemies."
  },
  "potions:FAIRY_IN_A_BOTTLE": {
   "name": "Fairy in a Bottle",
   "ru": "Фея в бутылке",
-  "wiki": "https://spire-codex.com/rus/potions/fairy_in_a_bottle",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Fairy_in_a_Bottle",
+  "otherWiki": "https://spire-codex.com/rus/potions/fairy_in_a_bottle",
   "sourceLabel": "Spire Codex",
-  "desc": "Когда ОЗ понижаются до 0, вы исцеляетесь до 30% от максимальных ОЗ и сбрасываете это зелье вместо того, чтобы умереть."
+  "desc": "Когда ОЗ понижаются до 0, вы исцеляетесь до 30% от максимальных ОЗ и сбрасываете это зелье вместо того, чтобы умереть.",
+  "enDesc": "When your HP would be reduced to 0, instead this potion is discarded and you heal to 30% of your Max HP."
  },
  "potions:FIRE_POTION": {
   "name": "Fire Potion",
   "ru": "Огненное зелье",
-  "wiki": "https://sts2.gg/ru/potions/fire-potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Fire_Potion",
+  "otherWiki": "https://sts2.gg/ru/potions/fire-potion",
   "source": "https://spire-codex.com/rus/potions/fire_potion",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 20 урона."
+  "desc": "Наносит 20 урона.",
+  "enDesc": "Deal 20 damage."
  },
  "potions:FLEX_POTION": {
   "name": "Flex Potion",
   "ru": "Зелье богатыря",
-  "wiki": "https://spire-codex.com/rus/potions/flex_potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Flex_Potion",
+  "otherWiki": "https://spire-codex.com/rus/potions/flex_potion",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 5 силы. Вы теряете 5 силы в конце хода."
+  "desc": "Дает 5 силы. Вы теряете 5 силы в конце хода.",
+  "enDesc": "Gain 5 Strength. At the end of your turn, lose 5 Strength."
  },
  "potions:FOCUS_POTION": {
   "name": "Focus Potion",
   "ru": "Зелье фокуса",
-  "wiki": "https://spire-codex.com/rus/potions/focus_potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Focus_Potion",
+  "otherWiki": "https://spire-codex.com/rus/potions/focus_potion",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 фокуса."
+  "desc": "Дает 2 фокуса.",
+  "enDesc": "Gain 2 Focus."
  },
  "potions:FORTIFIER": {
   "name": "Fortifier",
   "ru": "Укрепляющее зелье",
-  "wiki": "https://spire-codex.com/rus/potions/fortifier",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Fortifier",
+  "otherWiki": "https://spire-codex.com/rus/potions/fortifier",
   "sourceLabel": "Spire Codex",
-  "desc": "Утраивает вашу текущую защиту."
+  "desc": "Утраивает вашу текущую защиту.",
+  "enDesc": "Triple your Block."
  },
  "potions:FOUL_POTION": {
   "name": "Foul Potion",
   "ru": "Мерзкое зелье",
-  "wiki": "https://spire-codex.com/rus/potions/foul_potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Foul_Potion",
+  "otherWiki": "https://spire-codex.com/rus/potions/foul_potion",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 12 урона ВСЕМ игрокам и врагам. Вы можете бросить это зелье торговцу за вознаграждение в 100 золота."
+  "desc": "Наносит 12 урона ВСЕМ игрокам и врагам. Вы можете бросить это зелье торговцу за вознаграждение в 100 золота.",
+  "enDesc": "Deal 12 damage to ALL players and enemies. Can be thrown at the Merchant for 100 Gold instead."
  },
  "potions:FRUIT_JUICE": {
   "name": "Fruit Juice",
   "ru": "Фруктовый сок",
-  "wiki": "https://spire-codex.com/rus/potions/fruit_juice",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Fruit_Juice",
+  "otherWiki": "https://spire-codex.com/rus/potions/fruit_juice",
   "sourceLabel": "Spire Codex",
-  "desc": "Повышает максимальные ОЗ на 5."
+  "desc": "Повышает максимальные ОЗ на 5.",
+  "enDesc": "Gain 5 Max HP."
  },
  "potions:FYSH_OIL": {
   "name": "Fysh Oil",
   "ru": "Рыбный жир",
-  "wiki": "https://spire-codex.com/rus/potions/fysh_oil",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Fysh_Oil",
+  "otherWiki": "https://spire-codex.com/rus/potions/fysh_oil",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 силы. Дает 1 ловкости."
+  "desc": "Дает 1 силы. Дает 1 ловкости.",
+  "enDesc": "Gain 1 Strength and 1 Dexterity."
  },
  "potions:GAMBLERS_BREW": {
   "name": "Gambler's Brew",
   "ru": "Азартная настойка",
-  "wiki": "https://spire-codex.com/rus/potions/gamblers_brew",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Gambler%27s_Brew",
+  "otherWiki": "https://spire-codex.com/rus/potions/gamblers_brew",
   "sourceLabel": "Spire Codex",
-  "desc": "Позволяет сбросить любое количество карт и взять столько же."
+  "desc": "Позволяет сбросить любое количество карт и взять столько же.",
+  "enDesc": "Discard any number of cards, then draw that many."
  },
  "potions:GHOST_IN_A_JAR": {
   "name": "Ghost in a Jar",
   "ru": "Призрак в банке",
-  "wiki": "https://spire-codex.com/rus/potions/ghost_in_a_jar",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ghost_in_a_Jar",
+  "otherWiki": "https://spire-codex.com/rus/potions/ghost_in_a_jar",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 неосязаемости."
+  "desc": "Дает 1 неосязаемости.",
+  "enDesc": "Gain 1 Intangible."
  },
  "potions:GIGANTIFICATION_POTION": {
   "name": "Gigantification Potion",
   "ru": "Зелье великана",
-  "wiki": "https://spire-codex.com/rus/potions/gigantification_potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Gigantification_Potion",
+  "otherWiki": "https://spire-codex.com/rus/potions/gigantification_potion",
   "sourceLabel": "Spire Codex",
-  "desc": "Следующая разыгранная атака наносит тройной урон."
+  "desc": "Следующая разыгранная атака наносит тройной урон.",
+  "enDesc": "The next Attack you play deals triple damage."
  },
  "potions:GLOWWATER_POTION": {
   "name": "Glowwater Potion",
   "ru": "Сияющая водица",
-  "wiki": "https://spire-codex.com/rus/potions/glowwater_potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Glowwater_Potion",
+  "otherWiki": "https://spire-codex.com/rus/potions/glowwater_potion",
   "sourceLabel": "Spire Codex",
-  "desc": "Сжигает все карты в руке. Вы добираете 10 карт."
+  "desc": "Сжигает все карты в руке. Вы добираете 10 карт.",
+  "enDesc": "Exhaust your Hand. Draw 10 cards."
  },
  "potions:HEART_OF_IRON": {
   "name": "Heart of Iron",
   "ru": "Стальное сердце",
-  "wiki": "https://spire-codex.com/rus/potions/heart_of_iron",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Heart_of_Iron",
+  "otherWiki": "https://spire-codex.com/rus/potions/heart_of_iron",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 7 панциря."
+  "desc": "Дает 7 панциря.",
+  "enDesc": "Gain 7 Plating."
  },
  "potions:KINGS_COURAGE": {
   "name": "King's Courage",
   "ru": "Королевская доблесть",
-  "wiki": "https://spire-codex.com/rus/potions/kings_courage",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:King%27s_Courage",
+  "otherWiki": "https://spire-codex.com/rus/potions/kings_courage",
   "sourceLabel": "Spire Codex",
-  "desc": "Закаляет 15."
+  "desc": "Закаляет 15.",
+  "enDesc": "Forge 15."
  },
  "potions:LIQUID_BRONZE": {
   "name": "Liquid Bronze",
   "ru": "Жидкая бронза",
-  "wiki": "https://spire-codex.com/rus/potions/liquid_bronze",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Liquid_Bronze",
+  "otherWiki": "https://spire-codex.com/rus/potions/liquid_bronze",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 3 шипа."
+  "desc": "Дает 3 шипа.",
+  "enDesc": "Gain 3 Thorns."
  },
  "potions:LIQUID_MEMORIES": {
   "name": "Liquid Memories",
   "ru": "Жидкие воспоминания",
-  "wiki": "https://spire-codex.com/rus/potions/liquid_memories",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Liquid_Memories",
+  "otherWiki": "https://spire-codex.com/rus/potions/liquid_memories",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы берете карту из стопки сброса. В этом ходу она бесплатная."
+  "desc": "Вы берете карту из стопки сброса. В этом ходу она бесплатная.",
+  "enDesc": "Put a card from your Discard Pile into your Hand. It's free to play this turn."
  },
  "potions:LUCKY_TONIC": {
   "name": "Lucky Tonic",
   "ru": "Бальзам удачи",
-  "wiki": "https://spire-codex.com/rus/potions/lucky_tonic",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Lucky_Tonic",
+  "otherWiki": "https://spire-codex.com/rus/potions/lucky_tonic",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 буфер."
+  "desc": "Дает 1 буфер.",
+  "enDesc": "Gain 1 Buffer."
  },
  "potions:MAZALETHS_GIFT": {
   "name": "Mazaleth's Gift",
   "ru": "Дар Мазалета",
-  "wiki": "https://spire-codex.com/rus/potions/mazaleths_gift",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Mazaleth%27s_Gift",
+  "otherWiki": "https://spire-codex.com/rus/potions/mazaleths_gift",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ритуал."
+  "desc": "Дает 1 ритуал.",
+  "enDesc": "Gain 1 Ritual."
  },
  "potions:OROBIC_ACID": {
   "name": "Orobic Acid",
   "ru": "Оробасинка",
-  "wiki": "https://spire-codex.com/rus/potions/orobic_acid",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Orobic_Acid",
+  "otherWiki": "https://spire-codex.com/rus/potions/orobic_acid",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку случайные Атаку, Навык и Талант. В этом ходу они бесплатные."
+  "desc": "Добавляет в руку случайные Атаку, Навык и Талант. В этом ходу они бесплатные.",
+  "enDesc": "Add a random Attack, Skill, and Power into your Hand. They're free to play this turn."
  },
  "potions:POISON_POTION": {
   "name": "Poison Potion",
   "ru": "Зелье отравления",
-  "wiki": "https://sts2.gg/ru/potions/poison-potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Poison_Potion",
+  "otherWiki": "https://sts2.gg/ru/potions/poison-potion",
   "source": "https://spire-codex.com/rus/potions/poison_potion",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает 6 яда."
+  "desc": "Накладывает 6 яда.",
+  "enDesc": "Apply 6 Poison."
  },
  "potions:POT_OF_GHOULS": {
   "name": "Pot of Ghouls",
   "ru": "Банка с душами",
-  "wiki": "https://spire-codex.com/rus/potions/pot_of_ghouls",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Pot_of_Ghouls",
+  "otherWiki": "https://spire-codex.com/rus/potions/pot_of_ghouls",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет 2 «Души» в руку."
+  "desc": "Добавляет 2 «Души» в руку.",
+  "enDesc": "Add 2 Souls into your Hand."
  },
  "potions:POTION_OF_BINDING": {
   "name": "Potion of Binding",
   "ru": "Опутывающее зелье",
-  "wiki": "https://spire-codex.com/rus/potions/potion_of_binding",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Potion_of_Binding",
+  "otherWiki": "https://spire-codex.com/rus/potions/potion_of_binding",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает 1 слабости и 1 уязвимости на ВСЕХ врагов."
+  "desc": "Накладывает 1 слабости и 1 уязвимости на ВСЕХ врагов.",
+  "enDesc": "Apply 1 Weak and 1 Vulnerable to ALL enemies."
  },
  "potions:POTION_OF_CAPACITY": {
   "name": "Potion of Capacity",
   "ru": "Зелье емкости",
-  "wiki": "https://spire-codex.com/rus/potions/potion_of_capacity",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Potion_of_Capacity",
+  "otherWiki": "https://spire-codex.com/rus/potions/potion_of_capacity",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 слота."
+  "desc": "Дает 2 слота.",
+  "enDesc": "Gain 2 Orb Slots."
  },
  "potions:POTION_OF_DOOM": {
   "name": "Potion of Doom",
   "ru": "Роковое зелье",
-  "wiki": "https://spire-codex.com/rus/potions/potion_of_doom",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Potion_of_Doom",
+  "otherWiki": "https://spire-codex.com/rus/potions/potion_of_doom",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает 33 злого рока."
+  "desc": "Накладывает 33 злого рока.",
+  "enDesc": "Apply 33 Doom."
  },
  "potions:POTION_SHAPED_ROCK": {
   "name": "Potion-Shaped Rock",
   "ru": "Камень в форме зелья",
-  "wiki": "https://spire-codex.com/rus/potions/potion_shaped_rock",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Potion-Shaped_Rock",
+  "otherWiki": "https://spire-codex.com/rus/potions/potion_shaped_rock",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 15 урона."
+  "desc": "Наносит 15 урона.",
+  "enDesc": "Deal 15 damage."
  },
  "potions:POWDERED_DEMISE": {
   "name": "Powdered Demise",
   "ru": "Порошок погибели",
-  "wiki": "https://spire-codex.com/rus/potions/powdered_demise",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Powdered_Demise",
+  "otherWiki": "https://spire-codex.com/rus/potions/powdered_demise",
   "sourceLabel": "Spire Codex",
-  "desc": "Отнимает 9 ОЗ у противника в конце его хода."
+  "desc": "Отнимает 9 ОЗ у противника в конце его хода.",
+  "enDesc": "Enemy loses 9 HP at the end of each of its turns."
  },
  "potions:POWER_POTION": {
   "name": "Power Potion",
   "ru": "Зелье таланта",
-  "wiki": "https://spire-codex.com/rus/potions/power_potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Power_Potion",
+  "otherWiki": "https://spire-codex.com/rus/potions/power_potion",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы выбираете 1 из 3 случайных Талантов и добавляете его в руку. В этом ходу он бесплатен."
+  "desc": "Вы выбираете 1 из 3 случайных Талантов и добавляете его в руку. В этом ходу он бесплатен.",
+  "enDesc": "Choose 1 of 3 random Power cards to add into your Hand. It's free to play this turn."
  },
  "potions:PRECISION_POTION": {
   "name": "Precision Potion",
   "ru": "Зелье прицельности",
-  "wiki": "https://spire-codex.com/rus/potions/precision_potion?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Precision_Potion",
+  "otherWiki": "https://spire-codex.com/rus/potions/precision_potion?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 21 тяги.",
-  "extraLink": "https://spire-codex.com/api/potions/PRECISION_POTION?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/potions/PRECISION_POTION?channel=beta&lang=rus",
+  "enDesc": "Gain 21 Aim."
  },
  "potions:RADIANT_TINCTURE": {
   "name": "Radiant Tincture",
   "ru": "Сияющая настойка",
-  "wiki": "https://spire-codex.com/rus/potions/radiant_tincture",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Radiant_Tincture",
+  "otherWiki": "https://spire-codex.com/rus/potions/radiant_tincture",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 ед. энергии. В начале следующего 3 ходов дает 1 ед. энергии."
+  "desc": "Дает 1 ед. энергии. В начале следующего 3 ходов дает 1 ед. энергии.",
+  "enDesc": "Gain 1 Energy. Gain an additional 1 Energy at the start of your next 3 turns."
  },
  "potions:REGEN_POTION": {
   "name": "Regen Potion",
   "ru": "Зелье регенерации",
-  "wiki": "https://spire-codex.com/rus/potions/regen_potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Regen_Potion",
+  "otherWiki": "https://spire-codex.com/rus/potions/regen_potion",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 5 регенерации."
+  "desc": "Дает 5 регенерации.",
+  "enDesc": "Gain 5 Regen."
  },
  "potions:SHACKLING_POTION": {
   "name": "Shackling Potion",
   "ru": "Сковывающее зелье",
-  "wiki": "https://spire-codex.com/rus/potions/shackling_potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Shackling_Potion",
+  "otherWiki": "https://spire-codex.com/rus/potions/shackling_potion",
   "sourceLabel": "Spire Codex",
-  "desc": "ВСЕ враги теряют 7 силы в этом ходу."
+  "desc": "ВСЕ враги теряют 7 силы в этом ходу.",
+  "enDesc": "ALL enemies lose 7 Strength this turn."
  },
  "potions:SHIP_IN_A_BOTTLE": {
   "name": "Ship in a Bottle",
   "ru": "Корабль в бутылке",
-  "wiki": "https://spire-codex.com/rus/potions/ship_in_a_bottle",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ship_in_a_Bottle",
+  "otherWiki": "https://spire-codex.com/rus/potions/ship_in_a_bottle",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 10 защиты. Даст 10 защиты в следующем ходу."
+  "desc": "Дает 10 защиты. Даст 10 защиты в следующем ходу.",
+  "enDesc": "Gain 10 Block. Next turn, gain 10 Block."
  },
  "potions:SKILL_POTION": {
   "name": "Skill Potion",
   "ru": "Зелье навыка",
-  "wiki": "https://spire-codex.com/rus/potions/skill_potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Skill_Potion",
+  "otherWiki": "https://spire-codex.com/rus/potions/skill_potion",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы выбираете 1 из 3 случайных Навыков и добавляете его в руку. В этом ходу он бесплатен."
+  "desc": "Вы выбираете 1 из 3 случайных Навыков и добавляете его в руку. В этом ходу он бесплатен.",
+  "enDesc": "Choose 1 of 3 random Skill cards to add into your Hand. It's free to play this turn."
  },
  "potions:SNECKO_OIL": {
   "name": "Snecko Oil",
   "ru": "Жир змекко",
-  "wiki": "https://spire-codex.com/rus/potions/snecko_oil",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Snecko_Oil",
+  "otherWiki": "https://spire-codex.com/rus/potions/snecko_oil",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете 7 карт. Стоимость карт в вашей руке изменяется случайным образом на этот ход."
+  "desc": "Вы добираете 7 карт. Стоимость карт в вашей руке изменяется случайным образом на этот ход.",
+  "enDesc": "Draw 7 cards. Randomize the cost of cards in your Hand this turn."
  },
  "potions:SOLDIERS_STEW": {
   "name": "Soldier's Stew",
   "ru": "Солдатская похлебка",
-  "wiki": "https://spire-codex.com/rus/potions/soldiers_stew",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Soldier%27s_Stew",
+  "otherWiki": "https://spire-codex.com/rus/potions/soldiers_stew",
   "sourceLabel": "Spire Codex",
-  "desc": "Все карты с «ударом» в названии получают 1 повтор."
+  "desc": "Все карты с «ударом» в названии получают 1 повтор.",
+  "enDesc": "All cards containing Strike gain 1 Replay this combat."
  },
  "potions:SPEED_POTION": {
   "name": "Speed Potion",
   "ru": "Зелье проворства",
-  "wiki": "https://spire-codex.com/rus/potions/speed_potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Speed_Potion",
+  "otherWiki": "https://spire-codex.com/rus/potions/speed_potion",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 5 ловкости. Вы теряете 5 ловкости в конце хода."
+  "desc": "Дает 5 ловкости. Вы теряете 5 ловкости в конце хода.",
+  "enDesc": "Gain 5 Dexterity. At the end of your turn, lose 5 Dexterity."
  },
  "potions:STABLE_SERUM": {
   "name": "Stable Serum",
   "ru": "Стабильная сыворотка",
-  "wiki": "https://spire-codex.com/rus/potions/stable_serum",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Stable_Serum",
+  "otherWiki": "https://spire-codex.com/rus/potions/stable_serum",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы оставляете карты в руке в течение 2 ходов."
+  "desc": "Вы оставляете карты в руке в течение 2 ходов.",
+  "enDesc": "Retain your Hand for 2 turns."
  },
  "potions:STAR_POTION": {
   "name": "Star Potion",
   "ru": "Зелье звезд",
-  "wiki": "https://spire-codex.com/rus/potions/star_potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Star_Potion",
+  "otherWiki": "https://spire-codex.com/rus/potions/star_potion",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 3 звезды."
+  "desc": "Дает 3 звезды.",
+  "enDesc": "Gain 3 Stars."
  },
  "potions:STRENGTH_POTION": {
   "name": "Strength Potion",
   "ru": "Зелье силы",
-  "wiki": "https://sts2.gg/ru/potions/strength-potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Strength_Potion",
+  "otherWiki": "https://sts2.gg/ru/potions/strength-potion",
   "source": "https://spire-codex.com/rus/potions/strength_potion",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 силы."
+  "desc": "Дает 2 силы.",
+  "enDesc": "Gain 2 Strength."
  },
  "potions:SWIFT_POTION": {
   "name": "Swift Potion",
   "ru": "Зелье скорости",
-  "wiki": "https://spire-codex.com/rus/potions/swift_potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Swift_Potion",
+  "otherWiki": "https://spire-codex.com/rus/potions/swift_potion",
   "sourceLabel": "Spire Codex",
-  "desc": "Вы добираете 3 карты."
+  "desc": "Вы добираете 3 карты.",
+  "enDesc": "Draw 3 cards."
  },
  "potions:TOUCH_OF_INSANITY": {
   "name": "Touch of Insanity",
   "ru": "Капля безумия",
-  "wiki": "https://spire-codex.com/rus/potions/touch_of_insanity",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Touch_of_Insanity",
+  "otherWiki": "https://spire-codex.com/rus/potions/touch_of_insanity",
   "sourceLabel": "Spire Codex",
-  "desc": "Делает выбранную карту в руке бесплатной на весь бой."
+  "desc": "Делает выбранную карту в руке бесплатной на весь бой.",
+  "enDesc": "Choose a card in your Hand. It is free to play this combat."
  },
  "potions:VULNERABLE_POTION": {
   "name": "Vulnerable Potion",
   "ru": "Зелье уязвимости",
-  "wiki": "https://spire-codex.com/rus/potions/vulnerable_potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Vulnerable_Potion",
+  "otherWiki": "https://spire-codex.com/rus/potions/vulnerable_potion",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает 3 уязвимости."
+  "desc": "Накладывает 3 уязвимости.",
+  "enDesc": "Apply 3 Vulnerable."
  },
  "potions:WEAK_POTION": {
   "name": "Weak Potion",
   "ru": "Зелье слабости",
-  "wiki": "https://spire-codex.com/rus/potions/weak_potion",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Weak_Potion",
+  "otherWiki": "https://spire-codex.com/rus/potions/weak_potion",
   "sourceLabel": "Spire Codex",
-  "desc": "Накладывает 3 слабости."
+  "desc": "Накладывает 3 слабости.",
+  "enDesc": "Apply 3 Weak."
  },
  "eventCards:BYRD_SWOOP": {
   "name": "Byrd Swoop",
   "ru": "Налет птаха",
-  "wiki": "https://sts2.gg/ru/cards/byrd-swoop-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Byrd_Swoop",
+  "otherWiki": "https://sts2.gg/ru/cards/byrd-swoop-event",
   "source": "https://spire-codex.com/rus/cards/byrd_swoop",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 14 урона."
+  "desc": "Наносит 14 урона.",
+  "enDesc": "Deal 14 damage."
  },
  "eventCards:CALTROPS": {
   "name": "Caltrops",
   "ru": "Ежи",
-  "wiki": "https://sts2.gg/ru/cards/caltrops-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Caltrops",
+  "otherWiki": "https://sts2.gg/ru/cards/caltrops-event",
   "source": "https://spire-codex.com/rus/cards/caltrops",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 3 урона в ответ на каждую атаку."
+  "desc": "Наносит 3 урона в ответ на каждую атаку.",
+  "enDesc": "Whenever you are attacked, deal 3 damage back."
  },
  "eventCards:CLASH": {
   "name": "Clash",
   "ru": "Стычка",
-  "wiki": "https://sts2.gg/ru/cards/clash-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Clash",
+  "otherWiki": "https://sts2.gg/ru/cards/clash-event",
   "source": "https://spire-codex.com/rus/cards/clash",
   "sourceLabel": "Spire Codex",
-  "desc": "Можно разыграть, если в руке есть только Атаки. Наносит 14 урона."
+  "desc": "Можно разыграть, если в руке есть только Атаки. Наносит 14 урона.",
+  "enDesc": "Can only be played if every card in your Hand is an Attack. Deal 14 damage."
  },
  "eventCards:DINGY_DAGGER": {
   "name": "Dingy Dagger",
   "ru": "Потёртый кинжал",
-  "wiki": "https://spire-codex.com/rus/cards/dingy_dagger?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dingy_Dagger",
+  "otherWiki": "https://spire-codex.com/rus/cards/dingy_dagger?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 7 урона. Можно улучшать неограниченное количество раз.",
-  "extraLink": "https://spire-codex.com/api/cards/DINGY_DAGGER?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/DINGY_DAGGER?channel=beta&lang=rus",
+  "enDesc": "Deal 7 damage. Can be upgraded any number of times."
  },
  "eventCards:DISTRACTION": {
   "name": "Distraction",
   "ru": "Уловка",
-  "wiki": "https://sts2.gg/ru/cards/distraction-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Distraction",
+  "otherWiki": "https://sts2.gg/ru/cards/distraction-event",
   "source": "https://spire-codex.com/rus/cards/distraction",
   "sourceLabel": "Spire Codex",
   "desc": "Добавляет в руку случайный Навык. В этом ходу он бесплатный.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Add a random Skill into your Hand. It's free to play this turn.",
+  "enExtra": "Exhaust"
  },
  "eventCards:DUAL_WIELD": {
   "name": "Dual Wield",
   "ru": "Парное оружие",
-  "wiki": "https://sts2.gg/ru/cards/dual-wield-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dual_Wield",
+  "otherWiki": "https://sts2.gg/ru/cards/dual-wield-event",
   "source": "https://spire-codex.com/rus/cards/dual_wield",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку копию Атаки или Таланта из руки на выбор."
+  "desc": "Добавляет в руку копию Атаки или Таланта из руки на выбор.",
+  "enDesc": "Choose an Attack or Power card. Add a copy of that card into your Hand."
  },
  "eventCards:ENLIGHTENMENT": {
   "name": "Enlightenment",
   "ru": "Просветление",
-  "wiki": "https://sts2.gg/ru/cards/enlightenment-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Enlightenment",
+  "otherWiki": "https://sts2.gg/ru/cards/enlightenment-event",
   "source": "https://spire-codex.com/rus/cards/enlightenment",
   "sourceLabel": "Spire Codex",
   "desc": "Понижает стоимость ВСЕХ карт в руке до 1 на этот ход.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Reduce the cost of ALL cards in your Hand to 1 this turn.",
+  "enExtra": "Exhaust"
  },
  "eventCards:ENTRENCH": {
   "name": "Entrench",
   "ru": "Окоп",
-  "wiki": "https://sts2.gg/ru/cards/entrench-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Entrench",
+  "otherWiki": "https://sts2.gg/ru/cards/entrench-event",
   "source": "https://spire-codex.com/rus/cards/entrench",
   "sourceLabel": "Spire Codex",
-  "desc": "Удваивает вашу защиту."
+  "desc": "Удваивает вашу защиту.",
+  "enDesc": "Double your Block."
  },
  "eventCards:EXTERMINATE": {
   "name": "Exterminate",
   "ru": "Истребление",
-  "wiki": "https://sts2.gg/ru/cards/exterminate-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Exterminate",
+  "otherWiki": "https://sts2.gg/ru/cards/exterminate-event",
   "source": "https://spire-codex.com/rus/cards/exterminate",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 3 урона ВСЕМ врагам 4 раза."
+  "desc": "Наносит 3 урона ВСЕМ врагам 4 раза.",
+  "enDesc": "Deal 3 damage to ALL enemies 4 times."
  },
  "eventCards:FEEDING_FRENZY": {
   "name": "Feeding Frenzy",
   "ru": "Неутолимый голод",
-  "wiki": "https://sts2.gg/ru/cards/feeding-frenzy-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Feeding_Frenzy",
+  "otherWiki": "https://sts2.gg/ru/cards/feeding-frenzy-event",
   "source": "https://spire-codex.com/rus/cards/feeding_frenzy",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 5 силы на этот ход."
+  "desc": "Дает 5 силы на этот ход.",
+  "enDesc": "Gain 5 Strength this turn."
  },
  "eventCards:GOD_BYRD": {
   "name": "God Byrd",
   "ru": "Абсолютный птах",
-  "wiki": "https://spire-codex.com/rus/cards/god_byrd?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:God_Byrd",
+  "otherWiki": "https://spire-codex.com/rus/cards/god_byrd?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 30 урона ВСЕМ врагам в начале следующего хода.",
-  "extraLink": "https://spire-codex.com/api/cards/GOD_BYRD?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/GOD_BYRD?channel=beta&lang=rus",
+  "enDesc": "At the start of your next turn, deal 30 damage to ALL enemies."
  },
  "eventCards:HELLO_WORLD": {
   "name": "Hello World",
   "ru": "Привет, мир",
-  "wiki": "https://sts2.gg/ru/cards/hello-world-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Hello_World",
+  "otherWiki": "https://sts2.gg/ru/cards/hello-world-event",
   "source": "https://spire-codex.com/rus/cards/hello_world",
   "sourceLabel": "Spire Codex",
-  "desc": "Добавляет в руку случайную обычную карту в начале хода."
+  "desc": "Добавляет в руку случайную обычную карту в начале хода.",
+  "enDesc": "At the start of your turn, add a random Common card into your Hand."
  },
  "eventCards:MAD_SCIENCE": {
   "name": "Mad Science",
   "ru": "Безумный гений",
-  "wiki": "https://sts2.gg/ru/cards/mad-science-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Mad_Science",
+  "otherWiki": "https://sts2.gg/ru/cards/mad-science-event",
   "source": "https://spire-codex.com/rus/cards/mad_science",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 12 урона."
+  "desc": "Наносит 12 урона.",
+  "enDesc": "Deal 12 damage."
  },
  "eventCards:METAMORPHOSIS": {
   "name": "Metamorphosis",
   "ru": "Метаморфоза",
-  "wiki": "https://sts2.gg/ru/cards/metamorphosis-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Metamorphosis",
+  "otherWiki": "https://sts2.gg/ru/cards/metamorphosis-event",
   "source": "https://spire-codex.com/rus/cards/metamorphosis",
   "sourceLabel": "Spire Codex",
   "desc": "Добавляет 3 случайные Атаки в стопку добора. В этом бою они бесплатные.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Add 3 random Attacks into your Draw Pile. They're free to play this combat.",
+  "enExtra": "Exhaust"
  },
  "eventCards:MIGHTY_SHIELD": {
   "name": "Mighty Shield",
   "ru": "Могучий щит",
-  "wiki": "https://spire-codex.com/rus/cards/mighty_shield?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Mighty_Shield",
+  "otherWiki": "https://spire-codex.com/rus/cards/mighty_shield?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 20 защиты. Добавляет 3 «Головокружения» в стопку добора.",
-  "extraLink": "https://spire-codex.com/api/cards/MIGHTY_SHIELD?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/MIGHTY_SHIELD?channel=beta&lang=rus",
+  "enDesc": "Gain 20 Block. Add 3 Dazed into your Draw Pile."
  },
  "eventCards:MIGHTY_WEAPON": {
   "name": "Mighty Weapon",
   "ru": "Могучее оружие",
-  "wiki": "https://spire-codex.com/rus/cards/mighty_weapon?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Mighty_Weapon",
+  "otherWiki": "https://spire-codex.com/rus/cards/mighty_weapon?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 25 урона ВСЕМ врагам. Добавляет 2 «Головокружения» в стопку добора.",
-  "extraLink": "https://spire-codex.com/api/cards/MIGHTY_WEAPON?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/MIGHTY_WEAPON?channel=beta&lang=rus",
+  "enDesc": "Deal 25 damage to ALL enemies. Add 2 Dazed into your Draw Pile."
  },
  "eventCards:OUTMANEUVER": {
   "name": "Outmaneuver",
   "ru": "Хитрость",
-  "wiki": "https://sts2.gg/ru/cards/outmaneuver-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Outmaneuver",
+  "otherWiki": "https://sts2.gg/ru/cards/outmaneuver-event",
   "source": "https://spire-codex.com/rus/cards/outmaneuver",
   "sourceLabel": "Spire Codex",
-  "desc": "Даст 2 ед. энергии в начале следующего хода."
+  "desc": "Даст 2 ед. энергии в начале следующего хода.",
+  "enDesc": "Next turn, gain 2 Energy."
  },
  "eventCards:PECK": {
   "name": "Peck",
   "ru": "Клюв",
-  "wiki": "https://sts2.gg/ru/cards/peck-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Peck",
+  "otherWiki": "https://sts2.gg/ru/cards/peck-event",
   "source": "https://spire-codex.com/rus/cards/peck",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 2 урона 3 раза."
+  "desc": "Наносит 2 урона 3 раза.",
+  "enDesc": "Deal 2 damage 3 times."
  },
  "eventCards:REBOUND": {
   "name": "Rebound",
   "ru": "Откат",
-  "wiki": "https://sts2.gg/ru/cards/rebound-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rebound",
+  "otherWiki": "https://sts2.gg/ru/cards/rebound-event",
   "source": "https://spire-codex.com/rus/cards/rebound",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 9 урона. Следующая разыгранная в этом ходу карта кладется на верх стопки добора."
+  "desc": "Наносит 9 урона. Следующая разыгранная в этом ходу карта кладется на верх стопки добора.",
+  "enDesc": "Deal 9 damage. Put the next card you play this turn on top of your Draw Pile."
  },
  "eventCards:RIP_AND_TEAR": {
   "name": "Rip and Tear",
   "ru": "Разрыв",
-  "wiki": "https://sts2.gg/ru/cards/rip-and-tear-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rip_and_Tear",
+  "otherWiki": "https://sts2.gg/ru/cards/rip-and-tear-event",
   "source": "https://spire-codex.com/rus/cards/rip_and_tear",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 7 урона случайному врагу 2 раза."
+  "desc": "Наносит 7 урона случайному врагу 2 раза.",
+  "enDesc": "Deal 7 damage to a random enemy twice."
  },
  "eventCards:SQUASH": {
   "name": "Squash",
   "ru": "Давление",
-  "wiki": "https://sts2.gg/ru/cards/squash-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Squash",
+  "otherWiki": "https://sts2.gg/ru/cards/squash-event",
   "source": "https://spire-codex.com/rus/cards/squash",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 10 урона. Накладывает 2 уязвимости."
+  "desc": "Наносит 10 урона. Накладывает 2 уязвимости.",
+  "enDesc": "Deal 10 damage. Apply 2 Vulnerable."
  },
  "eventCards:STACK": {
   "name": "Stack",
   "ru": "Стек",
-  "wiki": "https://sts2.gg/ru/cards/stack-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Stack",
+  "otherWiki": "https://sts2.gg/ru/cards/stack-event",
   "source": "https://spire-codex.com/rus/cards/stack",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает защиту, равную количеству карт в стопке сброса."
+  "desc": "Дает защиту, равную количеству карт в стопке сброса.",
+  "enDesc": "Gain Block equal to the number of cards in your Discard Pile."
  },
  "eventCards:TORIC_TOUGHNESS": {
   "name": "Toric Toughness",
   "ru": "Торическая выдержка",
-  "wiki": "https://sts2.gg/ru/cards/toric-toughness-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Toric_Toughness",
+  "otherWiki": "https://sts2.gg/ru/cards/toric-toughness-event",
   "source": "https://spire-codex.com/rus/cards/toric_toughness",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 5 защиты. Даст 5 защиты в начале 2 следующих ходов."
+  "desc": "Дает 5 защиты. Даст 5 защиты в начале 2 следующих ходов.",
+  "enDesc": "Gain 5 Block. Gain 5 Block at the start of the next 2 turns."
  },
  "ancientCards:ABUNDANCE": {
   "name": "Abundance",
   "ru": "Изобилие",
-  "wiki": "https://sts2.gg/ru/cards/abundance-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Abundance",
+  "otherWiki": "https://sts2.gg/ru/cards/abundance-event",
   "source": "https://spire-codex.com/rus/cards/abundance",
   "sourceLabel": "Spire Codex",
   "desc": "Добавляет в руку 1 из 3 случайных улучшенных Талантов на выбор. В этом ходу он бесплатен.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Choose 1 of 3 Upgraded Powers to add into your Hand. It's free to play this turn.",
+  "enExtra": "Exhaust"
  },
  "ancientCards:APOTHEOSIS": {
   "name": "Apotheosis",
   "ru": "Апофеоз",
-  "wiki": "https://sts2.gg/ru/cards/apotheosis-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Apotheosis",
+  "otherWiki": "https://sts2.gg/ru/cards/apotheosis-event",
   "source": "https://spire-codex.com/rus/cards/apotheosis",
   "sourceLabel": "Spire Codex",
   "desc": "Улучшает ВСЕ ваши карты.",
-  "extra": "Сжигается · Начальная"
+  "extra": "Сжигается · Начальная",
+  "enDesc": "Upgrade ALL your cards.",
+  "enExtra": "Exhaust · Innate"
  },
  "ancientCards:APPARITION": {
   "name": "Apparition",
   "ru": "Привидение",
-  "wiki": "https://sts2.gg/ru/cards/apparition-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Apparition",
+  "otherWiki": "https://sts2.gg/ru/cards/apparition-event",
   "source": "https://spire-codex.com/rus/cards/apparition",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 1 неосязаемости.",
-  "extra": "Сжигается · Эфирная"
+  "extra": "Сжигается · Эфирная",
+  "enDesc": "Gain 1 Intangible.",
+  "enExtra": "Exhaust · Ethereal"
  },
  "ancientCards:BIASED_COGNITION": {
   "name": "Biased Cognition",
   "ru": "Предвзятость",
-  "wiki": "https://sts2.gg/ru/cards/biased-cognition-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Biased_Cognition",
+  "otherWiki": "https://sts2.gg/ru/cards/biased-cognition-defect",
   "source": "https://spire-codex.com/rus/cards/biased_cognition",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 5 фокуса. Вы теряете 1 фокуса в начале хода."
+  "desc": "Дает 5 фокуса. Вы теряете 1 фокуса в начале хода.",
+  "enDesc": "Gain 5 Focus. At the start of your turn, lose 1 Focus."
  },
  "ancientCards:BREAK": {
   "name": "Break",
   "ru": "Пролом",
-  "wiki": "https://sts2.gg/ru/cards/break-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Break",
+  "otherWiki": "https://sts2.gg/ru/cards/break-ironclad",
   "source": "https://spire-codex.com/rus/cards/break",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 20 урона. Накладывает 5 уязвимости."
+  "desc": "Наносит 20 урона. Накладывает 5 уязвимости.",
+  "enDesc": "Deal 20 damage. Apply 5 Vulnerable."
  },
  "ancientCards:BRIGHTEST_FLAME": {
   "name": "Brightest Flame",
   "ru": "Ярчайшее пламя",
-  "wiki": "https://sts2.gg/ru/cards/brightest-flame-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Brightest_Flame",
+  "otherWiki": "https://sts2.gg/ru/cards/brightest-flame-event",
   "source": "https://spire-codex.com/rus/cards/brightest_flame",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 ед. энергии. Вы добираете 2 карты. Вы теряете 2 максимальных ОЗ."
+  "desc": "Дает 2 ед. энергии. Вы добираете 2 карты. Вы теряете 2 максимальных ОЗ.",
+  "enDesc": "Gain 2 Energy. Draw 2 cards. Lose 2 Max HP."
  },
  "ancientCards:CORRUPTION": {
   "name": "Corruption",
   "ru": "Порок",
-  "wiki": "https://sts2.gg/ru/cards/corruption-ironclad",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Corruption",
+  "otherWiki": "https://sts2.gg/ru/cards/corruption-ironclad",
   "source": "https://spire-codex.com/rus/cards/corruption",
   "sourceLabel": "Spire Codex",
-  "desc": "Навыки стоят 0 1 ед. энергии. Разыгрываемые Навыки сжигаются."
+  "desc": "Навыки стоят 0 ед. энергии. Разыгрываемые Навыки сжигаются.",
+  "enDesc": "Skills cost 0 Energy. Whenever you play a Skill, Exhaust it."
  },
  "ancientCards:DIVINE_SHOT": {
   "name": "Divine Shot",
   "ru": "Божественный выстрел",
-  "wiki": "https://spire-codex.com/rus/cards/divine_shot?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Divine_Shot",
+  "otherWiki": "https://spire-codex.com/rus/cards/divine_shot?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Пронзает врага стрелойи наносит 40 урона.",
   "extra": "Оставляется",
-  "extraLink": "https://spire-codex.com/api/cards/DIVINE_SHOT?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/DIVINE_SHOT?channel=beta&lang=rus",
+  "enDesc": "Shoot an Arrow to deal 40 damage.",
+  "enExtra": "Retain"
  },
  "ancientCards:FORBIDDEN_GRIMOIRE": {
   "name": "Forbidden Grimoire",
   "ru": "Запретный гримуар",
-  "wiki": "https://sts2.gg/ru/cards/forbidden-grimoire-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Forbidden_Grimoire",
+  "otherWiki": "https://sts2.gg/ru/cards/forbidden-grimoire-necrobinder",
   "source": "https://spire-codex.com/rus/cards/forbidden_grimoire",
   "sourceLabel": "Spire Codex",
   "desc": "Позволяет удалить карту из колоды в конце боя.",
-  "extra": "Вечная"
+  "extra": "Вечная",
+  "enDesc": "At the end of combat, you may remove a card from your Deck.",
+  "enExtra": "Eternal"
  },
  "ancientCards:LOST_LUTE": {
   "name": "Lost Lute",
   "ru": "Потерянная лютня",
-  "wiki": "https://spire-codex.com/rus/cards/lost_lute?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Lost_Lute",
+  "otherWiki": "https://spire-codex.com/rus/cards/lost_lute?channel=beta",
   "sourceLabel": "Spire Codex",
   "desc": "Вы разыгрываете карту с верха стопки добора, когда получаете мелодию.",
-  "extraLink": "https://spire-codex.com/api/cards/LOST_LUTE?channel=beta&lang=rus"
+  "extraLink": "https://spire-codex.com/api/cards/LOST_LUTE?channel=beta&lang=rus",
+  "enDesc": "Whenever you gain a Melody, play the top card of your Draw Pile."
  },
  "ancientCards:MAUL": {
   "name": "Maul",
   "ru": "Побои",
-  "wiki": "https://sts2.gg/ru/cards/maul-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Maul",
+  "otherWiki": "https://sts2.gg/ru/cards/maul-event",
   "source": "https://spire-codex.com/rus/cards/maul",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 5 урона 2 раза. Повышает урон ВСЕХ «Побоев» на 2 до конца боя."
+  "desc": "Наносит 5 урона 2 раза. Повышает урон ВСЕХ «Побоев» на 2 до конца боя.",
+  "enDesc": "Deal 5 damage twice. Increase the damage of ALL Maul cards by 2 this combat."
  },
  "ancientCards:METEOR_SHOWER": {
   "name": "Meteor Shower",
   "ru": "Метеоритный дождь",
-  "wiki": "https://sts2.gg/ru/cards/meteor-shower-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Meteor_Shower",
+  "otherWiki": "https://sts2.gg/ru/cards/meteor-shower-the-regent",
   "source": "https://spire-codex.com/rus/cards/meteor_shower",
   "sourceLabel": "Spire Codex",
-  "desc": "Наносит 14 урона ВСЕМ врагам. Накладывает 2 слабости и уязвимости на ВСЕХ врагов."
+  "desc": "Наносит 14 урона ВСЕМ врагам. Накладывает 2 слабости и уязвимости на ВСЕХ врагов.",
+  "enDesc": "Deal 14 damage to ALL enemies. Apply 2 Weak and Vulnerable to ALL enemies."
  },
  "ancientCards:NEOWS_FURY": {
   "name": "Neow's Fury",
   "ru": "Ярость Ньяу",
-  "wiki": "https://sts2.gg/ru/cards/neows-fury-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Neow%27s_Fury",
+  "otherWiki": "https://sts2.gg/ru/cards/neows-fury-event",
   "source": "https://spire-codex.com/rus/cards/neows_fury",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 10 урона. Вы берете до 2 карт из стопки сброса.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Deal 10 damage. Put up to 2 cards from your Discard Pile into your Hand.",
+  "enExtra": "Exhaust"
  },
  "ancientCards:PROTECTOR": {
   "name": "Protector",
   "ru": "Защитник",
-  "wiki": "https://sts2.gg/ru/cards/protector-necrobinder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Protector",
+  "otherWiki": "https://sts2.gg/ru/cards/protector-necrobinder",
   "source": "https://spire-codex.com/rus/cards/protector",
   "sourceLabel": "Spire Codex",
-  "desc": "Костя наносит 10 урона. Наносит дополнительный урон, равный максимальным ОЗ Кости."
+  "desc": "Костя наносит 10 урона. Наносит дополнительный урон, равный максимальным ОЗ Кости.",
+  "enDesc": "Osty deals 10 damage. Deals additional damage equal to Osty's Max HP."
  },
  "ancientCards:QUADCAST": {
   "name": "Quadcast",
   "ru": "Двухпарная разрядка",
-  "wiki": "https://sts2.gg/ru/cards/quadcast-defect",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Quadcast",
+  "otherWiki": "https://sts2.gg/ru/cards/quadcast-defect",
   "source": "https://spire-codex.com/rus/cards/quadcast",
   "sourceLabel": "Spire Codex",
-  "desc": "Разряжает правую сферу 4 раза."
+  "desc": "Разряжает правую сферу 4 раза.",
+  "enDesc": "Evoke your rightmost Orb 4 times."
  },
  "ancientCards:RELAX": {
   "name": "Relax",
   "ru": "Передышка",
-  "wiki": "https://sts2.gg/ru/cards/relax-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Relax",
+  "otherWiki": "https://sts2.gg/ru/cards/relax-event",
   "source": "https://spire-codex.com/rus/cards/relax",
   "sourceLabel": "Spire Codex",
   "desc": "Дает 16 защиты. Вы доберете еще 2 карты и получите 2 ед. энергии в начале следующего хода.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Gain 16 Block. Next turn, draw 2 cards and gain 2 Energy.",
+  "enExtra": "Exhaust"
  },
  "ancientCards:SUPPRESS": {
   "name": "Suppress",
   "ru": "Усмирение",
-  "wiki": "https://sts2.gg/ru/cards/suppress-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Suppress",
+  "otherWiki": "https://sts2.gg/ru/cards/suppress-silent",
   "source": "https://spire-codex.com/rus/cards/suppress",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 11 урона. Накладывает 3 слабости.",
-  "extra": "Начальная"
+  "extra": "Начальная",
+  "enDesc": "Deal 11 damage. Apply 3 Weak.",
+  "enExtra": "Innate"
  },
  "ancientCards:THE_SEALED_THRONE": {
   "name": "The Sealed Throne",
   "ru": "Запечатанный трон",
-  "wiki": "https://sts2.gg/ru/cards/the-sealed-throne-the-regent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Sealed_Throne",
+  "otherWiki": "https://sts2.gg/ru/cards/the-sealed-throne-the-regent",
   "source": "https://spire-codex.com/rus/cards/the_sealed_throne",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 1 звезду, когда вы разыгрываете карту."
+  "desc": "Дает 1 звезду, когда вы разыгрываете карту.",
+  "enDesc": "Whenever you play a card, gain 1 Star."
  },
  "ancientCards:WHISTLE": {
   "name": "Whistle",
   "ru": "Свисток",
-  "wiki": "https://sts2.gg/ru/cards/whistle-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Whistle",
+  "otherWiki": "https://sts2.gg/ru/cards/whistle-event",
   "source": "https://spire-codex.com/rus/cards/whistle",
   "sourceLabel": "Spire Codex",
   "desc": "Наносит 33 урона. Оглушает врага.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Deal 33 damage. Stun the enemy.",
+  "enExtra": "Exhaust"
  },
  "ancientCards:WISH": {
   "name": "Wish",
   "ru": "Желание",
-  "wiki": "https://sts2.gg/ru/cards/wish-event",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wish",
+  "otherWiki": "https://sts2.gg/ru/cards/wish-event",
   "source": "https://spire-codex.com/rus/cards/wish",
   "sourceLabel": "Spire Codex",
   "desc": "Вы берете карту из стопки добора.",
-  "extra": "Сжигается"
+  "extra": "Сжигается",
+  "enDesc": "Put a card from your Draw Pile into your Hand.",
+  "enExtra": "Exhaust"
  },
  "ancientCards:WRAITH_FORM": {
   "name": "Wraith Form",
   "ru": "Облик призрака",
-  "wiki": "https://sts2.gg/ru/cards/wraith-form-silent",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wraith_Form",
+  "otherWiki": "https://sts2.gg/ru/cards/wraith-form-silent",
   "source": "https://spire-codex.com/rus/cards/wraith_form",
   "sourceLabel": "Spire Codex",
-  "desc": "Дает 2 неосязаемости. Вы теряете 1 ловкости в начале хода."
+  "desc": "Дает 2 неосязаемости. Вы теряете 1 ловкости в начале хода.",
+  "enDesc": "Gain 2 Intangible. At the start of your turn, lose 1 Dexterity."
  },
  "events:SUNKEN_STATUE.DIVE_INTO_WATER": {
   "name": "Dive into the Water",
   "ru": "Нырнуть в пруд",
   "desc": "Получить 101-121 золота и потерять 7 ОЗ.",
   "extra": "Тонущая статуя · The Sunken Statue",
-  "wiki": "https://spire-codex.com/rus/events/sunken_statue",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Sunken_Statue#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/sunken_statue",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=The%20Sunken%20Statue",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Gain 101-121 Gold. Lose 7 HP.",
+  "enExtra": "The Sunken Statue"
  },
  "events:SUNKEN_STATUE.GRAB_SWORD": {
   "name": "Grab the Sword",
   "ru": "Схватить меч",
   "desc": "Получить реликвию «Окаменевший меч».",
   "extra": "Тонущая статуя · The Sunken Statue",
-  "wiki": "https://spire-codex.com/rus/events/sunken_statue",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Sunken_Statue#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/sunken_statue",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=The%20Sunken%20Statue",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Obtain the Sword of Stone.",
+  "enExtra": "The Sunken Statue"
  },
  "events:SPIRALING_WHIRLPOOL.OBSERVE": {
   "name": "Observe",
   "ru": "Понаблюдать",
   "desc": "Наложить на начальный «Удар» или «Оборону» чары «Спираль».",
   "extra": "Водоворот · Spiraling Whirlpool",
-  "wiki": "https://spire-codex.com/rus/events/spiraling_whirlpool",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Spiraling_Whirlpool#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/spiraling_whirlpool",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Spiraling%20Whirlpool",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Enchant a Basic Strike or Defend with Spiral.",
+  "enExtra": "Spiraling Whirlpool"
  },
  "events:SPIRALING_WHIRLPOOL.DRINK": {
   "name": "Drink",
   "ru": "Выпить воды",
-  "desc": "Восстановить 33% Max ОЗ.",
+  "desc": "Восстановить 33% максимальных ОЗ.",
   "extra": "Водоворот · Spiraling Whirlpool",
-  "wiki": "https://spire-codex.com/rus/events/spiraling_whirlpool",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Spiraling_Whirlpool#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/spiraling_whirlpool",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Spiraling%20Whirlpool",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Heal 33% Max HP.",
+  "enExtra": "Spiraling Whirlpool"
  },
  "events:ENDLESS_CONVEYOR.GOLDEN_FYSH": {
   "name": "Grab Golden Fysh off the Belt",
   "ru": "Заказать золотого рыба",
   "desc": "ПОБЕДА! Получить 75 золота.",
   "extra": "Бесконечный конвейер · Endless Conveyor",
-  "wiki": "https://spire-codex.com/rus/events/endless_conveyor",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Endless_Conveyor#Dishes",
+  "otherWiki": "https://spire-codex.com/rus/events/endless_conveyor",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Endless%20Conveyor",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "LUCKY WINNER! Gain 75 Gold.",
+  "enExtra": "Endless Conveyor"
  },
  "events:ENDLESS_CONVEYOR.SUSPICIOUS_CONDIMENT": {
   "name": "Grab Suspicious Condiment off the Belt",
   "ru": "Заказать подозрительную приправу",
   "desc": "Заплатить 40 золота и получить случайное зелье. Пир продолжается!",
   "extra": "Бесконечный конвейер · Endless Conveyor",
-  "wiki": "https://spire-codex.com/rus/events/endless_conveyor",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Endless_Conveyor#Dishes",
+  "otherWiki": "https://spire-codex.com/rus/events/endless_conveyor",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Endless%20Conveyor",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Pay 40 Gold. Procure a random Potion. Continue feasting!",
+  "enExtra": "Endless Conveyor"
  },
  "events:ENDLESS_CONVEYOR.SEAPUNK_SALAD": {
   "name": "Grab Seapunk Salad off the Belt",
   "ru": "Заказать салат из зламинарии",
   "desc": "Заплатить 40 золота и добавить «Неутолимый голод» в колоду. Пир продолжается!",
   "extra": "Бесконечный конвейер · Endless Conveyor",
-  "wiki": "https://spire-codex.com/rus/events/endless_conveyor",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Endless_Conveyor#Dishes",
+  "otherWiki": "https://spire-codex.com/rus/events/endless_conveyor",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Endless%20Conveyor",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Pay 40 Gold. Add Feeding Frenzy to your Deck. Continue feasting!",
+  "enExtra": "Endless Conveyor"
  },
  "events:ENDLESS_CONVEYOR.CAVIAR": {
   "name": "Grab Caviar off the Belt",
   "ru": "Заказать икру",
   "desc": "Заплатить 40 золота и повысить макс. ОЗ на 4. Пир продолжается!",
   "extra": "Бесконечный конвейер · Endless Conveyor",
-  "wiki": "https://spire-codex.com/rus/events/endless_conveyor",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Endless_Conveyor#Dishes",
+  "otherWiki": "https://spire-codex.com/rus/events/endless_conveyor",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Endless%20Conveyor",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Pay 40 Gold. Gain 4 Max HP. Continue feasting!",
+  "enExtra": "Endless Conveyor"
  },
  "events:ENDLESS_CONVEYOR.JELLY_LIVER": {
   "name": "Grab Jelly Liver off the Belt",
   "ru": "Заказать желе с печенью",
   "desc": "Заплатить 40 золота и преобразовать карту. Пир продолжается!",
   "extra": "Бесконечный конвейер · Endless Conveyor",
-  "wiki": "https://spire-codex.com/rus/events/endless_conveyor",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Endless_Conveyor#Dishes",
+  "otherWiki": "https://spire-codex.com/rus/events/endless_conveyor",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Endless%20Conveyor",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Pay 40 Gold. Transform a card. Continue feasting!",
+  "enExtra": "Endless Conveyor"
  },
  "events:ENDLESS_CONVEYOR.OBSERVE_CHEF": {
   "name": "Observe the Chef",
   "ru": "Понаблюдать за поваром",
   "desc": "Улучшить случайную карту в колоде.",
   "extra": "Бесконечный конвейер · Endless Conveyor",
-  "wiki": "https://spire-codex.com/rus/events/endless_conveyor",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Endless_Conveyor#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/endless_conveyor",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Endless%20Conveyor",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Upgrade a random card in your Deck.",
+  "enExtra": "Endless Conveyor"
  },
  "events:ENDLESS_CONVEYOR.LEAVE": {
   "name": "Leave",
   "ru": "Уйти",
   "desc": "Уйти и завершить пир без следующего заказа.",
   "extra": "Бесконечный конвейер · Endless Conveyor",
-  "wiki": "https://spire-codex.com/rus/events/endless_conveyor",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Endless_Conveyor#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/endless_conveyor",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Endless%20Conveyor",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Leave without ordering another dish.",
+  "enExtra": "Endless Conveyor"
  },
  "events:ENDLESS_CONVEYOR.SPICY_SNAPPY": {
   "name": "Grab Spicy Snappy off the Belt",
   "ru": "Заказать острого окуня",
   "desc": "Заплатить 40 золота и улучшить случайную карту. Пир продолжается!",
   "extra": "Бесконечный конвейер · Endless Conveyor",
-  "wiki": "https://spire-codex.com/rus/events/endless_conveyor",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Endless_Conveyor#Dishes",
+  "otherWiki": "https://spire-codex.com/rus/events/endless_conveyor",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Endless%20Conveyor",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Pay 40 Gold. Upgrade a random card. Continue feasting!",
+  "enExtra": "Endless Conveyor"
  },
  "events:ENDLESS_CONVEYOR.FRIED_EEL": {
   "name": "Grab Fried Eel off the Belt",
   "ru": "Заказать жареного угря",
   "desc": "Заплатить 40 золота и добавить случайную бесцветную карту в колоду. Пир продолжается!",
   "extra": "Бесконечный конвейер · Endless Conveyor",
-  "wiki": "https://spire-codex.com/rus/events/endless_conveyor",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Endless_Conveyor#Dishes",
+  "otherWiki": "https://spire-codex.com/rus/events/endless_conveyor",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Endless%20Conveyor",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Pay 40 Gold. Add a random Colorless Card to your Deck. Continue feasting!",
+  "enExtra": "Endless Conveyor"
  },
  "events:ENDLESS_CONVEYOR.CLAM_ROLL": {
   "name": "Grab Clam Roll off the Belt",
   "ru": "Заказать рулет с устрицей",
   "desc": "Заплатить 40 золота и восстановить 10 ОЗ. Пир продолжается!",
   "extra": "Бесконечный конвейер · Endless Conveyor",
-  "wiki": "https://spire-codex.com/rus/events/endless_conveyor",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Endless_Conveyor#Dishes",
+  "otherWiki": "https://spire-codex.com/rus/events/endless_conveyor",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Endless%20Conveyor",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Pay 40 Gold. Heal 10 HP. Continue feasting!",
+  "enExtra": "Endless Conveyor"
  },
  "events:ENDLESS_CONVEYOR.LOCKED": {
   "name": "Broke",
   "ru": "Нет денег",
   "desc": "Вы бы с удовольствием отведали что-нибудь еще, но у вас не хватает золота.",
   "extra": "Бесконечный конвейер · Endless Conveyor",
-  "wiki": "https://spire-codex.com/rus/events/endless_conveyor",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Endless_Conveyor#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/endless_conveyor",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Endless%20Conveyor",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "You could eat more but you are out of Gold.",
+  "enExtra": "Endless Conveyor"
  },
  "events:BYRDONIS_NEST.TAKE": {
   "name": "Take the Egg",
   "ru": "Взять яйцо с собой",
   "desc": "Добавить карту «Яйцо птахоклюя» в колоду.",
   "extra": "Гнездо Птахоклюя · Byrdonis Nest",
-  "wiki": "https://spire-codex.com/rus/events/byrdonis_nest",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Byrdonis_Nest#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/byrdonis_nest",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Byrdonis%20Nest",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Add Byrdonis Egg to your Deck.",
+  "enExtra": "Byrdonis Nest"
  },
  "events:BYRDONIS_NEST.EAT": {
   "name": "Eat the Egg",
   "ru": "Съесть яйцо",
   "desc": "Повысить макс. ОЗ на 7.",
   "extra": "Гнездо Птахоклюя · Byrdonis Nest",
-  "wiki": "https://spire-codex.com/rus/events/byrdonis_nest",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Byrdonis_Nest#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/byrdonis_nest",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Byrdonis%20Nest",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Gain 7 Max HP.",
+  "enExtra": "Byrdonis Nest"
  },
  "events:TINKER_TIME.CHAOS": {
   "name": "Chaos",
   "ru": "Хаос",
   "desc": "Добавляет в руку случайную карту. В этом ходу она бесплатная.",
   "extra": "Научное испытание · Tinker Time",
-  "wiki": "https://spire-codex.com/rus/events/tinker_time",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tinker_Time#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/tinker_time",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Tinker%20Time",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Add a random card into your Hand. It's free to play this turn.",
+  "enExtra": "Tinker Time"
  },
  "events:TINKER_TIME.IMPROVEMENT": {
   "name": "Improvement",
   "ru": "Улучшение",
   "desc": "Улучшает случайную карту в конце боя.",
   "extra": "Научное испытание · Tinker Time",
-  "wiki": "https://spire-codex.com/rus/events/tinker_time",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tinker_Time#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/tinker_time",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Tinker%20Time",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "At the end of combat, Upgrade a random card.",
+  "enExtra": "Tinker Time"
  },
  "events:TINKER_TIME.EXPERTISE": {
   "name": "Expertise",
   "ru": "Знания",
   "desc": "Дает 2 силы и 2 ловкости.",
   "extra": "Научное испытание · Tinker Time",
-  "wiki": "https://spire-codex.com/rus/events/tinker_time",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tinker_Time#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/tinker_time",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Tinker%20Time",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Gain 2 Strength. Gain 2 Dexterity.",
+  "enExtra": "Tinker Time"
  },
  "events:TINKER_TIME.ENERGIZED": {
   "name": "Energized",
   "ru": "Энергия",
   "desc": "Дает 2 ед. энергии.",
   "extra": "Научное испытание · Tinker Time",
-  "wiki": "https://spire-codex.com/rus/events/tinker_time",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tinker_Time#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/tinker_time",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Tinker%20Time",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Gain 2 Energy.",
+  "enExtra": "Tinker Time"
  },
  "events:TINKER_TIME.POWER": {
   "name": "Gadget",
   "ru": "Устройство",
   "desc": "Создать Талант с особым эффектом.",
   "extra": "Научное испытание · Tinker Time",
-  "wiki": "https://spire-codex.com/rus/events/tinker_time",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tinker_Time#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/tinker_time",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Tinker%20Time",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Make a Power.",
+  "enExtra": "Tinker Time"
  },
  "events:TINKER_TIME.SKILL": {
   "name": "Protector",
   "ru": "Оберег",
   "desc": "Создать Навык.",
   "extra": "Научное испытание · Tinker Time",
-  "wiki": "https://spire-codex.com/rus/events/tinker_time",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tinker_Time#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/tinker_time",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Tinker%20Time",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Make a Skill.",
+  "enExtra": "Tinker Time"
  },
  "events:TINKER_TIME.WISDOM": {
   "name": "Wisdom",
   "ru": "Мудрость",
   "desc": "Вы добираете 3 карту.",
   "extra": "Научное испытание · Tinker Time",
-  "wiki": "https://spire-codex.com/rus/events/tinker_time",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tinker_Time#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/tinker_time",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Tinker%20Time",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Draw 3 cards.",
+  "enExtra": "Tinker Time"
  },
  "events:TINKER_TIME.CURIOUS": {
   "name": "Curious",
   "ru": "Любопытство",
-  "desc": "Стоимость Талантов снижается на 1 1 ед. энергии.",
+  "desc": "Стоимость Талантов снижается на 1 ед. энергии.",
   "extra": "Научное испытание · Tinker Time",
-  "wiki": "https://spire-codex.com/rus/events/tinker_time",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tinker_Time#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/tinker_time",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Tinker%20Time",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Powers cost 1 Energy less.",
+  "enExtra": "Tinker Time"
  },
  "events:TINKER_TIME.CHOOSE_CARD_TYPE": {
   "name": "Accept",
   "ru": "Согласиться",
   "desc": "Создать особую карту и добавить ее в колоду.",
   "extra": "Научное испытание · Tinker Time",
-  "wiki": "https://spire-codex.com/rus/events/tinker_time",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tinker_Time#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/tinker_time",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Tinker%20Time",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Create a custom card to add to your Deck.",
+  "enExtra": "Tinker Time"
  },
  "events:TINKER_TIME.VIOLENCE": {
   "name": "Violence",
   "ru": "Насилие",
   "desc": "Срабатывает 2 дополнительных раза.",
   "extra": "Научное испытание · Tinker Time",
-  "wiki": "https://spire-codex.com/rus/events/tinker_time",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tinker_Time#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/tinker_time",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Tinker%20Time",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Hits 2 additional times.",
+  "enExtra": "Tinker Time"
  },
  "events:TINKER_TIME.ATTACK": {
   "name": "Weapon",
   "ru": "Оружие",
   "desc": "Создать Атаку.",
   "extra": "Научное испытание · Tinker Time",
-  "wiki": "https://spire-codex.com/rus/events/tinker_time",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tinker_Time#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/tinker_time",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Tinker%20Time",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Make an Attack.",
+  "enExtra": "Tinker Time"
  },
  "events:TINKER_TIME.SAPPING": {
   "name": "Sapping",
   "ru": "Истощение",
   "desc": "Накладывает 2 слабости и 2 уязвимости.",
   "extra": "Научное испытание · Tinker Time",
-  "wiki": "https://spire-codex.com/rus/events/tinker_time",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tinker_Time#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/tinker_time",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Tinker%20Time",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Apply 2 Weak. Apply 2 Vulnerable.",
+  "enExtra": "Tinker Time"
  },
  "events:TINKER_TIME.CHOKING": {
   "name": "Choking",
   "ru": "Удушение",
   "desc": "Враг теряет 6 ОЗ каждый раз, когда вы разыгрываете карту в этом ходу.",
   "extra": "Научное испытание · Tinker Time",
-  "wiki": "https://spire-codex.com/rus/events/tinker_time",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tinker_Time#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/tinker_time",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Tinker%20Time",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Whenever you play a card this turn, the enemy loses 6 HP.",
+  "enExtra": "Tinker Time"
  },
  "events:PUNCH_OFF.NAB": {
   "name": "Nab",
   "ru": "Стянуть сокровище",
   "desc": "Вы добавите карту «Травма» в колоду и получите случайную реликвию.",
   "extra": "Кулачный бой · Punch Off",
-  "wiki": "https://spire-codex.com/rus/events/punch_off",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Punch_Off#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/punch_off",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Punch%20Off",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Add Injury to your Deck. Obtain a random Relic.",
+  "enExtra": "Punch Off"
  },
  "events:PUNCH_OFF.I_CAN_TAKE_THEM": {
   "name": "I Can Take Them",
   "ru": "Сразиться с ними",
   "desc": "Сразиться с агрегатами и получить награду получше.",
   "extra": "Кулачный бой · Punch Off",
-  "wiki": "https://spire-codex.com/rus/events/punch_off",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Punch_Off#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/punch_off",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Punch%20Off",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Fight them for Greater Rewards.",
+  "enExtra": "Punch Off"
  },
  "events:PUNCH_OFF.FIGHT": {
   "name": "Fight",
   "ru": "В бой!",
   "desc": "Начать бой в состязании по ударам.",
   "extra": "Кулачный бой · Punch Off",
-  "wiki": "https://spire-codex.com/rus/events/punch_off",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Punch_Off#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/punch_off",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Punch%20Off",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Start the punching contest.",
+  "enExtra": "Punch Off"
  },
  "events:WELLSPRING.BOTTLE": {
   "name": "Bottle",
   "ru": "Набрать воды в бутылку",
   "desc": "Получить 1 случайное зелье.",
   "extra": "Изумрудный источник · Wellspring",
-  "wiki": "https://spire-codex.com/rus/events/wellspring",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wellspring#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/wellspring",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Wellspring",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Procure 1 random Potion.",
+  "enExtra": "Wellspring"
  },
  "events:WELLSPRING.BATHE": {
   "name": "Bathe",
   "ru": "Искупаться",
   "desc": "Удалить 1 карту из колоды, добавить 1 карту «Угрызения совести» в колоду.",
   "extra": "Изумрудный источник · Wellspring",
-  "wiki": "https://spire-codex.com/rus/events/wellspring",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wellspring#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/wellspring",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Wellspring",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Remove 1 card from your Deck. Add 1 Guilty to your Deck.",
+  "enExtra": "Wellspring"
  },
  "events:RANWID_THE_ELDER.POTION": {
   "name": "Give Potion",
   "ru": "Отдать зелье",
   "desc": "Получить случайную реликвию.",
   "extra": "Старик Ранвид · Ranwid the Elder",
-  "wiki": "https://spire-codex.com/rus/events/ranwid_the_elder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ranwid_the_Elder#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/ranwid_the_elder",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Ranwid%20the%20Elder",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Obtain a random Relic.",
+  "enExtra": "Ranwid the Elder"
  },
  "events:RANWID_THE_ELDER.GOLD": {
   "name": "Give Gold Gold",
   "ru": "Отдать золото",
   "desc": "Получить случайную реликвию.",
   "extra": "Старик Ранвид · Ranwid the Elder",
-  "wiki": "https://spire-codex.com/rus/events/ranwid_the_elder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ranwid_the_Elder#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/ranwid_the_elder",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Ranwid%20the%20Elder",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Obtain a random Relic.",
+  "enExtra": "Ranwid the Elder"
  },
  "events:RANWID_THE_ELDER.RELIC": {
   "name": "Give Relic",
   "ru": "Отдать реликвию",
   "desc": "Получить 2 случайные реликвии.",
   "extra": "Старик Ранвид · Ranwid the Elder",
-  "wiki": "https://spire-codex.com/rus/events/ranwid_the_elder",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Ranwid_the_Elder#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/ranwid_the_elder",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Ranwid%20the%20Elder",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Obtain 2 random Relics.",
+  "enExtra": "Ranwid the Elder"
  },
  "events:GRAVE_OF_THE_FORGOTTEN.ACCEPT": {
   "name": "Accept the Relic",
   "ru": "Взять реликвию",
   "desc": "Получить реликвию «Позабытая душа».",
   "extra": "Могила забытых · Grave of the Forgotten",
-  "wiki": "https://spire-codex.com/rus/events/grave_of_the_forgotten",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Grave_of_the_Forgotten#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/grave_of_the_forgotten",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Grave%20of%20the%20Forgotten",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Obtain Forgotten Soul.",
+  "enExtra": "Grave of the Forgotten"
  },
  "events:GRAVE_OF_THE_FORGOTTEN.CONFRONT": {
   "name": "Confront with Truth",
   "ru": "Сказать ему правду",
   "desc": "Добавить карту «Гниение» в колоду. Наложить чары «Искра души» на карту, которую можно сжечь.",
   "extra": "Могила забытых · Grave of the Forgotten",
-  "wiki": "https://spire-codex.com/rus/events/grave_of_the_forgotten",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Grave_of_the_Forgotten#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/grave_of_the_forgotten",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Grave%20of%20the%20Forgotten",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Add Decay to your Deck. Enchant a card that Exhausts with Soul's Power.",
+  "enExtra": "Grave of the Forgotten"
  },
  "events:THE_LANTERN_KEY.FIGHT": {
   "name": "Fight",
   "ru": "В бой",
   "desc": "Вступить в бой за ключ.",
   "extra": "Ключ-фонарь · The Lantern Key",
-  "wiki": "https://spire-codex.com/rus/events/the_lantern_key",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Lantern_Key#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/the_lantern_key",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=The%20Lantern%20Key",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Fight for the key.",
+  "enExtra": "The Lantern Key"
  },
  "events:THE_LANTERN_KEY.KEEP_THE_KEY": {
   "name": "Keep the Key",
   "ru": "Оставить ключ себе",
   "desc": "Сразиться за владение ключом.",
   "extra": "Ключ-фонарь · The Lantern Key",
-  "wiki": "https://spire-codex.com/rus/events/the_lantern_key",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Lantern_Key#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/the_lantern_key",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=The%20Lantern%20Key",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Fight to obtain the Key.",
+  "enExtra": "The Lantern Key"
  },
  "events:THE_LANTERN_KEY.RETURN_THE_KEY": {
   "name": "Return the Key",
   "ru": "Вернуть ключ",
   "desc": "Получить 100 золота.",
   "extra": "Ключ-фонарь · The Lantern Key",
-  "wiki": "https://spire-codex.com/rus/events/the_lantern_key",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Lantern_Key#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/the_lantern_key",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=The%20Lantern%20Key",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Gain 100 Gold.",
+  "enExtra": "The Lantern Key"
  },
  "events:DENSE_VEGETATION.TRUDGE_ON": {
   "name": "Trudge On",
   "ru": "Продолжить путь",
   "desc": "Получить 61-99 золота и потерять 8 ОЗ.",
   "extra": "Густые заросли · Dense Vegetation",
-  "wiki": "https://spire-codex.com/rus/events/dense_vegetation",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dense_Vegetation#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/dense_vegetation",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Dense%20Vegetation",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Gain 61-99 Gold. Lose 8 HP.",
+  "enExtra": "Dense Vegetation"
  },
  "events:DENSE_VEGETATION.FIGHT": {
   "name": "Fight!",
   "ru": "В бой!",
   "desc": "Вступить в бой в зарослях.",
   "extra": "Густые заросли · Dense Vegetation",
-  "wiki": "https://spire-codex.com/rus/events/dense_vegetation",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dense_Vegetation#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/dense_vegetation",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Dense%20Vegetation",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Fight in the undergrowth.",
+  "enExtra": "Dense Vegetation"
  },
  "events:DENSE_VEGETATION.REST": {
   "name": "Rest",
   "ru": "Отдохнуть",
-  "desc": "Восстановить 30% Max ОЗ и сразиться с врагами.",
+  "desc": "Восстановить 30% максимальных ОЗ и сразиться с врагами.",
   "extra": "Густые заросли · Dense Vegetation",
-  "wiki": "https://spire-codex.com/rus/events/dense_vegetation",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dense_Vegetation#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/dense_vegetation",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Dense%20Vegetation",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Heal 30% Max HP. Fight some enemies.",
+  "enExtra": "Dense Vegetation"
  },
  "events:WELCOME_TO_WONGOS.BARGAIN_BIN": {
   "name": "Wongo''s Bargain Bin",
   "ru": "Скидка от «Вонго»",
   "desc": "Заплатить 100 золота и получить 1 случайную обычную реликвию.",
   "extra": "Добро пожаловать в «Вонго» · Welcome to Wongo's",
-  "wiki": "https://spire-codex.com/rus/events/welcome_to_wongos",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Welcome_to_Wongo%27s#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/welcome_to_wongos",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Welcome%20to%20Wongo's",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Pay 100 Gold. Obtain 1 random Common Relic.",
+  "enExtra": "Welcome to Wongo's"
  },
  "events:WELCOME_TO_WONGOS.FEATURED_ITEM": {
   "name": "Wongo''s Featured Item",
   "ru": "Акция от «Вонго»",
-  "desc": "Заплатить 200 золота и получить реликвию «случайная реликвия».",
+  "desc": "Заплатить 200 золота и получить случайную реликвию.",
   "extra": "Добро пожаловать в «Вонго» · Welcome to Wongo's",
-  "wiki": "https://spire-codex.com/rus/events/welcome_to_wongos",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Welcome_to_Wongo%27s#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/welcome_to_wongos",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Welcome%20to%20Wongo's",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Pay 200 Gold. Obtain a random Relic.",
+  "enExtra": "Welcome to Wongo's"
  },
  "events:WELCOME_TO_WONGOS.LEAVE": {
   "name": "Leave",
   "ru": "Уйти",
   "desc": "Ухудшить случайную карту.",
   "extra": "Добро пожаловать в «Вонго» · Welcome to Wongo's",
-  "wiki": "https://spire-codex.com/rus/events/welcome_to_wongos",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Welcome_to_Wongo%27s#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/welcome_to_wongos",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Welcome%20to%20Wongo's",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Downgrade a random card.",
+  "enExtra": "Welcome to Wongo's"
  },
  "events:WELCOME_TO_WONGOS.MYSTERY_BOX": {
   "name": "Wongo''s Mystery Box",
   "ru": "Сюрприз от «Вонго»",
-  "desc": "Заплатить 300 золота и получить 3 random реликвию после 5 боев.",
+  "desc": "Заплатить 300 золота и получить 3 случайные реликвии после 5 боёв.",
   "extra": "Добро пожаловать в «Вонго» · Welcome to Wongo's",
-  "wiki": "https://spire-codex.com/rus/events/welcome_to_wongos",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Welcome_to_Wongo%27s#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/welcome_to_wongos",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Welcome%20to%20Wongo's",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Pay 300 Gold. Obtain 3 random Relics after 5 combats.",
+  "enExtra": "Welcome to Wongo's"
  },
  "events:DOORS_OF_LIGHT_AND_DARK.DARK": {
   "name": "Dark Door",
   "ru": "Дверь тьмы",
   "desc": "Удалить 1 карту из колоды.",
   "extra": "Дверь света, дверь тьмы · Doors of Light and Dark",
-  "wiki": "https://spire-codex.com/rus/events/doors_of_light_and_dark",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Doors_of_Light_and_Dark#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/doors_of_light_and_dark",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Doors%20of%20Light%20and%20Dark",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Remove 1 card from your Deck.",
+  "enExtra": "Doors of Light and Dark"
  },
  "events:DOORS_OF_LIGHT_AND_DARK.LIGHT": {
   "name": "Light Door",
   "ru": "Дверь света",
-  "desc": "Улучшить 2 случайную карту.",
+  "desc": "Улучшить 2 случайные карты.",
   "extra": "Дверь света, дверь тьмы · Doors of Light and Dark",
-  "wiki": "https://spire-codex.com/rus/events/doors_of_light_and_dark",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Doors_of_Light_and_Dark#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/doors_of_light_and_dark",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Doors%20of%20Light%20and%20Dark",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Upgrade 2 random cards.",
+  "enExtra": "Doors of Light and Dark"
  },
  "events:JUNGLE_MAZE_ADVENTURE.SOLO_QUEST": {
   "name": "Solo Quest",
   "ru": "Пойти в лабиринт без них",
   "desc": "Получить 135-165 золота и потерять 18 ОЗ.",
   "extra": "Приключение в лабиринте · Jungle Maze Adventure",
-  "wiki": "https://spire-codex.com/rus/events/jungle_maze_adventure",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Jungle_Maze_Adventure#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/jungle_maze_adventure",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Jungle%20Maze%20Adventure",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Gain 135-165 Gold. Lose 18 HP.",
+  "enExtra": "Jungle Maze Adventure"
  },
  "events:JUNGLE_MAZE_ADVENTURE.JOIN_FORCES": {
   "name": "Join Forces",
   "ru": "Объединить силы",
   "desc": "Получить 35-65 золота.",
   "extra": "Приключение в лабиринте · Jungle Maze Adventure",
-  "wiki": "https://spire-codex.com/rus/events/jungle_maze_adventure",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Jungle_Maze_Adventure#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/jungle_maze_adventure",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Jungle%20Maze%20Adventure",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Gain 35-65 Gold.",
+  "enExtra": "Jungle Maze Adventure"
  },
  "events:STONE_OF_ALL_TIME.LIFT": {
   "name": "Drink and Lift",
   "ru": "Выпить зелье и поднять камень",
   "desc": "случайное зелье покинет вас, но вы повысите макс. ОЗ на 10.",
   "extra": "Вечный камень · Stone of All Time",
-  "wiki": "https://spire-codex.com/rus/events/stone_of_all_time",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Stone_of_All_Time#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/stone_of_all_time",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Stone%20of%20All%20Time",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose a random Potion. Gain 10 Max HP.",
+  "enExtra": "Stone of All Time"
  },
  "events:STONE_OF_ALL_TIME.PUSH": {
   "name": "Push",
   "ru": "Толкнуть камень",
   "desc": "Потерять 6 ОЗ и наложить на «Атаку» чары «Бодрость» 8раз.",
   "extra": "Вечный камень · Stone of All Time",
-  "wiki": "https://spire-codex.com/rus/events/stone_of_all_time",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Stone_of_All_Time#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/stone_of_all_time",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Stone%20of%20All%20Time",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 6 HP. Enchant an Attack with Vigorous 8.",
+  "enExtra": "Stone of All Time"
  },
  "events:TABLET_OF_TRUTH.SMASH": {
   "name": "Smash",
   "ru": "Разбить",
   "desc": "Восстановить 20 ОЗ.",
   "extra": "Скрижаль истины · Tablet of Truth",
-  "wiki": "https://spire-codex.com/rus/events/tablet_of_truth",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tablet_of_Truth#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/tablet_of_truth",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Tablet%20of%20Truth",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Heal 20 HP.",
+  "enExtra": "Tablet of Truth"
  },
  "events:TABLET_OF_TRUTH.DECIPHER_1": {
   "name": "Decipher",
   "ru": "Расшифровать надписи",
   "desc": "Снизить макс. ОЗ на 3 и улучшить случайную карту.",
   "extra": "Скрижаль истины · Tablet of Truth",
-  "wiki": "https://spire-codex.com/rus/events/tablet_of_truth",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tablet_of_Truth#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/tablet_of_truth",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Tablet%20of%20Truth",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 3 Max HP. Upgrade a random card.",
+  "enExtra": "Tablet of Truth"
  },
  "events:TABLET_OF_TRUTH.DECIPHER": {
   "name": "Lose Everything",
   "ru": "Потерять все",
   "desc": "Снизить макс. ОЗ на 3 и улучшить случайную карту.",
   "extra": "Скрижаль истины · Tablet of Truth",
-  "wiki": "https://spire-codex.com/rus/events/tablet_of_truth",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tablet_of_Truth#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/tablet_of_truth",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Tablet%20of%20Truth",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 6 Max HP. Upgrade a random card.",
+  "enExtra": "Tablet of Truth"
  },
  "events:TABLET_OF_TRUTH.GIVE_UP": {
   "name": "Give Up",
   "ru": "Сдаться",
   "desc": "Оставить расшифровку и уйти.",
   "extra": "Скрижаль истины · Tablet of Truth",
-  "wiki": "https://spire-codex.com/rus/events/tablet_of_truth",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tablet_of_Truth#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/tablet_of_truth",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Tablet%20of%20Truth",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Stop reading the text and leave.",
+  "enExtra": "Tablet of Truth"
  },
  "events:SAPPHIRE_SEED.EAT": {
   "name": "Consume",
   "ru": "Съесть семя",
   "desc": "Восстановить 9 ОЗ и улучшить карту в колоде.",
   "extra": "Сапфирное семя · Sapphire Seed",
-  "wiki": "https://spire-codex.com/rus/events/sapphire_seed",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sapphire_Seed#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/sapphire_seed",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Sapphire%20Seed",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Heal 9 HP. Upgrade a card in your Deck.",
+  "enExtra": "Sapphire Seed"
  },
  "events:SAPPHIRE_SEED.PLANT": {
   "name": "Plant and Nourish",
   "ru": "Посадить семя",
   "desc": "Наложить на карту чары «Посев».",
   "extra": "Сапфирное семя · Sapphire Seed",
-  "wiki": "https://spire-codex.com/rus/events/sapphire_seed",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sapphire_Seed#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/sapphire_seed",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Sapphire%20Seed",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Enchant a card with Sown.",
+  "enExtra": "Sapphire Seed"
  },
  "events:SUNKEN_TREASURY.FIRST_CHEST": {
   "name": "First Chest",
   "ru": "Открыть первый сундук",
   "desc": "Получить 52-67 золота.",
   "extra": "Затонувшая сокровищница · Sunken Treasury",
-  "wiki": "https://spire-codex.com/rus/events/sunken_treasury",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sunken_Treasury#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/sunken_treasury",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Sunken%20Treasury",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Gain 52-67 Gold.",
+  "enExtra": "Sunken Treasury"
  },
  "events:SUNKEN_TREASURY.SECOND_CHEST": {
   "name": "Second Chest",
   "ru": "Открыть второй сундук",
   "desc": "Получить 303-363 золота и «Алчность».",
   "extra": "Затонувшая сокровищница · Sunken Treasury",
-  "wiki": "https://spire-codex.com/rus/events/sunken_treasury",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sunken_Treasury#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/sunken_treasury",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Sunken%20Treasury",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Gain 303-363 Gold. Receive Greed.",
+  "enExtra": "Sunken Treasury"
  },
  "events:LUMINOUS_CHOIR.OFFER_TRIBUTE": {
   "name": "Offer Tribute",
   "ru": "Сделать подношение",
   "desc": "Заплатить 100-149 золота и получить случайную реликвию.",
   "extra": "Грибной хор · Luminous Choir",
-  "wiki": "https://spire-codex.com/rus/events/luminous_choir",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Luminous_Choir#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/luminous_choir",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Luminous%20Choir",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Pay 100-149 Gold. Obtain a random Relic.",
+  "enExtra": "Luminous Choir"
  },
  "events:LUMINOUS_CHOIR.REACH_INTO_THE_FLESH": {
   "name": "Reach into the Flesh",
   "ru": "Запустить пальцы в мякоть гриба",
   "desc": "Удалить 2 карты из колоды. Добавить в колоду карту «Споровый разум».",
   "extra": "Грибной хор · Luminous Choir",
-  "wiki": "https://spire-codex.com/rus/events/luminous_choir",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Luminous_Choir#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/luminous_choir",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Luminous%20Choir",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Remove 2 cards from your Deck. Add Spore Mind to your Deck.",
+  "enExtra": "Luminous Choir"
  },
  "events:SELF_HELP_BOOK.READ_THE_BACK": {
   "name": "Read the Back",
   "ru": "Прочитать аннотацию на обложке",
   "desc": "Выберите Атаку, на которую хотите наложить чары «Острая» 2 раз.",
   "extra": "Книга для чайников · Self-Help Book",
-  "wiki": "https://spire-codex.com/rus/events/self_help_book",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Self-Help_Book#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/self_help_book",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Self-Help%20Book",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Choose an Attack to Enchant with Sharp 2.",
+  "enExtra": "Self-Help Book"
  },
  "events:SELF_HELP_BOOK.READ_ENTIRE_BOOK": {
   "name": "Read the Entire Book",
   "ru": "Прочитать книгу целиком",
   "desc": "Выберите Талант, на который хотите наложить чары «Скорость» 2 раз.",
   "extra": "Книга для чайников · Self-Help Book",
-  "wiki": "https://spire-codex.com/rus/events/self_help_book",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Self-Help_Book#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/self_help_book",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Self-Help%20Book",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Choose a Power to Enchant with Swift 2.",
+  "enExtra": "Self-Help Book"
  },
  "events:SELF_HELP_BOOK.READ_PASSAGE": {
   "name": "Read a Random Passage",
   "ru": "Прочитать одну главу",
   "desc": "Выберите Навык, на который хотите наложить чары «Гибкость» 2 раз.",
   "extra": "Книга для чайников · Self-Help Book",
-  "wiki": "https://spire-codex.com/rus/events/self_help_book",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Self-Help_Book#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/self_help_book",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Self-Help%20Book",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Choose a Skill to Enchant with Nimble 2.",
+  "enExtra": "Self-Help Book"
  },
  "events:SELF_HELP_BOOK.NO_OPTIONS": {
   "name": "Move On",
   "ru": "Проигнорировать книгу",
   "desc": "У вас нет карты, на которые можно наложить чары.",
   "extra": "Книга для чайников · Self-Help Book",
-  "wiki": "https://spire-codex.com/rus/events/self_help_book",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Self-Help_Book#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/self_help_book",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Self-Help%20Book",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "You don't have any cards that can be Enchanted.",
+  "enExtra": "Self-Help Book"
  },
  "events:DROWNING_BEACON.BOTTLE": {
   "name": "Bottle",
   "ru": "Набрать воды",
   "desc": "Вам достается Сияющая водица.",
   "extra": "Тонущий маяк · Drowning Beacon",
-  "wiki": "https://spire-codex.com/rus/events/drowning_beacon",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Drowning_Beacon#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/drowning_beacon",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Drowning%20Beacon",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Procure Glowwater Potion.",
+  "enExtra": "Drowning Beacon"
  },
  "events:DROWNING_BEACON.CLIMB": {
   "name": "Climb",
   "ru": "Вскарабкаться",
   "desc": "Получить реликвию «Рассеивающая линза» и потерять 13 макс. ОЗ.",
   "extra": "Тонущий маяк · Drowning Beacon",
-  "wiki": "https://spire-codex.com/rus/events/drowning_beacon",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Drowning_Beacon#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/drowning_beacon",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Drowning%20Beacon",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Obtain Fresnel Lens. Lose 13 Max HP.",
+  "enExtra": "Drowning Beacon"
  },
  "events:THE_LEGENDS_WERE_TRUE.NAB_THE_MAP": {
   "name": "Nab the Map",
   "ru": "Схватить карту",
   "desc": "Получить «Карту сокровищ».",
   "extra": "Легендам следовало верить · The Legends Were True",
-  "wiki": "https://spire-codex.com/rus/events/the_legends_were_true",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Legends_Were_True#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/the_legends_were_true",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=The%20Legends%20Were%20True",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Receive the Spoils Map.",
+  "enExtra": "The Legends Were True"
  },
  "events:THE_LEGENDS_WERE_TRUE.SLOWLY_FIND_AN_EXIT": {
   "name": "Slowly Find an Exit",
   "ru": "Осторожно направиться к выходу",
   "desc": "Потерять 8 ОЗ и получить 1 случайное зелье.",
   "extra": "Легендам следовало верить · The Legends Were True",
-  "wiki": "https://spire-codex.com/rus/events/the_legends_were_true",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Legends_Were_True#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/the_legends_were_true",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=The%20Legends%20Were%20True",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 8 HP. Procure 1 random Potion.",
+  "enExtra": "The Legends Were True"
  },
  "events:SYMBIOTE.KILL_WITH_FIRE": {
   "name": "Kill with Fire",
   "ru": "Сжечь ее",
   "desc": "Выберите карту, которую хотите преобразовать.",
   "extra": "Симбиот · Symbiote",
-  "wiki": "https://spire-codex.com/rus/events/symbiote",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Symbiote#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/symbiote",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Symbiote",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Choose a card to Transform.",
+  "enExtra": "Symbiote"
  },
  "events:SYMBIOTE.APPROACH": {
   "name": "Approach",
   "ru": "Подойти еще ближе",
   "desc": "Наложить на одну из «Атак» чары «Чудовищная».",
   "extra": "Симбиот · Symbiote",
-  "wiki": "https://spire-codex.com/rus/events/symbiote",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Symbiote#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/symbiote",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Symbiote",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Enchant an Attack with Corrupted.",
+  "enExtra": "Symbiote"
  },
  "events:LOST_WISP.SEARCH": {
   "name": "Search the Nearby Area",
   "ru": "Осмотреться",
   "desc": "Получить 45-75 золота.",
   "extra": "Блуждающий огонек · The Lost Wisp",
-  "wiki": "https://spire-codex.com/rus/events/lost_wisp",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Lost_Wisp#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/lost_wisp",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=The%20Lost%20Wisp",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Gain 45-75 Gold.",
+  "enExtra": "The Lost Wisp"
  },
  "events:LOST_WISP.CLAIM": {
   "name": "Capture the Wisp",
   "ru": "Схватить огонек",
   "desc": "Добавить карту «Гниение» в колоду и получить реликвию «Блуждающий огонек».",
   "extra": "Блуждающий огонек · The Lost Wisp",
-  "wiki": "https://spire-codex.com/rus/events/lost_wisp",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Lost_Wisp#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/lost_wisp",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=The%20Lost%20Wisp",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Add Decay to your Deck. Obtain the Lost Wisp.",
+  "enExtra": "The Lost Wisp"
  },
  "events:CRYSTAL_SPHERE.PAYMENT_PLAN": {
   "name": "Payment Plan",
   "ru": "Заплатить",
   "desc": "Получить «Долг» и 6 предсказание.",
   "extra": "Хрустальный шар · Crystal Sphere",
-  "wiki": "https://spire-codex.com/rus/events/crystal_sphere",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Crystal_Sphere#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/crystal_sphere",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Crystal%20Sphere",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Gain a Debt. Divine 6 times.",
+  "enExtra": "Crystal Sphere"
  },
  "events:CRYSTAL_SPHERE.UNCOVER_FUTURE": {
   "name": "Uncover Future",
   "ru": "Узнать будущее",
   "desc": "Заплатить 51-99 золота и получить 3 предсказание.",
   "extra": "Хрустальный шар · Crystal Sphere",
-  "wiki": "https://spire-codex.com/rus/events/crystal_sphere",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Crystal_Sphere#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/crystal_sphere",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Crystal%20Sphere",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Pay 51-99 Gold. Divine 3 times.",
+  "enExtra": "Crystal Sphere"
  },
  "events:FIELD_OF_MAN_SIZED_HOLES.ENTER_YOUR_HOLE": {
   "name": "Enter Your Hole",
   "ru": "Войти в отверстие",
   "desc": "Наложить на карту чары «Свое место».",
   "extra": "Поле силуэтов · Field of Man-Sized Holes",
-  "wiki": "https://spire-codex.com/rus/events/field_of_man_sized_holes",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Field_of_Man-Sized_Holes#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/field_of_man_sized_holes",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Field%20of%20Man-Sized%20Holes",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Enchant a card with Perfect Fit.",
+  "enExtra": "Field of Man-Sized Holes"
  },
  "events:FIELD_OF_MAN_SIZED_HOLES.RESIST": {
   "name": "Resist",
   "ru": "Воздержаться",
   "desc": "Удалить 2 карту из колоды. Добавить в колоду карту «Обыденность».",
   "extra": "Поле силуэтов · Field of Man-Sized Holes",
-  "wiki": "https://spire-codex.com/rus/events/field_of_man_sized_holes",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Field_of_Man-Sized_Holes#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/field_of_man_sized_holes",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Field%20of%20Man-Sized%20Holes",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Remove 2 cards from your Deck. Add Normality to your Deck.",
+  "enExtra": "Field of Man-Sized Holes"
  },
  "events:UNREST_SITE.KILL": {
   "name": "Kill the Trees",
   "ru": "Избавиться от деревьев",
   "desc": "Снизить макс. ОЗ на 8 и получить случайную реликвию.",
   "extra": "Огненный привал · Unrest Site",
-  "wiki": "https://spire-codex.com/rus/events/unrest_site",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Unrest_Site#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/unrest_site",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Unrest%20Site",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 8 Max HP. Obtain a random Relic.",
+  "enExtra": "Unrest Site"
  },
  "events:UNREST_SITE.REST": {
   "name": "Rest Anyways",
   "ru": "Лечь спать",
   "desc": "Восстановить ОЗ, но заработать «Бессонницу».",
   "extra": "Огненный привал · Unrest Site",
-  "wiki": "https://spire-codex.com/rus/events/unrest_site",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Unrest_Site#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/unrest_site",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Unrest%20Site",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Heal to full HP. Receive Poor Sleep.",
+  "enExtra": "Unrest Site"
  },
  "events:ROUND_TEA_PARTY.PICK_FIGHT": {
   "name": "Pick a Fight",
   "ru": "Вызвать его на дуэль",
   "desc": "Потерять 11 ОЗ и получить случайную реликвию.",
   "extra": "Чаепитие за круглым столом · The Round Tea Party",
-  "wiki": "https://spire-codex.com/rus/events/round_tea_party",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Round_Tea_Party#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/round_tea_party",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=The%20Round%20Tea%20Party",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 11 HP. Obtain a random Relic.",
+  "enExtra": "The Round Tea Party"
  },
  "events:ROUND_TEA_PARTY.ENJOY_TEA": {
   "name": "Enjoy Your Tea",
   "ru": "Выпить чаю",
   "desc": "Получить реликвию «Королевский яд» и полностью восстановить ОЗ.",
   "extra": "Чаепитие за круглым столом · The Round Tea Party",
-  "wiki": "https://spire-codex.com/rus/events/round_tea_party",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Round_Tea_Party#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/round_tea_party",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=The%20Round%20Tea%20Party",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Obtain Royal Poison. Heal to full HP.",
+  "enExtra": "The Round Tea Party"
  },
  "events:INFESTED_AUTOMATON.TOUCH_CORE": {
   "name": "Touch the Core",
   "ru": "Прикоснуться к ядру",
   "desc": "Получить случайную карту с нулевой стоимостью.",
   "extra": "Зараженный автоматон · Infested Automaton",
-  "wiki": "https://spire-codex.com/rus/events/infested_automaton",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Infested_Automaton#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/infested_automaton",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Infested%20Automaton",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Obtain a random 0 cost card.",
+  "enExtra": "Infested Automaton"
  },
  "events:INFESTED_AUTOMATON.STUDY": {
   "name": "Study",
   "ru": "Осмотреть его",
   "desc": "Получить случайный Талант.",
   "extra": "Зараженный автоматон · Infested Automaton",
-  "wiki": "https://spire-codex.com/rus/events/infested_automaton",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Infested_Automaton#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/infested_automaton",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Infested%20Automaton",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Obtain a random Power.",
+  "enExtra": "Infested Automaton"
  },
  "events:DOLL_ROOM.RANDOM": {
   "name": "Pick at Random",
   "ru": "Выбрать куклу наугад",
   "desc": "Получить случайную кукольную реликвию.",
   "extra": "Комната с куклами · Doll Room",
-  "wiki": "https://spire-codex.com/rus/events/doll_room",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Doll_Room#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/doll_room",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Doll%20Room",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Obtain a random Doll Relic.",
+  "enExtra": "Doll Room"
  },
  "events:DOLL_ROOM.EXAMINE": {
   "name": "Examine Each and Make the Best Choice",
   "ru": "Осмотреть всех кукол и выбрать лучшую",
   "desc": "Потерять 15 ОЗ и выбрать 1 из 3 кукольных реликвий.",
   "extra": "Комната с куклами · Doll Room",
-  "wiki": "https://spire-codex.com/rus/events/doll_room",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Doll_Room#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/doll_room",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Doll%20Room",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 15 HP. Choose 1 of 3 Doll Relics.",
+  "enExtra": "Doll Room"
  },
  "events:DOLL_ROOM.TAKE_SOME_TIME": {
   "name": "Take Some Time",
   "ru": "Хорошенько подумать",
   "desc": "Потерять 5 ОЗ и выбрать 1 из 2 кукольных реликвий.",
   "extra": "Комната с куклами · Doll Room",
-  "wiki": "https://spire-codex.com/rus/events/doll_room",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Doll_Room#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/doll_room",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Doll%20Room",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 5 HP. Choose 1 of 2 Doll Relics.",
+  "enExtra": "Doll Room"
  },
  "events:WHISPERING_HOLLOW.GOLD": {
   "name": "Exchange Gold",
   "ru": "Обменять золото",
   "desc": "Отдать 26-44 золота и получить 2 случайных зелья.",
   "extra": "Тихая лощина · Whispering Hollow",
-  "wiki": "https://spire-codex.com/rus/events/whispering_hollow",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Whispering_Hollow#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/whispering_hollow",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Whispering%20Hollow",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 26-44 Gold. Procure 2 random Potions.",
+  "enExtra": "Whispering Hollow"
  },
  "events:WHISPERING_HOLLOW.HUG": {
   "name": "Hug the Tree",
   "ru": "Обнять дерево",
   "desc": "Потерять 9 ОЗ и преобразовать одну из карт на выбор.",
   "extra": "Тихая лощина · Whispering Hollow",
-  "wiki": "https://spire-codex.com/rus/events/whispering_hollow",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Whispering_Hollow#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/whispering_hollow",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Whispering%20Hollow",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 9 HP. Choose a card to Transform.",
+  "enExtra": "Whispering Hollow"
  },
  "events:BATTLEWORN_DUMMY.SETTING_1": {
   "name": "Setting 1",
   "ru": "Режим №1",
   "desc": "Бой против тренажера с 75 ОЗ. Вы получите 1 случайное зелье.",
   "extra": "Боевой тренажер · Battleworn Dummy",
-  "wiki": "https://spire-codex.com/rus/events/battleworn_dummy",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Battleworn_Dummy#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/battleworn_dummy",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Battleworn%20Dummy",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Fight a 75 HP dummy. Procure 1 random Potion.",
+  "enExtra": "Battleworn Dummy"
  },
  "events:BATTLEWORN_DUMMY.SETTING_3": {
   "name": "Setting 3",
   "ru": "Режим №3",
   "desc": "Бой против тренажера с 300 ОЗ. Вы получите случайную реликвию.",
   "extra": "Боевой тренажер · Battleworn Dummy",
-  "wiki": "https://spire-codex.com/rus/events/battleworn_dummy",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Battleworn_Dummy#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/battleworn_dummy",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Battleworn%20Dummy",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Fight a 300 HP dummy. Obtain a random Relic.",
+  "enExtra": "Battleworn Dummy"
  },
  "events:BATTLEWORN_DUMMY.SETTING_2": {
   "name": "Setting 2",
   "ru": "Режим №2",
   "desc": "Бой против тренажера с 150 ОЗ. Вы улучшите 2 случайные карты.",
   "extra": "Боевой тренажер · Battleworn Dummy",
-  "wiki": "https://spire-codex.com/rus/events/battleworn_dummy",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Battleworn_Dummy#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/battleworn_dummy",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Battleworn%20Dummy",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Fight a 150 HP dummy. Upgrade 2 random cards.",
+  "enExtra": "Battleworn Dummy"
  },
  "events:POTION_COURIER.RANSACK": {
   "name": "Ransack",
   "ru": "Обыскать перевозчика",
   "desc": "Получить 1 случайное необычное зелье.",
   "extra": "Перевозчик зелий · Potion Courier",
-  "wiki": "https://spire-codex.com/rus/events/potion_courier",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Potion_Courier#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/potion_courier",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Potion%20Courier",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Procure 1 random Uncommon Potion.",
+  "enExtra": "Potion Courier"
  },
  "events:POTION_COURIER.GRAB_POTIONS": {
   "name": "Grab Potions",
   "ru": "Прикарманить зелья",
   "desc": "Получить 3 мерзкое зелье.",
   "extra": "Перевозчик зелий · Potion Courier",
-  "wiki": "https://spire-codex.com/rus/events/potion_courier",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Potion_Courier#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/potion_courier",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Potion%20Courier",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Procure 3 Foul Potions.",
+  "enExtra": "Potion Courier"
  },
  "events:WOOD_CARVINGS.TORUS": {
   "name": "Torus",
   "ru": "Торус",
   "desc": "Преобразовать 1 начальную карту в карту «Торическая выдержка».",
   "extra": "Деревянные фигурки · Wood Carvings",
-  "wiki": "https://spire-codex.com/rus/events/wood_carvings",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wood_Carvings#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/wood_carvings",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Wood%20Carvings",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Choose 1 starter card to Transform into Toric Toughness.",
+  "enExtra": "Wood Carvings"
  },
  "events:WOOD_CARVINGS.BIRD": {
   "name": "Bird",
   "ru": "Птица",
   "desc": "Преобразовать 1 начальную карту в карту «Клюв».",
   "extra": "Деревянные фигурки · Wood Carvings",
-  "wiki": "https://spire-codex.com/rus/events/wood_carvings",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wood_Carvings#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/wood_carvings",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Wood%20Carvings",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Choose 1 starter card to Transform into Peck.",
+  "enExtra": "Wood Carvings"
  },
  "events:WOOD_CARVINGS.SNAKE": {
   "name": "Snake",
   "ru": "Змея",
   "desc": "Наложить на 1 карту чары «Зигзаг».",
   "extra": "Деревянные фигурки · Wood Carvings",
-  "wiki": "https://spire-codex.com/rus/events/wood_carvings",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wood_Carvings#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/wood_carvings",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Wood%20Carvings",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Enchant 1 card with Slither.",
+  "enExtra": "Wood Carvings"
  },
  "events:TRIAL.ACCEPT": {
   "name": "Accept",
   "ru": "Согласиться",
   "desc": "Принять участие в заседании.",
   "extra": "Суд · The Trial",
-  "wiki": "https://spire-codex.com/rus/events/trial",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Trial#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/trial",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=The%20Trial",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Serve as today's Decider.",
+  "enExtra": "The Trial"
  },
  "events:TRIAL.INNOCENT": {
   "name": "DECIDE: Innocent",
   "ru": "Невиновна!",
   "desc": "Добавить карту «Стыд» в колоду и улучшить 2 карты.",
   "extra": "Суд · The Trial",
-  "wiki": "https://spire-codex.com/rus/events/trial",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Trial#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/trial",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=The%20Trial",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Add Shame to your Deck. Upgrade 2 cards.",
+  "enExtra": "The Trial"
  },
  "events:TRIAL.GUILTY": {
   "name": "DECIDE: Guilty",
   "ru": "Виновна!",
   "desc": "Добавить карту «Сожаление» в колоду и получить 2 случайные реликвии.",
   "extra": "Суд · The Trial",
-  "wiki": "https://spire-codex.com/rus/events/trial",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Trial#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/trial",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=The%20Trial",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Add Regret to your Deck. Obtain 2 random Relics.",
+  "enExtra": "The Trial"
  },
  "events:TRIAL.REJECT": {
   "name": "Reject",
   "ru": "Отказаться",
   "desc": "Отказаться нельзя.",
   "extra": "Суд · The Trial",
-  "wiki": "https://spire-codex.com/rus/events/trial",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Trial#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/trial",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=The%20Trial",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "You are not allowed to Reject.",
+  "enExtra": "The Trial"
  },
  "events:MORPHIC_GROVE.LONER": {
   "name": "Loner",
   "ru": "Подойти к одинокому морфу",
   "desc": "Повысить макс. ОЗ на 5.",
   "extra": "Встреча с морфами · Morphic Grove",
-  "wiki": "https://spire-codex.com/rus/events/morphic_grove",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Morphic_Grove#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/morphic_grove",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Morphic%20Grove",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Gain 5 Max HP.",
+  "enExtra": "Morphic Grove"
  },
  "events:MORPHIC_GROVE.GROUP": {
   "name": "Group",
   "ru": "Подойтие к группе",
   "desc": "Потерять ВСЕ золото. Преобразовать 2 карты.",
   "extra": "Встреча с морфами · Morphic Grove",
-  "wiki": "https://spire-codex.com/rus/events/morphic_grove",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Morphic_Grove#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/morphic_grove",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Morphic%20Grove",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose ALL of your Gold. Transform 2 cards.",
+  "enExtra": "Morphic Grove"
  },
  "events:SLIPPERY_BRIDGE.HOLD_ON_3": {
   "name": "Hold On",
   "ru": "Удержать равновесие",
   "desc": "Потерять 6 ОЗ и подставить случайную карту в вариант выше.",
   "extra": "Скользкий мост · Slippery Bridge",
-  "wiki": "https://spire-codex.com/rus/events/slippery_bridge",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Slippery_Bridge#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/slippery_bridge",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Slippery%20Bridge",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 6 HP. The card in the above option is randomized.",
+  "enExtra": "Slippery Bridge"
  },
  "events:SLIPPERY_BRIDGE.OVERCOME": {
   "name": "Overcome",
   "ru": "Превозмочь",
   "desc": "Удалить карту «случайная карта» из колоды.",
   "extra": "Скользкий мост · Slippery Bridge",
-  "wiki": "https://spire-codex.com/rus/events/slippery_bridge",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Slippery_Bridge#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/slippery_bridge",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Slippery%20Bridge",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "a random Card is removed from your Deck.",
+  "enExtra": "Slippery Bridge"
  },
  "events:SLIPPERY_BRIDGE.HOLD_ON_0": {
   "name": "Hold On",
   "ru": "Удержать равновесие",
   "desc": "Потерять 3 ОЗ и подставить случайную карту в вариант выше.",
   "extra": "Скользкий мост · Slippery Bridge",
-  "wiki": "https://spire-codex.com/rus/events/slippery_bridge",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Slippery_Bridge#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/slippery_bridge",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Slippery%20Bridge",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 3 HP. The card in the above option is randomized.",
+  "enExtra": "Slippery Bridge"
  },
  "events:SLIPPERY_BRIDGE.HOLD_ON_2": {
   "name": "Hold On",
   "ru": "Удержать равновесие",
   "desc": "Потерять 5 ОЗ и подставить случайную карту в вариант выше.",
   "extra": "Скользкий мост · Slippery Bridge",
-  "wiki": "https://spire-codex.com/rus/events/slippery_bridge",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Slippery_Bridge#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/slippery_bridge",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Slippery%20Bridge",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 5 HP. The card in the above option is randomized.",
+  "enExtra": "Slippery Bridge"
  },
  "events:SLIPPERY_BRIDGE.HOLD_ON_1": {
   "name": "Hold On",
   "ru": "Удержать равновесие",
   "desc": "Потерять 4 ОЗ и подставить случайную карту в вариант выше.",
   "extra": "Скользкий мост · Slippery Bridge",
-  "wiki": "https://spire-codex.com/rus/events/slippery_bridge",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Slippery_Bridge#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/slippery_bridge",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Slippery%20Bridge",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 4 HP. The card in the above option is randomized.",
+  "enExtra": "Slippery Bridge"
  },
  "events:SLIPPERY_BRIDGE.HOLD_ON_4": {
   "name": "Hold On",
   "ru": "Удержать равновесие",
   "desc": "Потерять 7 ОЗ и подставить случайную карту в вариант выше.",
   "extra": "Скользкий мост · Slippery Bridge",
-  "wiki": "https://spire-codex.com/rus/events/slippery_bridge",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Slippery_Bridge#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/slippery_bridge",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Slippery%20Bridge",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 7 HP. The card in the above option is randomized.",
+  "enExtra": "Slippery Bridge"
  },
  "events:SLIPPERY_BRIDGE.HOLD_ON_6": {
   "name": "Hold On",
   "ru": "Удержать равновесие",
   "desc": "Потерять 9 ОЗ и подставить случайную карту в вариант выше.",
   "extra": "Скользкий мост · Slippery Bridge",
-  "wiki": "https://spire-codex.com/rus/events/slippery_bridge",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Slippery_Bridge#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/slippery_bridge",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Slippery%20Bridge",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 9 HP. The card in the above option is randomized.",
+  "enExtra": "Slippery Bridge"
  },
  "events:SLIPPERY_BRIDGE.HOLD_ON_LOOP": {
   "name": "Hold On",
   "ru": "Удержать равновесие",
   "desc": "Потерять 10 ОЗ и подставить случайную карту в вариант выше.",
   "extra": "Скользкий мост · Slippery Bridge",
-  "wiki": "https://spire-codex.com/rus/events/slippery_bridge",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Slippery_Bridge#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/slippery_bridge",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Slippery%20Bridge",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 10 HP. The card in the above option is randomized.",
+  "enExtra": "Slippery Bridge"
  },
  "events:SLIPPERY_BRIDGE.HOLD_ON_5": {
   "name": "Hold On",
   "ru": "Удержать равновесие",
   "desc": "Потерять 8 ОЗ и подставить случайную карту в вариант выше.",
   "extra": "Скользкий мост · Slippery Bridge",
-  "wiki": "https://spire-codex.com/rus/events/slippery_bridge",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Slippery_Bridge#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/slippery_bridge",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Slippery%20Bridge",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 8 HP. The card in the above option is randomized.",
+  "enExtra": "Slippery Bridge"
  },
  "events:AROMA_OF_CHAOS.MAINTAIN_CONTROL": {
   "name": "Maintain Control",
   "ru": "Сосредоточиться",
   "desc": "Улучшить карту в колоде.",
   "extra": "Аромат хаоса · Aroma of Chaos",
-  "wiki": "https://spire-codex.com/rus/events/aroma_of_chaos",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Aroma_of_Chaos#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/aroma_of_chaos",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Aroma%20of%20Chaos",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Upgrade a card in your Deck.",
+  "enExtra": "Aroma of Chaos"
  },
  "events:AROMA_OF_CHAOS.LET_GO": {
   "name": "Let Go",
   "ru": "Расслабиться",
   "desc": "Преобразовать карту в колоде.",
   "extra": "Аромат хаоса · Aroma of Chaos",
-  "wiki": "https://spire-codex.com/rus/events/aroma_of_chaos",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Aroma_of_Chaos#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/aroma_of_chaos",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Aroma%20of%20Chaos",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Transform a card in your Deck.",
+  "enExtra": "Aroma of Chaos"
  },
  "events:TRASH_HEAP.DIVE_IN": {
   "name": "Dive In",
   "ru": "Покопаться",
   "desc": "Потерять 8 ОЗ и получить случайную забытую реликвию из прошлого.",
   "extra": "Куча мусора · Trash Heap",
-  "wiki": "https://spire-codex.com/rus/events/trash_heap",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Trash_Heap#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/trash_heap",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Trash%20Heap",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 8 HP. Obtain a random forgotten Relic from the past.",
+  "enExtra": "Trash Heap"
  },
  "events:TRASH_HEAP.GRAB": {
   "name": "Grab Random Junk",
   "ru": "Схватить что попало",
   "desc": "Получить 100 золота и случайную забытую карту из прошлого.",
   "extra": "Куча мусора · Trash Heap",
-  "wiki": "https://spire-codex.com/rus/events/trash_heap",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Trash_Heap#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/trash_heap",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Trash%20Heap",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Gain 100 Gold. Obtain a random forgotten card from the past.",
+  "enExtra": "Trash Heap"
  },
  "events:BRAIN_LEECH.SHARE_KNOWLEDGE": {
   "name": "Share Knowledge",
   "ru": "Поделиться знаниями",
   "desc": "Добавить 1 из 5 случайных карт на выбор в колоду.",
   "extra": "Мозговая пиявка · Brain Leech",
-  "wiki": "https://spire-codex.com/rus/events/brain_leech",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Brain_Leech#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/brain_leech",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Brain%20Leech",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Choose 1 of 5 random cards to add to your Deck.",
+  "enExtra": "Brain Leech"
  },
  "events:BRAIN_LEECH.RIP": {
   "name": "Rip the Leech Off",
   "ru": "Сорвать пиявку",
   "desc": "Потерять 5 ОЗ и получить бесцветную карту в награду.",
   "extra": "Мозговая пиявка · Brain Leech",
-  "wiki": "https://spire-codex.com/rus/events/brain_leech",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Brain_Leech#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/brain_leech",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Brain%20Leech",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 5 HP. Gain a Colorless card reward.",
+  "enExtra": "Brain Leech"
  },
  "events:ABYSSAL_BATHS.EXIT_BATHS": {
   "name": "Exit Baths",
   "ru": "Выйти",
   "desc": "Покинуть бани и закончить купание.",
   "extra": "Глубинные бани · Abyssal Baths",
-  "wiki": "https://spire-codex.com/rus/events/abyssal_baths",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Abyssal_Baths#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/abyssal_baths",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Abyssal%20Baths",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Leave the baths.",
+  "enExtra": "Abyssal Baths"
  },
  "events:ABYSSAL_BATHS.ABSTAIN": {
   "name": "Abstain",
   "ru": "Воздержаться",
   "desc": "Восстановить 10 ОЗ.",
   "extra": "Глубинные бани · Abyssal Baths",
-  "wiki": "https://spire-codex.com/rus/events/abyssal_baths",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Abyssal_Baths#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/abyssal_baths",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Abyssal%20Baths",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Heal 10 HP.",
+  "enExtra": "Abyssal Baths"
  },
  "events:ABYSSAL_BATHS.IMMERSE": {
   "name": "Immerse",
   "ru": "Окунуться",
   "desc": "Повысить макс. ОЗ на 2 и получить 3 урона.",
   "extra": "Глубинные бани · Abyssal Baths",
-  "wiki": "https://spire-codex.com/rus/events/abyssal_baths",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Abyssal_Baths#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/abyssal_baths",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Abyssal%20Baths",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Gain 2 Max HP. Take 3 damage.",
+  "enExtra": "Abyssal Baths"
  },
  "events:ABYSSAL_BATHS.LINGER": {
   "name": "Linger",
   "ru": "Остаться",
   "desc": "Повысить макс. ОЗ на 2 и получить 3 урона.",
   "extra": "Глубинные бани · Abyssal Baths",
-  "wiki": "https://spire-codex.com/rus/events/abyssal_baths",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Abyssal_Baths#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/abyssal_baths",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Abyssal%20Baths",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Gain 2 Max HP. Take 3 damage.",
+  "enExtra": "Abyssal Baths"
  },
  "events:REFLECTIONS.TOUCH_A_MIRROR": {
   "name": "Touch a Mirror",
   "ru": "Прикоснуться к зеркалу",
   "desc": "Ухудшить 2 случайные карты. Улучшить 4 случайные карты.",
   "extra": "Зеркало «Олакрез» · Reflections snoitcelfeR",
-  "wiki": "https://spire-codex.com/rus/events/reflections",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Reflections_snoitcelfeR#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/reflections",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Reflections%20snoitcelfeR",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Downgrade 2 random cards. Upgrade 4 random cards.",
+  "enExtra": "Reflections snoitcelfeR"
  },
  "events:REFLECTIONS.SHATTER": {
   "name": "Shatter",
   "ru": "Разбить зеркало",
   "desc": "Удвоить колоду и добавить в нее «Черную полосу».",
   "extra": "Зеркало «Олакрез» · Reflections snoitcelfeR",
-  "wiki": "https://spire-codex.com/rus/events/reflections",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Reflections_snoitcelfeR#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/reflections",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Reflections%20snoitcelfeR",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Duplicate your Deck. Receive Bad Luck.",
+  "enExtra": "Reflections snoitcelfeR"
  },
  "events:COLORFUL_PHILOSOPHERS.SILENT": {
   "name": "Green",
   "ru": "Зеленый",
   "desc": "Получить 3 карту Безмолвной.",
   "extra": "Разноцветные философы · Colorful Philosophers",
-  "wiki": "https://spire-codex.com/rus/events/colorful_philosophers",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Colorful_Philosophers#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/colorful_philosophers",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Colorful%20Philosophers",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Obtain 3 Silent cards.",
+  "enExtra": "Colorful Philosophers"
  },
  "events:COLORFUL_PHILOSOPHERS.IRONCLAD": {
   "name": "Red",
   "ru": "Красный",
   "desc": "Получить 3 карту Латоносца.",
   "extra": "Разноцветные философы · Colorful Philosophers",
-  "wiki": "https://spire-codex.com/rus/events/colorful_philosophers",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Colorful_Philosophers#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/colorful_philosophers",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Colorful%20Philosophers",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Obtain 3 Ironclad cards.",
+  "enExtra": "Colorful Philosophers"
  },
  "events:COLORFUL_PHILOSOPHERS.NECROBINDER": {
   "name": "Pink",
   "ru": "Розовый",
   "desc": "Получить 3 карту Призывающей.",
   "extra": "Разноцветные философы · Colorful Philosophers",
-  "wiki": "https://spire-codex.com/rus/events/colorful_philosophers",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Colorful_Philosophers#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/colorful_philosophers",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Colorful%20Philosophers",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Obtain 3 Necrobinder cards.",
+  "enExtra": "Colorful Philosophers"
  },
  "events:COLORFUL_PHILOSOPHERS.DEFECT": {
   "name": "Blue",
   "ru": "Синий",
   "desc": "Получить 3 карту Дефекта.",
   "extra": "Разноцветные философы · Colorful Philosophers",
-  "wiki": "https://spire-codex.com/rus/events/colorful_philosophers",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Colorful_Philosophers#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/colorful_philosophers",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Colorful%20Philosophers",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Obtain 3 Defect cards.",
+  "enExtra": "Colorful Philosophers"
  },
  "events:COLORFUL_PHILOSOPHERS.REGENT": {
   "name": "Orange",
   "ru": "Оранжевый",
   "desc": "Получить 3 карту Наследника.",
   "extra": "Разноцветные философы · Colorful Philosophers",
-  "wiki": "https://spire-codex.com/rus/events/colorful_philosophers",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Colorful_Philosophers#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/colorful_philosophers",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Colorful%20Philosophers",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Obtain 3 Regent cards.",
+  "enExtra": "Colorful Philosophers"
  },
  "events:COLORFUL_PHILOSOPHERS.FOOL": {
   "name": "Yellow",
   "ru": "Желтый",
-  "desc": "Получить 3 карту Шута.",
+  "desc": "Получить 3 карты Шута.",
   "extra": "Разноцветные философы · Colorful Philosophers",
-  "wiki": "https://spire-codex.com/rus/events/colorful_philosophers",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Colorful_Philosophers#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/colorful_philosophers",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Colorful%20Philosophers",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Receive 3 Fool cards.",
+  "enExtra": "Colorful Philosophers"
  },
  "events:AMALGAMATOR.COMBINE_STRIKES": {
   "name": "Combine Strikes",
   "ru": "Смешать 2 «Удара»",
   "desc": "Удалить 2 «Удара». В колоду добавится карта «Превосходный удар».",
   "extra": "Смеситель · Amalgamator",
-  "wiki": "https://spire-codex.com/rus/events/amalgamator",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Amalgamator#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/amalgamator",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Amalgamator",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Remove 2 Strikes. Add Ultimate Strike to your Deck.",
+  "enExtra": "Amalgamator"
  },
  "events:AMALGAMATOR.COMBINE_DEFENDS": {
   "name": "Combine Defends",
   "ru": "Смешать 2 «Обороны»",
   "desc": "Удалить 2 «Обороны». В колоду добавится карта «Превосходная оборона».",
   "extra": "Смеситель · Amalgamator",
-  "wiki": "https://spire-codex.com/rus/events/amalgamator",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Amalgamator#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/amalgamator",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Amalgamator",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Remove 2 Defends. Add Ultimate Defend to your Deck.",
+  "enExtra": "Amalgamator"
  },
  "events:WAR_HISTORIAN_REPY.UNLOCK_CAGE": {
   "name": "Unlock the Cage",
   "ru": "Открыть клетку",
   "desc": "Потерять «Ключ-фонарь» и получить «Лекцию по истории».",
   "extra": "Военный историк Репи · War Historian, Repy",
-  "wiki": "https://spire-codex.com/rus/events/war_historian_repy",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:War_Historian,_Repy#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/war_historian_repy",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=War%20Historian%2C%20Repy",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose Lantern Key. Obtain History Course.",
+  "enExtra": "War Historian, Repy"
  },
  "events:WAR_HISTORIAN_REPY.UNLOCK_CHEST": {
   "name": "Unlock the Chest",
   "ru": "Открыть сундук",
   "desc": "Потерять «Ключ-фонарь», получить 2 случайных зелья и 2 случайные реликвии.",
   "extra": "Военный историк Репи · War Historian, Repy",
-  "wiki": "https://spire-codex.com/rus/events/war_historian_repy",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:War_Historian,_Repy#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/war_historian_repy",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=War%20Historian%2C%20Repy",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose Lantern Key. Procure 2 random Potions. Obtain 2 random Relics.",
+  "enExtra": "War Historian, Repy"
  },
  "events:SPIRIT_GRAFTER.LET_IT_IN": {
   "name": "Let It In",
   "ru": "Впустить его",
   "desc": "Восстановить 25 ОЗ и добавить карту «Метаморфоза» в колоду.",
   "extra": "Призрачный паразит · Spirit Grafter",
-  "wiki": "https://spire-codex.com/rus/events/spirit_grafter",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Spirit_Grafter#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/spirit_grafter",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Spirit%20Grafter",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Heal 25 HP. Add Metamorphosis to your Deck.",
+  "enExtra": "Spirit Grafter"
  },
  "events:SPIRIT_GRAFTER.REJECTION": {
   "name": "Rejection",
   "ru": "Не пускать его",
   "desc": "Потерять 10 ОЗ и улучшить карту.",
   "extra": "Призрачный паразит · Spirit Grafter",
-  "wiki": "https://spire-codex.com/rus/events/spirit_grafter",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Spirit_Grafter#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/spirit_grafter",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Spirit%20Grafter",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 10 HP. Upgrade a card.",
+  "enExtra": "Spirit Grafter"
  },
  "events:THE_FUTURE_OF_POTIONS.POTION_TOKEN": {
   "name": "Potion · Token",
   "ru": "Зелье · особая метка",
   "desc": "зелье покинет вас. Вместо зелья вам достанется улучшенная Обычная Атака/Навык.",
   "extra": "Будущее зельеварения? · The Future of Potions?",
-  "wiki": "https://spire-codex.com/rus/events/the_future_of_potions",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Future_of_Potions%3F#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/the_future_of_potions",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=The%20Future%20of%20Potions%3F",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose a Potion. Obtain an Upgraded Common Attack/Skill.",
+  "enExtra": "The Future of Potions?"
  },
  "events:THE_FUTURE_OF_POTIONS.POTION_UNCOMMON": {
   "name": "Potion · Uncommon",
   "ru": "Зелье · необычное",
   "desc": "зелье покинет вас. Вместо зелья вам достанется улучшенная Необычная Атака/Навык/Талант.",
   "extra": "Будущее зельеварения? · The Future of Potions?",
-  "wiki": "https://spire-codex.com/rus/events/the_future_of_potions",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Future_of_Potions%3F#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/the_future_of_potions",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=The%20Future%20of%20Potions%3F",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose a Potion. Obtain an Upgraded Uncommon Attack/Skill/Power.",
+  "enExtra": "The Future of Potions?"
  },
  "events:THE_FUTURE_OF_POTIONS.POTION_RARE": {
   "name": "Potion · Rare",
   "ru": "Зелье · редкое",
   "desc": "зелье покинет вас. Вместо зелья вам достанется улучшенная Редкая Атака/Навык/Талант.",
   "extra": "Будущее зельеварения? · The Future of Potions?",
-  "wiki": "https://spire-codex.com/rus/events/the_future_of_potions",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Future_of_Potions%3F#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/the_future_of_potions",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=The%20Future%20of%20Potions%3F",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose a Potion. Obtain an Upgraded Rare Attack/Skill/Power.",
+  "enExtra": "The Future of Potions?"
  },
  "events:THE_FUTURE_OF_POTIONS.POTION_EVENT": {
   "name": "Potion · Event",
   "ru": "Зелье · событие",
   "desc": "зелье покинет вас. Вместо зелья вам достанется улучшенная Редкая Атака/Навык/Талант.",
   "extra": "Будущее зельеварения? · The Future of Potions?",
-  "wiki": "https://spire-codex.com/rus/events/the_future_of_potions",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Future_of_Potions%3F#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/the_future_of_potions",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=The%20Future%20of%20Potions%3F",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose a Potion. Obtain an Upgraded Rare Attack/Skill/Power.",
+  "enExtra": "The Future of Potions?"
  },
  "events:THE_FUTURE_OF_POTIONS.POTION_COMMON": {
   "name": "Potion · Common",
   "ru": "Зелье · обычное",
   "desc": "зелье покинет вас. Вместо зелья вам достанется улучшенная Обычная Атака/Навык.",
   "extra": "Будущее зельеварения? · The Future of Potions?",
-  "wiki": "https://spire-codex.com/rus/events/the_future_of_potions",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:The_Future_of_Potions%3F#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/the_future_of_potions",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=The%20Future%20of%20Potions%3F",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose a Potion. Obtain an Upgraded Common Attack/Skill.",
+  "enExtra": "The Future of Potions?"
  },
  "events:ZEN_WEAVER.BREATHING_TECHNIQUES": {
   "name": "Breathing Techniques",
   "ru": "Техника дыхания",
   "desc": "Заплатить 50 золота и добавить 2 карты «Просветление» в колоду.",
   "extra": "Паучья медитация · Zen Weaver",
-  "wiki": "https://spire-codex.com/rus/events/zen_weaver",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Zen_Weaver#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/zen_weaver",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Zen%20Weaver",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Pay 50 Gold. Add 2 Enlightenment to your Deck.",
+  "enExtra": "Zen Weaver"
  },
  "events:ZEN_WEAVER.EMOTIONAL_AWARENESS": {
   "name": "Emotional Awareness",
   "ru": "Самопознание",
   "desc": "Заплатить 125 золота и удалить 1 карту из колоды.",
   "extra": "Паучья медитация · Zen Weaver",
-  "wiki": "https://spire-codex.com/rus/events/zen_weaver",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Zen_Weaver#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/zen_weaver",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Zen%20Weaver",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Pay 125 Gold. Remove 1 card from your Deck.",
+  "enExtra": "Zen Weaver"
  },
  "events:ZEN_WEAVER.ARACHNID_ACUPUNCTURE": {
   "name": "Arachnid Acupuncture",
   "ru": "Паучье иглоукалывание",
   "desc": "Заплатить 250 золота и удалить 2 карты из колоды.",
   "extra": "Паучья медитация · Zen Weaver",
-  "wiki": "https://spire-codex.com/rus/events/zen_weaver",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Zen_Weaver#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/zen_weaver",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Zen%20Weaver",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Pay 250 Gold. Remove 2 cards from your Deck.",
+  "enExtra": "Zen Weaver"
  },
  "events:ZEN_WEAVER.LOCKED": {
   "name": "Locked",
   "ru": "Недоступно",
   "desc": "Вам не хватает золота.",
   "extra": "Паучья медитация · Zen Weaver",
-  "wiki": "https://spire-codex.com/rus/events/zen_weaver",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Zen_Weaver#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/zen_weaver",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Zen%20Weaver",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Not enough Gold.",
+  "enExtra": "Zen Weaver"
  },
  "events:TEA_MASTER.EMBER_TEA": {
   "name": "Ember Tea",
   "ru": "Янтарный чай",
   "desc": "Заплатить 150 золота. Даст 2 силы в начале следующего боя..",
   "extra": "Чайная церемония · Tea Master",
-  "wiki": "https://spire-codex.com/rus/events/tea_master",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tea_Master#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/tea_master",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Tea%20Master",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Pay 150 Gold. At the start of the next 5 combats, gain 2 Strength.",
+  "enExtra": "Tea Master"
  },
  "events:TEA_MASTER.BONE_TEA": {
   "name": "Bone Tea",
   "ru": "Костный чай",
   "desc": "Заплатить 50 золота. Улучшает карты в первой руке следующего боя..",
   "extra": "Чайная церемония · Tea Master",
-  "wiki": "https://spire-codex.com/rus/events/tea_master",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tea_Master#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/tea_master",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Tea%20Master",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Pay 50 Gold. At the start of the next combat, Upgrade your starting hand.",
+  "enExtra": "Tea Master"
  },
  "events:TEA_MASTER.TEA_OF_DISCOURTESY": {
   "name": "Tea of Discourtesy",
   "ru": "Грубый чай",
   "desc": "Добавит 2 «Головокружения» в стопку добора в начале следующего боя.",
   "extra": "Чайная церемония · Tea Master",
-  "wiki": "https://spire-codex.com/rus/events/tea_master",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Tea_Master#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/tea_master",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Tea%20Master",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "At the start of the next combat, shuffle 2 Dazed into your Draw Pile.",
+  "enExtra": "Tea Master"
  },
  "events:COLOSSAL_FLOWER.EXTRACT_INSTEAD": {
   "name": "Extract Nectar",
   "ru": "Собрать нектар",
   "desc": "Получить 135 золота.",
   "extra": "Гигантский цветок · Colossal Flower",
-  "wiki": "https://spire-codex.com/rus/events/colossal_flower",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Colossal_Flower#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/colossal_flower",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Colossal%20Flower",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Gain 135 Gold.",
+  "enExtra": "Colossal Flower"
  },
  "events:COLOSSAL_FLOWER.EXTRACT_CURRENT_PRIZE_1": {
   "name": "Extract Nectar",
   "ru": "Собрать нектар",
   "desc": "Получить 35 золота.",
   "extra": "Гигантский цветок · Colossal Flower",
-  "wiki": "https://spire-codex.com/rus/events/colossal_flower",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Colossal_Flower#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/colossal_flower",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Colossal%20Flower",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Gain 35 Gold.",
+  "enExtra": "Colossal Flower"
  },
  "events:COLOSSAL_FLOWER.REACH_DEEPER_1": {
   "name": "Reach Deeper",
   "ru": "Потянуться к пыльце",
   "desc": "Потерять 5 ОЗ.",
   "extra": "Гигантский цветок · Colossal Flower",
-  "wiki": "https://spire-codex.com/rus/events/colossal_flower",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Colossal_Flower#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/colossal_flower",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Colossal%20Flower",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Enter deeper. Lose 5 HP.",
+  "enExtra": "Colossal Flower"
  },
  "events:COLOSSAL_FLOWER.EXTRACT_CURRENT_PRIZE_2": {
   "name": "Extract Nectar",
   "ru": "Собрать нектар",
   "desc": "Получить 75 золота.",
   "extra": "Гигантский цветок · Colossal Flower",
-  "wiki": "https://spire-codex.com/rus/events/colossal_flower",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Colossal_Flower#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/colossal_flower",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Colossal%20Flower",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Gain 75 Gold.",
+  "enExtra": "Colossal Flower"
  },
  "events:COLOSSAL_FLOWER.POLLINOUS_CORE": {
   "name": "Enter the Center",
   "ru": "Дотянуться до середины цветка",
   "desc": "Потерять 7 ОЗ и получить Сгусток пыльцы.",
   "extra": "Гигантский цветок · Colossal Flower",
-  "wiki": "https://spire-codex.com/rus/events/colossal_flower",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Colossal_Flower#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/colossal_flower",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Colossal%20Flower",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 7 HP. Obtain Pollinous Core.",
+  "enExtra": "Colossal Flower"
  },
  "events:COLOSSAL_FLOWER.REACH_DEEPER_2": {
   "name": "Reach Deeper",
   "ru": "Потянуться дальше",
   "desc": "Потерять 6 ОЗ.",
   "extra": "Гигантский цветок · Colossal Flower",
-  "wiki": "https://spire-codex.com/rus/events/colossal_flower",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Colossal_Flower#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/colossal_flower",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Colossal%20Flower",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Enter even deeper. Lose 6 HP.",
+  "enExtra": "Colossal Flower"
  },
  "events:THIS_OR_THAT.PLAIN": {
   "name": "This",
   "ru": "Первое",
   "desc": "Потерять 6 ОЗ и получить 41-68 золота.",
   "extra": "Первое или второе? · This or That?",
-  "wiki": "https://spire-codex.com/rus/events/this_or_that",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:This_or_That%3F#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/this_or_that",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=This%20or%20That%3F",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 6 HP. Gain 41-68 Gold.",
+  "enExtra": "This or That?"
  },
  "events:THIS_OR_THAT.ORNATE": {
   "name": "That",
   "ru": "Второе",
   "desc": "Добавить карту «Неуклюжесть» в колоду и получить случайную реликвию.",
   "extra": "Первое или второе? · This or That?",
-  "wiki": "https://spire-codex.com/rus/events/this_or_that",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:This_or_That%3F#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/this_or_that",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=This%20or%20That%3F",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Add Clumsy to your Deck. Obtain a random Relic.",
+  "enExtra": "This or That?"
  },
  "events:HUNGRY_FOR_MUSHROOMS.BIG_MUSHROOM": {
   "name": "Big Mushroom",
   "ru": "Съесть большой гриб",
-  "desc": "Obtain Съесть большой гриб. При получении повышает максимальные ОЗ на 20. Вы добираете на 2 карту меньше в начале боя.",
+  "desc": "Получить большой гриб. При получении повышает максимальные ОЗ на 20. Вы добираете на 2 карты меньше в начале боя.",
   "extra": "Поход по грибы · Hungry for Mushrooms",
-  "wiki": "https://spire-codex.com/rus/events/hungry_for_mushrooms",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Hungry_for_Mushrooms#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/hungry_for_mushrooms",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Hungry%20for%20Mushrooms",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Obtain Big Mushroom. Upon pickup, raise your Max HP by 20. At the start of each combat, draw 2 fewer cards.",
+  "enExtra": "Hungry for Mushrooms"
  },
  "events:HUNGRY_FOR_MUSHROOMS.FRAGRANT_MUSHROOM": {
   "name": "Fragrant Mushroom",
   "ru": "Съесть ароматный гриб",
-  "desc": "Obtain Съесть ароматный гриб. При получении вы теряете 15 ОЗ и улучшаете 2 случайную карту.",
+  "desc": "Получить ароматный гриб. При получении вы теряете 15 ОЗ и улучшаете 2 случайные карты.",
   "extra": "Поход по грибы · Hungry for Mushrooms",
-  "wiki": "https://spire-codex.com/rus/events/hungry_for_mushrooms",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Hungry_for_Mushrooms#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/hungry_for_mushrooms",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Hungry%20for%20Mushrooms",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Obtain Fragrant Mushroom. Upon pickup, lose 15 HP and Upgrade 2 random cards.",
+  "enExtra": "Hungry for Mushrooms"
  },
  "events:WATERLOGGED_SCRIPTORIUM.TENTACLE_QUILL": {
   "name": "Tentacle Quill",
   "ru": "Кальмаровый стержень",
   "desc": "Заплатить 55 золота и наложить на одну из карт чары «Надежность».",
   "extra": "Промокшие свитки · Waterlogged Scriptorium",
-  "wiki": "https://spire-codex.com/rus/events/waterlogged_scriptorium",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Waterlogged_Scriptorium#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/waterlogged_scriptorium",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Waterlogged%20Scriptorium",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Pay 55 Gold. Enchant a card with Steady.",
+  "enExtra": "Waterlogged Scriptorium"
  },
  "events:WATERLOGGED_SCRIPTORIUM.PRICKLY_SPONGE": {
   "name": "Prickly Sponge",
   "ru": "Колючая губка",
   "desc": "Заплатить 99 золота и наложить на 2 карту чары «Надежность».",
   "extra": "Промокшие свитки · Waterlogged Scriptorium",
-  "wiki": "https://spire-codex.com/rus/events/waterlogged_scriptorium",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Waterlogged_Scriptorium#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/waterlogged_scriptorium",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Waterlogged%20Scriptorium",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Pay 99 Gold. Enchant 2 cards with Steady.",
+  "enExtra": "Waterlogged Scriptorium"
  },
  "events:WATERLOGGED_SCRIPTORIUM.BLOODY_INK": {
   "name": "Bloody Ink",
   "ru": "Кровавые чернила",
   "desc": "Повысить макс. ОЗ на 6.",
   "extra": "Промокшие свитки · Waterlogged Scriptorium",
-  "wiki": "https://spire-codex.com/rus/events/waterlogged_scriptorium",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Waterlogged_Scriptorium#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/waterlogged_scriptorium",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Waterlogged%20Scriptorium",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Gain 6 Max HP.",
+  "enExtra": "Waterlogged Scriptorium"
  },
  "events:BUGSLAYER.EXTERMINATION": {
   "name": "Learn Extermination Technique",
   "ru": "Освоить технику истребления",
   "desc": "Добавить карту «Истребление» в колоду.",
   "extra": "Гроза жуков · Bugslayer",
-  "wiki": "https://spire-codex.com/rus/events/bugslayer",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bugslayer#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/bugslayer",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Bugslayer",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Add Exterminate to your Deck.",
+  "enExtra": "Bugslayer"
  },
  "events:BUGSLAYER.SQUASH": {
   "name": "Learn Squash Technique",
   "ru": "Освоить технику наступления",
   "desc": "Добавить карту «Давление» в колоду.",
   "extra": "Гроза жуков · Bugslayer",
-  "wiki": "https://spire-codex.com/rus/events/bugslayer",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Bugslayer#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/bugslayer",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Bugslayer",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Add Squash to your Deck.",
+  "enExtra": "Bugslayer"
  },
  "events:ROOM_FULL_OF_CHEESE.SEARCH": {
   "name": "Search",
   "ru": "Осмотреться",
   "desc": "Потерять 14 ОЗ и получить реликвию «Избранный сыр».",
   "extra": "Сырная комната · Room Full of Cheese",
-  "wiki": "https://spire-codex.com/rus/events/room_full_of_cheese",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Room_Full_of_Cheese#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/room_full_of_cheese",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Room%20Full%20of%20Cheese",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 14 HP. Obtain the Chosen Cheese.",
+  "enExtra": "Room Full of Cheese"
  },
  "events:ROOM_FULL_OF_CHEESE.GORGE": {
   "name": "Gorge",
   "ru": "Отведать сыра",
   "desc": "Добавить 2 из 8 случайных обычных карт на выбор в колоду.",
   "extra": "Сырная комната · Room Full of Cheese",
-  "wiki": "https://spire-codex.com/rus/events/room_full_of_cheese",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Room_Full_of_Cheese#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/room_full_of_cheese",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Room%20Full%20of%20Cheese",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Choose 2 of 8 random Common cards to add to your Deck.",
+  "enExtra": "Room Full of Cheese"
  },
  "events:RELIC_TRADER.BOTTOM": {
   "name": "Take the Bottom One",
   "ru": "Выбрать реликвию снизу",
   "desc": "Ему — одна из ваших реликвий, вам — случайная реликвия.",
   "extra": "Реликвии из-под полы · Relic Trader",
-  "wiki": "https://spire-codex.com/rus/events/relic_trader",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Relic_Trader#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/relic_trader",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Relic%20Trader",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Trade one of your Relics for a random Relic.",
+  "enExtra": "Relic Trader"
  },
  "events:RELIC_TRADER.MIDDLE": {
   "name": "Take the Middle One",
   "ru": "Выбрать реликвию посередине",
   "desc": "Ему — одна из ваших реликвий, вам — случайная реликвия.",
   "extra": "Реликвии из-под полы · Relic Trader",
-  "wiki": "https://spire-codex.com/rus/events/relic_trader",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Relic_Trader#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/relic_trader",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Relic%20Trader",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Trade one of your Relics for a random Relic.",
+  "enExtra": "Relic Trader"
  },
  "events:RELIC_TRADER.TOP": {
   "name": "Take the Top One",
   "ru": "Выбрать реликвию сверху",
   "desc": "Ему — одна из ваших реликвий, вам — случайная реликвия.",
   "extra": "Реликвии из-под полы · Relic Trader",
-  "wiki": "https://spire-codex.com/rus/events/relic_trader",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Relic_Trader#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/relic_trader",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Relic%20Trader",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Trade one of your Relics for a random Relic.",
+  "enExtra": "Relic Trader"
  },
  "events:WATERFALL_OF_OBVIOUS_SECRETS.ENTER": {
   "name": "Enter Waterfall",
   "ru": "Войти в коридор",
   "desc": "Стоит вам войти в коридор, как перед вами возникает гремлин!",
   "extra": "Водопад очевидных тайн · Waterfall of Obvious Secrets",
-  "wiki": "https://spire-codex.com/rus/events/waterfall_of_obvious_secrets?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Waterfall_of_Obvious_Secrets#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/waterfall_of_obvious_secrets?channel=beta",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Waterfall%20of%20Obvious%20Secrets",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "A gremlin appears when you enter the corridor.",
+  "enExtra": "Waterfall of Obvious Secrets"
  },
  "events:WATERFALL_OF_OBVIOUS_SECRETS.NEGOTIATE": {
   "name": "Negotiate",
   "ru": "Поторговаться",
   "desc": "Потерять 70 золота и получить случайную редкую карту.",
   "extra": "Водопад очевидных тайн · Waterfall of Obvious Secrets",
-  "wiki": "https://spire-codex.com/rus/events/waterfall_of_obvious_secrets?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Waterfall_of_Obvious_Secrets#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/waterfall_of_obvious_secrets?channel=beta",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Waterfall%20of%20Obvious%20Secrets",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 70 Gold. Obtain a random Rare card.",
+  "enExtra": "Waterfall of Obvious Secrets"
  },
  "events:WATERFALL_OF_OBVIOUS_SECRETS.BEAT_UP": {
   "name": "Beat Up",
   "ru": "Избить его",
   "desc": "Получить случайную реликвию и добавить 2 карту «Угрызения совести» в колоду.",
   "extra": "Водопад очевидных тайн · Waterfall of Obvious Secrets",
-  "wiki": "https://spire-codex.com/rus/events/waterfall_of_obvious_secrets?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Waterfall_of_Obvious_Secrets#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/waterfall_of_obvious_secrets?channel=beta",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Waterfall%20of%20Obvious%20Secrets",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Obtain a random relic. Add 2 Guilty to your Deck.",
+  "enExtra": "Waterfall of Obvious Secrets"
  },
  "events:WATERFALL_OF_OBVIOUS_SECRETS.BE_NICE": {
   "name": "Be Nice",
   "ru": "Ответить вежливо",
   "desc": "Получить «Ветхий кинжал».",
   "extra": "Водопад очевидных тайн · Waterfall of Obvious Secrets",
-  "wiki": "https://spire-codex.com/rus/events/waterfall_of_obvious_secrets?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Waterfall_of_Obvious_Secrets#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/waterfall_of_obvious_secrets?channel=beta",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Waterfall%20of%20Obvious%20Secrets",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Obtain Dingy Dagger.",
+  "enExtra": "Waterfall of Obvious Secrets"
  },
  "events:WUPPY_IN_TROUBLE.HELP_IMMEDIATELY": {
   "name": "Help Immediately",
   "ru": "Броситься на помощь",
   "desc": "Добавить в колоду «Травму», получить Вопса с 60 ОЗ.",
   "extra": "Вопс в беде · Wuppy in Trouble",
-  "wiki": "https://spire-codex.com/rus/events/wuppy_in_trouble?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wuppy_in_Trouble#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/wuppy_in_trouble?channel=beta",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Wuppy%20in%20Trouble",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Add an Injury to your Deck. Obtain Wuppy with 60 HP.",
+  "enExtra": "Wuppy in Trouble"
  },
  "events:WUPPY_IN_TROUBLE.IGNORE": {
   "name": "Ignore",
   "ru": "Пройти мимо",
   "desc": "Получить случайное зелье.",
   "extra": "Вопс в беде · Wuppy in Trouble",
-  "wiki": "https://spire-codex.com/rus/events/wuppy_in_trouble?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wuppy_in_Trouble#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/wuppy_in_trouble?channel=beta",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Wuppy%20in%20Trouble",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Procure a random potion.",
+  "enExtra": "Wuppy in Trouble"
  },
  "events:WUPPY_IN_TROUBLE.BE_CAUTIOUS": {
   "name": "Be Cautious",
   "ru": "Действовать осторожно",
   "desc": "Потерять 0 ОЗ. Получить вопса с 30 ОЗ.",
   "extra": "Вопс в беде · Wuppy in Trouble",
-  "wiki": "https://spire-codex.com/rus/events/wuppy_in_trouble?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Wuppy_in_Trouble#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/wuppy_in_trouble?channel=beta",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Wuppy%20in%20Trouble",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 0 HP. Obtain Wuppy with 30 HP.",
+  "enExtra": "Wuppy in Trouble"
  },
  "events:THERMAE_NONUPEIPE.DRINK_WATERS": {
   "name": "Drink Bath Water",
   "ru": "Выпить воду из купальни",
   "desc": "Потерять 31 ОЗ. Добавить в колоду 3 карту «Угрызения совести». Получить реликвию «случайная реликвия».",
   "extra": "Купальня Нонупейпе · Thermae Nonupeipe",
-  "wiki": "https://spire-codex.com/rus/events/thermae_nonupeipe?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Thermae_Nonupeipe#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/thermae_nonupeipe?channel=beta",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Thermae%20Nonupeipe",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 31 HP. Add 3 Guilty to your Deck. Obtain a random Relic.",
+  "enExtra": "Thermae Nonupeipe"
  },
  "events:THERMAE_NONUPEIPE.THERMAL_BATHS": {
   "name": "Thermal Baths",
   "ru": "Тепловые ванны",
   "desc": "Заплатить 88 золота. Восполняет 8 ОЗ в начале каждого боя.",
   "extra": "Купальня Нонупейпе · Thermae Nonupeipe",
-  "wiki": "https://spire-codex.com/rus/events/thermae_nonupeipe?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Thermae_Nonupeipe#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/thermae_nonupeipe?channel=beta",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Thermae%20Nonupeipe",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Pay 88 Gold. At the start of each combat, heal 8 HP.",
+  "enExtra": "Thermae Nonupeipe"
  },
  "events:THERMAE_NONUPEIPE.PRIVATE_OASIS": {
   "name": "Private Oasis",
   "ru": "Личный оазис",
   "desc": "Потерять ВСЕ золото. Восполняет все ваши ОЗ в начале боя с боссом.",
   "extra": "Купальня Нонупейпе · Thermae Nonupeipe",
-  "wiki": "https://spire-codex.com/rus/events/thermae_nonupeipe?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Thermae_Nonupeipe#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/thermae_nonupeipe?channel=beta",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Thermae%20Nonupeipe",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose ALL your Gold. At the start of the next Boss combat, heal all of your HP.",
+  "enExtra": "Thermae Nonupeipe"
  },
  "events:MUSEUM_OF_TORTURE.BREAK_OUT": {
   "name": "Break Out",
   "ru": "Сбежать",
   "desc": "Потерять 10 максимальных ОЗ.",
   "extra": "Музей пыток · Museum of Torture",
-  "wiki": "https://spire-codex.com/rus/events/museum_of_torture?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Museum_of_Torture#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/museum_of_torture?channel=beta",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Museum%20of%20Torture",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Lose 10 Max HP.",
+  "enExtra": "Museum of Torture"
  },
  "events:MUSEUM_OF_TORTURE.CONTINUE": {
   "name": "Continue",
   "ru": "Продолжить",
   "desc": "Перейти к следующему экспонату в музее.",
   "extra": "Музей пыток · Museum of Torture",
-  "wiki": "https://spire-codex.com/rus/events/museum_of_torture?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Museum_of_Torture#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/museum_of_torture?channel=beta",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Museum%20of%20Torture",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Move on to the next exhibit.",
+  "enExtra": "Museum of Torture"
  },
  "events:MUSEUM_OF_TORTURE.TAKE": {
   "name": "Take It",
   "ru": "Взять",
   "desc": "Получить реликвию «случайная реликвия» и добавить в колоду случайное проклятие.",
   "extra": "Музей пыток · Museum of Torture",
-  "wiki": "https://spire-codex.com/rus/events/museum_of_torture?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Museum_of_Torture#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/museum_of_torture?channel=beta",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Museum%20of%20Torture",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Obtain a random Relic. Add a random Curse to your Deck.",
+  "enExtra": "Museum of Torture"
  },
  "events:SHRINE_OF_THE_WARLORD.TAKE_WEAPON": {
   "name": "Take the Weapon",
   "ru": "Взять орудие",
   "desc": "Добавить «Могучее оружие» в колоду.",
   "extra": "Святилище вождя · Shrine of the Warlord",
-  "wiki": "https://spire-codex.com/rus/events/shrine_of_the_warlord?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Shrine_of_the_Warlord#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/shrine_of_the_warlord?channel=beta",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Shrine%20of%20the%20Warlord",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Add Mighty Weapon to your Deck.",
+  "enExtra": "Shrine of the Warlord"
  },
  "events:SHRINE_OF_THE_WARLORD.TAKE_SHIELD": {
   "name": "Take the Shield",
   "ru": "Взять щит",
   "desc": "Добавить «Могучий щит» в колоду.",
   "extra": "Святилище вождя · Shrine of the Warlord",
-  "wiki": "https://spire-codex.com/rus/events/shrine_of_the_warlord?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Shrine_of_the_Warlord#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/shrine_of_the_warlord?channel=beta",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Shrine%20of%20the%20Warlord",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Add Mighty Shield to your Deck.",
+  "enExtra": "Shrine of the Warlord"
  },
  "events:SHRINE_OF_THE_WARLORD.TAKE_WINGS": {
   "name": "Take the Wings",
   "ru": "Взять крылья",
   "desc": "Добавить в колоду «Неуклюжесть». Получить Могучие крылья.",
   "extra": "Святилище вождя · Shrine of the Warlord",
-  "wiki": "https://spire-codex.com/rus/events/shrine_of_the_warlord?channel=beta",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Shrine_of_the_Warlord#Options",
+  "otherWiki": "https://spire-codex.com/rus/events/shrine_of_the_warlord?channel=beta",
   "source": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Events_List#:~:text=Shrine%20of%20the%20Warlord",
-  "sourceLabel": "Список событий"
+  "sourceLabel": "Список событий",
+  "enDesc": "Add a Clumsy to your Deck. Obtain Mighty Wings.",
+  "enExtra": "Shrine of the Warlord"
  },
  "campfires:HEAL": {
   "name": "Rest",
   "ru": "Отдохнуть",
   "desc": "Восполнить 30% максимального здоровья.",
-  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rest_Site#:~:text=Rest",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rest_Site#Standard_Options",
   "source": "https://spire-codex.com/api/localizations/rest_site_ui?lang=rus&channel=beta",
-  "sourceLabel": "Текст в игре"
+  "sourceLabel": "Текст в игре",
+  "enDesc": "Heal 30% of your maximum HP."
  },
  "campfires:HATCH": {
   "name": "Hatch",
   "ru": "Высидеть",
   "desc": "Высидеть яйцо Птахоклюя.",
-  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rest_Site#:~:text=Hatch",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rest_Site#Special_Options",
   "source": "https://spire-codex.com/api/localizations/rest_site_ui?lang=rus&channel=beta",
-  "sourceLabel": "Текст в игре"
+  "sourceLabel": "Текст в игре",
+  "enDesc": "Hatch a Byrdonis Egg to gain Byrdpip and Byrd Swoop."
  },
  "campfires:CLONE": {
   "name": "Clone",
   "ru": "Удвоить",
   "desc": "Удвоить все карты, на которые наложены чары «Удвоение».",
-  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rest_Site#:~:text=Clone",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rest_Site#Special_Options",
   "source": "https://spire-codex.com/api/localizations/rest_site_ui?lang=rus&channel=beta",
-  "sourceLabel": "Текст в игре"
+  "sourceLabel": "Текст в игре",
+  "enDesc": "Duplicate each card with the Clone enchantment."
  },
  "campfires:LIFT": {
   "name": "Train",
   "ru": "Тренироваться",
   "desc": "Получить +1 силы в начале следующего сражения.",
-  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rest_Site#:~:text=Train",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rest_Site#Special_Options",
   "source": "https://spire-codex.com/api/localizations/rest_site_ui?lang=rus&channel=beta",
-  "sourceLabel": "Текст в игре"
+  "sourceLabel": "Текст в игре",
+  "enDesc": "Gain 1 Strength for the rest of the run."
  },
  "campfires:DIG": {
   "name": "Dig",
   "ru": "Копать",
   "desc": "Раскопать реликвию.",
-  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rest_Site#:~:text=Dig",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rest_Site#Special_Options",
   "source": "https://spire-codex.com/api/localizations/rest_site_ui?lang=rus&channel=beta",
-  "sourceLabel": "Текст в игре"
+  "sourceLabel": "Текст в игре",
+  "enDesc": "Obtain a random relic."
  },
  "campfires:SMITH": {
   "name": "Smith",
   "ru": "Ковать",
   "desc": "Улучшить карту в колоде.",
-  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rest_Site#:~:text=Smith",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rest_Site#Standard_Options",
   "source": "https://spire-codex.com/api/localizations/rest_site_ui?lang=rus&channel=beta",
-  "sourceLabel": "Текст в игре"
+  "sourceLabel": "Текст в игре",
+  "enDesc": "Upgrade a card."
  },
  "campfires:COOK": {
   "name": "Cook",
   "ru": "Приготовить",
   "desc": "Удалить карты из колоды и увеличить запас максимального здоровья.",
-  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rest_Site#:~:text=Cook",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rest_Site#Special_Options",
   "source": "https://spire-codex.com/api/localizations/rest_site_ui?lang=rus&channel=beta",
-  "sourceLabel": "Текст в игре"
+  "sourceLabel": "Текст в игре",
+  "enDesc": "Remove 2 cards and gain 5 Max HP."
  },
  "campfires:MEND": {
   "name": "Mend",
   "ru": "Лечить",
   "desc": "Другой игрок получит 30% максимального здоровья.",
-  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rest_Site#:~:text=Mend",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rest_Site#Special_Options",
   "source": "https://spire-codex.com/api/localizations/rest_site_ui?lang=rus&channel=beta",
-  "sourceLabel": "Текст в игре"
+  "sourceLabel": "Текст в игре",
+  "enDesc": "Heal another player for 30% of their maximum HP."
  },
  "campfires:KINDLE": {
   "name": "Kindle",
   "ru": "Раздуть пламя",
   "desc": "Продлить действие реликвии на несколько боёв.",
-  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rest_Site#:~:text=Kindle",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rest_Site#Special_Options",
   "source": "https://spire-codex.com/api/localizations/rest_site_ui?lang=rus&channel=beta",
-  "sourceLabel": "Текст в игре"
+  "sourceLabel": "Текст в игре",
+  "enDesc": "Gain 5 charges for Pumpkin Candle."
  },
  "campfires:RESTORE": {
   "name": "Restore",
   "ru": "Восстановить",
   "desc": "Восполнить все ОЗ вопса.",
-  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rest_Site#:~:text=Restore",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rest_Site#Special_Options",
   "source": "https://spire-codex.com/api/localizations/rest_site_ui?lang=rus&channel=beta",
-  "sourceLabel": "Текст в игре"
+  "sourceLabel": "Текст в игре",
+  "enDesc": "Restore Wuppy to full health."
  },
  "campfires:EVOLVE": {
   "name": "Evolve",
   "ru": "Эволюция",
   "desc": "Подрастить Птахоню.",
-  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rest_Site#:~:text=Evolve",
+  "wiki": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Rest_Site#Special_Options",
   "source": "https://spire-codex.com/api/localizations/rest_site_ui?lang=rus&channel=beta",
-  "sourceLabel": "Текст в игре"
+  "sourceLabel": "Текст в игре",
+  "enDesc": "Evolve Byrdpip into Byrdine and transform Byrd Swoop into God Byrd."
  }
 };

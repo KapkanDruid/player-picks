@@ -12,13 +12,15 @@ const Site = (() => {
       .trim()
       .toLowerCase()
       .replaceAll("ё", "е");
-  const number = (n) => (n == null ? "—" : n.toLocaleString("ru-RU"));
+  const number = (n) => (n == null ? "—" : n.toLocaleString(Locale.format));
   const pct = (x) =>
     x == null
       ? "—"
       : x > 0 && x < 0.05
-        ? "<0,1%"
-        : x.toFixed(1).replace(".", ",") + "%";
+        ? Locale.en
+          ? "<0.1%"
+          : "<0,1%"
+        : x.toFixed(1).replace(".", Locale.decimal) + "%";
   const link = (url, label) =>
     url && /^https?:\/\//.test(url)
       ? '<a target="_blank" rel="noopener noreferrer" href="' +
@@ -52,7 +54,15 @@ const Site = (() => {
     "</select></label>";
   const find = (ids) =>
     ids
-      .map((k) => [BOOK[k]?.name, BOOK[k]?.ru, BOOK[k]?.desc].join(" "))
+      .map((k) =>
+        [
+          BOOK[k]?.name,
+          BOOK[k]?.ru,
+          BOOK[k]?.desc,
+          BOOK[k]?.enDesc,
+          BOOK[k]?.original,
+        ].join(" "),
+      )
       .join(" ");
   let feedback;
   byId("share").onclick = async () => {
@@ -63,20 +73,23 @@ const Site = (() => {
       clearTimeout(feedback);
       feedback = setTimeout(() => (t.hidden = true), 2300);
     } catch {
-      window.prompt("Скопируйте ссылку на этот вид отчёта", location.href);
+      window.prompt(L("Скопируйте ссылку на этот вид отчёта"), location.href);
     }
   };
   function entry(k) {
     const a = BOOK[k];
-    if (!a) throw Error("Не найдено описание " + k);
+    if (!a) throw Error(L("Не найдено описание ") + k);
     const site =
       a.wiki?.includes("guild-run.wiki") || a.wiki?.includes("guildrun.wiki");
+    const spireWiki = a.wiki?.startsWith("https://slaythespire.wiki.gg/");
     const notes = a.warn ? '<p class="warn">' + text(a.warn) + "</p>" : "";
     const detail = a.extra ? "<p>" + text(a.extra) + "</p>" : "";
     return (
       '<div class="entity"><h4>' +
-      text(a.name) +
-      (a.ru && a.ru !== a.name ? " <span>" + text(a.ru) + "</span>" : "") +
+      text(Locale.en ? a.name : a.ru || a.name) +
+      (!Locale.en && a.ru && a.ru !== a.name
+        ? " <span>" + text(a.name) + "</span>"
+        : "") +
       "</h4>" +
       notes +
       "<p>" +
@@ -86,7 +99,13 @@ const Site = (() => {
       '<div class="cites">' +
       link(
         a.wiki,
-        a.wikiLabel || (a.general ? "Раздел вики" : "Открыть вики"),
+        spireWiki
+          ? "wiki.gg"
+          : a.wikiLabel || (a.general ? L("Раздел вики") : L("Открыть вики")),
+      ) +
+      link(
+        a.otherWiki,
+        a.otherWiki && new URL(a.otherWiki).hostname.replace(/^www\./, ""),
       ) +
       link(
         a.source,
@@ -94,10 +113,10 @@ const Site = (() => {
           (a.source?.includes("steamcommunity")
             ? "Steam"
             : site
-              ? "Другой вариант"
-              : "Источник описания"),
+              ? L("Другой вариант")
+              : L("Источник описания")),
       ) +
-      link(a.extraLink, a.extraLabel || "Справочник") +
+      link(a.extraLink, a.extraLabel || L("Справочник")) +
       "</div></div>"
     );
   }
@@ -134,7 +153,7 @@ const Site = (() => {
         s.id === "sort" ? s.value !== "games" : s.selectedIndex > 0,
       ).length;
       toggle.textContent =
-        "Фильтры и CSV" + (changed ? " (" + changed + ")" : "");
+        L("Фильтры и CSV") + (changed ? " (" + changed + ")" : "");
     }
     const elem = byId(target);
     const header = columns
@@ -232,7 +251,9 @@ const Site = (() => {
         "</tr></thead><tbody>" +
         rows.map(body).join("") +
         "</tbody></table>"
-      : '<div class="empty"><strong>Совпадений нет</strong><p>Измените запрос или сбросьте фильтры.</p></div>';
+      : L(
+          '<div class="empty"><strong>Совпадений нет</strong><p>Измените запрос или сбросьте фильтры.</p></div>',
+        );
     elem.onclick = (e) => {
       const order = e.target.closest("[data-order]");
       if (order) {
@@ -329,8 +350,8 @@ const Site = (() => {
         y = b[key];
       if (x == null || y == null) return (x == null) - (y == null);
       return (
-        (typeof x === "string" ? x.localeCompare(y, "ru") : x - y) * dir ||
-        a.name.localeCompare(b.name, "ru")
+        (typeof x === "string" ? x.localeCompare(y, Locale.code) : x - y) *
+          dir || a.name.localeCompare(b.name, Locale.code)
       );
     });
   }

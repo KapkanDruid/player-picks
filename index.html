@@ -22,7 +22,7 @@
       rel="icon"
       href="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMzIgMzIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNiIgZmlsbD0iIzE4MmYzMCIvPjxwYXRoIGQ9Ik00IDE1aDZ2MTFINHptOS01aDZ2MTZoLTZ6bTkgOGg2djhoLTZ6IiBmaWxsPSIjYjZlYjkxIi8+PHBhdGggZD0iTTE2IDJsMS41IDIuNUwyMCA2bC0yLjUgMS41TDE2IDEwbC0xLjUtMi41TDEyIDZsMi41LTEuNXoiIGZpbGw9IiNmZmNmNjYiLz48L3N2Zz4K"
     />
-    <link rel="stylesheet" href="assets/style.css?v=5" />
+    <link rel="stylesheet" href="assets/style.css?v=7" />
   </head>
   <body class="index">
     <a class="skip" href="#main">К содержанию</a>
@@ -35,17 +35,39 @@
           ><a href="slay-the-spire-2.html">Slay the Spire 2</a
           ><a href="die-in-the-dungeon.html">Die in the Dungeon</a>
         </nav>
-        <button
-          id="share"
-          title="Скопировать ссылку на текущий вид"
-          aria-label="Скопировать ссылку на текущий вид"
-        >
-          <svg aria-hidden="true" viewBox="0 0 24 24">
-            <path
-              d="M9 15l6-6m-7.5 2-1 1a4.6 4.6 0 106.5 6.5l2.5-2.5m1-5 1-1A4.6 4.6 0 1011 3.5L8.5 6"
-            /></svg
-          ><span>Ссылка</span></button
-        ><span id="toast" role="status" hidden>Ссылка скопирована</span>
+        <div class="tools">
+          <button
+            id="share"
+            title="Скопировать ссылку на текущий вид"
+            aria-label="Скопировать ссылку на текущий вид"
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path
+                d="M9 15l6-6m-7.5 2-1 1a4.6 4.6 0 106.5 6.5l2.5-2.5m1-5 1-1A4.6 4.6 0 1011 3.5L8.5 6"
+              /></svg
+            ><span>Ссылка</span></button
+          ><span id="toast" role="status" hidden>Ссылка скопирована</span>
+          <div class="languages" role="group" aria-label="Язык / Language">
+            <button
+              type="button"
+              data-lang="ru"
+              lang="ru"
+              aria-label="Русский"
+              aria-pressed="true"
+            >
+              RU
+            </button>
+            <button
+              type="button"
+              data-lang="en"
+              lang="en"
+              aria-label="English"
+              aria-pressed="false"
+            >
+              EN
+            </button>
+          </div>
+        </div>
       </div>
     </header>
     <main id="main" class="wrap">
@@ -394,7 +416,7 @@
             ></a>
           </div>
           <div class="series" hidden>
-            <div class="basis">6 600 115 забегов · Получали</div>
+            <div class="basis">6 600 115 забегов · Без стартовых реликвий</div>
             <ol>
               <li>
                 <a
@@ -406,18 +428,18 @@
               </li>
               <li>
                 <a
-                  href="slay-the-spire.html#tab=relics&amp;show=RELIC.BURNING_BLOOD"
-                  ><span class="r">2</span><strong>Пылающая кровь</strong
-                  ><span class="spark"><i style="--pc: 92.46%"></i></span
-                  ><span class="value">28,6%</span></a
+                  href="slay-the-spire.html#tab=relics&amp;show=RELIC.GOLDEN_IDOL"
+                  ><span class="r">2</span><strong>Золотой идол</strong
+                  ><span class="spark"><i style="--pc: 47.15%"></i></span
+                  ><span class="value">14,6%</span></a
                 >
               </li>
               <li>
                 <a
-                  href="slay-the-spire.html#tab=relics&amp;show=RELIC.RING_OF_THE_SNAKE"
-                  ><span class="r">3</span><strong>Кольцо змеи</strong
-                  ><span class="spark"><i style="--pc: 72.7%"></i></span
-                  ><span class="value">22,5%</span></a
+                  href="slay-the-spire.html#tab=relics&amp;show=RELIC.PRESERVEDINSECT"
+                  ><span class="r">3</span><strong>Сохранённое насекомое</strong
+                  ><span class="spark"><i style="--pc: 29.52%"></i></span
+                  ><span class="value">9,1%</span></a
                 >
               </li>
             </ol>
@@ -553,30 +575,28 @@
             ></a>
           </div>
           <div class="series" hidden>
-            <div class="basis">3 565 327 участий · Получали</div>
+            <div class="basis">3 565 327 участий · Без стартовых реликвий</div>
             <ol>
               <li>
-                <a
-                  href="slay-the-spire-2.html#tab=relics&amp;show=BURNING_BLOOD"
-                  ><span class="r">1</span><strong>Пылающая кровь</strong
+                <a href="slay-the-spire-2.html#tab=relics&amp;show=LANTERN"
+                  ><span class="r">1</span><strong>Фонарь</strong
                   ><span class="spark"><i style="--pc: 100%"></i></span
-                  ><span class="value">22,2%</span></a
+                  ><span class="value">15,8%</span></a
                 >
               </li>
               <li>
                 <a
-                  href="slay-the-spire-2.html#tab=relics&amp;show=RING_OF_THE_SNAKE"
-                  ><span class="r">2</span><strong>Кольцо змеи</strong
-                  ><span class="spark"><i style="--pc: 98.24%"></i></span
-                  ><span class="value">21,8%</span></a
+                  href="slay-the-spire-2.html#tab=relics&amp;show=BAG_OF_PREPARATION"
+                  ><span class="r">2</span><strong>Сумка готовности</strong
+                  ><span class="spark"><i style="--pc: 97.02%"></i></span
+                  ><span class="value">15,3%</span></a
                 >
               </li>
               <li>
-                <a
-                  href="slay-the-spire-2.html#tab=relics&amp;show=BOUND_PHYLACTERY"
-                  ><span class="r">3</span><strong>Замкнутая филактерия</strong
-                  ><span class="spark"><i style="--pc: 79.45%"></i></span
-                  ><span class="value">17,6%</span></a
+                <a href="slay-the-spire-2.html#tab=relics&amp;show=ANCHOR"
+                  ><span class="r">3</span><strong>Якорь</strong
+                  ><span class="spark"><i style="--pc: 95.88%"></i></span
+                  ><span class="value">15,1%</span></a
                 >
               </li>
             </ol>
@@ -771,7 +791,9 @@
         >Наверх ↑</a
       >
     </footer>
-    <script src="assets/site.js?v=5"></script>
-    <script src="assets/index.js"></script>
+    <script src="assets/english.js?v=7"></script>
+    <script src="assets/locale.js?v=7"></script>
+    <script src="assets/site.js?v=7"></script>
+    <script src="assets/index.js?v=7"></script>
   </body>
 </html>

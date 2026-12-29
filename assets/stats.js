@@ -1,10 +1,30 @@
 "use strict";
 // The same calculation feeds both the home charts and the report tables.
 function statistics(data) {
-  const { game, lists, meta, shot = [], start = {}, speed = [] } = data;
+  const { game, meta, shot = [], start = {}, speed = [] } = data;
   const sts1 = game === "a",
     sts2 = game === "b",
     dice = game === "d";
+  const lists = { ...data.lists };
+  // Keep the source snapshot intact for validation. Starter rarity in STS2
+  // also covers optional upgrades, so exclude only the initial loadouts.
+  if (sts1 || sts2) {
+    const starting = new Set([
+      "BURNING_BLOOD",
+      "RING_OF_THE_SNAKE",
+      "CRACKED_CORE",
+      ...(sts1
+        ? ["PUREWATER"]
+        : ["BOUND_PHYLACTERY", "DIVINE_RIGHT", "SONG_BOW"]),
+    ]);
+    lists.relics = lists.relics
+      .filter((r) => !starting.has(r.id.replace(/^RELIC\./, "")))
+      .map((r) =>
+        sts2 && r.rarity === "Начальная реликвия"
+          ? { ...r, rarity: "Улучшение стартовой реликвии" }
+          : r,
+      );
+  }
   const percent = (n, d) => (n != null && d > 0 ? (100 * n) / d : null);
   const first = (t) => Object.keys(data.modes[t])[0];
   function sample(t, m, f) {
@@ -144,6 +164,6 @@ function statistics(data) {
     }
     return { rows, shots };
   }
-  return { calculate, first, percent, sts1, sts2, dice };
+  return { calculate, first, percent, sts1, sts2, dice, lists };
 }
 if (typeof module !== "undefined") module.exports = statistics;

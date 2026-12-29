@@ -4,6 +4,7 @@ const fs = require("node:fs"),
   path = require("node:path"),
   assert = require("node:assert/strict");
 const root = path.join(__dirname, "..");
+const statistics = require("../assets/stats.js");
 const read = (f) => fs.readFileSync(path.join(root, f), "utf8");
 const load = (k) => {
   const [a, b] = read("data/" + k + ".js").split(/;\s*const BOOK = /);
@@ -24,8 +25,39 @@ for (const game of [
 ]) {
   const [rec, book] = load(game);
   for (const [k, x] of Object.entries(book)) {
-    assert(x.desc?.trim() && x.wiki, game + " " + k);
-    for (const link of [x.wiki, x.source, x.extraLink].filter(Boolean)) {
+    assert(x.desc?.trim() && x.enDesc?.trim() && x.wiki, game + " " + k);
+    assert(/[а-яё]/i.test(x.desc) && !/[а-яё]/i.test(x.enDesc), game + " " + k);
+    assert(
+      !/face value of (?!\d)|For every ,|\b0 ?1 Energy|\b\d+ 1 (?:Energy|Star)|\b(?:less|more) 1 Energy/i.test(
+        x.enDesc,
+      ),
+      game + " " + k,
+    );
+    assert(
+      !/Тратит всю \.|\d+ 1 ед\. энергии|Даёт \./i.test(x.desc),
+      game + " " + k,
+    );
+    if (game.startsWith("slay-the-spire")) {
+      const page = new URL(x.wiki);
+      assert.equal(page.origin, "https://slaythespire.wiki.gg");
+      assert(page.pathname.startsWith("/wiki/") && page.pathname.length > 6);
+      assert.equal(
+        page.pathname.startsWith("/wiki/Slay_the_Spire_2:"),
+        game === "slay-the-spire-2",
+        k,
+      );
+      if (k.startsWith("events:"))
+        assert(["#Options", "#Dishes"].includes(page.hash), k);
+      if (k.startsWith("campfires:"))
+        assert(
+          ["#Standard_Options", "#Special_Options"].includes(page.hash),
+          k,
+        );
+      else assert(x.otherWiki, k);
+    }
+    for (const link of [x.wiki, x.otherWiki, x.source, x.extraLink].filter(
+      Boolean,
+    )) {
       const url = new URL(link);
       assert.equal(url.protocol, "https:");
       assert(
@@ -40,6 +72,48 @@ for (const game of [
       for (const row of items)
         assert(book[key + ":" + row.id], key + " " + row.id);
     }
+}
+// Audit the complete snapshots, but rank only relics acquired after spawning.
+const home = read("index.html");
+for (const [data, name, expected] of [
+  [a, "slay-the-spire", 175],
+  [b, "slay-the-spire-2", 309],
+]) {
+  const { calculate, lists } = statistics(data);
+  const ranked = calculate("relics", "held").rows.sort((x, y) => y.pc - x.pc);
+  assert.equal(ranked.length, expected);
+  assert.equal(lists.relics.length, expected);
+  const ids = new Set(ranked.map((r) => r.id));
+  const defaults =
+    data === a
+      ? ["Burning Blood", "Ring of the Snake", "Cracked Core", "Pure Water"]
+      : [
+          "Burning Blood",
+          "Ring of the Snake",
+          "Cracked Core",
+          "Divine Right",
+          "Bound Phylactery",
+          "Song Bow",
+        ];
+  assert.deepEqual(
+    data.lists.relics
+      .filter((r) => !ids.has(r.id))
+      .map((r) => r.en)
+      .sort(),
+    defaults.sort(),
+  );
+  for (const mode of Object.keys(data.modes.relics)) {
+    assert(
+      calculate("relics", mode).rows.every((row) => ids.has(row.id)),
+      name + " " + mode,
+    );
+  }
+  assert.deepEqual(
+    Array.from(home.matchAll(/href="([^"]+)#tab=relics&amp;show=([^"]+)"/g))
+      .filter((m) => m[1] === name + ".html")
+      .map((m) => m[2]),
+    ranked.slice(0, 3).map((r) => r.id),
+  );
 }
 const count = (xs, f) => xs.filter(f).length;
 const unique = (xs, f) => new Set(xs.map(f)).size;

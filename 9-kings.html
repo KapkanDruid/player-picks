@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>9 Kings — что выбирают игроки · Игры в цифрах</title>
+    <meta
+      name="description"
+      content="Как часто игроки упоминают карты и королей в сборках. Скриншоты, результаты спидранов и ответы на Reddit собраны отдельно."
+    />
+    <meta name="theme-color" content="#182f30" />
+    <meta
+      property="og:title"
+      content="9 Kings — что выбирают игроки · Игры в цифрах"
+    />
+    <meta
+      property="og:description"
+      content="Как часто игроки упоминают карты и королей в сборках. Скриншоты, результаты спидранов и ответы на Reddit собраны отдельно."
+    />
+    <meta property="og:locale" content="ru_RU" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMzIgMzIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNiIgZmlsbD0iIzE4MmYzMCIvPjxwYXRoIGQ9Ik00IDE1aDZ2MTFINHptOS01aDZ2MTZoLTZ6bTkgOGg2djhoLTZ6IiBmaWxsPSIjYjZlYjkxIi8+PHBhdGggZD0iTTE2IDJsMS41IDIuNUwyMCA2bC0yLjUgMS41TDE2IDEwbC0xLjUtMi41TDEyIDZsMi41LTEuNXoiIGZpbGw9IiNmZmNmNjYiLz48L3N2Zz4K"
+    />
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body class="9-kings">
+    <a class="skip" href="#main">К содержанию</a>
+    <header class="mast">
+      <div class="wrap">
+        <a class="brand" href="index.html"
+          ><img src="assets/mark.svg" width="33" height="33" alt="" />Игры в
+          цифрах</a
+        ><button id="menu" aria-expanded="false" aria-controls="games">
+          Игры
+          <svg viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M4 6l4 4 4-4" />
+          </svg>
+        </button>
+        <nav id="games" aria-label="Отчёты">
+          <a href="index.html">Обзор</a><a href="guildrun.html">Guildrun</a
+          ><a href="9-kings.html" aria-current="page">9 Kings</a
+          ><a href="gladiator-guild-manager.html">Gladiator Guild Manager</a
+          ><a href="the-king-is-watching.html">The King is Watching</a>
+        </nav>
+        <button
+          id="share"
+          title="Скопировать ссылку на текущий вид"
+          aria-label="Скопировать ссылку на текущий вид"
+        >
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path
+              d="M9 15l6-6m-7.5 2-1 1a4.6 4.6 0 106.5 6.5l2.5-2.5m1-5 1-1A4.6 4.6 0 1011 3.5L8.5 6"
+            /></svg
+          ><span>Ссылка</span></button
+        ><span id="toast" role="status" hidden>Ссылка скопирована</span>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <div class="headline">
+        <span class="emblem" aria-hidden="true"
+          ><svg
+            viewBox="0 0 32 32"
+            fill="currentColor"
+            shape-rendering="crispEdges"
+          >
+            <path
+              d="M2 8h4v4h4v3h3V9h2V5h2v4h2v6h3v-3h4V8h4v9h-2v6H4v-6H2zM4 25h24v3H4z"
+            />
+            <path fill="var(--pop)" d="M14 17h4v4h-4zM14 1h4v4h-4z" /></svg
+        ></span>
+        <div>
+          <h1>9 Kings</h1>
+          <p>
+            Как часто игроки упоминают карты и королей в сборках. Скриншоты,
+            результаты спидранов и ответы на Reddit собраны отдельно.
+          </p>
+        </div>
+        <div class="stamp">Сборки и партии<br />27 декабря 2026</div>
+      </div>
+      <noscript
+        >Включите JavaScript, чтобы открыть интерактивные таблицы.</noscript
+      >
+      <nav id="tabs" aria-label="Категории"></nav>
+      <section id="pane">
+        <h2 id="title"></h2>
+        <p id="note"></p>
+        <div id="filters" class="filters"></div>
+        <div id="metric" aria-live="polite"></div>
+        <div id="guide"></div>
+        <p class="help">
+          Нажмите на название в таблице, чтобы увидеть описание и ссылку на
+          вики.
+        </p>
+        <div id="rows" class="tablebox"></div>
+        <div class="bottom" id="bottom"></div>
+      </section>
+      <section id="dev" hidden></section>
+      <footer>
+        <details>
+          <summary>Источники и правила подсчёта</summary>
+          <div id="sources"></div>
+        </details>
+      </footer>
+      <dialog id="modal">
+        <div class="flex dhead">
+          <h2 id="mt"></h2>
+          <button id="close" aria-label="Закрыть">✕</button>
+        </div>
+        <div id="evidence"></div>
+      </dialog>
+      <details class="method">
+        <summary>Откуда взяты описания</summary>
+        <p>
+          Названия на русском помогают при поиске. Эффекты карт, указов и перков
+          приведены по
+          <a href="https://loadoutgg.com/9-kings/items/">LoadoutGG</a> и
+          <a href="https://wiki.hoodedhorse.com/9_Kings/Cards">9 Kings Wiki</a>,
+          условия достижений — по Steam. Современный текст может отличаться от
+          версии на дату сборки. Для старых названий указан контекст.
+        </p>
+      </details>
+    </main>
+    <footer class="wrap end">
+      <a href="index.html">Все игры</a
+      ><a href="https://github.com/KapkanDruid/player-picks">GitHub</a
+      ><a
+        href="#main"
+        onclick="
+          window.scrollTo(0, 0);
+          return false;
+        "
+        >Наверх ↑</a
+      >
+    </footer>
+    <script src="data/9-kings.js"></script>
+    <script src="assets/site.js"></script>
+    <script src="assets/9-kings.js"></script>
+  </body>
+</html>

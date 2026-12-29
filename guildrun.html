@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Guildrun — что выбирают игроки · Игры в цифрах</title>
+    <meta
+      name="description"
+      content="Как часто герои, предметы и реликвии встречались в загруженных забегах. Число предложений каждого варианта неизвестно."
+    />
+    <meta name="theme-color" content="#182f30" />
+    <meta
+      property="og:title"
+      content="Guildrun — что выбирают игроки · Игры в цифрах"
+    />
+    <meta
+      property="og:description"
+      content="Как часто герои, предметы и реликвии встречались в загруженных забегах. Число предложений каждого варианта неизвестно."
+    />
+    <meta property="og:locale" content="ru_RU" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMzIgMzIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNiIgZmlsbD0iIzE4MmYzMCIvPjxwYXRoIGQ9Ik00IDE1aDZ2MTFINHptOS01aDZ2MTZoLTZ6bTkgOGg2djhoLTZ6IiBmaWxsPSIjYjZlYjkxIi8+PHBhdGggZD0iTTE2IDJsMS41IDIuNUwyMCA2bC0yLjUgMS41TDE2IDEwbC0xLjUtMi41TDEyIDZsMi41LTEuNXoiIGZpbGw9IiNmZmNmNjYiLz48L3N2Zz4K"
+    />
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body class="guildrun">
+    <a class="skip" href="#main">К содержанию</a>
+    <header class="mast">
+      <div class="wrap">
+        <a class="brand" href="index.html"
+          ><img src="assets/mark.svg" width="33" height="33" alt="" />Игры в
+          цифрах</a
+        ><button id="menu" aria-expanded="false" aria-controls="games">
+          Игры
+          <svg viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M4 6l4 4 4-4" />
+          </svg>
+        </button>
+        <nav id="games" aria-label="Отчёты">
+          <a href="index.html">Обзор</a
+          ><a href="guildrun.html" aria-current="page">Guildrun</a
+          ><a href="9-kings.html">9 Kings</a
+          ><a href="gladiator-guild-manager.html">Gladiator Guild Manager</a
+          ><a href="the-king-is-watching.html">The King is Watching</a>
+        </nav>
+        <button
+          id="share"
+          title="Скопировать ссылку на текущий вид"
+          aria-label="Скопировать ссылку на текущий вид"
+        >
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path
+              d="M9 15l6-6m-7.5 2-1 1a4.6 4.6 0 106.5 6.5l2.5-2.5m1-5 1-1A4.6 4.6 0 1011 3.5L8.5 6"
+            /></svg
+          ><span>Ссылка</span></button
+        ><span id="toast" role="status" hidden>Ссылка скопирована</span>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <div class="headline">
+        <span class="emblem" aria-hidden="true"
+          ><svg
+            viewBox="0 0 32 32"
+            fill="currentColor"
+            shape-rendering="crispEdges"
+          >
+            <path
+              d="M4 20v-9h4V7h4V3h13v13h-4v4h-4v4H8v4H4v-4h4v-4h4v-4h4v-4h4V8h-4v4h-4v4H8v4z"
+            />
+            <path
+              fill="var(--pop)"
+              d="M20 25h3v-3h3v3h3v3h-3v2h-3v-2h-3z"
+            /></svg
+        ></span>
+        <div>
+          <h1>Guildrun</h1>
+          <p>
+            Как часто герои, предметы и реликвии встречались в загруженных
+            забегах. Число предложений каждого варианта неизвестно.
+          </p>
+        </div>
+        <div class="stamp">Демо 0.5.14<br />27 декабря 2026</div>
+      </div>
+      <noscript
+        >Включите JavaScript, чтобы открыть интерактивные таблицы.</noscript
+      >
+      <div class="scope" id="scope">
+        <label
+          >Источник<select id="src">
+            <option value="D">CritCap · Dood</option>
+            <option value="R">Redrift</option>
+          </select></label
+        ><label
+          >Сложность<select id="mode">
+            <option value="all">Все</option>
+            <option value="nonSSS">Ниже SSS</option>
+            <option value="sss">SSS</option>
+            <option value="redRift">Red Rift</option>
+          </select></label
+        >
+        <div id="sample" class="small"></div>
+      </div>
+      <nav id="tabs" aria-label="Категории"></nav>
+      <section id="pane">
+        <div class="tline">
+          <h2 id="title"></h2>
+          <span id="count" aria-live="polite"></span>
+        </div>
+        <p id="note"></p>
+        <div class="filters" id="filters">
+          <label class="grow"
+            >Поиск<input
+              id="q"
+              type="search"
+              placeholder="Имя, предмет или эффект" /></label
+          ><label id="groupLabel">Группа<select id="group"></select></label
+          ><label
+            >Забеги<select id="minimum">
+              <option value="1">От 1 забега</option>
+              <option value="30">От 30 забегов</option>
+              <option value="100">От 100 забегов</option>
+              <option value="300">От 300 забегов</option>
+            </select></label
+          ><label>Сортировка<select id="sort"></select></label
+          ><button id="export">Скачать CSV</button>
+        </div>
+        <div id="mini"></div>
+        <div id="summary"></div>
+        <p class="help">
+          Нажмите на название в таблице, чтобы увидеть описание и ссылку на
+          вики.
+        </p>
+        <div id="rows" class="tablebox"></div>
+        <div id="foot" class="bottom"></div>
+      </section>
+      <footer>
+        <details>
+          <summary>Какие выборки можно сравнить</summary>
+          <p>
+            <a
+              href="https://www.leyline.gg/dev-blog-3-lessons-from-the-guildrun-demo/#:~:text=Number%20up%20good"
+              target="_blank"
+              rel="noopener"
+              >Leyline · 20 ноября 2026</a
+            >
+            опубликовала места 25 героев по суммарному числу боёв за демо по
+            всем режимам и сложностям. На вкладке «Герои» выберите сортировку
+            «Место Leyline». Значения в этой колонке фиксированы. Участник
+            длинного забега попадает в счётчик боёв многократно.
+          </p>
+          <p>
+            <a
+              href="https://dood.gg/en/guildrun/tiers/"
+              target="_blank"
+              rel="noopener"
+              >Dood · выгрузка CritCap</a
+            >
+            от 30 ноября 2026. 12 468 загруженных забегов, из них 8 544 в Red
+            Rift. Взяты все строки от одного наблюдения, без оценок S–D. В
+            карточках сайта могут быть другие даты и пороги. Названия, классы и
+            редкость сверяются со
+            <a
+              href="https://dood.gg/en/guildrun/heroes/"
+              target="_blank"
+              rel="noopener"
+              >справочником Dood</a
+            >. Для улучшений сверены классы и возможные герои по
+            <a href="https://redrift.gg/classes" target="_blank" rel="noopener"
+              >базе Redrift</a
+            >. Редкость дополнена по каталогам Guildrun Wiki.
+          </p>
+          <p>
+            <a href="https://redrift.gg/meta" target="_blank" rel="noopener"
+              >Redrift · 26 декабря 2026</a
+            >. 10 713 забегов, из них 9 492 в Red Rift. Для героев показан
+            процент забегов с прохождением второго акта. Для прочих строк доля
+            побед посчитана по записям с установленным результатом (поле
+            decided). В CSV указан этот знаменатель. Трекеры могут по-разному
+            учитывать промежуточные состояния команды.
+          </p>
+          <p>
+            Участники загружают данные добровольно, один человек может дать
+            много забегов. Выборки могут пересекаться. Доли разных вариантов не
+            должны складываться в 100%. Поздние награды доступны только тем, кто
+            до них дожил. Высокий процент побед сам по себе не доказывает силу
+            или привлекательность эффекта.
+          </p>
+        </details>
+        <details>
+          <summary>Как найти расхождение популярности и силы</summary>
+          <p>
+            Выбери «Специализации» и героя. Зафиксируй сложность и сравни долю
+            каждой из трёх специализаций с результатом забегов. Затем смени
+            сложность. Например, у Rowan в CritCap для всех сложностей чаще
+            всего встречается The Friend, хотя с ней самый низкий процент побед
+            из трёх. В Red Rift эта же специализация лидирует по обоим
+            показателям.
+          </p>
+          <p>
+            Метки созданы по ключевым словам в описаниях специализаций
+            <a target="_blank" rel="noopener" href="https://redrift.gg/heroes"
+              >Redrift</a
+            >
+            и в
+            <a
+              target="_blank"
+              rel="noopener"
+              href="https://dood.gg/en/guildrun/glossary/"
+              >справочнике Dood</a
+            >
+            для предметов, реликвий и улучшений. Метка «Постоянный эффект» ищет
+            permanent, permanently или this game. Механики могут пересекаться.
+            Если в справочнике нет текста или автор использовал другое слово,
+            метка может отсутствовать.
+          </p>
+          <p>
+            По предметам и реликвиям сначала выбери одну редкость. Смотри на
+            число наблюдений и на момент появления. По одному забегу нельзя
+            судить об устойчивости результата. Названия в таблице оставлены на
+            английском для поиска в справочниках.
+          </p>
+        </details>
+        <p class="small">
+          <a id="source" target="_blank" rel="noopener"
+            >Открыть источник таблицы</a
+          >
+          · <a id="raw" target="_blank" rel="noopener">Исходные данные</a>
+        </p>
+      </footer>
+      <details class="method">
+        <summary>Откуда взяты описания</summary>
+        <p>
+          В карточках приведены эффекты из русских каталогов
+          <a href="https://guildrun.wiki/ru/localization/">Guildrun Wiki</a> и
+          <a href="https://guild-run.wiki/ru/">Guildrun Wiki · игровые данные</a
+          >. Специализации привязаны к герою и ID, предметы и реликвии — к
+          названию. У развилок сохранён исходный текст журнала. Для
+          нерасшифрованной реликвии Redrift показан ID.
+        </p>
+      </details>
+    </main>
+    <footer class="wrap end">
+      <a href="index.html">Все игры</a
+      ><a href="https://github.com/KapkanDruid/player-picks">GitHub</a
+      ><a
+        href="#main"
+        onclick="
+          window.scrollTo(0, 0);
+          return false;
+        "
+        >Наверх ↑</a
+      >
+    </footer>
+    <script src="data/guildrun.js"></script>
+    <script src="assets/site.js"></script>
+    <script src="assets/guildrun.js"></script>
+  </body>
+</html>
